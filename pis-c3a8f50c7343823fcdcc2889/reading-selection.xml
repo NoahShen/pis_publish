@@ -2643,5 +2643,37 @@
 <small>在花🎗️科技圈 · 2026-11-29 13:41:26 北京时间 · <a href="https://t.me/zaihuapd/45430">原文</a></small></p><p><strong>【软件工程】Wine 11.23 开发版新增 ARM64 macOS 支持，vkd3d 升至 2.2</strong><br />
 <small>在花🎗️科技圈 · 2026-11-29 12:21:13 北京时间 · <a href="https://t.me/zaihuapd/45428">原文</a></small></p><p><strong>【产业与科技发展】iPhone Duo 内屏开裂改为先修后换，AppleCare+ 换机需付 99 美元</strong><br />
 <small>在花🎗️科技圈 · 2026-11-29 11:51:09 北京时间 · <a href="https://t.me/zaihuapd/45427">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】蚂蚁 inclusionAI 开源 60 亿参数视觉设计模型 Ming-Image-0.2-Design：AA 文生图开放权重第一</title><link>https://t.me/zaihuapd/45436</link><guid isPermaLink="false">992e59d4251b3c21fde795359f08deb0b9e2bac60a994efaf6e6c4cf12b8bc0c</guid><pubDate>Sun, 29 Nov 2026 13:08:58 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-29 21:08:58 北京时间</small></p>
+<p>蚂蚁集团旗下 inclusionAI 开源视觉设计模型 Ming-Image-0.2-Design（6B），MIT 许可，权重已在 Hugging Face 与 GitHub 发布。新版提升了复杂构图、光照表现与文字渲染，官方列出的用途是电商主图、界面设计稿和空间效果图，并支持输出 RGBA 透明图层。</p>
+<p><strong>榜单位置</strong>：据模型卡与 IT之家报道，截至 11 月 25 日该模型在 Artificial Analysis 的 AA-Image-T2I v2.1 文生图总榜上位列开放权重模型第一；这是特定榜单与时间点的结果，不代表所有设计场景表现相同。</p>
+<p><strong>分层能力</strong>：上一代 Ming-Image-0.1-Design-Layer（6B）已能把设计图拆成透明图层，新版图层分解模型进一步细化到角色部件——示例中拆出翅膀、头部、手臂、服装、提灯等部件后再细分父级图层，供后续编辑与动效制作使用，该模型计划下周发布并开源。</p>
+<p><strong>使用边界</strong>：模型卡标注的 6B 指扩散 Transformer 部分，不是整个系统的参数量；已验证配置是单张 80 GiB 显存 CUDA GPU，默认出图 2048×2048，可用 1024×1024 加快生成。本次只开源图像生成模型，图层分解模型需等下周。</p>
+<p><small>依据订阅源摘录，另核对 Hugging Face 模型卡与 IT之家报道 · <a href="https://t.me/zaihuapd/45436">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-29 21:08:58 北京时间</small></p>
+<p>蚂蚁集团旗下 inclusionAI 开源视觉设计模型 Ming-Image-0.2-Design（6B），MIT 许可，权重已在 Hugging Face 与 GitHub 发布。新版提升了复杂构图、光照表现与文字渲染，官方列出的用途是电商主图、界面设计稿和空间效果图，并支持输出 RGBA 透明图层。</p>
+<p><strong>榜单位置</strong>：据模型卡与 IT之家报道，截至 11 月 25 日该模型在 Artificial Analysis 的 AA-Image-T2I v2.1 文生图总榜上位列开放权重模型第一；这是特定榜单与时间点的结果，不代表所有设计场景表现相同。</p>
+<p><strong>分层能力</strong>：上一代 Ming-Image-0.1-Design-Layer（6B）已能把设计图拆成透明图层，新版图层分解模型进一步细化到角色部件——示例中拆出翅膀、头部、手臂、服装、提灯等部件后再细分父级图层，供后续编辑与动效制作使用，该模型计划下周发布并开源。</p>
+<p><strong>使用边界</strong>：模型卡标注的 6B 指扩散 Transformer 部分，不是整个系统的参数量；已验证配置是单张 80 GiB 显存 CUDA GPU，默认出图 2048×2048，可用 1024×1024 加快生成。本次只开源图像生成模型，图层分解模型需等下周。</p>
+<p><small>依据订阅源摘录，另核对 Hugging Face 模型卡与 IT之家报道 · <a href="https://t.me/zaihuapd/45436">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】转发：开发者 yetone 把 AI 垃圾账号收进“苦役池”，让它们替人 review PR</title><link>https://t.me/lover_links/9965</link><guid isPermaLink="false">02822d7d25dc4f0589ec4bee9b720ebfa7fbf45db523c82da2f3f2fb970e0497</guid><pubDate>Sun, 29 Nov 2026 12:23:52 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 20:23:52 北京时间</small></p>
+<p>频道转发开发者 yetone 的新项目：11 月 29 日上线 hardlabor.ai，把在 X 上到别人推文下成片刷空洞回复的 AI 账号收进「苦役池」，再派它们去做 review PR 这类只读任务。站点首页当时显示 133 个在押账号、55 次服役；用户可以提交自己发现的账号，站点设有审核机制。</p>
+<p><strong>怎么用</strong>：让支持 Skill 的 agent（Claude Code、Codex 等）读 hardlabor.ai/install.md 装上 hard-labor skill，说一句「找个 AI 垃圾号帮我 review 这个 PR」即可。它会挑一个账号并给出推荐理由（示例：成功率 83%、话题 rust），告诉你到哪条垃圾回复下 @ 它、贴哪条 PR 链接、等多久，再用 <code>labor ground</code> 取回回复并按得分验货。</p>
+<p><strong>边界</strong>：需要 Node 18+，还要有一个已登录 X、能被 agent 控制的浏览器；发评论、读回复都在用户侧浏览器完成。据 yetone 说，灵感来自 Xuanwo——这些账号的 token 用不完，不如让它们去服苦役。</p>
+<p><small>依据订阅源转发，另核对站点首页与 install.md · <a href="https://t.me/lover_links/9965">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 20:23:52 北京时间</small></p>
+<p>频道转发开发者 yetone 的新项目：11 月 29 日上线 hardlabor.ai，把在 X 上到别人推文下成片刷空洞回复的 AI 账号收进「苦役池」，再派它们去做 review PR 这类只读任务。站点首页当时显示 133 个在押账号、55 次服役；用户可以提交自己发现的账号，站点设有审核机制。</p>
+<p><strong>怎么用</strong>：让支持 Skill 的 agent（Claude Code、Codex 等）读 hardlabor.ai/install.md 装上 hard-labor skill，说一句「找个 AI 垃圾号帮我 review 这个 PR」即可。它会挑一个账号并给出推荐理由（示例：成功率 83%、话题 rust），告诉你到哪条垃圾回复下 @ 它、贴哪条 PR 链接、等多久，再用 <code>labor ground</code> 取回回复并按得分验货。</p>
+<p><strong>边界</strong>：需要 Node 18+，还要有一个已登录 X、能被 agent 控制的浏览器；发评论、读回复都在用户侧浏览器完成。据 yetone 说，灵感来自 Xuanwo——这些账号的 token 用不完，不如让它们去服苦役。</p>
+<p><small>依据订阅源转发，另核对站点首页与 install.md · <a href="https://t.me/lover_links/9965">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】「万物并非生来即是邪恶」：炎魔代表失控的欲望，索伦代表理性的傲慢</title><link>https://t.me/lover_links/9964</link><guid isPermaLink="false">375beb0f64b5f7036969ee2fcf66567cd88a57b61d6478d5651b6c18fc255edb</guid><pubDate>Sun, 29 Nov 2026 11:05:06 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 19:05:06 北京时间</small></p>
+<p>作者借埃尔隆德的话点评托尔金笔下的两种堕落：同源不同路，炎魔代表失控的欲望，索伦代表理性的傲慢。</p>
+<p>在作者看来，后者打着「完美秩序」的旗号控制众生，才是中土世界最难被消灭的毒药。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9964">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 19:05:06 北京时间</small></p>
+<p>作者借埃尔隆德的话点评托尔金笔下的两种堕落：同源不同路，炎魔代表失控的欲望，索伦代表理性的傲慢。</p>
+<p>在作者看来，后者打着「完美秩序」的旗号控制众生，才是中土世界最难被消灭的毒药。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9964">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（2 条）</title><guid isPermaLink="false">unselected-3f0832ade5fb09456cf65300699fb5b87558cbdc409a0dab5ed835ba081e40aa</guid><pubDate>Sun, 29 Nov 2026 13:00:00 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】AO3 因安全事件停摆 17 天后恢复，图标、外部导入与非 HTML 下载仍关闭</strong><br />
+<small>The Verge · 2026-11-29 21:00:00 北京时间 · <a href="https://www.theverge.com/column/1042107/ao3-outage-fanfic">原文</a></small></p><p><strong>【软件工程】TelemetryCleaner：免 Root 卸载国行安卓预装的运营商遥测组件</strong><br />
+<small>小众软件 · 2026-11-29 17:16:11 北京时间 · <a href="https://www.appinn.com/telemetrycleaner/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】AO3 因安全事件停摆 17 天后恢复，图标、外部导入与非 HTML 下载仍关闭</strong><br />
+<small>The Verge · 2026-11-29 21:00:00 北京时间 · <a href="https://www.theverge.com/column/1042107/ao3-outage-fanfic">原文</a></small></p><p><strong>【软件工程】TelemetryCleaner：免 Root 卸载国行安卓预装的运营商遥测组件</strong><br />
+<small>小众软件 · 2026-11-29 17:16:11 北京时间 · <a href="https://www.appinn.com/telemetrycleaner/">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
