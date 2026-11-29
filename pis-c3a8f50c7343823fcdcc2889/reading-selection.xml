@@ -2675,5 +2675,61 @@
 <small>小众软件 · 2026-11-29 17:16:11 北京时间 · <a href="https://www.appinn.com/telemetrycleaner/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】AO3 因安全事件停摆 17 天后恢复，图标、外部导入与非 HTML 下载仍关闭</strong><br />
 <small>The Verge · 2026-11-29 21:00:00 北京时间 · <a href="https://www.theverge.com/column/1042107/ao3-outage-fanfic">原文</a></small></p><p><strong>【软件工程】TelemetryCleaner：免 Root 卸载国行安卓预装的运营商遥测组件</strong><br />
 <small>小众软件 · 2026-11-29 17:16:11 北京时间 · <a href="https://www.appinn.com/telemetrycleaner/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】黄仁勋本周向国会两院作证：众议院闭门会议在前、参议院银行委员会公开听证在后</title><link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link><guid isPermaLink="false">110a17f5d1439129ea60141826df763c58b022d59a35cfb3ad4101fc75b5a50b</guid><pubDate>Sun, 29 Nov 2026 21:43:48 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-11-30 05:43:48 北京时间</small></p>
+<p><strong>前情提要</strong>：本月有报道披露英伟达 CEO 黄仁勋与 Alice Huang——前 Megaspeed 高管、美方官员怀疑其与中国情报机构有关——的关系，随之出现英伟达最先进芯片经第三方流入中国数据中心的指控。此前英伟达已暂停向东南亚四国发运 AI 服务器（据 FT 报道），新加坡方面也表示不允许本国成为规避芯片管制的通道。</p>
+<p><strong>本次进展</strong>：据 The Verge 报道，黄仁勋本周将向国会两院作证。周二他先在众议院情报、外交等三个委员会的闭门会议接受质询；周三英伟达总法律顾问 Tim Teter 另在众议院部分委员会的闭门会议作证；周四黄仁勋出席参议院银行委员会的公开听证。议员关注两点：他向 Alice Huang 提供过哪些信息，以及芯片经中间商流入中国的路径。</p>
+<p><strong>接下来看什么</strong>：据 CNN 报道，众议院情报委员会候任主席 Himes 认为调查重点应放在 Alice Huang 本人，以及相关公司是否在新加坡以英伟达最先进芯片提供训练能力；周四公开听证的证词与两党追问方向，是判断后续出口管制是否收紧的关键节点。</p>
+<p><small>依据订阅源正文，另核对 The Verge 页面、Guardian、CNN 与华盛顿邮报报道摘要 · <a href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-11-30 05:43:48 北京时间</small></p>
+<p><strong>前情提要</strong>：本月有报道披露英伟达 CEO 黄仁勋与 Alice Huang——前 Megaspeed 高管、美方官员怀疑其与中国情报机构有关——的关系，随之出现英伟达最先进芯片经第三方流入中国数据中心的指控。此前英伟达已暂停向东南亚四国发运 AI 服务器（据 FT 报道），新加坡方面也表示不允许本国成为规避芯片管制的通道。</p>
+<p><strong>本次进展</strong>：据 The Verge 报道，黄仁勋本周将向国会两院作证。周二他先在众议院情报、外交等三个委员会的闭门会议接受质询；周三英伟达总法律顾问 Tim Teter 另在众议院部分委员会的闭门会议作证；周四黄仁勋出席参议院银行委员会的公开听证。议员关注两点：他向 Alice Huang 提供过哪些信息，以及芯片经中间商流入中国的路径。</p>
+<p><strong>接下来看什么</strong>：据 CNN 报道，众议院情报委员会候任主席 Himes 认为调查重点应放在 Alice Huang 本人，以及相关公司是否在新加坡以英伟达最先进芯片提供训练能力；周四公开听证的证词与两党追问方向，是判断后续出口管制是否收紧的关键节点。</p>
+<p><small>依据订阅源正文，另核对 The Verge 页面、Guardian、CNN 与华盛顿邮报报道摘要 · <a href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】monk api 称 12 小时内提供满血 DeepSeek V4.1</title><link>https://t.me/lover_links/9970</link><guid isPermaLink="false">ef1a4f17b62d204948aa33126df456fc207cf2b733b2278c40b199c3dea7495e</guid><pubDate>Sun, 29 Nov 2026 15:04:42 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 23:04:42 北京时间</small></p>
+<p>作者称因 openkodo 对中国用户的支持，monk api 将在 12 小时内提供满血 DeepSeek V4.1 模型的调用；同帖串接的上一条说明是「5 刀对应 100 刀的使用量」。</p>
+<p>帖中没有给出速率限制、上下文长度或可用时间窗之外的具体参数。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9970">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 23:04:42 北京时间</small></p>
+<p>作者称因 openkodo 对中国用户的支持，monk api 将在 12 小时内提供满血 DeepSeek V4.1 模型的调用；同帖串接的上一条说明是「5 刀对应 100 刀的使用量」。</p>
+<p>帖中没有给出速率限制、上下文长度或可用时间窗之外的具体参数。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9970">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】「5 刀对应 100 刀的使用量」</title><link>https://t.me/lover_links/9969</link><guid isPermaLink="false">d0d63212fdae76c54a60ac902854a2540101a8f7a58e85732214fd799c0b867b</guid><pubDate>Sun, 29 Nov 2026 14:47:30 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 22:47:30 北京时间</small></p>
+<p>作者补充 openkodo 的额度折算：5 美元对应约 100 美元的使用量，属同一串 openkodo 推广帖的后续一条。</p>
+<p>帖中未说明计价基准模型与额度有效期。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9969">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 22:47:30 北京时间</small></p>
+<p>作者补充 openkodo 的额度折算：5 美元对应约 100 美元的使用量，属同一串 openkodo 推广帖的后续一条。</p>
+<p>帖中未说明计价基准模型与额度有效期。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9969">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】openkodo：opencode 的平替，价格便宜一半</title><link>https://t.me/lover_links/9968</link><guid isPermaLink="false">df0856a0cc2253f3396ea5511af06eac8c8fbe3cdc802b8f3b52d45738de2431</guid><pubDate>Sun, 29 Nov 2026 14:45:48 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 22:45:48 北京时间</small></p>
+<p>作者把 openkodo 称作 opencode 的平替，价格便宜一半，并附了带返佣参数的站点链接（openkodo.dev/?ref=OK-HJVC-RUPN）。</p>
+<p>这是频道的推广帖：除价格对比外，未给出功能差异、模型来源或实测数据。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9968">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 22:45:48 北京时间</small></p>
+<p>作者把 openkodo 称作 opencode 的平替，价格便宜一半，并附了带返佣参数的站点链接（openkodo.dev/?ref=OK-HJVC-RUPN）。</p>
+<p>这是频道的推广帖：除价格对比外，未给出功能差异、模型来源或实测数据。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9968">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】人类要睡觉，但新世界不需要</title><link>https://t.me/weekly_books/2647</link><guid isPermaLink="false">77afd44c46298ca4246728cd2f590aacd5f78fe95b09756b4af38d6d25f20e83</guid><pubDate>Sun, 29 Nov 2026 14:40:48 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-11-29 22:40:48 北京时间</small></p>
+<p>作者从两条线索谈「为 Agent 设计产品」：按目前的计划，美股将在 12 月 6 日进入 23×5 交易时段，盯盘的不一定再是人；他后台的 Monk API 调用日志显示，凌晨三四点仍在消耗 token 的很多已经是 Agent。</p>
+<p><strong>判断</strong>：过去二十年的互联网产品都是给人设计的——按钮要大、颜色要暖、流程要短——而 Agent 不关心界面，需要的是结构化数据、稳定接口、机器可读的文档，以及明确的权限和预算。作者据此提出要研究 AX（Agent Experience，智能体体验），并称已写完 Monk API 面向 Agent 的演进路线图。</p>
+<p><strong>路线图</strong>：目标是 Agent 拿到 Monk 网址后能自行阅读文档、申请接入、选择模型、查询余额、分配子 Key、安装 Skill；接口报错自行排查、模型故障自行切换、余额不足则提交人类审批。产品理念写作「Built for Agents. Controlled by Humans.」——Agent 是用户，人是授权与付费的一方。作者认为金融、支付、电商、云计算、知识服务等现有商业基础设施，都值得按 Agent 的需求重做一遍。</p>
+<p><strong>产品信息</strong>：Monk API 为 OpenAI 兼容接口，Base URL 为 https://monk.party/v1，模型有 monk / monk-fast / monk-coding / monk-free，月卡 ¥30 / 30 天。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2647">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-11-29 22:40:48 北京时间</small></p>
+<p>作者从两条线索谈「为 Agent 设计产品」：按目前的计划，美股将在 12 月 6 日进入 23×5 交易时段，盯盘的不一定再是人；他后台的 Monk API 调用日志显示，凌晨三四点仍在消耗 token 的很多已经是 Agent。</p>
+<p><strong>判断</strong>：过去二十年的互联网产品都是给人设计的——按钮要大、颜色要暖、流程要短——而 Agent 不关心界面，需要的是结构化数据、稳定接口、机器可读的文档，以及明确的权限和预算。作者据此提出要研究 AX（Agent Experience，智能体体验），并称已写完 Monk API 面向 Agent 的演进路线图。</p>
+<p><strong>路线图</strong>：目标是 Agent 拿到 Monk 网址后能自行阅读文档、申请接入、选择模型、查询余额、分配子 Key、安装 Skill；接口报错自行排查、模型故障自行切换、余额不足则提交人类审批。产品理念写作「Built for Agents. Controlled by Humans.」——Agent 是用户，人是授权与付费的一方。作者认为金融、支付、电商、云计算、知识服务等现有商业基础设施，都值得按 Agent 的需求重做一遍。</p>
+<p><strong>产品信息</strong>：Monk API 为 OpenAI 兼容接口，Base URL 为 https://monk.party/v1，模型有 monk / monk-fast / monk-coding / monk-free，月卡 ¥30 / 30 天。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2647">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】转发 kcai：紧缩与财政缺位会持续到政策急转，代价是人民币贬值与通胀</title><link>https://t.me/lover_links/9967</link><guid isPermaLink="false">0f8f830984df0538937bdf5ca931a53039a359d3ccbeb90a64cc884f64241bc5</guid><pubDate>Sun, 29 Nov 2026 14:04:52 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 22:04:52 北京时间</small></p>
+<p>作者转发 X 用户 kcai 的一则宏观判断：这轮紧缩会越来越严重、财政刺激始终缺位，压力累积到全社会绷不住的节点后，政策会 180 度转向大规模 QE，代价是人民币剧烈贬值与通胀起飞。</p>
+<p>帖中只给结论，未附数据、时间表或论证，按作者转发的个人观点记录，不等于可验证的预测。</p>
+<p><small>依据订阅源摘录（含引用推文正文），原文为 X 链接 · <a href="https://t.me/lover_links/9967">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 22:04:52 北京时间</small></p>
+<p>作者转发 X 用户 kcai 的一则宏观判断：这轮紧缩会越来越严重、财政刺激始终缺位，压力累积到全社会绷不住的节点后，政策会 180 度转向大规模 QE，代价是人民币剧烈贬值与通胀起飞。</p>
+<p>帖中只给结论，未附数据、时间表或论证，按作者转发的个人观点记录，不等于可验证的预测。</p>
+<p><small>依据订阅源摘录（含引用推文正文），原文为 X 链接 · <a href="https://t.me/lover_links/9967">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】保持耐心</title><link>https://t.me/lover_links/9966</link><guid isPermaLink="false">e8b13531139e4007f6c7e7122a3db63f80bd71728b0fdbec73f06c202719aee6</guid><pubDate>Sun, 29 Nov 2026 14:04:47 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 22:04:47 北京时间</small></p>
+<p>原帖只有「保持耐心」四字，没有正文或图片说明，仅取得标题；按作者跟读照常保留条目与原文入口。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/9966">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-11-29 22:04:47 北京时间</small></p>
+<p>原帖只有「保持耐心」四字，没有正文或图片说明，仅取得标题；按作者跟读照常保留条目与原文入口。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/9966">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（1 条）</title><guid isPermaLink="false">unselected-7bec913c466fda66fdf7a9f4c99055e7e5135fa4a14b8dc6bb1205183aff9e21</guid><pubDate>Sun, 29 Nov 2026 20:02:26 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】RuneScape 遭入侵：Jagex 确认数百万玩家邮箱泄露，要求立即改密</strong><br />
+<small>The Verge · 2026-11-30 04:02:26 北京时间 · <a href="https://www.theverge.com/tech/1045947/runescape-breach">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】RuneScape 遭入侵：Jagex 确认数百万玩家邮箱泄露，要求立即改密</strong><br />
+<small>The Verge · 2026-11-30 04:02:26 北京时间 · <a href="https://www.theverge.com/tech/1045947/runescape-breach">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
