@@ -2998,5 +2998,237 @@
 <small>雷锋网 · 2026-11-30 14:46:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/8qd4GM3qhP2HOdCI.html">原文</a></small></p>
 <p><strong>【开发工具】SRTQuickLook：给 macOS 加字幕预览，装完反而教会了系统自己</strong><br />
 <small>小众软件 · 2026-11-30 14:00:15 北京时间 · <a href="https://www.appinn.com/srtquicklook/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】微步在线永久下架开源 AI 渗透测试平台 CyberStrikeAI</title><link>https://t.me/zaihuapd/45459</link><guid isPermaLink="false">5ee907d4815ac8fbbd6a7e39123c3c40406e512dae225b0dcc60bf3c4f5f3fe3</guid><pubDate>Mon, 30 Nov 2026 13:44:15 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 21:44:15 北京时间</small></p>
+<p>微步在线（ThreatBook）宣布永久停止开源 AI 渗透测试平台 CyberStrikeAI，项目已从 GitHub 等开源社区移除。公司称该工具被威胁行为者滥用于自动化攻击，并提醒不要轻信其他分支版本的安全性与可靠性。下架前项目有超过 1300 个分支、7400 颗星，目前仍有独立分支可访问。</p>
+<ul>
+<li><strong>时间线</strong>：微步今年 9 月底刚完成对该平台的收购，两个月后即下架。</li>
+<li><strong>生态规模</strong>：Infrawatch 报告称，CyberStrikeAI 占其追踪的 AI 攻击框架检测量 19.7%，仅次于 ARTEX 的 51.4%；Shadowserver 统计全球暴露的 AI 攻击框架实例在 11 月 29 日为 3805 个，低于 11 月 23 日的 4262 个。</li>
+</ul>
+<p><strong>阅读价值</strong>：这是一个「AI 攻防工具被滥用、厂商收回开源」的完整案例，也给出 AI 攻击框架的可见规模；分支仍在流通说明下架无法真正收回代码，检测数据还在第三方报告里。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45459">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 21:44:15 北京时间</small></p>
+<p>微步在线（ThreatBook）宣布永久停止开源 AI 渗透测试平台 CyberStrikeAI，项目已从 GitHub 等开源社区移除。公司称该工具被威胁行为者滥用于自动化攻击，并提醒不要轻信其他分支版本的安全性与可靠性。下架前项目有超过 1300 个分支、7400 颗星，目前仍有独立分支可访问。</p>
+<ul>
+<li><strong>时间线</strong>：微步今年 9 月底刚完成对该平台的收购，两个月后即下架。</li>
+<li><strong>生态规模</strong>：Infrawatch 报告称，CyberStrikeAI 占其追踪的 AI 攻击框架检测量 19.7%，仅次于 ARTEX 的 51.4%；Shadowserver 统计全球暴露的 AI 攻击框架实例在 11 月 29 日为 3805 个，低于 11 月 23 日的 4262 个。</li>
+</ul>
+<p><strong>阅读价值</strong>：这是一个「AI 攻防工具被滥用、厂商收回开源」的完整案例，也给出 AI 攻击框架的可见规模；分支仍在流通说明下架无法真正收回代码，检测数据还在第三方报告里。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45459">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】AWS 推出 Quick Docs／Sheets／Slides，主打人与 Agent 在文档里协作</title><link>https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</link><guid isPermaLink="false">3ff5abc1da9129eb28b2293b10a04e0b4b4dfce2b5d4eb8d485f5b033f727948</guid><pubDate>Mon, 30 Nov 2026 13:14:30 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-11-30 21:14:30 北京时间</small></p>
+<p>AWS 11 月 30 日发布 Quick Docs、Quick Sheets、Quick Slides 三款办公应用，加入面向企业的 AI 原生工作台 AWS Quick。官方把它们定位为让「人和 Agent 同处云端协作」，并把 Word、PowerPoint 里的 AI 体验称为「后挂上去的」。</p>
+<ul>
+<li><strong>Agent 优先</strong>：连上数据的 Agent 可持续更新项目、在文件里留言或回复；界面有可见光标，用户能追踪 Agent 正在改哪一段。</li>
+<li><strong>上线节奏</strong>：Quick Docs 12 月起提供预览，Sheets 与 Slides 排到 2027 年 1 月；先上网页版，并计划为惠普设备做原生版本。</li>
+<li><strong>兼容与工期</strong>：支持导入、导出 Word／Excel／PowerPoint 格式。AWS 市场负责人 Julia White 对彭博称，这套应用由 AI 编程 Agent 协助开发，显著缩短工期；Agentic AI 副总裁 Swami Sivasubramanian 对 CNBC 称，动手做 Quick Docs 的原因是 Word「不适合人与 AI Agent 协作」。</li>
+</ul>
+<p><strong>边界</strong>：正式发布后是否只对 AWS 客户开放，亚马逊尚未答复 The Verge；亚马逊自己仍在用 Word、Excel 与 PowerPoint；上一代替代品 WorkDocs 已于 2025 年 4 月停止支持。预览阶段的功能与定价未披露。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-11-30 21:14:30 北京时间</small></p>
+<p>AWS 11 月 30 日发布 Quick Docs、Quick Sheets、Quick Slides 三款办公应用，加入面向企业的 AI 原生工作台 AWS Quick。官方把它们定位为让「人和 Agent 同处云端协作」，并把 Word、PowerPoint 里的 AI 体验称为「后挂上去的」。</p>
+<ul>
+<li><strong>Agent 优先</strong>：连上数据的 Agent 可持续更新项目、在文件里留言或回复；界面有可见光标，用户能追踪 Agent 正在改哪一段。</li>
+<li><strong>上线节奏</strong>：Quick Docs 12 月起提供预览，Sheets 与 Slides 排到 2027 年 1 月；先上网页版，并计划为惠普设备做原生版本。</li>
+<li><strong>兼容与工期</strong>：支持导入、导出 Word／Excel／PowerPoint 格式。AWS 市场负责人 Julia White 对彭博称，这套应用由 AI 编程 Agent 协助开发，显著缩短工期；Agentic AI 副总裁 Swami Sivasubramanian 对 CNBC 称，动手做 Quick Docs 的原因是 Word「不适合人与 AI Agent 协作」。</li>
+</ul>
+<p><strong>边界</strong>：正式发布后是否只对 AWS 客户开放，亚马逊尚未答复 The Verge；亚马逊自己仍在用 Word、Excel 与 PowerPoint；上一代替代品 WorkDocs 已于 2025 年 4 月停止支持。预览阶段的功能与定价未披露。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】火山引擎发布 Seed Audio 1.5：首次支持视频参考，可把音频拆成人声、音乐与音效</title><link>https://t.me/zaihuapd/45457</link><guid isPermaLink="false">3ab2491b50c62e1a771f6241943ce7f889add7ae073aa2df0e258fc5c997c44d</guid><pubDate>Mon, 30 Nov 2026 13:01:12 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 21:01:12 北京时间</small></p>
+<p>火山引擎 11 月 30 日推出音频创作模型 Seed Audio 1.5，首次支持「视频参考」——官方称模型能结合画面理解创作意图，让配乐与音效服务于画面和叙事。</p>
+<ul>
+<li><strong>生成与参考</strong>：单次生成时长从约 2 分钟提升到 6 分钟，最多支持 6 个声音参考。</li>
+<li><strong>分轨输出</strong>：可独立输出人声、音乐、音效等轨道，并能按角色或其他声音类别继续拆分，直接对接专业混音流程。</li>
+</ul>
+<p><strong>边界</strong>：可用范围、定价与开放时间在摘录中未给出；「看得懂画面」等能力描述来自厂商，暂无第三方对比测试。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45457">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 21:01:12 北京时间</small></p>
+<p>火山引擎 11 月 30 日推出音频创作模型 Seed Audio 1.5，首次支持「视频参考」——官方称模型能结合画面理解创作意图，让配乐与音效服务于画面和叙事。</p>
+<ul>
+<li><strong>生成与参考</strong>：单次生成时长从约 2 分钟提升到 6 分钟，最多支持 6 个声音参考。</li>
+<li><strong>分轨输出</strong>：可独立输出人声、音乐、音效等轨道，并能按角色或其他声音类别继续拆分，直接对接专业混音流程。</li>
+</ul>
+<p><strong>边界</strong>：可用范围、定价与开放时间在摘录中未给出；「看得懂画面」等能力描述来自厂商，暂无第三方对比测试。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45457">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】21 位密码学家组建应急小组，回应 AI 数学进展引发的加密担忧</title><link>http://www.geekpark.net/news/374698</link><guid isPermaLink="false">bacb3f24cfc6d7e02b1800dae7d66a011718e97892224e37480f28a29a4a99f1</guid><pubDate>Mon, 30 Nov 2026 12:52:45 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-11-30 20:52:45 北京时间</small></p>
+<p><strong>事件</strong>：11 月 29 日，Dan Boneh、Vinod Vaikuntanathan、Matthew Green 等 21 位密码学家以个人身份成立「密码学事件评审小组」（CIRG，cirg.org），宗旨是评估密码分析新进展、在加密被攻破时指导披露与沟通、规划迁移。网站声明页仍标注「即将发布」。</p>
+<p><strong>为什么紧张</strong>：过去两个月 AI 在纯数学上进展密集——OpenAI 与 Anthropic 先后宣布用 AI 辅助证明 P vs NP 的代数版本（VP ≠ VNP）；11 月 25 日，Google Research 在 GitHub 提交 6 篇共 274 页论文，称由运行在 Gemini 4 上的多智能体框架 Cogentic 无人工干预生成、附 Lean 4 形式化证明，其中一篇把大整数分解的渐近复杂度推进到 L[1/3, 105]。</p>
+<p><strong>实际风险</strong>：截至 11 月 30 日，没有机构公开演示对主流 RSA-2048、ECDSA 或 SHA-256 的实用破解。作者引述《Nature》指出，L[1/3, 105] 中常数 105 让该算法对 2048–4096 位实用密钥仍不可行，论文也未完成同行评审；比特币用的是 ECDSA 与 SHA-256，并不依赖大整数分解。</p>
+<p><strong>接下来看什么</strong>：CIRG 的正式声明，以及 Google 那 6 篇论文能否通过同行评审，是判断「AI 数学能力是否触及密码学底线」的两个节点。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374698">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-11-30 20:52:45 北京时间</small></p>
+<p><strong>事件</strong>：11 月 29 日，Dan Boneh、Vinod Vaikuntanathan、Matthew Green 等 21 位密码学家以个人身份成立「密码学事件评审小组」（CIRG，cirg.org），宗旨是评估密码分析新进展、在加密被攻破时指导披露与沟通、规划迁移。网站声明页仍标注「即将发布」。</p>
+<p><strong>为什么紧张</strong>：过去两个月 AI 在纯数学上进展密集——OpenAI 与 Anthropic 先后宣布用 AI 辅助证明 P vs NP 的代数版本（VP ≠ VNP）；11 月 25 日，Google Research 在 GitHub 提交 6 篇共 274 页论文，称由运行在 Gemini 4 上的多智能体框架 Cogentic 无人工干预生成、附 Lean 4 形式化证明，其中一篇把大整数分解的渐近复杂度推进到 L[1/3, 105]。</p>
+<p><strong>实际风险</strong>：截至 11 月 30 日，没有机构公开演示对主流 RSA-2048、ECDSA 或 SHA-256 的实用破解。作者引述《Nature》指出，L[1/3, 105] 中常数 105 让该算法对 2048–4096 位实用密钥仍不可行，论文也未完成同行评审；比特币用的是 ECDSA 与 SHA-256，并不依赖大整数分解。</p>
+<p><strong>接下来看什么</strong>：CIRG 的正式声明，以及 Google 那 6 篇论文能否通过同行评审，是判断「AI 数学能力是否触及密码学底线」的两个节点。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374698">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】Qwen4-Max 输出提速至 100+ tokens/秒，这次不涨价</title><link>https://t.me/zaihuapd/45456</link><guid isPermaLink="false">7ff1eb784320cc1e90de63813138d21cc80ba5ee8e1da46fd6b64ade936a1450</guid><pubDate>Mon, 30 Nov 2026 12:20:12 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 20:20:12 北京时间</small></p>
+<p>通义千问称，Qwen4-Max 的 API 输出速度已提升到 100+ tokens/秒，价格保持不变；缓存命中的输入价格低至 0.5 元／百万 Tokens。</p>
+<p><strong>模型本身</strong>：摘录回顾 Qwen4-Max 采用稀疏 MoE、总参数 2.4 万亿，原生支持视觉理解与百万 Token 上下文，前端编程能力在 Code Arena 盲测中位居前列；上线时官方称相较上代，单任务平均费用从 26.58 元降到 11.16 元（约 −58%），Token 消耗减少近 50%，API 定价同步下调。本次提速是在此基础上的加量不加价。</p>
+<p><strong>边界</strong>：100+ tokens/秒是厂商公布的口径，未说明并发与限流条件下的表现；盲测排名与降本数字同样来自官方。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45456">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 20:20:12 北京时间</small></p>
+<p>通义千问称，Qwen4-Max 的 API 输出速度已提升到 100+ tokens/秒，价格保持不变；缓存命中的输入价格低至 0.5 元／百万 Tokens。</p>
+<p><strong>模型本身</strong>：摘录回顾 Qwen4-Max 采用稀疏 MoE、总参数 2.4 万亿，原生支持视觉理解与百万 Token 上下文，前端编程能力在 Code Arena 盲测中位居前列；上线时官方称相较上代，单任务平均费用从 26.58 元降到 11.16 元（约 −58%），Token 消耗减少近 50%，API 定价同步下调。本次提速是在此基础上的加量不加价。</p>
+<p><strong>边界</strong>：100+ tokens/秒是厂商公布的口径，未说明并发与限流条件下的表现；盲测排名与降本数字同样来自官方。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45456">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【極客死亡計劃】克莱因壶</title><link>https://www.geedea.pro/library/2026/klein/</link><guid isPermaLink="false">734f869bab49cc9ea31936bd2a9c0e37643ac2e622c123b1f1b3e4d2aca56125</guid><pubDate>Mon, 30 Nov 2026 12:08:21 GMT</pubDate><description><![CDATA[<p><small>極客死亡計劃 · 2026-11-30 20:08:21 北京时间</small></p>
+<p>作者给这本悬疑科幻小说打 2.5 分：题材在当年或许很新，但抛开这些点子与设定（现在的读者也不会觉得新奇），其余部分并不出彩；优点是作者的文字能制造悬念与张力，让人读得下去。</p>
+<p><strong>他的两条批评</strong>：作为科幻不够硬，作为悬疑也不够硬。书中讨论 KLEIN 装置规模时，把「Tera byte」当成需要向读者解释的天文数字，并混淆了「存储」与「内存」——背景设在 1991 年，1MB 内存合理，但概念用错了地方；结局前的转折略显突兀，开放式收尾反而有趣。</p>
+<p><strong>让他不适的写法</strong>：女主角梨纱出场时只被男性视角描写外貌，随后由主人公承担安抚、教育、保护的角色，他认为这更像短剧、爽文的套路，「简直是直男的春梦」。</p>
+<p>他更推荐用单元剧的体量承载同一设定，例如《瑞克与莫蒂》第七季第十集《恐怖洞》：篇幅刚好，也不靠索然无味的描述去解释设定。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/library/2026/klein/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>極客死亡計劃 · 2026-11-30 20:08:21 北京时间</small></p>
+<p>作者给这本悬疑科幻小说打 2.5 分：题材在当年或许很新，但抛开这些点子与设定（现在的读者也不会觉得新奇），其余部分并不出彩；优点是作者的文字能制造悬念与张力，让人读得下去。</p>
+<p><strong>他的两条批评</strong>：作为科幻不够硬，作为悬疑也不够硬。书中讨论 KLEIN 装置规模时，把「Tera byte」当成需要向读者解释的天文数字，并混淆了「存储」与「内存」——背景设在 1991 年，1MB 内存合理，但概念用错了地方；结局前的转折略显突兀，开放式收尾反而有趣。</p>
+<p><strong>让他不适的写法</strong>：女主角梨纱出场时只被男性视角描写外貌，随后由主人公承担安抚、教育、保护的角色，他认为这更像短剧、爽文的套路，「简直是直男的春梦」。</p>
+<p>他更推荐用单元剧的体量承载同一设定，例如《瑞克与莫蒂》第七季第十集《恐怖洞》：篇幅刚好，也不靠索然无味的描述去解释设定。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/library/2026/klein/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【工程实践】ext4 在 rc5 塞进 4.1 万行 AI 补丁测试，Linus 骂完仍合并</title><link>https://www.oschina.net/news/503929/linus-torvalds-ext4-ai-big</link><guid isPermaLink="false">bcb198b4d6262042465fd532d59dd310ab6d8e79197e67a970476eb02f01e8c9</guid><pubDate>Mon, 30 Nov 2026 10:51:32 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-11-30 18:51:32 北京时间</small></p>
+<p><strong>事件</strong>：11 月 24 日，ext4 维护者 Theodore Ts'o 提交 7.4-rc5 的拉取请求，diff 为 68 个文件、新增 41197 行、删除 621 行。他在邮件里写明：新增代码的大头是 KUnit 测试，用来让验证 AI 生成的补丁更安全；以及「大量 bug 修复，其中大部分是 AI 生成的」。</p>
+<p><strong>Linus 的反对</strong>：他认为 rc 阶段不该进这么大的更新，「任何属于修复的东西都能进 -rc」是胡扯，并警告「不要以为你——或者 AI——在修东西时永远不会引入 bug」。他的推理是：这些 bug 本就是 AI 之前没检测出的细微问题，修复本身也可能是错的。原话是准备退回，但给了正式警告。</p>
+<p><strong>结局与代价</strong>：Ts'o 说明测试本就在独立分支、故意放在 PR 末尾以便剥离；Linus 最终合并，但自述没有真正跑过任何测试，只能请人复核冲突解决。文章点出的风险是：4 万行更新在 rc5 才进来，等于把内核数周的冷却期清零，验证成本不会因为「只是测试」而消失。</p>
+<p><strong>适用边界</strong>：这是内核流程与 AI 生成代码进入上游的案例，不涉及具体功能性能；结论来自邮件列表双方表述，可信度取决于引述是否忠实——本文附了四封邮件链接。</p>
+<p><small>依据订阅源摘录，另核对文章全文与邮件引述 · <a href="https://www.oschina.net/news/503929/linus-torvalds-ext4-ai-big">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-11-30 18:51:32 北京时间</small></p>
+<p><strong>事件</strong>：11 月 24 日，ext4 维护者 Theodore Ts'o 提交 7.4-rc5 的拉取请求，diff 为 68 个文件、新增 41197 行、删除 621 行。他在邮件里写明：新增代码的大头是 KUnit 测试，用来让验证 AI 生成的补丁更安全；以及「大量 bug 修复，其中大部分是 AI 生成的」。</p>
+<p><strong>Linus 的反对</strong>：他认为 rc 阶段不该进这么大的更新，「任何属于修复的东西都能进 -rc」是胡扯，并警告「不要以为你——或者 AI——在修东西时永远不会引入 bug」。他的推理是：这些 bug 本就是 AI 之前没检测出的细微问题，修复本身也可能是错的。原话是准备退回，但给了正式警告。</p>
+<p><strong>结局与代价</strong>：Ts'o 说明测试本就在独立分支、故意放在 PR 末尾以便剥离；Linus 最终合并，但自述没有真正跑过任何测试，只能请人复核冲突解决。文章点出的风险是：4 万行更新在 rc5 才进来，等于把内核数周的冷却期清零，验证成本不会因为「只是测试」而消失。</p>
+<p><strong>适用边界</strong>：这是内核流程与 AI 生成代码进入上游的案例，不涉及具体功能性能；结论来自邮件列表双方表述，可信度取决于引述是否忠实——本文附了四封邮件链接。</p>
+<p><small>依据订阅源摘录，另核对文章全文与邮件引述 · <a href="https://www.oschina.net/news/503929/linus-torvalds-ext4-ai-big">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】港科大张军用空间智能预测无线信号，跨场景误差比基线低 76.7%</title><link>https://www.leiphone.com/category/academic/5ADg9nrwtl0sHCAe.html</link><guid isPermaLink="false">3382564ee45381bc2cfc70096ba62e9cc6ea0ba06f2b95ddbdf97a3772b969b0</guid><pubDate>Mon, 30 Nov 2026 10:46:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-11-30 18:46:00 北京时间</small></p>
+<p>香港科技大学电子与计算机工程系教授张军在 RISTA 前沿大讲堂报告中介绍 SI4Wireless 路线：用空间智能预测室内无线信号分布，把「看不见的信号」变成可计算、可预测的场。</p>
+<ul>
+<li><strong>三步递进</strong>：WRF-GS 用 3D 高斯泼溅重建单房间的无线辐射场，生成一张空间谱约 0.005 秒，射线追踪约需 7 秒；URF-GS 引入图像反推材质，换发射机位置时少于 10 个采样点、甚至零样本，仍能给出接近真实的分布。</li>
+<li><strong>跨场景模型</strong>：Point2Radio 以材质感知点云加发射机位置为输入，在 35 个未参与训练的仿真场景中平均绝对误差 0.871 dB，基线 RadioUNet 为 3.745 dB，误差降低 76.7%；PSNR 34.83、SSIM 0.954。</li>
+<li><strong>数据与边界</strong>：训练集 PRISM-PG 程序化生成 337 个室内场景、8.6 万组发射机条件下的路径增益场；模型假设已知场景点云、材质和发射机位置，验证仍是仿真，未给出真实建筑实测。</li>
+</ul>
+<p><strong>价值</strong>：为具身智能与机器人补上视觉之外的感知模态，也证明空间智能范式可以迁移到无线这类新模态；离室外大规模部署还有距离。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/academic/5ADg9nrwtl0sHCAe.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-11-30 18:46:00 北京时间</small></p>
+<p>香港科技大学电子与计算机工程系教授张军在 RISTA 前沿大讲堂报告中介绍 SI4Wireless 路线：用空间智能预测室内无线信号分布，把「看不见的信号」变成可计算、可预测的场。</p>
+<ul>
+<li><strong>三步递进</strong>：WRF-GS 用 3D 高斯泼溅重建单房间的无线辐射场，生成一张空间谱约 0.005 秒，射线追踪约需 7 秒；URF-GS 引入图像反推材质，换发射机位置时少于 10 个采样点、甚至零样本，仍能给出接近真实的分布。</li>
+<li><strong>跨场景模型</strong>：Point2Radio 以材质感知点云加发射机位置为输入，在 35 个未参与训练的仿真场景中平均绝对误差 0.871 dB，基线 RadioUNet 为 3.745 dB，误差降低 76.7%；PSNR 34.83、SSIM 0.954。</li>
+<li><strong>数据与边界</strong>：训练集 PRISM-PG 程序化生成 337 个室内场景、8.6 万组发射机条件下的路径增益场；模型假设已知场景点云、材质和发射机位置，验证仍是仿真，未给出真实建筑实测。</li>
+</ul>
+<p><strong>价值</strong>：为具身智能与机器人补上视觉之外的感知模态，也证明空间智能范式可以迁移到无线这类新模态；离室外大规模部署还有距离。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/academic/5ADg9nrwtl0sHCAe.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【工程实践】一个被遗漏的内存阈值，被回补到六个 PostgreSQL 版本</title><link>https://www.oschina.net/news/503928</link><guid isPermaLink="false">04df278ffc413a6485963feb3ba813eef305e7dbafc0d939f9f4ff4e65070304</guid><pubDate>Mon, 30 Nov 2026 10:18:02 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-11-30 18:18:02 北京时间</small></p>
+<p><strong>问题</strong>：瀚高首席架构师厉超发现，PostgreSQL 复用内存上下文时更新了内存块大小配置，却漏掉由它决定的一个分配阈值——该阈值决定新申请是从现有内存块切分，还是单独申请一块。结果是同样的参数也可能因复用了不同历史对象而分配行为不同：不泄漏内存，但会多出申请或让内存保留更久，进而影响稳定性。</p>
+<p><strong>修复</strong>：10 月 16 日提交补丁，10 月 19 日由 Committer David Rowley 合入，并回补到 PostgreSQL 14，覆盖 14–19 六个主要版本；提交时还加了一条断言检查。</p>
+<p><strong>背景</strong>：厉超的名字出现在 PostgreSQL 19 官方版本说明的 6 个功能条目中，包括外键检查性能优化、优化器扩展统计恢复与 GB18030 编码更新；按 Percona 的第三方统计（11 月 20 日引述），瀚高在全球企业贡献榜排第四。</p>
+<p><strong>价值</strong>：一个不崩溃、不泄漏的「小」缺陷仍被回补六个版本，可作为理解上游如何权衡修复价值与回归风险的样本；文末也谈到通过 Review 学习内核、企业为何愿意长期投入上游。</p>
+<p><small>依据订阅源摘录，另核对访谈全文 · <a href="https://www.oschina.net/news/503928">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-11-30 18:18:02 北京时间</small></p>
+<p><strong>问题</strong>：瀚高首席架构师厉超发现，PostgreSQL 复用内存上下文时更新了内存块大小配置，却漏掉由它决定的一个分配阈值——该阈值决定新申请是从现有内存块切分，还是单独申请一块。结果是同样的参数也可能因复用了不同历史对象而分配行为不同：不泄漏内存，但会多出申请或让内存保留更久，进而影响稳定性。</p>
+<p><strong>修复</strong>：10 月 16 日提交补丁，10 月 19 日由 Committer David Rowley 合入，并回补到 PostgreSQL 14，覆盖 14–19 六个主要版本；提交时还加了一条断言检查。</p>
+<p><strong>背景</strong>：厉超的名字出现在 PostgreSQL 19 官方版本说明的 6 个功能条目中，包括外键检查性能优化、优化器扩展统计恢复与 GB18030 编码更新；按 Percona 的第三方统计（11 月 20 日引述），瀚高在全球企业贡献榜排第四。</p>
+<p><strong>价值</strong>：一个不崩溃、不泄漏的「小」缺陷仍被回补六个版本，可作为理解上游如何权衡修复价值与回归风险的样本；文末也谈到通过 Review 学习内核、企业为何愿意长期投入上游。</p>
+<p><small>依据订阅源摘录，另核对访谈全文 · <a href="https://www.oschina.net/news/503928">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【苏格兰威士忌找不到了】用波段点分清趋势与震荡：Tim Fairweather 的逐根 K 线刻意练习</title><link>https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html</link><guid isPermaLink="false">9b742175ce061ed955f452f9c0f8c26e6a49f3a08e9fb33ed162a42eaa372834</guid><pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate><description><![CDATA[<p><small>苏格兰威士忌找不到了 · 2026-11-30 18:00:00 北京时间</small></p>
+<p>作者整理澳洲日内交易员 Tim Fairweather（Al Brooks 价格行为社区讲师）的盘前练习：只开一张干净的标普 500 期货 5 分钟图，留 20 EMA 与 K 线编号，从开盘第一根 K 线往右推，练「单根 K 线精度」——究竟哪一根正式确认趋势、哪一根宣告结束。</p>
+<ul>
+<li><strong>波段点</strong>：多头看更高的高点＋更高的低点，空头相反；微观波段点连孕线也算，孕线低点被跌破就算多头结构破坏。</li>
+<li><strong>趋势线画在防守侧</strong>：多头画在波段低点下方、空头画在波段高点上方，目的是反向穿透时第一眼能看到，而不是图好看。</li>
+<li><strong>红绿框只从确认那根画起</strong>：向上突破前高、HH+HL 成立才起绿框，跌破最新波段低点即结束；空头同理。两框之间的空白一律按震荡区间处理。作者强调别把框往左拽回极值——实盘里确认之前，趋势并不成立。</li>
+<li><strong>三个 ES 案例的分工</strong>：FOMC 前的震荡日，绿框一断就切区间打法；扩张三角开盘画不出框，反而帮他管住手；5 分钟碎框出现时改用通道模式、等回调买；15 分钟图过滤噪音定大方向，5 分钟图定入场节奏。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>苏格兰威士忌找不到了 · 2026-11-30 18:00:00 北京时间</small></p>
+<p>作者整理澳洲日内交易员 Tim Fairweather（Al Brooks 价格行为社区讲师）的盘前练习：只开一张干净的标普 500 期货 5 分钟图，留 20 EMA 与 K 线编号，从开盘第一根 K 线往右推，练「单根 K 线精度」——究竟哪一根正式确认趋势、哪一根宣告结束。</p>
+<ul>
+<li><strong>波段点</strong>：多头看更高的高点＋更高的低点，空头相反；微观波段点连孕线也算，孕线低点被跌破就算多头结构破坏。</li>
+<li><strong>趋势线画在防守侧</strong>：多头画在波段低点下方、空头画在波段高点上方，目的是反向穿透时第一眼能看到，而不是图好看。</li>
+<li><strong>红绿框只从确认那根画起</strong>：向上突破前高、HH+HL 成立才起绿框，跌破最新波段低点即结束；空头同理。两框之间的空白一律按震荡区间处理。作者强调别把框往左拽回极值——实盘里确认之前，趋势并不成立。</li>
+<li><strong>三个 ES 案例的分工</strong>：FOMC 前的震荡日，绿框一断就切区间打法；扩张三角开盘画不出框，反而帮他管住手；5 分钟碎框出现时改用通道模式、等回调买；15 分钟图过滤噪音定大方向，5 分钟图定入场节奏。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】空调巨头涌向 AI 机房：液冷市场的机会与客户壁垒</title><link>https://www.leiphone.com/category/weiwu/FVNc10tdKoJ2UYZc.html</link><guid isPermaLink="false">6cc23f02abdde83417e71d1650e116c18323a8ad7a0da48af7410229422396e8</guid><pubDate>Mon, 30 Nov 2026 09:32:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-11-30 17:32:00 北京时间</small></p>
+<p>格力、美的、海尔在 2026 年几乎同时加码数据中心液冷：格力系与光环新网在昆山成立合资公司，切入液冷与算力基础设施；美的在顺德投超 10 亿元建液冷智造基地、规划 12 条产线；海尔在泰国罗勇布局数据中心温控设备制造。中金预测 2026 年全球智算中心液冷市场 1147 亿元、同比增 273%（机构预测值）。</p>
+<p><strong>为什么是现在</strong>：高密度 AI 机柜功率已推到数十至上百千瓦，英伟达 GB200 NVL72 机柜级约 120 千瓦，风冷越来越难以为继，液冷从可选方案变成基础设施。</p>
+<p><strong>难点不在制冷原理</strong>：传统空调的冷源侧技术可以复用，但液冷供水温度可达 20–30℃，机组架构要重新设计；越靠近芯片（CDU、冷板），对精密制造与可靠性要求越高。英维克、维谛等专业厂商已深耕多年。</p>
+<p><strong>真正的壁垒是客户关系</strong>：阿里、字节、腾讯等自建技术团队、拆分招标，供应商一旦进入体系并稳定交付，后来者很难撬动。美的楼宇科技罗彬称，现阶段目标是进入头部客户下一代产品的共研体系，「能不能进白名单、供应名单，是所有企业都在拼的」。</p>
+<p><strong>边界</strong>：市场规模为预测值，三家投入与验证数据多来自企业口径；共研不等于锁定订单，能否兑现要看下一代产品的技术方案与交付。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/weiwu/FVNc10tdKoJ2UYZc.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-11-30 17:32:00 北京时间</small></p>
+<p>格力、美的、海尔在 2026 年几乎同时加码数据中心液冷：格力系与光环新网在昆山成立合资公司，切入液冷与算力基础设施；美的在顺德投超 10 亿元建液冷智造基地、规划 12 条产线；海尔在泰国罗勇布局数据中心温控设备制造。中金预测 2026 年全球智算中心液冷市场 1147 亿元、同比增 273%（机构预测值）。</p>
+<p><strong>为什么是现在</strong>：高密度 AI 机柜功率已推到数十至上百千瓦，英伟达 GB200 NVL72 机柜级约 120 千瓦，风冷越来越难以为继，液冷从可选方案变成基础设施。</p>
+<p><strong>难点不在制冷原理</strong>：传统空调的冷源侧技术可以复用，但液冷供水温度可达 20–30℃，机组架构要重新设计；越靠近芯片（CDU、冷板），对精密制造与可靠性要求越高。英维克、维谛等专业厂商已深耕多年。</p>
+<p><strong>真正的壁垒是客户关系</strong>：阿里、字节、腾讯等自建技术团队、拆分招标，供应商一旦进入体系并稳定交付，后来者很难撬动。美的楼宇科技罗彬称，现阶段目标是进入头部客户下一代产品的共研体系，「能不能进白名单、供应名单，是所有企业都在拼的」。</p>
+<p><strong>边界</strong>：市场规模为预测值，三家投入与验证数据多来自企业口径；共研不等于锁定订单，能否兑现要看下一代产品的技术方案与交付。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/weiwu/FVNc10tdKoJ2UYZc.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】思特威孵化威云创达造边缘算力：三款一体机最高支持 3.2 万亿参数</title><link>https://www.leiphone.com/category/chips/B6dJ2sBYAm3IwQd9.html</link><guid isPermaLink="false">8658e093038142dc4ca1a5b57d6981ad68d2e1f5f6bbed7fa11aabd349eb7e02</guid><pubDate>Mon, 30 Nov 2026 08:54:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-11-30 16:54:00 北京时间</small></p>
+<p>CMOS 图像传感器龙头思特威今年 4 月内部孵化团队、9 月注册全资子公司威云创达，切入 AI 一体机与边缘算力。CEO 何金的理由很直接：给自家 CIS 找配套算力时，市场上没有合适方案，于是自己下场。</p>
+<ul>
+<li><strong>产品</strong>：威云 1000 Pro、1000 Ultra 与 Station 工作站三款，最高分别配备 1.28TB、4.66TB、680GB 互联内存，对应约 8000 亿、3.2 万亿、4000 亿参数的模型。</li>
+<li><strong>WAAG 架构</strong>：异构 ASIC 集群互联，符合标准的第三方 AI ASIC 可接入；整机省去传统主机侧 CPU 与 DDR，8 颗芯片可拆开同时跑多个模型，新设备也能与旧机互联扩参，缓解「买完怕过时」。</li>
+<li><strong>落地路径</strong>：先做 AI 影视、数字人等已有付费意愿的场景——部分工作室每月云端 Token 支出十几万到 20 万元；办公点三公里内已有 4 家 10–40 人企业在做 PoC。</li>
+</ul>
+<p><strong>边界</strong>：参数规模、PoC 数量与客户案例均为厂商口径，尚无第三方性能测试；「感算一体 + 空间感知智能体」仍属路线图。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/chips/B6dJ2sBYAm3IwQd9.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-11-30 16:54:00 北京时间</small></p>
+<p>CMOS 图像传感器龙头思特威今年 4 月内部孵化团队、9 月注册全资子公司威云创达，切入 AI 一体机与边缘算力。CEO 何金的理由很直接：给自家 CIS 找配套算力时，市场上没有合适方案，于是自己下场。</p>
+<ul>
+<li><strong>产品</strong>：威云 1000 Pro、1000 Ultra 与 Station 工作站三款，最高分别配备 1.28TB、4.66TB、680GB 互联内存，对应约 8000 亿、3.2 万亿、4000 亿参数的模型。</li>
+<li><strong>WAAG 架构</strong>：异构 ASIC 集群互联，符合标准的第三方 AI ASIC 可接入；整机省去传统主机侧 CPU 与 DDR，8 颗芯片可拆开同时跑多个模型，新设备也能与旧机互联扩参，缓解「买完怕过时」。</li>
+<li><strong>落地路径</strong>：先做 AI 影视、数字人等已有付费意愿的场景——部分工作室每月云端 Token 支出十几万到 20 万元；办公点三公里内已有 4 家 10–40 人企业在做 PoC。</li>
+</ul>
+<p><strong>边界</strong>：参数规模、PoC 数量与客户案例均为厂商口径，尚无第三方性能测试；「感算一体 + 空间感知智能体」仍属路线图。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/chips/B6dJ2sBYAm3IwQd9.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【潮流周刊】第292期 - 亚运公园</title><link>https://weekly.tw93.fun/posts/292/</link><guid isPermaLink="false">83d325208e9114cb93ecce3e66ca76bfb08e8cfe440c1f9989c2733d7e3e7464</guid><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>潮流周刊 · 2026-11-30 08:00:00 北京时间</small></p>
+<p>第 292 期封面摄于周日拱墅区亚运公园遛娃：人多热闹，适合带娃去，编者也提醒「抓住最后杭州的秋天」。</p>
+<p><strong>本期值得翻的具体内容</strong>：</p>
+<ul>
+<li>年度 Mac 软件清单（24 个，tw93.fun/2026-11-23/mac-apps.html）——编者说有了 AI 之后，常用软件反而变少了。</li>
+<li>Ladybird 浏览器发布首个 Alpha：内核自研，不基于 Chromium／WebKit／Gecko。</li>
+<li>CablePeek（插线即显示链路速率与充电功率）、RoamRun（远程把 Xcode 应用装到 iPhone）。</li>
+</ul>
+<p><strong>他的观察</strong>：把独立开发者当一家公司，Agent 运行设备就是「硅基员工」——像申请 HC 一样评估要不要添一台 Mac Mini，并给它最好的模型与不卡的运行环境；他自己因此买了一台 M6 Mac Mini。另写到 Claude 账号再次被封，转而订阅 99 美元／月的谷歌 AI，认为 Gemini 4 Carbon 已与 Opus 5.5 不相上下，并把原计划加仓 Anthropic 的资金挪到 Google 仓位。</p>
+<p><strong>编者也推荐</strong>冯骥《后 AI 时代最重要的问题》，称是今年公众号里最好的文章，读后的感受是「多赚一点钱、多投资一点真 AI，然后按自己最喜欢的方式去生活」。</p>
+<p><small>依据订阅源摘录 · <a href="https://weekly.tw93.fun/posts/292/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>潮流周刊 · 2026-11-30 08:00:00 北京时间</small></p>
+<p>第 292 期封面摄于周日拱墅区亚运公园遛娃：人多热闹，适合带娃去，编者也提醒「抓住最后杭州的秋天」。</p>
+<p><strong>本期值得翻的具体内容</strong>：</p>
+<ul>
+<li>年度 Mac 软件清单（24 个，tw93.fun/2026-11-23/mac-apps.html）——编者说有了 AI 之后，常用软件反而变少了。</li>
+<li>Ladybird 浏览器发布首个 Alpha：内核自研，不基于 Chromium／WebKit／Gecko。</li>
+<li>CablePeek（插线即显示链路速率与充电功率）、RoamRun（远程把 Xcode 应用装到 iPhone）。</li>
+</ul>
+<p><strong>他的观察</strong>：把独立开发者当一家公司，Agent 运行设备就是「硅基员工」——像申请 HC 一样评估要不要添一台 Mac Mini，并给它最好的模型与不卡的运行环境；他自己因此买了一台 M6 Mac Mini。另写到 Claude 账号再次被封，转而订阅 99 美元／月的谷歌 AI，认为 Gemini 4 Carbon 已与 Opus 5.5 不相上下，并把原计划加仓 Anthropic 的资金挪到 Google 仓位。</p>
+<p><strong>编者也推荐</strong>冯骥《后 AI 时代最重要的问题》，称是今年公众号里最好的文章，读后的感受是「多赚一点钱、多投资一点真 AI，然后按自己最喜欢的方式去生活」。</p>
+<p><small>依据订阅源摘录 · <a href="https://weekly.tw93.fun/posts/292/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（12 条）</title><guid isPermaLink="false">unselected-947e33c22213f95a84bf5e34e90b3322486c29f2edc3a2e65640c929e86456e2</guid><pubDate>Mon, 30 Nov 2026 14:00:02 GMT</pubDate><description><![CDATA[<p><strong>【开发工具】BB Cast 发布：手机或电脑浏览器即可给 Android TV 装应用、打字和遥控</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 22:00:02 北京时间 · <a href="https://t.me/zaihuapd/45460">原文</a></small></p>
+<p><strong>【产业与科技发展】亚马逊仓库里的 4000 台机器人，正在压测 Eero 企业级 Wi-Fi</strong><br />
+<small>The Verge · 2026-11-30 22:00:00 北京时间 · <a href="https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi">原文</a></small></p>
+<p><strong>【制度与治理】台湾当局无限期延长对小红书的封禁，称相关诈骗报案数下降 77.2%</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 21:28:04 北京时间 · <a href="https://t.me/zaihuapd/45458">原文</a></small></p>
+<p><strong>【产业与科技发展】消息称苹果首款折叠屏 iPhone Duo 小幅减产，CINNO 下调中国销量预测</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 19:43:12 北京时间 · <a href="https://t.me/zaihuapd/45455">原文</a></small></p>
+<p><strong>【AI 产业】英伟达据称四季度再削减游戏 GPU 供货 20%–30%（传闻，未获证实）</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 19:01:12 北京时间 · <a href="https://t.me/zaihuapd/45454">原文</a></small></p>
+<p><strong>【人工智能】FAST 最佳论文得主刘璟将入职犹他大学，研究方向转向 AI 系统与 Agent 基础设施</strong><br />
+<small>雷锋网 · 2026-11-30 18:58:00 北京时间 · <a href="https://www.leiphone.com/category/academic/rmJZq02GgM9YQiAS.html">原文</a></small></p>
+<p><strong>【制度与治理】美国库克县法院遭网络攻击后改用纸质立案，案件管理系统仍离线</strong><br />
+<small>The Verge · 2026-11-30 18:35:46 北京时间 · <a href="https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings">原文</a></small></p>
+<p><strong>【AI 应用】联想在部分 Windows 11 商用机型预装 ChatGPT 桌面版，附企业额度优惠</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 18:16:12 北京时间 · <a href="https://t.me/zaihuapd/45453">原文</a></small></p>
+<p><strong>【AI 产业】阿里 Accio 启动品牌 AI 共建计划，称年度经常性收入突破 1 亿美元</strong><br />
+<small>雷锋网 · 2026-11-30 16:40:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/KF7WUEOJcvm8gAxU.html">原文</a></small></p>
+<p><strong>【产业与科技发展】广汽发布弹匣电池 3.0：底部防护提升到 2000J，称手榴弹爆破后仍可通电</strong><br />
+<small>雷锋网 · 2026-11-30 16:38:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/NnkCQ4VHIfixzIKq.html">原文</a></small></p>
+<p><strong>【产业与科技发展】蔚来三品牌首次同台广州车展，前 10 月交付 33.45 万辆</strong><br />
+<small>雷锋网 · 2026-11-30 16:30:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/5ERbt5juXvzEZerm.html">原文</a></small></p>
+<p><strong>【产业与科技发展】零跑 Lafa5 改款上市，10.28 万元起，全系标配 FSD 可变阻尼</strong><br />
+<small>雷锋网 · 2026-11-30 16:14:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/NDQt2eoCUCFoQgeT.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【开发工具】BB Cast 发布：手机或电脑浏览器即可给 Android TV 装应用、打字和遥控</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 22:00:02 北京时间 · <a href="https://t.me/zaihuapd/45460">原文</a></small></p>
+<p><strong>【产业与科技发展】亚马逊仓库里的 4000 台机器人，正在压测 Eero 企业级 Wi-Fi</strong><br />
+<small>The Verge · 2026-11-30 22:00:00 北京时间 · <a href="https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi">原文</a></small></p>
+<p><strong>【制度与治理】台湾当局无限期延长对小红书的封禁，称相关诈骗报案数下降 77.2%</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 21:28:04 北京时间 · <a href="https://t.me/zaihuapd/45458">原文</a></small></p>
+<p><strong>【产业与科技发展】消息称苹果首款折叠屏 iPhone Duo 小幅减产，CINNO 下调中国销量预测</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 19:43:12 北京时间 · <a href="https://t.me/zaihuapd/45455">原文</a></small></p>
+<p><strong>【AI 产业】英伟达据称四季度再削减游戏 GPU 供货 20%–30%（传闻，未获证实）</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 19:01:12 北京时间 · <a href="https://t.me/zaihuapd/45454">原文</a></small></p>
+<p><strong>【人工智能】FAST 最佳论文得主刘璟将入职犹他大学，研究方向转向 AI 系统与 Agent 基础设施</strong><br />
+<small>雷锋网 · 2026-11-30 18:58:00 北京时间 · <a href="https://www.leiphone.com/category/academic/rmJZq02GgM9YQiAS.html">原文</a></small></p>
+<p><strong>【制度与治理】美国库克县法院遭网络攻击后改用纸质立案，案件管理系统仍离线</strong><br />
+<small>The Verge · 2026-11-30 18:35:46 北京时间 · <a href="https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings">原文</a></small></p>
+<p><strong>【AI 应用】联想在部分 Windows 11 商用机型预装 ChatGPT 桌面版，附企业额度优惠</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 18:16:12 北京时间 · <a href="https://t.me/zaihuapd/45453">原文</a></small></p>
+<p><strong>【AI 产业】阿里 Accio 启动品牌 AI 共建计划，称年度经常性收入突破 1 亿美元</strong><br />
+<small>雷锋网 · 2026-11-30 16:40:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/KF7WUEOJcvm8gAxU.html">原文</a></small></p>
+<p><strong>【产业与科技发展】广汽发布弹匣电池 3.0：底部防护提升到 2000J，称手榴弹爆破后仍可通电</strong><br />
+<small>雷锋网 · 2026-11-30 16:38:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/NnkCQ4VHIfixzIKq.html">原文</a></small></p>
+<p><strong>【产业与科技发展】蔚来三品牌首次同台广州车展，前 10 月交付 33.45 万辆</strong><br />
+<small>雷锋网 · 2026-11-30 16:30:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/5ERbt5juXvzEZerm.html">原文</a></small></p>
+<p><strong>【产业与科技发展】零跑 Lafa5 改款上市，10.28 万元起，全系标配 FSD 可变阻尼</strong><br />
+<small>雷锋网 · 2026-11-30 16:14:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/NDQt2eoCUCFoQgeT.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
