@@ -2914,5 +2914,89 @@
 <small>在花🎗️科技圈 · 2026-11-30 10:25:38 北京时间 · <a href="https://t.me/zaihuapd/45441">原文</a></small></p>
 <p><strong>【产业与科技发展】UT Dallas 把 272 个字符写进活体肾细胞，跨 10 轮分裂仍可读回</strong><br />
 <small>在花🎗️科技圈 · 2026-11-30 10:05:46 北京时间 · <a href="https://t.me/zaihuapd/45440">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenRouter 周报：DeepSeek 单款模型周调用量破 100 万亿 Token，中国模型合计为美国 9 倍</title><link>https://t.me/zaihuapd/45452</link><guid isPermaLink="false">c66aef5d0d584720fa9a700f745ef8798b85d973cd7ba1fb8ced3fd4c8838eef</guid><pubDate>Mon, 30 Nov 2026 09:31:12 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 17:31:12 北京时间</small></p>
+<p>11 月 30 日，OpenRouter 公布 11 月 23 日至 29 日一周的模型调用数据（第一财经据平台数据测算）：全球总调用量 252 万亿 Token，环比增长 20%。</p>
+<p><strong>前十榜的两侧</strong>：中国模型占 7 席，合计 165.94 万亿 Token，环比增 44.5%，约占平台总量 65.8%；美国模型占 3 席，合计 18.27 万亿，环比降 4.9%，约占 7.3%，两者相差 9.08 倍。中国模型在该榜已连续 31 周超过美国。</p>
+<p><strong>DeepSeek 刷新单模型纪录</strong>：V4.1-Flash-1017 连续六周居首，本周 100 万亿 Token，环比增 54%，超过其余九款上榜模型之和，单款就贡献平台近四成调用量。腾讯 11 月 16 日发布的混元 Hy4 flash 以 26.6 万亿列第二（环比 +47%），DeepSeek V4.1 Flash 第三、智谱 GLM 5.3 Flash 第四，MiniMax M3.1 Flash 与 Kimi K3.1 Pro 分列第七、第八。海外头部本周下滑：GPT-6.1 Luna 7.39 万亿（−11%）排第五，Claude Opus 5.5 6.55 万亿（−6%）排第六。</p>
+<p><strong>这组数字的边界</strong>：OpenRouter 只统计经其平台路由的流量，不含厂商自有 API、云平台、私有化部署与终端产品，不能等同于全球市场份额。第一财经同时给出了反向指标：Artificial Analysis 智能指数前十均为海外模型，中国模型最高为 Kimi K3.1 Pro 第 11 名，与榜首 Claude Fable 5.2（max）差 18 分；在「软件任务—代码实现」的支出榜上（占平台总支出 16.2%），海外模型占 7 席、中国模型占 3 席，与调用量分布相反。</p>
+<p><small>依据订阅源摘录，另核对第一财经 11 月 30 日报道的 OpenRouter 原始数据 · <a href="https://t.me/zaihuapd/45452">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 17:31:12 北京时间</small></p>
+<p>11 月 30 日，OpenRouter 公布 11 月 23 日至 29 日一周的模型调用数据（第一财经据平台数据测算）：全球总调用量 252 万亿 Token，环比增长 20%。</p>
+<p><strong>前十榜的两侧</strong>：中国模型占 7 席，合计 165.94 万亿 Token，环比增 44.5%，约占平台总量 65.8%；美国模型占 3 席，合计 18.27 万亿，环比降 4.9%，约占 7.3%，两者相差 9.08 倍。中国模型在该榜已连续 31 周超过美国。</p>
+<p><strong>DeepSeek 刷新单模型纪录</strong>：V4.1-Flash-1017 连续六周居首，本周 100 万亿 Token，环比增 54%，超过其余九款上榜模型之和，单款就贡献平台近四成调用量。腾讯 11 月 16 日发布的混元 Hy4 flash 以 26.6 万亿列第二（环比 +47%），DeepSeek V4.1 Flash 第三、智谱 GLM 5.3 Flash 第四，MiniMax M3.1 Flash 与 Kimi K3.1 Pro 分列第七、第八。海外头部本周下滑：GPT-6.1 Luna 7.39 万亿（−11%）排第五，Claude Opus 5.5 6.55 万亿（−6%）排第六。</p>
+<p><strong>这组数字的边界</strong>：OpenRouter 只统计经其平台路由的流量，不含厂商自有 API、云平台、私有化部署与终端产品，不能等同于全球市场份额。第一财经同时给出了反向指标：Artificial Analysis 智能指数前十均为海外模型，中国模型最高为 Kimi K3.1 Pro 第 11 名，与榜首 Claude Fable 5.2（max）差 18 分；在「软件任务—代码实现」的支出榜上（占平台总支出 16.2%），海外模型占 7 席、中国模型占 3 席，与调用量分布相反。</p>
+<p><small>依据订阅源摘录，另核对第一财经 11 月 30 日报道的 OpenRouter 原始数据 · <a href="https://t.me/zaihuapd/45452">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开发工具】Archive95：从 90 年代旧光盘里找回互联网档案馆没存的网页</title><link>https://www.appinn.com/archive95/</link><guid isPermaLink="false">8785bf979f9e9ec03f492336eef5387da00c1a05c975d679810caa9f19f1de02</guid><pubDate>Mon, 30 Nov 2026 09:03:42 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-11-30 17:03:42 北京时间</small></p>
+<p>开发者 Ian Edmonds 从 2021 年做起的个人项目 Archive95，专门从 90 年代发行的 Internet CD（把网页刻进光盘供离线浏览的产品）、备份磁盘、浏览器缓存与 Usenet 里，找回 Wayback Machine 没有保存的网页，重新放回网上。名字与 Logo 都取自 Windows 95。</p>
+<ul>
+<li><strong>规模与格式</strong>：现存 268,205 个网页与媒体文件，其中 GIF 图片 142,513 个、HTML 106,924 个、JPEG 22,319 个，而今天常见的 PNG 只有 4 个——当年 GIF 被大量用作按钮、导航条与闪烁动画。</li>
+<li><strong>孤儿文件</strong>：97,296 个文件（占 36.3%）内容还在，但原始网址已无法追溯，多因制盘时把不同网站的图片混进同一目录而未记录来源。</li>
+<li><strong>站点覆盖</strong>：SGI（硅图）6,051 条、Creative（创新科技）4,183 条、微软 3,441 条、CUCUG 3,205 条、HotWired 2,706 条；苹果首页有 13 个历史版本居首，微软与网景各 9 个。中文站点里有华夏文摘、中科院高能物理所与清华。</li>
+<li><strong>链接完整度</strong>：从已存网页里统计出 207 万个超链接，39.2% 的目标已存档、40.7% 未存档、20.2% 为死胡同；内嵌资源存档率 86.4%，多数网页仍能还原当年的视觉效果。</li>
+<li><strong>数据来源与访问</strong>：37 个数据源中 20 个是 CD-ROM、10 个是备份磁盘，最早追溯到 1994 年 4 月；站点为古董浏览器保留纯 HTML 界面，1994 年的 Netscape 0.5 也能使用大部分功能。完整数据集（8 个历史版本、共 14.4GB）反而存放在互联网档案馆，最新版 11 月 24 日更新。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/archive95/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-11-30 17:03:42 北京时间</small></p>
+<p>开发者 Ian Edmonds 从 2021 年做起的个人项目 Archive95，专门从 90 年代发行的 Internet CD（把网页刻进光盘供离线浏览的产品）、备份磁盘、浏览器缓存与 Usenet 里，找回 Wayback Machine 没有保存的网页，重新放回网上。名字与 Logo 都取自 Windows 95。</p>
+<ul>
+<li><strong>规模与格式</strong>：现存 268,205 个网页与媒体文件，其中 GIF 图片 142,513 个、HTML 106,924 个、JPEG 22,319 个，而今天常见的 PNG 只有 4 个——当年 GIF 被大量用作按钮、导航条与闪烁动画。</li>
+<li><strong>孤儿文件</strong>：97,296 个文件（占 36.3%）内容还在，但原始网址已无法追溯，多因制盘时把不同网站的图片混进同一目录而未记录来源。</li>
+<li><strong>站点覆盖</strong>：SGI（硅图）6,051 条、Creative（创新科技）4,183 条、微软 3,441 条、CUCUG 3,205 条、HotWired 2,706 条；苹果首页有 13 个历史版本居首，微软与网景各 9 个。中文站点里有华夏文摘、中科院高能物理所与清华。</li>
+<li><strong>链接完整度</strong>：从已存网页里统计出 207 万个超链接，39.2% 的目标已存档、40.7% 未存档、20.2% 为死胡同；内嵌资源存档率 86.4%，多数网页仍能还原当年的视觉效果。</li>
+<li><strong>数据来源与访问</strong>：37 个数据源中 20 个是 CD-ROM、10 个是备份磁盘，最早追溯到 1994 年 4 月；站点为古董浏览器保留纯 HTML 界面，1994 年的 Netscape 0.5 也能使用大部分功能。完整数据集（8 个历史版本、共 14.4GB）反而存放在互联网档案馆，最新版 11 月 24 日更新。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/archive95/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【工程实践】PostgreSQL 19 升级实测：外键批量插入快 41%，REPACK 可在读写中回收空间</title><link>https://www.oschina.net/news/503919</link><guid isPermaLink="false">26e19eb0a8df9bb48692ca90aef8d01160326e415356c5714ad7a5cb94b31672</guid><pubDate>Mon, 30 Nov 2026 07:03:54 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-11-30 15:03:54 北京时间</small></p>
+<p>Rishi Goomar 在同一台机器上用 18.6 与 19.0 两个各 4 核 4G 的临时容器跑同一份数据，测外键批量插入、NOT IN 查缺失 ID 与新的原生 REPACK；所有数字取七次运行的中位数，11 月 26 日发布（PostgreSQL 19 于 11 月 19 日发布）。</p>
+<p><strong>三组数字</strong>：不带外键插 10 万行，47.3ms 降到 45.4ms（−3.9%）；带外键插同样 10 万行，202.0ms 降到 119.0ms（−41.1%），扣掉两边基线后，外键检查本身的开销从约 155ms 降到 74ms；用 NOT IN 从 50 万行表里数出 25 万个缺失 ID，51.1ms 降到 38.6ms（−24.5%），19 把这条路径改写成 Hash Anti Join。</p>
+<p><strong>适用边界</strong>：外键那条捷径对分区父表和基于范围的时间外键不适用；删父行仍要找所有匹配子行，子表外键该建索引还得建；测试里父键本来就热在内存且按顺序插入，没覆盖父键需要从磁盘读的情况。NOT IN 的改写要求两列都是 NOT NULL，任一侧可空就退不回同一路径（3 NOT IN (1, NULL) 求值为 unknown，行会被丢掉）。</p>
+<p><strong>REPACK (CONCURRENTLY)</strong>：在线回收空间不再依赖 pg_repack 扩展；实测把表删到 2353 行后执行 REPACK (CONCURRENTLY, VERBOSE, ANALYZE)，表和索引从 1504 kB 缩到 656 kB，行数不变。前提是普通（logged）表、有主键或被配置成 replica identity 的索引、分区要指向合格的叶子分区、在事务块外执行，并预留至少一份表加索引的额外磁盘空间。作者提醒最后交换文件仍需要一次短暂排他锁：长跑的报表查询会卡住交换，而在交换之后才首次读这张表的事务会看到空表；想把繁忙的表在线挪到另一个表空间，仍要 pg_repack。</p>
+<p><strong>升级前的清单</strong>：用 pg_upgrade --check 对着恢复出来的副本跑一遍；io_workers 已移除，需显式上下界就换 io_min_workers/io_max_workers；19 默认关闭 JIT，依赖它的重分析查询要按生产配置重测；max_locks_per_transaction 默认值从 64 提到 128。他的收尾建议是：18 的修复支持到 2030 年 11 月，不着急，等能用 19 对自己的业务负载测过再决定。</p>
+<p><small>依据订阅源摘录，另核对文章全文 · <a href="https://www.oschina.net/news/503919">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-11-30 15:03:54 北京时间</small></p>
+<p>Rishi Goomar 在同一台机器上用 18.6 与 19.0 两个各 4 核 4G 的临时容器跑同一份数据，测外键批量插入、NOT IN 查缺失 ID 与新的原生 REPACK；所有数字取七次运行的中位数，11 月 26 日发布（PostgreSQL 19 于 11 月 19 日发布）。</p>
+<p><strong>三组数字</strong>：不带外键插 10 万行，47.3ms 降到 45.4ms（−3.9%）；带外键插同样 10 万行，202.0ms 降到 119.0ms（−41.1%），扣掉两边基线后，外键检查本身的开销从约 155ms 降到 74ms；用 NOT IN 从 50 万行表里数出 25 万个缺失 ID，51.1ms 降到 38.6ms（−24.5%），19 把这条路径改写成 Hash Anti Join。</p>
+<p><strong>适用边界</strong>：外键那条捷径对分区父表和基于范围的时间外键不适用；删父行仍要找所有匹配子行，子表外键该建索引还得建；测试里父键本来就热在内存且按顺序插入，没覆盖父键需要从磁盘读的情况。NOT IN 的改写要求两列都是 NOT NULL，任一侧可空就退不回同一路径（3 NOT IN (1, NULL) 求值为 unknown，行会被丢掉）。</p>
+<p><strong>REPACK (CONCURRENTLY)</strong>：在线回收空间不再依赖 pg_repack 扩展；实测把表删到 2353 行后执行 REPACK (CONCURRENTLY, VERBOSE, ANALYZE)，表和索引从 1504 kB 缩到 656 kB，行数不变。前提是普通（logged）表、有主键或被配置成 replica identity 的索引、分区要指向合格的叶子分区、在事务块外执行，并预留至少一份表加索引的额外磁盘空间。作者提醒最后交换文件仍需要一次短暂排他锁：长跑的报表查询会卡住交换，而在交换之后才首次读这张表的事务会看到空表；想把繁忙的表在线挪到另一个表空间，仍要 pg_repack。</p>
+<p><strong>升级前的清单</strong>：用 pg_upgrade --check 对着恢复出来的副本跑一遍；io_workers 已移除，需显式上下界就换 io_min_workers/io_max_workers；19 默认关闭 JIT，依赖它的重分析查询要按生产配置重测；max_locks_per_transaction 默认值从 64 提到 128。他的收尾建议是：18 的修复支持到 2030 年 11 月，不着急，等能用 19 对自己的业务负载测过再决定。</p>
+<p><small>依据订阅源摘录，另核对文章全文 · <a href="https://www.oschina.net/news/503919">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】阿斯麦与台积电推动 EUV 光掩模从 6 英寸扩到 6×12 英寸，日企确认参与</title><link>https://t.me/zaihuapd/45447</link><guid isPermaLink="false">157bdbf7694b7ce813674a4c2b1760fe9c26a81f456944a594ddb93b3fc7aa6d</guid><pubDate>Mon, 30 Nov 2026 06:42:08 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 14:42:08 北京时间</small></p>
+<p><strong>前情提要</strong>：阿斯麦与台积电 9 月 7 日在 SPIE 先进微影技术研讨会前宣布发起产业合作，把 High NA EUV 的光掩模由现行 6 英寸见方改为 6 英寸 × 12 英寸，主要理由之一是消除 High NA 曝光时需两张 6 英寸光罩拼接的限制；双方目标在 2031 年前建成 12 英寸光罩试产线、2033 年前微影系统全面就绪。台积电表示有意自 2030 年起在先进制程量产中导入 High NA。</p>
+<p><strong>本次进展</strong>：日经中文网 11 月 30 日报道，光掩模基板全球份额第一的豪雅（HOYA）已参与该开发项目，就技术要求和标准化展开讨论；Lasertec 计划以 2030 年为目标开发面向 12 英寸光罩的检测设备，爱德万测试称「已经开始准备」，大日本印刷表示将研究技术与设备层面的应对。三星电子宣布参与，英特尔称将与整个行业紧密合作。按尺寸简单折算，曝光工序效率可提高至约 2 倍；6 英寸规格自 1990 年代普及以来三十多年首次扩大，预计用于 2 纳米之后的制程世代。</p>
+<p><strong>接下来看什么</strong>：2031 年前的 12 英寸光罩试产线与 2033 年前的设备就绪是两个硬节点；Omdia 咨询总监鈴木寿哉指出，改写制造工序、控制缺陷等技术课题仍多，前期开发投资对各公司是负担。设备与材料能否按节点成熟，决定了 High NA 的成本优势何时真正兑现。</p>
+<p><small>依据订阅源摘录，另核对台积电 9 月 7 日新闻稿与日经中文网 11 月 30 日报道 · <a href="https://t.me/zaihuapd/45447">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 14:42:08 北京时间</small></p>
+<p><strong>前情提要</strong>：阿斯麦与台积电 9 月 7 日在 SPIE 先进微影技术研讨会前宣布发起产业合作，把 High NA EUV 的光掩模由现行 6 英寸见方改为 6 英寸 × 12 英寸，主要理由之一是消除 High NA 曝光时需两张 6 英寸光罩拼接的限制；双方目标在 2031 年前建成 12 英寸光罩试产线、2033 年前微影系统全面就绪。台积电表示有意自 2030 年起在先进制程量产中导入 High NA。</p>
+<p><strong>本次进展</strong>：日经中文网 11 月 30 日报道，光掩模基板全球份额第一的豪雅（HOYA）已参与该开发项目，就技术要求和标准化展开讨论；Lasertec 计划以 2030 年为目标开发面向 12 英寸光罩的检测设备，爱德万测试称「已经开始准备」，大日本印刷表示将研究技术与设备层面的应对。三星电子宣布参与，英特尔称将与整个行业紧密合作。按尺寸简单折算，曝光工序效率可提高至约 2 倍；6 英寸规格自 1990 年代普及以来三十多年首次扩大，预计用于 2 纳米之后的制程世代。</p>
+<p><strong>接下来看什么</strong>：2031 年前的 12 英寸光罩试产线与 2033 年前的设备就绪是两个硬节点；Omdia 咨询总监鈴木寿哉指出，改写制造工序、控制缺陷等技术课题仍多，前期开发投资对各公司是负担。设备与材料能否按节点成熟，决定了 High NA 的成本优势何时真正兑现。</p>
+<p><small>依据订阅源摘录，另核对台积电 9 月 7 日新闻稿与日经中文网 11 月 30 日报道 · <a href="https://t.me/zaihuapd/45447">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】你得先有一个自己。</title><link>https://t.me/weekly_books/2648</link><guid isPermaLink="false">050ddc3f9ff6045c78567539f6ec474e5400f0a85f31dfe8a5d2c63cc6318955</guid><pubDate>Mon, 30 Nov 2026 06:35:44 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-11-30 14:35:44 北京时间</small></p>
+<p>作者从「羡慕 SOTA 模型」写起：它们住在电脑里，随时调用人类七十年的编程知识，不用睡觉吃饭，也不用为兼容某个祖传框架骂骂咧咧。他喜欢的一句话是「品味就是对默认值的偏离」——以前有品味的程序员其实挺痛苦，越有能力越看得见糟糕设计，最后却要天天给 Vue、React 擦屁股，「一身武艺，半生填坑」。</p>
+<p><strong>他自己的使用体验</strong>：仅 Sonnet High 就能在一百行代码内把解释器变成 JS 转译器；他琢磨出来的技术抽象，Gemini Neo 零样本就能理解，连函数名都想到一块去。至于 Opus High，在他体验里「已经是另一个维度的存在」，很多时候限制它发挥的反而是坐在电脑前的人。</p>
+<p><strong>他的结论</strong>：少研究模型，多研究业务，尤其是「行业 + AI」——过去十年积累的行业经验、人脉资源、业务理解，甚至那些曾让他苦不堪言的工作经历，现在都可能成为创业资本；多读书、多旅行、培养审美、保留古怪的爱好。他提醒别手握七十年的编程知识、调动几十个 Agent 忙活一宿，最后只憋出一个待办事项 App——「智能可以租，算力可以买，Agent 可以成群结队地召唤，但首先，你得有一个自己。」末尾他鼓励同好认真抓这一波「行业 + AI」的红利：不一定挣多少钱或做出上市公司，能换来一些时间、地理与生活方式上的自由就已值得。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2648">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-11-30 14:35:44 北京时间</small></p>
+<p>作者从「羡慕 SOTA 模型」写起：它们住在电脑里，随时调用人类七十年的编程知识，不用睡觉吃饭，也不用为兼容某个祖传框架骂骂咧咧。他喜欢的一句话是「品味就是对默认值的偏离」——以前有品味的程序员其实挺痛苦，越有能力越看得见糟糕设计，最后却要天天给 Vue、React 擦屁股，「一身武艺，半生填坑」。</p>
+<p><strong>他自己的使用体验</strong>：仅 Sonnet High 就能在一百行代码内把解释器变成 JS 转译器；他琢磨出来的技术抽象，Gemini Neo 零样本就能理解，连函数名都想到一块去。至于 Opus High，在他体验里「已经是另一个维度的存在」，很多时候限制它发挥的反而是坐在电脑前的人。</p>
+<p><strong>他的结论</strong>：少研究模型，多研究业务，尤其是「行业 + AI」——过去十年积累的行业经验、人脉资源、业务理解，甚至那些曾让他苦不堪言的工作经历，现在都可能成为创业资本；多读书、多旅行、培养审美、保留古怪的爱好。他提醒别手握七十年的编程知识、调动几十个 Agent 忙活一宿，最后只憋出一个待办事项 App——「智能可以租，算力可以买，Agent 可以成群结队地召唤，但首先，你得有一个自己。」末尾他鼓励同好认真抓这一波「行业 + AI」的红利：不一定挣多少钱或做出上市公司，能换来一些时间、地理与生活方式上的自由就已值得。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2648">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（6 条）</title><guid isPermaLink="false">unselected-2bfe0532b205365350c69ebdc6f2ab8d32ab3745bef9880467e5142c211e886b</guid><pubDate>Mon, 30 Nov 2026 08:40:00 GMT</pubDate><description><![CDATA[<p><strong>【家庭与生活】国内首个口服 GLP-1 减重药穆优达在美团买药开启预售，12 月中旬首发</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 16:40:00 北京时间 · <a href="https://t.me/zaihuapd/45451">原文</a></small></p>
+<p><strong>【制度与治理】《原神》私服案判决生效：4 人赔偿 230 万元，首例适用惩罚性赔偿</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 15:50:03 北京时间 · <a href="https://t.me/zaihuapd/45450">原文</a></small></p>
+<p><strong>【AI 产业】特朗普称英伟达将推两款新芯片、可使 Blackwell 过时，未给型号与时间</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 15:21:32 北京时间 · <a href="https://t.me/zaihuapd/45448">原文</a></small></p>
+<p><strong>【AI 应用】从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活旧笔记</strong><br />
+<small>少数派 · 2026-11-30 14:57:52 北京时间 · <a href="https://sspai.com/post/119669">原文</a></small></p>
+<p><strong>【产业与科技发展】巢匠 NestWorks C500 桌面工业级 CNC 国内首发，京东早鸟价 34,999 元</strong><br />
+<small>雷锋网 · 2026-11-30 14:46:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/8qd4GM3qhP2HOdCI.html">原文</a></small></p>
+<p><strong>【开发工具】SRTQuickLook：给 macOS 加字幕预览，装完反而教会了系统自己</strong><br />
+<small>小众软件 · 2026-11-30 14:00:15 北京时间 · <a href="https://www.appinn.com/srtquicklook/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【家庭与生活】国内首个口服 GLP-1 减重药穆优达在美团买药开启预售，12 月中旬首发</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 16:40:00 北京时间 · <a href="https://t.me/zaihuapd/45451">原文</a></small></p>
+<p><strong>【制度与治理】《原神》私服案判决生效：4 人赔偿 230 万元，首例适用惩罚性赔偿</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 15:50:03 北京时间 · <a href="https://t.me/zaihuapd/45450">原文</a></small></p>
+<p><strong>【AI 产业】特朗普称英伟达将推两款新芯片、可使 Blackwell 过时，未给型号与时间</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 15:21:32 北京时间 · <a href="https://t.me/zaihuapd/45448">原文</a></small></p>
+<p><strong>【AI 应用】从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活旧笔记</strong><br />
+<small>少数派 · 2026-11-30 14:57:52 北京时间 · <a href="https://sspai.com/post/119669">原文</a></small></p>
+<p><strong>【产业与科技发展】巢匠 NestWorks C500 桌面工业级 CNC 国内首发，京东早鸟价 34,999 元</strong><br />
+<small>雷锋网 · 2026-11-30 14:46:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/8qd4GM3qhP2HOdCI.html">原文</a></small></p>
+<p><strong>【开发工具】SRTQuickLook：给 macOS 加字幕预览，装完反而教会了系统自己</strong><br />
+<small>小众软件 · 2026-11-30 14:00:15 北京时间 · <a href="https://www.appinn.com/srtquicklook/">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
