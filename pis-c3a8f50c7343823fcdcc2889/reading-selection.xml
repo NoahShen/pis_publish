@@ -3230,5 +3230,167 @@
 <small>雷锋网 · 2026-11-30 16:30:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/5ERbt5juXvzEZerm.html">原文</a></small></p>
 <p><strong>【产业与科技发展】零跑 Lafa5 改款上市，10.28 万元起，全系标配 FSD 可变阻尼</strong><br />
 <small>雷锋网 · 2026-11-30 16:14:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/NDQt2eoCUCFoQgeT.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】OpenAI 反诉苹果窃取商业机密，指其阻碍竞争与限制员工流动</title><link>https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</link><guid isPermaLink="false">634e680fad3a7c8235ef801c3ef9a25ea92f80c167ddbb31f05cf49dc9fac7a3</guid><pubDate>Mon, 30 Nov 2026 19:14:07 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-01 03:14:07 北京时间</small></p>
+<p>OpenAI 上周五（11 月 27 日）在加州对苹果提起反诉，称苹果通过一名前 OpenAI 员工获取了机密信息。</p>
+<ul>
+<li><strong>反诉主张</strong>：除窃取商业机密外，OpenAI 还指控苹果阻碍竞争、用「威胁与胁迫」破坏其供应商关系，并以不公平的人事政策阻止员工跳槽。</li>
+<li><strong>前情</strong>：苹果今年 7 月起诉 OpenAI，称几名转投 OpenAI 的前苹果工程师带走商业机密，用于推进 OpenAI 首款 AI 硬件设备。</li>
+</ul>
+<p><strong>边界</strong>：The Verge 正文在「双方自指控以来已多次交锋」处截断，反诉的具体诉请、赔偿金额与苹果回应均未在摘录中给出。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-01 03:14:07 北京时间</small></p>
+<p>OpenAI 上周五（11 月 27 日）在加州对苹果提起反诉，称苹果通过一名前 OpenAI 员工获取了机密信息。</p>
+<ul>
+<li><strong>反诉主张</strong>：除窃取商业机密外，OpenAI 还指控苹果阻碍竞争、用「威胁与胁迫」破坏其供应商关系，并以不公平的人事政策阻止员工跳槽。</li>
+<li><strong>前情</strong>：苹果今年 7 月起诉 OpenAI，称几名转投 OpenAI 的前苹果工程师带走商业机密，用于推进 OpenAI 首款 AI 硬件设备。</li>
+</ul>
+<p><strong>边界</strong>：The Verge 正文在「双方自指控以来已多次交锋」处截断，反诉的具体诉请、赔偿金额与苹果回应均未在摘录中给出。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开发工具】谷歌撤回 Antigravity CLI 自定义智能体按 4 倍计算 Gemini 配额的改动</title><link>https://t.me/zaihuapd/45466</link><guid isPermaLink="false">30521a6f8fa21e3c3b9fbec3f297588f7562571fd7034736066285f0cc27f099</guid><pubDate>Mon, 30 Nov 2026 16:45:25 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 00:45:25 北京时间</small></p>
+<p><strong>前情提要</strong>：Antigravity CLI 从 1.5.17 版起，用 <code>agy acp --agent</code> 运行自定义智能体时，每个 token 消耗的 Gemini 周配额与 5 小时配额正好是 1.5.16 版的 4 倍。默认智能体不受影响，版本说明没有提到这一变化，是社区对照实测后发现的。</p>
+<p><strong>本次进展</strong>：谷歌已撤回该改动，用户不需要更新。项目协作者 yaoshengzhe 在 GitHub 上说明，改动原本用于打击滥用，数据分析显示它对用户能完成的工作影响有限，但「数据分析不能替代用户反馈」，团队将另寻办法遏制滥用。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45466">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 00:45:25 北京时间</small></p>
+<p><strong>前情提要</strong>：Antigravity CLI 从 1.5.17 版起，用 <code>agy acp --agent</code> 运行自定义智能体时，每个 token 消耗的 Gemini 周配额与 5 小时配额正好是 1.5.16 版的 4 倍。默认智能体不受影响，版本说明没有提到这一变化，是社区对照实测后发现的。</p>
+<p><strong>本次进展</strong>：谷歌已撤回该改动，用户不需要更新。项目协作者 yaoshengzhe 在 GitHub 上说明，改动原本用于打击滥用，数据分析显示它对用户能完成的工作影响有限，但「数据分析不能替代用户反馈」，团队将另寻办法遏制滥用。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45466">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【代码家】盐酸度洛西汀</title><link>https://daimajia.com/2026/12/01/%e7%9b%90%e9%85%b8%e5%ba%a6%e6%b4%9b%e8%a5%bf%e6%b1%80/</link><guid isPermaLink="false">9dc9a91f115af86c98a6329df3deb3038a23ad7a48f5ceea4d4c01f513f758b8</guid><pubDate>Mon, 30 Nov 2026 16:25:43 GMT</pubDate><description><![CDATA[<p><small>代码家 · 2026-12-01 00:25:43 北京时间</small></p>
+<p>作者记录服用盐酸度洛西汀近两个月的体验：因抑郁症诊断，医生按腰痛（躯体化）开了这个药，预计要吃一年左右。刚开始几天腰痛缓解约 95%，副作用也随之而来。</p>
+<ul>
+<li><strong>思维与阅读</strong>：服药第二周后感到思维迟钝。他给了具体对照——吃药前几天读完陈浩基十几万字的《隐秘的嫌疑人》只花两天半，吃药后买来的小说读几句就烦躁、疲劳，记不住前文，多次尝试后放弃。</li>
+<li><strong>情绪与身体</strong>：情感麻木，处在「不会很高兴，也不会很悲伤」的中间状态；乏力到走路 20 分钟腿就发软；第二个月起睡眠紊乱，回笼觉常伴着分不清醒着还是睡着的清晰梦境；偶尔喘不上气、总想叹气。</li>
+<li><strong>剂量</strong>：服用一个月复诊时腰痛已明显缓解，医生仍把剂量从一天两粒加到三粒（60 毫克）。</li>
+<li><strong>多巴胺</strong>：开始渴求和享受廉价多巴胺——打《使命召唤》每次击杀都有快感；性欲增强，但射精困难、快感消失，他自己把后者归为情感麻木的另一种表现。</li>
+</ul>
+<p><strong>他的判断</strong>：副作用虽多，仍比原来的腰痛好得多，因此劝有躯体化症状的人接受规范治疗、按医嘱服药。他援引今年（2026）诺贝尔医学奖作者的书《点亮破碎之心》，认为抑郁症本质是身体机能紊乱，不是「心事重重」；文末特别感谢爱人对打游戏、卧床不说教的支持。</p>
+<p><small>依据订阅源正文 · <a href="https://daimajia.com/2026/12/01/%e7%9b%90%e9%85%b8%e5%ba%a6%e6%b4%9b%e8%a5%bf%e6%b1%80/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>代码家 · 2026-12-01 00:25:43 北京时间</small></p>
+<p>作者记录服用盐酸度洛西汀近两个月的体验：因抑郁症诊断，医生按腰痛（躯体化）开了这个药，预计要吃一年左右。刚开始几天腰痛缓解约 95%，副作用也随之而来。</p>
+<ul>
+<li><strong>思维与阅读</strong>：服药第二周后感到思维迟钝。他给了具体对照——吃药前几天读完陈浩基十几万字的《隐秘的嫌疑人》只花两天半，吃药后买来的小说读几句就烦躁、疲劳，记不住前文，多次尝试后放弃。</li>
+<li><strong>情绪与身体</strong>：情感麻木，处在「不会很高兴，也不会很悲伤」的中间状态；乏力到走路 20 分钟腿就发软；第二个月起睡眠紊乱，回笼觉常伴着分不清醒着还是睡着的清晰梦境；偶尔喘不上气、总想叹气。</li>
+<li><strong>剂量</strong>：服用一个月复诊时腰痛已明显缓解，医生仍把剂量从一天两粒加到三粒（60 毫克）。</li>
+<li><strong>多巴胺</strong>：开始渴求和享受廉价多巴胺——打《使命召唤》每次击杀都有快感；性欲增强，但射精困难、快感消失，他自己把后者归为情感麻木的另一种表现。</li>
+</ul>
+<p><strong>他的判断</strong>：副作用虽多，仍比原来的腰痛好得多，因此劝有躯体化症状的人接受规范治疗、按医嘱服药。他援引今年（2026）诺贝尔医学奖作者的书《点亮破碎之心》，认为抑郁症本质是身体机能紊乱，不是「心事重重」；文末特别感谢爱人对打游戏、卧床不说教的支持。</p>
+<p><small>依据订阅源正文 · <a href="https://daimajia.com/2026/12/01/%e7%9b%90%e9%85%b8%e5%ba%a6%e6%b4%9b%e8%a5%bf%e6%b1%80/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】苹果与美联社、BBC 等新闻机构签约，让 Siri AI 引用报道回答时事</title><link>https://t.me/zaihuapd/45465</link><guid isPermaLink="false">beba0c5129800ddae49c41075ed3c1c2085efcfc52122eece38493402a4cecc9</guid><pubDate>Mon, 30 Nov 2026 16:15:25 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 00:15:25 北京时间</small></p>
+<p>苹果 11 月 30 日宣布与美联社、BBC、CNN、《卫报》等新闻机构达成商业协议：Siri AI 可参考这些媒体的既往报道与突发新闻回答时事问题，并在答案中附原文链接。</p>
+<ul>
+<li><strong>合作方</strong>：还包括澳大利亚广播公司、韩国《朝鲜日报》和加拿大《环球邮报》。</li>
+<li><strong>后续计划</strong>：苹果称随着 Siri AI 向更多用户开放，会继续增加合作媒体，包括地区性新闻机构。</li>
+</ul>
+<p><strong>边界</strong>：协议金额、分成方式与首批上线地区未公布；摘录也未给出 Siri AI 的开放时间表。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45465">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 00:15:25 北京时间</small></p>
+<p>苹果 11 月 30 日宣布与美联社、BBC、CNN、《卫报》等新闻机构达成商业协议：Siri AI 可参考这些媒体的既往报道与突发新闻回答时事问题，并在答案中附原文链接。</p>
+<ul>
+<li><strong>合作方</strong>：还包括澳大利亚广播公司、韩国《朝鲜日报》和加拿大《环球邮报》。</li>
+<li><strong>后续计划</strong>：苹果称随着 Siri AI 向更多用户开放，会继续增加合作媒体，包括地区性新闻机构。</li>
+</ul>
+<p><strong>边界</strong>：协议金额、分成方式与首批上线地区未公布；摘录也未给出 Siri AI 的开放时间表。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45465">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Kodee 的 Kotlin 月报：一句话搭 App、协程课程与 Kotlin 入驻 LinkedIn</title><link>https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/</link><guid isPermaLink="false">99ad7ad3ed4dae7b9a7515aec57569b58f672a9c4e08faa4f566b12985bc05e9</guid><pubDate>Mon, 30 Nov 2026 16:05:02 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-01 00:05:02 北京时间</small></p>
+<p>JetBrains 这期 Kotlin 月报的主线是把 AI 编码 Agent 接进工具链，另有语言版本、课程与生态更新。</p>
+<ul>
+<li><strong>Toolchain 0.14</strong>：发布 iOS 应用到 TestFlight 只需一条命令；用 MCP 配置、AGENTS.md 与 Kotlin agent skills 简化 Agent 接入；依赖解析在团队测试中快三倍以上。</li>
+<li><strong>Kotlin Benchmark 2.0</strong>：100 个来自开源与私有仓库的真实任务，评估规则更严，可对比不同 AI 编码 Agent 的完成情况与解题成本。</li>
+<li><strong>2.5.0-RC2</strong>：only-syntax 模式的名称解构转正、新增未使用返回值检查、改进编译期常量、支持 Java 28；Swift export 进入 Beta，Kotlin/JS 支持 ES2020 目标。</li>
+<li><strong>课程与周边</strong>：4 小时协程课程免费上线 YouTube，覆盖结构化并发、取消、错误处理与 Flow；Kotlin 开设 LinkedIn 页面；Kotlin 安全通讯开始汇总修复与受影响版本；Exposed 1.6.0 加入 R2DBC（实验）与无表 SELECT；Advent of Code 2026 已开放。</li>
+</ul>
+<p><strong>边界</strong>：开头「一句话生成 KMP 应用并发布到 TestFlight」是三分钟官方演示，未给出成功率与成本；依赖解析「三倍」为团队自测口径。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-01 00:05:02 北京时间</small></p>
+<p>JetBrains 这期 Kotlin 月报的主线是把 AI 编码 Agent 接进工具链，另有语言版本、课程与生态更新。</p>
+<ul>
+<li><strong>Toolchain 0.14</strong>：发布 iOS 应用到 TestFlight 只需一条命令；用 MCP 配置、AGENTS.md 与 Kotlin agent skills 简化 Agent 接入；依赖解析在团队测试中快三倍以上。</li>
+<li><strong>Kotlin Benchmark 2.0</strong>：100 个来自开源与私有仓库的真实任务，评估规则更严，可对比不同 AI 编码 Agent 的完成情况与解题成本。</li>
+<li><strong>2.5.0-RC2</strong>：only-syntax 模式的名称解构转正、新增未使用返回值检查、改进编译期常量、支持 Java 28；Swift export 进入 Beta，Kotlin/JS 支持 ES2020 目标。</li>
+<li><strong>课程与周边</strong>：4 小时协程课程免费上线 YouTube，覆盖结构化并发、取消、错误处理与 Flow；Kotlin 开设 LinkedIn 页面；Kotlin 安全通讯开始汇总修复与受影响版本；Exposed 1.6.0 加入 R2DBC（实验）与无表 SELECT；Advent of Code 2026 已开放。</li>
+</ul>
+<p><strong>边界</strong>：开头「一句话生成 KMP 应用并发布到 TestFlight」是三分钟官方演示，未给出成功率与成本；依赖解析「三倍」为团队自测口径。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】Anthropic 给递归自我改进限速：新前沿模型 14 天内不用于研发下一代</title><link>https://t.me/zaihuapd/45463</link><guid isPermaLink="false">323e7d36614d39cfd8dbae1331a74ff9b2976e2e477d47e353ece8e2470ee0e4</guid><pubDate>Mon, 30 Nov 2026 15:15:25 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 23:15:25 北京时间</small></p>
+<p>Anthropic CEO 达里奥·阿莫迪 11 月 30 日在博客中宣布：公司每训练出一个推进前沿的模型，头 14 天内不把它用于开发后续模型的研究，等于给 AI 的「递归自我改进」设一道限速。</p>
+<ul>
+<li><strong>预训练推迟</strong>：下一代模型的预训练从 11 月推迟到明年 1 月，至少延后六周，用于加强安全防护。</li>
+<li><strong>官方理由</strong>：阿莫迪称推迟不是因为有安全事件，而是主动提高标准；若到 1 月进展仍不理想，还会继续推迟。</li>
+<li><strong>同步动作</strong>：公司还推迟了一款前沿模型的全面内部部署，并在近期暂停了新前沿模型的公开发布。</li>
+</ul>
+<p><strong>边界</strong>：这是公司自定规则，未说明外部监督或验证机制，也未公开「递归自我改进」的具体判断标准与 14 天后的评估方式。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45463">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-11-30 23:15:25 北京时间</small></p>
+<p>Anthropic CEO 达里奥·阿莫迪 11 月 30 日在博客中宣布：公司每训练出一个推进前沿的模型，头 14 天内不把它用于开发后续模型的研究，等于给 AI 的「递归自我改进」设一道限速。</p>
+<ul>
+<li><strong>预训练推迟</strong>：下一代模型的预训练从 11 月推迟到明年 1 月，至少延后六周，用于加强安全防护。</li>
+<li><strong>官方理由</strong>：阿莫迪称推迟不是因为有安全事件，而是主动提高标准；若到 1 月进展仍不理想，还会继续推迟。</li>
+<li><strong>同步动作</strong>：公司还推迟了一款前沿模型的全面内部部署，并在近期暂停了新前沿模型的公开发布。</li>
+</ul>
+<p><strong>边界</strong>：这是公司自定规则，未说明外部监督或验证机制，也未公开「递归自我改进」的具体判断标准与 14 天后的评估方式。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45463">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】腾讯把搜索藏进生态：元宝搜索能否复制十年前的「红包」逆袭</title><link>http://www.geekpark.net/news/374702</link><guid isPermaLink="false">88ac19fb1b67e906b087b0b9e7108e27ddc670c4bfdbbe6c8a51942796e2691c</guid><pubDate>Mon, 30 Nov 2026 14:14:42 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-11-30 22:14:42 北京时间</small></p>
+<p>极客公园复盘国内 AI 入口战：豆包已经是规模领先的独立入口，腾讯放弃正面追赶，改为把搜索能力嵌进微信等生态（元宝搜索），走分布式路线。</p>
+<ul>
+<li><strong>量级差</strong>：据 QuestMobile 今年 9 月数据，豆包独立 App 月活 4.19 亿，是第二名千问的 2.65 倍，元宝仅 3733 万；豆包用户平均每月使用 72 次、停留 132.5 分钟。</li>
+<li><strong>入口已分散</strong>：2025 年一季度抖音日均搜索 53 亿次、微信超 10 亿次，百度 App 只剩 3 亿次——搜索从统一搜索框散进了各个内容生态。</li>
+<li><strong>腾讯的铺法</strong>：元宝搜索已接入内部 50 多个核心产品，日查询量年增 91%、日均调用数亿次；10 月下旬经腾讯云对外开放 API，11 月 11 日网页版上线；微信内搜索框问答、@元宝 摘要公众号长文、视频号唤起都算这条线。</li>
+<li><strong>短板</strong>：文章认为能力铺得再广，用户不知道背后是元宝搜索，就形成不了心智；微信原生 AI 助手小微日活约 3000 万，但社交协同场景「还远没跑通」，缺少红包级别的引爆点。</li>
+</ul>
+<p><strong>边界</strong>：月活与使用频次来自 QuestMobile，日查询量、接入产品数为腾讯口径；「能否复制红包式逆袭」是作者判断，没有时间表。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374702">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-11-30 22:14:42 北京时间</small></p>
+<p>极客公园复盘国内 AI 入口战：豆包已经是规模领先的独立入口，腾讯放弃正面追赶，改为把搜索能力嵌进微信等生态（元宝搜索），走分布式路线。</p>
+<ul>
+<li><strong>量级差</strong>：据 QuestMobile 今年 9 月数据，豆包独立 App 月活 4.19 亿，是第二名千问的 2.65 倍，元宝仅 3733 万；豆包用户平均每月使用 72 次、停留 132.5 分钟。</li>
+<li><strong>入口已分散</strong>：2025 年一季度抖音日均搜索 53 亿次、微信超 10 亿次，百度 App 只剩 3 亿次——搜索从统一搜索框散进了各个内容生态。</li>
+<li><strong>腾讯的铺法</strong>：元宝搜索已接入内部 50 多个核心产品，日查询量年增 91%、日均调用数亿次；10 月下旬经腾讯云对外开放 API，11 月 11 日网页版上线；微信内搜索框问答、@元宝 摘要公众号长文、视频号唤起都算这条线。</li>
+<li><strong>短板</strong>：文章认为能力铺得再广，用户不知道背后是元宝搜索，就形成不了心智；微信原生 AI 助手小微日活约 3000 万，但社交协同场景「还远没跑通」，缺少红包级别的引爆点。</li>
+</ul>
+<p><strong>边界</strong>：月活与使用频次来自 QuestMobile，日查询量、接入产品数为腾讯口径；「能否复制红包式逆袭」是作者判断，没有时间表。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374702">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】小豆试用一周：飞书里像个真助理，生活场景仍卡在应用授权</title><link>http://www.geekpark.net/news/374701</link><guid isPermaLink="false">16192f94028ce8f71a6403cf653814f64532e939c54ca132dd12a27e031f5933</guid><pubDate>Mon, 30 Nov 2026 14:05:53 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-11-30 22:05:53 北京时间</small></p>
+<p>豆包旗下个人智能体「小豆」11 月 24 日以邀请码公测，极客公园拿到码后试用数日。结论是：它在飞书里像个真助理，生活场景能走多远取决于应用愿意开放多少内部权限。</p>
+<ul>
+<li><strong>工作场景最完整</strong>：飞书权限最全，能读待办并按截止时间排序、回溯选题会文档、主动推送 GLM-5.4 的发布要点、整理会议妙记；还读了作者与编辑的一对一对话，逐条列改稿意见并生成 Todo——作者形容有「私人对话被读取」的越界感。</li>
+<li><strong>生活场景受权限限制</strong>：健康与睡眠数据、行情盯盘、抖音收藏整理（约 46 条可解析）都能跑；代打电话会先自报 AI 身份、说明录音再问座位与费用；但在自如只能抓到主页面的整体费用，无法排列组合具体清洗服务，作者认为「算不上省事儿」。</li>
+<li><strong>行业判断</strong>：作者认为 Personal Agent 的竞争重心已从模型能力转向生态授权。国内支付、出行、餐饮流程高度顺滑，单靠「省时间」很难建立独立价值；字节把新能力放进独立 App，是先把风险关在小范围，成熟后再回流豆包主端。</li>
+</ul>
+<p><strong>边界</strong>：作者也遇到 bug（把同事的会议算到自己头上），部分应用只给只读权限；文中 Meta Muse 的 1000 万下载与 30 日留存 17.1% 来自 Sensor Tower，微信小微 3000 万日活为腾讯高管口径。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374701">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-11-30 22:05:53 北京时间</small></p>
+<p>豆包旗下个人智能体「小豆」11 月 24 日以邀请码公测，极客公园拿到码后试用数日。结论是：它在飞书里像个真助理，生活场景能走多远取决于应用愿意开放多少内部权限。</p>
+<ul>
+<li><strong>工作场景最完整</strong>：飞书权限最全，能读待办并按截止时间排序、回溯选题会文档、主动推送 GLM-5.4 的发布要点、整理会议妙记；还读了作者与编辑的一对一对话，逐条列改稿意见并生成 Todo——作者形容有「私人对话被读取」的越界感。</li>
+<li><strong>生活场景受权限限制</strong>：健康与睡眠数据、行情盯盘、抖音收藏整理（约 46 条可解析）都能跑；代打电话会先自报 AI 身份、说明录音再问座位与费用；但在自如只能抓到主页面的整体费用，无法排列组合具体清洗服务，作者认为「算不上省事儿」。</li>
+<li><strong>行业判断</strong>：作者认为 Personal Agent 的竞争重心已从模型能力转向生态授权。国内支付、出行、餐饮流程高度顺滑，单靠「省时间」很难建立独立价值；字节把新能力放进独立 App，是先把风险关在小范围，成熟后再回流豆包主端。</li>
+</ul>
+<p><strong>边界</strong>：作者也遇到 bug（把同事的会议算到自己头上），部分应用只给只读权限；文中 Meta Muse 的 1000 万下载与 30 日留存 17.1% 来自 Sensor Tower，微信小微 3000 万日活为腾讯高管口径。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374701">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】OpenAI 提出超级智能共同安全标准的两条原则</title><link>https://openai.com/index/people-must-remain-in-control-of-the-future</link><guid isPermaLink="false">c2c16401ca739d59b90f092880ab9dde3175695ccc6cc1cce7e4ebdcffb41149</guid><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-11-30 08:00:00 北京时间</small></p>
+<p>OpenAI 由 Sam Altman、Greg Brockman 署名发文，提出为「超级智能」建立共同安全标准的起点，给出两条原则。</p>
+<ul>
+<li><strong>相对人类设智能上限</strong>：随着对安全、保障与对齐技术的信心提高、人类能力增长，这一限制可以演进。文中称即使对齐完美，远超人类理解的系统也可能超出人的控制。</li>
+<li><strong>越过能力阈值要先证明防护到位</strong>：否则更谨慎的实验室会在竞争上吃亏；标准要兼容不同技术路线、减少第三方滥用空间，并承认解释上不可避免需要判断。</li>
+<li><strong>怎么度量</strong>：OpenAI 称目前把 perplexity（其最接近「模型 IQ」的近似指标）配合其他评测，作为按能力阈值设标准的依据；越过第一道阈值的判断应聚焦「可监控性」，并已公开 perplexity 的历史进展。</li>
+<li><strong>自述代价</strong>：文中称 9 月曾暂停最强模型的训练与评测，去做安全与安全工作（safety and security work），当时承担了竞争成本。</li>
+</ul>
+<p><strong>边界</strong>：这是原则性提案，没有给出阈值数值、验证主体或第三方审计安排；用 perplexity 近似「模型 IQ」也仍是自家主张。</p>
+<p><small>依据原文页面 · <a href="https://openai.com/index/people-must-remain-in-control-of-the-future">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-11-30 08:00:00 北京时间</small></p>
+<p>OpenAI 由 Sam Altman、Greg Brockman 署名发文，提出为「超级智能」建立共同安全标准的起点，给出两条原则。</p>
+<ul>
+<li><strong>相对人类设智能上限</strong>：随着对安全、保障与对齐技术的信心提高、人类能力增长，这一限制可以演进。文中称即使对齐完美，远超人类理解的系统也可能超出人的控制。</li>
+<li><strong>越过能力阈值要先证明防护到位</strong>：否则更谨慎的实验室会在竞争上吃亏；标准要兼容不同技术路线、减少第三方滥用空间，并承认解释上不可避免需要判断。</li>
+<li><strong>怎么度量</strong>：OpenAI 称目前把 perplexity（其最接近「模型 IQ」的近似指标）配合其他评测，作为按能力阈值设标准的依据；越过第一道阈值的判断应聚焦「可监控性」，并已公开 perplexity 的历史进展。</li>
+<li><strong>自述代价</strong>：文中称 9 月曾暂停最强模型的训练与评测，去做安全与安全工作（safety and security work），当时承担了竞争成本。</li>
+</ul>
+<p><strong>边界</strong>：这是原则性提案，没有给出阈值数值、验证主体或第三方审计安排；用 perplexity 近似「模型 IQ」也仍是自家主张。</p>
+<p><small>依据原文页面 · <a href="https://openai.com/index/people-must-remain-in-control-of-the-future">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（4 条）</title><guid isPermaLink="false">unselected-0e5e8a265ec02631731626d06826f75a4103e178a2e281f9cf7a39dfc58b5b06</guid><pubDate>Mon, 30 Nov 2026 20:32:52 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】美国大学理事会称 SAT 考生数据遭泄露，攻击者可能借助 AI 工具</strong><br />
+<small>The Verge · 2026-12-01 04:32:52 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach">原文</a></small></p>
+<p><strong>【制度与治理】中国对部分腿式机器人及相关零部件、软件实施出口管制</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 23:45:25 北京时间 · <a href="https://t.me/zaihuapd/45464">原文</a></small></p>
+<p><strong>【大模型】GLM-5.4 一周实测：Loop 架构让长任务更稳，短交互仍会抖动</strong><br />
+<small>极客公园-GeekPark · 2026-11-30 22:10:44 北京时间 · <a href="http://www.geekpark.net/news/374703">原文</a></small></p>
+<p><strong>【AI 产业】从 DeepMind 出走的机器人团队正在形成「机器人黑手党」</strong><br />
+<small>雷锋网 · 2026-11-30 21:20:00 北京时间 · <a href="https://www.leiphone.com/category/robot/UkImYjWVGQylI4iz.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】美国大学理事会称 SAT 考生数据遭泄露，攻击者可能借助 AI 工具</strong><br />
+<small>The Verge · 2026-12-01 04:32:52 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach">原文</a></small></p>
+<p><strong>【制度与治理】中国对部分腿式机器人及相关零部件、软件实施出口管制</strong><br />
+<small>在花🎗️科技圈 · 2026-11-30 23:45:25 北京时间 · <a href="https://t.me/zaihuapd/45464">原文</a></small></p>
+<p><strong>【大模型】GLM-5.4 一周实测：Loop 架构让长任务更稳，短交互仍会抖动</strong><br />
+<small>极客公园-GeekPark · 2026-11-30 22:10:44 北京时间 · <a href="http://www.geekpark.net/news/374703">原文</a></small></p>
+<p><strong>【AI 产业】从 DeepMind 出走的机器人团队正在形成「机器人黑手党」</strong><br />
+<small>雷锋网 · 2026-11-30 21:20:00 北京时间 · <a href="https://www.leiphone.com/category/robot/UkImYjWVGQylI4iz.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
