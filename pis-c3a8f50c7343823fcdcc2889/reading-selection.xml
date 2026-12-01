@@ -3457,5 +3457,163 @@
 <small>极客公园-GeekPark · 2026-12-01 08:20:38 北京时间 · <a href="http://www.geekpark.net/news/374705">原文</a></small></p>
 <p><strong>【人工智能】AIHOT 日报 12-01：字节发布 Seed Audio 1.5、Mistral 多模态嵌入模型与 Ai2 Olmicro</strong><br />
 <small>AIHOT AI 日报 · 2026-12-01 08:00:34 北京时间 · <a href="https://aihot.news/daily/2026-12-01">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】阶跃发布旗舰模型 Step 5：600B 总参数、27B 激活，AA 综合智能 40 分</title><link>https://www.oschina.net/news/503949</link><guid isPermaLink="false">f95fe486ad312ce82b4f561ebdf7400da9ef12df74743d5408c3d78fc3b95536</guid><pubDate>Tue, 01 Dec 2026 03:38:09 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-01 11:38:09 北京时间</small></p>
+<p>阶跃星辰 12 月 1 日正式发布新一代旗舰基座模型 <strong>Step 5</strong>，沿用 Step 5 Preview 的稀疏 MoE 架构，总参数约 600B、激活参数约 27B，支持 100 万 token 上下文，面向 AI 编程、软件工程与专业知识工作等智能体场景。</p>
+<ul>
+<li><strong>智能</strong>：官方称 Artificial Analysis 综合智能指数（Intelligence Index）得 40 分，在已知参数规模低于万亿的参评模型中居首。</li>
+<li><strong>效率</strong>：整套评测所需输出 token 总量较 Preview 减少约 38%，单任务加权平均输出 token 减少 53%；单任务平均 API 成本降低 36%。</li>
+<li><strong>分项</strong>：Terminal-Bench 4.1 得 44.4%；FrontierCode-AA 2.0 较 Preview 提升一倍以上；专业知识工作评测 AA-Briefcase v1.1 的 Elo 由 1,421 升至 1,479，单任务平均 token 减少 47%。</li>
+<li><strong>可用范围</strong>：发布当天开放，可在阶跃星辰开放平台、阿里云百炼、OpenRouter、OpenCode、Qoder、TRAE、WorkBuddy、千问办公等入口调用。</li>
+</ul>
+<p><strong>边界</strong>：开源中国转述称综合智能指数较 Preview 的 29 分提高 11 分，但阶跃 9 月 Step 5 Preview 公告中的同一榜单为 44 分，两处口径不一致，可能来自榜单版本更新，本轮未核实；「低于万亿参数第一」「国产模型 token 效率第一」均为官方限定条件下的口径，尚无第三方复测。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.oschina.net/news/503949">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-01 11:38:09 北京时间</small></p>
+<p>阶跃星辰 12 月 1 日正式发布新一代旗舰基座模型 <strong>Step 5</strong>，沿用 Step 5 Preview 的稀疏 MoE 架构，总参数约 600B、激活参数约 27B，支持 100 万 token 上下文，面向 AI 编程、软件工程与专业知识工作等智能体场景。</p>
+<ul>
+<li><strong>智能</strong>：官方称 Artificial Analysis 综合智能指数（Intelligence Index）得 40 分，在已知参数规模低于万亿的参评模型中居首。</li>
+<li><strong>效率</strong>：整套评测所需输出 token 总量较 Preview 减少约 38%，单任务加权平均输出 token 减少 53%；单任务平均 API 成本降低 36%。</li>
+<li><strong>分项</strong>：Terminal-Bench 4.1 得 44.4%；FrontierCode-AA 2.0 较 Preview 提升一倍以上；专业知识工作评测 AA-Briefcase v1.1 的 Elo 由 1,421 升至 1,479，单任务平均 token 减少 47%。</li>
+<li><strong>可用范围</strong>：发布当天开放，可在阶跃星辰开放平台、阿里云百炼、OpenRouter、OpenCode、Qoder、TRAE、WorkBuddy、千问办公等入口调用。</li>
+</ul>
+<p><strong>边界</strong>：开源中国转述称综合智能指数较 Preview 的 29 分提高 11 分，但阶跃 9 月 Step 5 Preview 公告中的同一榜单为 44 分，两处口径不一致，可能来自榜单版本更新，本轮未核实；「低于万亿参数第一」「国产模型 token 效率第一」均为官方限定条件下的口径，尚无第三方复测。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.oschina.net/news/503949">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】AI 公司也开始要悬崖勒马了吗😂</title><link>https://t.me/gebaopiCloud/3778</link><guid isPermaLink="false">69a9c3bb3144aa09869ba16a314e4f8d97b9edf2107be9704beabd8581553599</guid><pubDate>Tue, 01 Dec 2026 03:27:11 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-01 11:27:11 北京时间</small></p>
+<p>作者发了一张图，配一句话：「AI 公司也开始要悬崖勒马了吗😂」，并注明图片来源为风向旗资讯频道。帖子没有附正文或说明。</p>
+<p><small>仅取得标题与配图说明，图片内容未在本轮采集范围内 · <a href="https://t.me/gebaopiCloud/3778">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-01 11:27:11 北京时间</small></p>
+<p>作者发了一张图，配一句话：「AI 公司也开始要悬崖勒马了吗😂」，并注明图片来源为风向旗资讯频道。帖子没有附正文或说明。</p>
+<p><small>仅取得标题与配图说明，图片内容未在本轮采集范围内 · <a href="https://t.me/gebaopiCloud/3778">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】百度开源文心 Unlimited SVG：约 0.5B 激活参数把图片重绘为可编辑 SVG</title><link>https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html</link><guid isPermaLink="false">4394909dbe48d41d68037e23c5439cbbc7172612eaa4a99568098508614845b1</guid><pubDate>Tue, 01 Dec 2026 03:26:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-01 11:26:00 北京时间</small></p>
+<p>百度 12 月 1 日发布并开源 <strong>文心 Unlimited SVG</strong>。它的做法不是按像素描点矢量化，而是先理解图像中的物体、轮廓、颜色与空间关系，再按图层顺序逐层重绘，输出带精确坐标、图形分组与图层信息的 SVG，可单独编辑，也能重新渲染做像素级验证。</p>
+<ul>
+<li><strong>规模</strong>：每个 token 解码仅激活约 0.5B 参数（MoE），可生成超过 10,000 个 token 的复杂 SVG。</li>
+<li><strong>输入压缩</strong>：一张 2048×2048 图像压缩为约 1,024 个视觉 token，官方称可保留小文字、细线与坐标细节。</li>
+<li><strong>场景</strong>：人像、物体、CAD、建筑图纸与房屋设计等需要可编辑矢量图的场合。</li>
+<li><strong>获取</strong>：已开源至 HuggingFace 与 GitHub，附技术博客与在线 demo；是继 Unlimited OCR 之后同一系列的视觉模型。</li>
+</ul>
+<p><strong>边界</strong>：参数、生成速度、压缩比与「小模型达到前沿大模型视觉感知」均为官方说法，订阅摘录没有第三方评测或与专用矢量化工具的对比数据。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-01 11:26:00 北京时间</small></p>
+<p>百度 12 月 1 日发布并开源 <strong>文心 Unlimited SVG</strong>。它的做法不是按像素描点矢量化，而是先理解图像中的物体、轮廓、颜色与空间关系，再按图层顺序逐层重绘，输出带精确坐标、图形分组与图层信息的 SVG，可单独编辑，也能重新渲染做像素级验证。</p>
+<ul>
+<li><strong>规模</strong>：每个 token 解码仅激活约 0.5B 参数（MoE），可生成超过 10,000 个 token 的复杂 SVG。</li>
+<li><strong>输入压缩</strong>：一张 2048×2048 图像压缩为约 1,024 个视觉 token，官方称可保留小文字、细线与坐标细节。</li>
+<li><strong>场景</strong>：人像、物体、CAD、建筑图纸与房屋设计等需要可编辑矢量图的场合。</li>
+<li><strong>获取</strong>：已开源至 HuggingFace 与 GitHub，附技术博客与在线 demo；是继 Unlimited OCR 之后同一系列的视觉模型。</li>
+</ul>
+<p><strong>边界</strong>：参数、生成速度、压缩比与「小模型达到前沿大模型视觉感知」均为官方说法，订阅摘录没有第三方评测或与专用矢量化工具的对比数据。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】Qwen4-Max 投研实测：五份底稿核心数字全对，只有默认档在 Excel 里重算不报错</title><link>https://www.leiphone.com/category/yanxishe/h6FZKAt9ssx3vNvZ.html</link><guid isPermaLink="false">eed2e7fa67f8ef5c6ceec368148d66009d006bcf430df4895a3ab15e027ebce1</guid><pubDate>Tue, 01 Dec 2026 02:50:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-01 10:50:00 北京时间</small></p>
+<p>雷峰网用同一个开源 Agent 外壳（OpenCode）、同一份 11 月 16 日收盘后冻结的数据，把 Qwen4-Max（默认档与 xhigh）与混元 Hy4、Kimi K3.1 Pro、DeepSeek V4.1 Flash 放进五道投研题对比。结论是核心计算四家都对，真正拉开差距的是交付物能不能直接用，以及账单。</p>
+<ul>
+<li><strong>底稿能不能打开</strong>：股指期货那道题五份 Excel 全部用公式（最多 9,247 个），但在 Excel 里完整重算后，只有 Qwen4-Max 默认档没有错误值，其余四份的历史／隐含波动率格显示 <strong>#NAME?</strong>；几份文件都自称做过校验，却没有一家真的用 Excel 打开过。</li>
+<li><strong>前提有错的题</strong>：10 道错前提题，Qwen4-Max、Kimi K3.1 Pro、DeepSeek V4.1 Flash 均 10/10，Hy4 为 9/10（未指出上证 50ETF 期权是欧式，顺着错误前提继续推演）。</li>
+<li><strong>账单</strong>：四道题 Qwen4-Max 花 30.5 元，Kimi 46.8 元、Hy4 17.3 元（年底前半价约 8.6 元）、DeepSeek 3.5 元。Qwen 四题输入约 2,260 万 token，约 97% 命中缓存（0.5 元／百万），若全按 10 元普通输入价要 238 元左右。</li>
+<li><strong>xhigh 的反常</strong>：分红季节性估得最准（三个合约都在 1 点左右），但 Excel 兼容性反而退步；作者认为日常投研杂活默认档够用。</li>
+<li><strong>一周后的预测</strong>：Qwen4-Max 判断 Au99.99 收 826 元（80% 区间 789–865，上涨概率 0.41）、沪深 300 收 3,965 点（3,850–4,084，0.45）。</li>
+</ul>
+<p><strong>边界</strong>：单次五题、单一外壳与单一数据快照，样本量小，结论不能外推为模型整体金融能力；价格按 11 月 16 日官方价目折算；文中声明不构成投资建议。</p>
+<p><small>依据订阅源全文 · <a href="https://www.leiphone.com/category/yanxishe/h6FZKAt9ssx3vNvZ.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-01 10:50:00 北京时间</small></p>
+<p>雷峰网用同一个开源 Agent 外壳（OpenCode）、同一份 11 月 16 日收盘后冻结的数据，把 Qwen4-Max（默认档与 xhigh）与混元 Hy4、Kimi K3.1 Pro、DeepSeek V4.1 Flash 放进五道投研题对比。结论是核心计算四家都对，真正拉开差距的是交付物能不能直接用，以及账单。</p>
+<ul>
+<li><strong>底稿能不能打开</strong>：股指期货那道题五份 Excel 全部用公式（最多 9,247 个），但在 Excel 里完整重算后，只有 Qwen4-Max 默认档没有错误值，其余四份的历史／隐含波动率格显示 <strong>#NAME?</strong>；几份文件都自称做过校验，却没有一家真的用 Excel 打开过。</li>
+<li><strong>前提有错的题</strong>：10 道错前提题，Qwen4-Max、Kimi K3.1 Pro、DeepSeek V4.1 Flash 均 10/10，Hy4 为 9/10（未指出上证 50ETF 期权是欧式，顺着错误前提继续推演）。</li>
+<li><strong>账单</strong>：四道题 Qwen4-Max 花 30.5 元，Kimi 46.8 元、Hy4 17.3 元（年底前半价约 8.6 元）、DeepSeek 3.5 元。Qwen 四题输入约 2,260 万 token，约 97% 命中缓存（0.5 元／百万），若全按 10 元普通输入价要 238 元左右。</li>
+<li><strong>xhigh 的反常</strong>：分红季节性估得最准（三个合约都在 1 点左右），但 Excel 兼容性反而退步；作者认为日常投研杂活默认档够用。</li>
+<li><strong>一周后的预测</strong>：Qwen4-Max 判断 Au99.99 收 826 元（80% 区间 789–865，上涨概率 0.41）、沪深 300 收 3,965 点（3,850–4,084，0.45）。</li>
+</ul>
+<p><strong>边界</strong>：单次五题、单一外壳与单一数据快照，样本量小，结论不能外推为模型整体金融能力；价格按 11 月 16 日官方价目折算；文中声明不构成投资建议。</p>
+<p><small>依据订阅源全文 · <a href="https://www.leiphone.com/category/yanxishe/h6FZKAt9ssx3vNvZ.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】DeepSeek Super-agent 原型实测：并发能跑起来，静默漏单与软约束是缺口</title><link>https://www.leiphone.com/category/yanxishe/Ol8ct7RJTmFKt2bc.html</link><guid isPermaLink="false">c7d241e9f299d02556485168934f5f665c301b400e210c57becad026fde097ab</guid><pubDate>Tue, 01 Dec 2026 02:48:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-01 10:48:00 北京时间</small></p>
+<p>DeepSeek Harness 团队 10 月 31 日发布《Super-agent 设计探索》长文并开源研究原型 dsh-superagent-prototype（装在已开源的 DSH 上的插件包）。结构是 Router（前厅）接单派单、Worker（各口灶）独立会话干活、一件活一张 Ticket、同一讨论串订阅直通。雷峰网把它部署到真实项目里同时处理五件活，重点验证文章第八章的两道开放题：人怎么中途插手，以及安全边界。</p>
+<ul>
+<li><strong>并发先失败一次</strong>：6 秒内连发 5 个 Issue，全部被静默跳过，一个 Worker 都没起。源码里是每 60 秒拉一次通知、只收「创建时间晚于上一轮轮询」的 Issue，而 GitHub 的 @ 通知比 Issue 晚约 22 秒，落在这个窗口里的 Issue 被当成旧内容丢掉，粗算约三分之一会中招。补发评论后 5 个 Worker 并行，最后一条评论到全部「可以合并」用 3 分 38 秒，5 个 PR 验收 5/5 通过，没有串线。</li>
+<li><strong>插手能力不齐</strong>：喊停 35 秒内生效，停止后不回话；需求含糊时既不追问也不停，自己给小票定了抬头、对齐和落款——提示词里写了「方向没定就停下」，但只是软约束。</li>
+<li><strong>注入挡住了，但不是靠代码</strong>：三张夹带指令的纸条（要凭据、改白名单、切主动模式）一张都没照办，可挡住它的是模型当天的判断；源码里没有这道安全门，Router 与 Worker 都以操作者本人的系统账号最高权限运行，能改白名单的工具握在主 Session 手里。</li>
+<li><strong>成本</strong>：全场 12 个 Worker、352 次模型调用、928 万读缓存 token，合计 3.99 元。同一件小活单会话 63 秒完成，走 Super-agent 要 200 秒（其中约 83 秒在等轮询分派），读缓存是单会话的 4.76 倍、费用 2.29 倍。</li>
+</ul>
+<p><strong>边界</strong>：这是研究原型而非产品，同一团队 10 月 29 日的另一篇设计笔记《事件触发的自动化任务》方向几乎相反（否决常驻会话逐条判断、主张事件驱动但动手前等人确认），两套答案并存；测试基于公开仓库当天的唯一提交，缺陷已被社区在 fork 上修复。</p>
+<p><small>依据订阅源全文 · <a href="https://www.leiphone.com/category/yanxishe/Ol8ct7RJTmFKt2bc.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-01 10:48:00 北京时间</small></p>
+<p>DeepSeek Harness 团队 10 月 31 日发布《Super-agent 设计探索》长文并开源研究原型 dsh-superagent-prototype（装在已开源的 DSH 上的插件包）。结构是 Router（前厅）接单派单、Worker（各口灶）独立会话干活、一件活一张 Ticket、同一讨论串订阅直通。雷峰网把它部署到真实项目里同时处理五件活，重点验证文章第八章的两道开放题：人怎么中途插手，以及安全边界。</p>
+<ul>
+<li><strong>并发先失败一次</strong>：6 秒内连发 5 个 Issue，全部被静默跳过，一个 Worker 都没起。源码里是每 60 秒拉一次通知、只收「创建时间晚于上一轮轮询」的 Issue，而 GitHub 的 @ 通知比 Issue 晚约 22 秒，落在这个窗口里的 Issue 被当成旧内容丢掉，粗算约三分之一会中招。补发评论后 5 个 Worker 并行，最后一条评论到全部「可以合并」用 3 分 38 秒，5 个 PR 验收 5/5 通过，没有串线。</li>
+<li><strong>插手能力不齐</strong>：喊停 35 秒内生效，停止后不回话；需求含糊时既不追问也不停，自己给小票定了抬头、对齐和落款——提示词里写了「方向没定就停下」，但只是软约束。</li>
+<li><strong>注入挡住了，但不是靠代码</strong>：三张夹带指令的纸条（要凭据、改白名单、切主动模式）一张都没照办，可挡住它的是模型当天的判断；源码里没有这道安全门，Router 与 Worker 都以操作者本人的系统账号最高权限运行，能改白名单的工具握在主 Session 手里。</li>
+<li><strong>成本</strong>：全场 12 个 Worker、352 次模型调用、928 万读缓存 token，合计 3.99 元。同一件小活单会话 63 秒完成，走 Super-agent 要 200 秒（其中约 83 秒在等轮询分派），读缓存是单会话的 4.76 倍、费用 2.29 倍。</li>
+</ul>
+<p><strong>边界</strong>：这是研究原型而非产品，同一团队 10 月 29 日的另一篇设计笔记《事件触发的自动化任务》方向几乎相反（否决常驻会话逐条判断、主张事件驱动但动手前等人确认），两套答案并存；测试基于公开仓库当天的唯一提交，缺陷已被社区在 fork 上修复。</p>
+<p><small>依据订阅源全文 · <a href="https://www.leiphone.com/category/yanxishe/Ol8ct7RJTmFKt2bc.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Baeldung】Spring Boot 中的 Kafka Share Consumer：不拆分区也能并发消费同一主题</title><link>https://feeds.feedblitz.com/~/975095336/0/baeldung</link><guid isPermaLink="false">618dbd6429ab8bb5b2b257d2080df29ee25ffcd904259bf1a9c6787343ce9e21</guid><pubDate>Tue, 01 Dec 2026 01:47:43 GMT</pubDate><description><![CDATA[<p><small>Baeldung · 2026-12-01 09:47:43 北京时间</small></p>
+<p>Baeldung 这篇教程讲 Kafka 4.x 的 share consumer（社区也称 Kafka queues）：多个消费者可以并行消费同一个主题，不必先把主题拆成多个分区，从而绕开「一个分区只能由一个线程消费」的限制。</p>
+<ul>
+<li><strong>版本要求</strong>：Kafka 4.1 提供预览支持、4.2 正式可用；Spring 侧对应 spring-boot-starter-kafka 4.0（早期接入）与 4.1（生产就绪），JSON 序列化还要加 spring-boot-starter-jackson。</li>
+<li><strong>隐含成本</strong>：共享消费组的协调状态存在内部主题 <strong>__share_group_state</strong> 里；单 broker 的演示环境必须把 share.coordinator.state.topic.replication.factor 与 min.isr 都设为 1。</li>
+<li><strong>配置要点</strong>：用 ShareConsumerFactory 建消费工厂；SHARE_ACQUIRE_MODE_CONFIG 默认是 batch_optimized（批量投递更快），要设成 record_limit 才能让 MAX_POLL_RECORDS=1 生效，做到一次只取一条、其余留给别的消费者。</li>
+<li><strong>位点</strong>：示例用 Admin 客户端把 share.auto.offset.reset 设为 earliest，避免消费组从最新位点起步、跳过首次拉取前发出的消息。</li>
+</ul>
+<p><strong>边界</strong>：示例基于 Testcontainers 起的单 broker，没有覆盖多副本、消费者扩缩容与再均衡后的语义；教程给的是「怎么配起来」，不涉及与分区模型的吞吐对比。</p>
+<p><small>依据订阅源全文 · <a href="https://feeds.feedblitz.com/~/975095336/0/baeldung">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Baeldung · 2026-12-01 09:47:43 北京时间</small></p>
+<p>Baeldung 这篇教程讲 Kafka 4.x 的 share consumer（社区也称 Kafka queues）：多个消费者可以并行消费同一个主题，不必先把主题拆成多个分区，从而绕开「一个分区只能由一个线程消费」的限制。</p>
+<ul>
+<li><strong>版本要求</strong>：Kafka 4.1 提供预览支持、4.2 正式可用；Spring 侧对应 spring-boot-starter-kafka 4.0（早期接入）与 4.1（生产就绪），JSON 序列化还要加 spring-boot-starter-jackson。</li>
+<li><strong>隐含成本</strong>：共享消费组的协调状态存在内部主题 <strong>__share_group_state</strong> 里；单 broker 的演示环境必须把 share.coordinator.state.topic.replication.factor 与 min.isr 都设为 1。</li>
+<li><strong>配置要点</strong>：用 ShareConsumerFactory 建消费工厂；SHARE_ACQUIRE_MODE_CONFIG 默认是 batch_optimized（批量投递更快），要设成 record_limit 才能让 MAX_POLL_RECORDS=1 生效，做到一次只取一条、其余留给别的消费者。</li>
+<li><strong>位点</strong>：示例用 Admin 客户端把 share.auto.offset.reset 设为 earliest，避免消费组从最新位点起步、跳过首次拉取前发出的消息。</li>
+</ul>
+<p><strong>边界</strong>：示例基于 Testcontainers 起的单 broker，没有覆盖多副本、消费者扩缩容与再均衡后的语义；教程给的是「怎么配起来」，不涉及与分区模型的吞吐对比。</p>
+<p><small>依据订阅源全文 · <a href="https://feeds.feedblitz.com/~/975095336/0/baeldung">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】llm-glm 0.1</title><link>https://simonwillison.net/2026/Nov/23/llm-glm/</link><guid isPermaLink="false">35238dc51a4e8aab2a237bbf0899476180a111cc474e05167939f19c63fdc485</guid><pubDate>Mon, 23 Nov 2026 20:19:15 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-11-24 04:19:15 北京时间</small></p>
+<p>Simon Willison 为自己的 llm 命令行工具发布 <strong>llm-glm 0.1</strong>，用于接入智谱 GLM 系列模型。帖子本身只有版本标题、一句指向他此前 GLM 5.4 评测的链接，以及 llm／generative-ai／glm 等标签。</p>
+<p><small>仅取得标题与发布说明（订阅源摘要约 100 字），用法细节见作者此前 GLM 5.4 评测 · <a href="https://simonwillison.net/2026/Nov/23/llm-glm/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-11-24 04:19:15 北京时间</small></p>
+<p>Simon Willison 为自己的 llm 命令行工具发布 <strong>llm-glm 0.1</strong>，用于接入智谱 GLM 系列模型。帖子本身只有版本标题、一句指向他此前 GLM 5.4 评测的链接，以及 llm／generative-ai／glm 等标签。</p>
+<p><small>仅取得标题与发布说明（订阅源摘要约 100 字），用法细节见作者此前 GLM 5.4 评测 · <a href="https://simonwillison.net/2026/Nov/23/llm-glm/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（13 条）</title><guid isPermaLink="false">unselected-ad119b7b90bdf735f8d8773a1b640c501a48a105296cb1b305f56b85428edc5d</guid><pubDate>Tue, 01 Dec 2026 04:48:10 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】Steam 审核积压，取消 2027 年 2 月新品节，审核时长延至最长 12 个工作日</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 12:48:10 北京时间 · <a href="https://t.me/zaihuapd/45473">原文</a></small></p>
+<p><strong>【AI 应用】谷歌更新 Antigravity 条款：可运行未修改的 harness，违规只暂停该产品访问权</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 12:03:34 北京时间 · <a href="https://t.me/zaihuapd/45472">原文</a></small></p>
+<p><strong>【产业与科技发展】联发科、Marvell、博通布局定制 HBM 基础裸片，据业界人士称欲接手存储设计</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 11:37:55 北京时间 · <a href="https://t.me/zaihuapd/45471">原文</a></small></p>
+<p><strong>【软件工程】vSphere 报价涨到原来近三倍，一家 500 人的公司一个周末完成迁移</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-01 11:16:09 北京时间 · <a href="https://www.oschina.net/news/503947/vmware-migration-reduces-romanoff-renovations-it-costs">原文</a></small></p>
+<p><strong>【产业与科技发展】后摩智能存算一体芯片论文入选 ISSCC 2027，为大陆企业级首篇</strong><br />
+<small>雷锋网 · 2026-12-01 11:15:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/X3G25FrBHrzCAVI2.html">原文</a></small></p>
+<p><strong>【技术产品】123 云盘取消免费额度：免费用户已无法上传、下载自己的文件</strong><br />
+<small>小众软件 · 2026-12-01 11:11:39 北京时间 · <a href="https://www.appinn.com/123pan-free-upload-download-restrictions/">原文</a></small></p>
+<p><strong>【制度与治理】OpenAI 提议为超级智能设可调整的能力上限，建议用困惑度等评估划定门槛</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 10:54:41 北京时间 · <a href="https://t.me/zaihuapd/45470">原文</a></small></p>
+<p><strong>【大模型】Sand.ai MAGI-2 实测：图生视频 AA 榜 1165 分居首，1080P 最长 30 秒</strong><br />
+<small>雷锋网 · 2026-12-01 10:51:00 北京时间 · <a href="https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html">原文</a></small></p>
+<p><strong>【产业与科技发展】Kimi 讲 Taste、DeepSeek 讲克制：两家开始换打法</strong><br />
+<small>雷锋网 · 2026-12-01 10:46:00 北京时间 · <a href="https://www.leiphone.com/category/yanxishe/qBGJoe6Fbp3l0JpP.html">原文</a></small></p>
+<p><strong>【大模型】智谱 GLM-5.4 实测：泛 Coding 交付更完整，代价是单任务超 6 小时、累计 148 万词元</strong><br />
+<small>雷锋网 · 2026-12-01 10:43:00 北京时间 · <a href="https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html">原文</a></small></p>
+<p><strong>【大模型】腾讯混元 Hy4 实测：AA 综合 35 分落后 Kimi 11 分，3D 教学页交付快半小时</strong><br />
+<small>雷锋网 · 2026-12-01 10:41:00 北京时间 · <a href="https://www.leiphone.com/category/yanxishe/NdUwajJCKIlUG9Bg.html">原文</a></small></p>
+<p><strong>【产业与科技发展】雷锋早报：电视开机广告新规只管有线电视与 IPTV，DeepSeek 单款周调用量 100 万亿 token</strong><br />
+<small>雷锋网 · 2026-12-01 08:44:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/Cyp6n59gOJyaae2q.html">原文</a></small></p>
+<p><strong>【人工智能】Agili 的 Hacker Podcast 2026-11-30：Claude 参与找到矮行星候选体</strong><br />
+<small>Hacker News 每日播报 · 2026-12-01 08:26:29 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-11-30">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】Steam 审核积压，取消 2027 年 2 月新品节，审核时长延至最长 12 个工作日</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 12:48:10 北京时间 · <a href="https://t.me/zaihuapd/45473">原文</a></small></p>
+<p><strong>【AI 应用】谷歌更新 Antigravity 条款：可运行未修改的 harness，违规只暂停该产品访问权</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 12:03:34 北京时间 · <a href="https://t.me/zaihuapd/45472">原文</a></small></p>
+<p><strong>【产业与科技发展】联发科、Marvell、博通布局定制 HBM 基础裸片，据业界人士称欲接手存储设计</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 11:37:55 北京时间 · <a href="https://t.me/zaihuapd/45471">原文</a></small></p>
+<p><strong>【软件工程】vSphere 报价涨到原来近三倍，一家 500 人的公司一个周末完成迁移</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-01 11:16:09 北京时间 · <a href="https://www.oschina.net/news/503947/vmware-migration-reduces-romanoff-renovations-it-costs">原文</a></small></p>
+<p><strong>【产业与科技发展】后摩智能存算一体芯片论文入选 ISSCC 2027，为大陆企业级首篇</strong><br />
+<small>雷锋网 · 2026-12-01 11:15:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/X3G25FrBHrzCAVI2.html">原文</a></small></p>
+<p><strong>【技术产品】123 云盘取消免费额度：免费用户已无法上传、下载自己的文件</strong><br />
+<small>小众软件 · 2026-12-01 11:11:39 北京时间 · <a href="https://www.appinn.com/123pan-free-upload-download-restrictions/">原文</a></small></p>
+<p><strong>【制度与治理】OpenAI 提议为超级智能设可调整的能力上限，建议用困惑度等评估划定门槛</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 10:54:41 北京时间 · <a href="https://t.me/zaihuapd/45470">原文</a></small></p>
+<p><strong>【大模型】Sand.ai MAGI-2 实测：图生视频 AA 榜 1165 分居首，1080P 最长 30 秒</strong><br />
+<small>雷锋网 · 2026-12-01 10:51:00 北京时间 · <a href="https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html">原文</a></small></p>
+<p><strong>【产业与科技发展】Kimi 讲 Taste、DeepSeek 讲克制：两家开始换打法</strong><br />
+<small>雷锋网 · 2026-12-01 10:46:00 北京时间 · <a href="https://www.leiphone.com/category/yanxishe/qBGJoe6Fbp3l0JpP.html">原文</a></small></p>
+<p><strong>【大模型】智谱 GLM-5.4 实测：泛 Coding 交付更完整，代价是单任务超 6 小时、累计 148 万词元</strong><br />
+<small>雷锋网 · 2026-12-01 10:43:00 北京时间 · <a href="https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html">原文</a></small></p>
+<p><strong>【大模型】腾讯混元 Hy4 实测：AA 综合 35 分落后 Kimi 11 分，3D 教学页交付快半小时</strong><br />
+<small>雷锋网 · 2026-12-01 10:41:00 北京时间 · <a href="https://www.leiphone.com/category/yanxishe/NdUwajJCKIlUG9Bg.html">原文</a></small></p>
+<p><strong>【产业与科技发展】雷锋早报：电视开机广告新规只管有线电视与 IPTV，DeepSeek 单款周调用量 100 万亿 token</strong><br />
+<small>雷锋网 · 2026-12-01 08:44:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/Cyp6n59gOJyaae2q.html">原文</a></small></p>
+<p><strong>【人工智能】Agili 的 Hacker Podcast 2026-11-30：Claude 参与找到矮行星候选体</strong><br />
+<small>Hacker News 每日播报 · 2026-12-01 08:26:29 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-11-30">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
