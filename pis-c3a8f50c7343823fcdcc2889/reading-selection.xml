@@ -3776,5 +3776,219 @@
 <small>The Verge · 2026-12-01 20:00:00 北京时间 · <a href="https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce">原文</a></small></p>
 <p><strong>【人工智能】Valve 取消 2027 年 2 月 Steam Next Fest，称需处理 AI 生成游戏带来的提交量激增</strong><br />
 <small>The Verge · 2026-12-01 19:48:41 北京时间 · <a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】ty 1.0：Astral 的 Python 类型检查器发布正式版，官方推荐用于生产</title><link>https://simonwillison.net/2026/Dec/1/ty/</link><guid isPermaLink="false">f75d319de918b2248bca72f04c2334c98dfc5622d4ebd0d1cbd119cb5967b88d</guid><pubDate>Tue, 01 Dec 2026 21:53:09 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-02 05:53:09 北京时间</small></p>
+<p>Astral 的 Python 类型检查器 <strong>ty</strong> 发布 1.0，官方称现在可以「推荐用于生产」。</p>
+<ul>
+<li><strong>OpenAI 的使用情况</strong>：ty 已是 OpenAI 内部默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码；内部迁移的结果是中位提速 <strong>24 倍</strong>、峰值内存下降 <strong>73%</strong>。</li>
+<li><strong>Django</strong>：只要同时安装 django-types 包，即可获得对 Django 的内置支持。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/ty/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-02 05:53:09 北京时间</small></p>
+<p>Astral 的 Python 类型检查器 <strong>ty</strong> 发布 1.0，官方称现在可以「推荐用于生产」。</p>
+<ul>
+<li><strong>OpenAI 的使用情况</strong>：ty 已是 OpenAI 内部默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码；内部迁移的结果是中位提速 <strong>24 倍</strong>、峰值内存下降 <strong>73%</strong>。</li>
+<li><strong>Django</strong>：只要同时安装 django-types 包，即可获得对 Django 的内置支持。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/ty/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】AT Protocol：Spaces 公测上线，去中心化社交网络首次支持私密数据</title><link>https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</link><guid isPermaLink="false">6a136ebf18db5ddb85016ca1ef7266835b48e46f0f13e6b33f5ddc45bf9b2b82</guid><pubDate>Tue, 01 Dec 2026 20:48:54 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-02 04:48:54 北京时间</small></p>
+<p>AT Protocol（Bluesky 所用的开放协议）为「私密与选择性共享的数据」引入新模型。此前在该协议上发布的一切都是公开的，并会在整个公共网络中被广泛镜像。</p>
+<ul>
+<li><strong>数据仍留在自己的服务器上</strong>：数据继续存放在用户自己的 PDS（个人数据服务器）里，最常见的是 Bluesky 免费托管的 bsky.social。私密数据挂在某个 space 之下，其他用户成为该 space 成员后才获得从你的 PDS 读取这份数据的权限。</li>
+<li><strong>粒度</strong>：一个 space 可以像私人日记一样小，也可以大到数千甚至数百万人的社区。</li>
+<li><strong>作者判断</strong>：这更像一个供人搭建应用的平台，而不是面向终端用户的功能，值得观察社区会用它做出什么。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-02 04:48:54 北京时间</small></p>
+<p>AT Protocol（Bluesky 所用的开放协议）为「私密与选择性共享的数据」引入新模型。此前在该协议上发布的一切都是公开的，并会在整个公共网络中被广泛镜像。</p>
+<ul>
+<li><strong>数据仍留在自己的服务器上</strong>：数据继续存放在用户自己的 PDS（个人数据服务器）里，最常见的是 Bluesky 免费托管的 bsky.social。私密数据挂在某个 space 之下，其他用户成为该 space 成员后才获得从你的 PDS 读取这份数据的权限。</li>
+<li><strong>粒度</strong>：一个 space 可以像私人日记一样小，也可以大到数千甚至数百万人的社区。</li>
+<li><strong>作者判断</strong>：这更像一个供人搭建应用的平台，而不是面向终端用户的功能，值得观察社区会用它做出什么。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Compose Multiplatform 1.13.0 发布：SwiftUI/UIKit 自适应尺寸、WebGL 互操作、桌面冷启动最多快 4.8 倍</title><link>https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/</link><guid isPermaLink="false">cb473f3608fcb0617f577a228d5e36a234a490c6e039385f4bed0bc823f7a206</guid><pubDate>Tue, 01 Dec 2026 16:35:53 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-02 00:35:53 北京时间</small></p>
+<p>Compose Multiplatform <strong>1.13.0</strong> 发布，官方列出的重点是 iOS、Web 与桌面三端的开发体验。</p>
+<ul>
+<li><strong>在 SwiftUI / UIKit 中按内容自适应尺寸</strong>：嵌入原生布局的 Compose 视图现在能根据可用空间报告自身首选尺寸，原生容器可随内容变化（换行文本、展开的控件）调整，不再依赖固定尺寸。</li>
+<li><strong>WebGL 互操作（实验性）</strong>：与 Compose 共享 WebGL 上下文、把内容绘制到纹理，再与 Compose UI 并排显示，包括 three.js 这类 JavaScript 渲染器的内容。</li>
+<li><strong>桌面启动更快</strong>：可用 AppCDS 或 AOT 缓存；官方在一个小型示例应用上测得 AotPrebuild 模式冷启动最多快 <strong>4.8 倍</strong>，通过 build.gradle.kts 里的 aot {} 块开启。</li>
+<li><strong>随 Jetpack Compose 1.13 带来的更新</strong>：改用基于状态的 BasicTextField，FlexBox、Grid 与 LazyLayoutCacheWindow API 转为稳定。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-02 00:35:53 北京时间</small></p>
+<p>Compose Multiplatform <strong>1.13.0</strong> 发布，官方列出的重点是 iOS、Web 与桌面三端的开发体验。</p>
+<ul>
+<li><strong>在 SwiftUI / UIKit 中按内容自适应尺寸</strong>：嵌入原生布局的 Compose 视图现在能根据可用空间报告自身首选尺寸，原生容器可随内容变化（换行文本、展开的控件）调整，不再依赖固定尺寸。</li>
+<li><strong>WebGL 互操作（实验性）</strong>：与 Compose 共享 WebGL 上下文、把内容绘制到纹理，再与 Compose UI 并排显示，包括 three.js 这类 JavaScript 渲染器的内容。</li>
+<li><strong>桌面启动更快</strong>：可用 AppCDS 或 AOT 缓存；官方在一个小型示例应用上测得 AotPrebuild 模式冷启动最多快 <strong>4.8 倍</strong>，通过 build.gradle.kts 里的 aot {} 块开启。</li>
+<li><strong>随 Jetpack Compose 1.13 带来的更新</strong>：改用基于状态的 BasicTextField，FlexBox、Grid 与 LazyLayoutCacheWindow API 转为稳定。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】广电总局部署微短剧专项治理：今年下线低俗作品 19.5 万部次，新上线须「凡播必审」</title><link>https://t.me/zaihuapd/45494</link><guid isPermaLink="false">98664ef19c8a88172bf80caddfd6e3aa1389f29e6acd444f292be76cf889cdb7</guid><pubDate>Tue, 01 Dec 2026 16:12:01 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 00:12:01 北京时间</small></p>
+<p>国家广播电视总局 12 月 1 日召开微短剧专项治理推进会，通报了今年的处置规模并部署下一阶段举措。</p>
+<ul>
+<li><strong>已处置</strong>：今年以来全网下线有害低俗微短剧 <strong>19.5 万部次</strong>，清理同质化作品 28 万部次、不良弹幕评论 4400 余万条。</li>
+<li><strong>新要求</strong>：会议部署八个方面举措，要求大幅降低「霸总」「重生」等题材占比，年底前全量取消「看剧送现金」，新上线微短剧须「凡播必审」。</li>
+</ul>
+<p><small>依据订阅源摘录（原始来源为央视新闻） · <a href="https://t.me/zaihuapd/45494">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 00:12:01 北京时间</small></p>
+<p>国家广播电视总局 12 月 1 日召开微短剧专项治理推进会，通报了今年的处置规模并部署下一阶段举措。</p>
+<ul>
+<li><strong>已处置</strong>：今年以来全网下线有害低俗微短剧 <strong>19.5 万部次</strong>，清理同质化作品 28 万部次、不良弹幕评论 4400 余万条。</li>
+<li><strong>新要求</strong>：会议部署八个方面举措，要求大幅降低「霸总」「重生」等题材占比，年底前全量取消「看剧送现金」，新上线微短剧须「凡播必审」。</li>
+</ul>
+<p><small>依据订阅源摘录（原始来源为央视新闻） · <a href="https://t.me/zaihuapd/45494">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】引用 Josh Dunsterville：Cursor 更名 Grok Build 后的所有权谱系</title><link>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</link><guid isPermaLink="false">547883cbf08f7fe71fac5faeb03f20e01ca7aedecc81f8c8d5a183806fe609aa</guid><pubDate>Tue, 01 Dec 2026 16:10:18 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-02 00:10:18 北京时间</small></p>
+<p>Simon Willison 引用了 Josh Dunsterville 对「Cursor 现已改名 Grok Build」的调侃。这条引文用一串更名与转手，说明这类产品归属已经难在哪一层：</p>
+<blockquote><p>Grok Build（前身是 Cursor，不要与更早的 Grok Build 混淆，那个现在叫 Grok Build 终端）由 SpaceXSI（前身 SpaceXAI，再前身 xAI，即 XAI Corp，X 的所有者；X 的前身是 Twitter，由 X Corp 持有）出品，最终属于 SpaceX。</p></blockquote>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-02 00:10:18 北京时间</small></p>
+<p>Simon Willison 引用了 Josh Dunsterville 对「Cursor 现已改名 Grok Build」的调侃。这条引文用一串更名与转手，说明这类产品归属已经难在哪一层：</p>
+<blockquote><p>Grok Build（前身是 Cursor，不要与更早的 Grok Build 混淆，那个现在叫 Grok Build 终端）由 SpaceXSI（前身 SpaceXAI，再前身 xAI，即 XAI Corp，X 的所有者；X 的前身是 Twitter，由 X Corp 持有）出品，最终属于 SpaceX。</p></blockquote>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Antigravity 服务条款更新：明确通过其他 harness 调用不属于违规</title><link>https://t.me/lover_links/9976</link><guid isPermaLink="false">e99dab429d9eb69c4a6963482d0da5e1462a0031a14baeebddce232dfcc4959f</guid><pubDate>Tue, 01 Dec 2026 15:24:45 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 23:24:45 北京时间</small></p>
+<p>频道转发的 #Update 帖称，Antigravity 的服务条款已更新，<strong>明确规定通过其他 harness 调用 Antigravity 不属于违规使用</strong>。</p>
+<p>同一条款变化的更完整版本（含「不可在官方运行时之外直接使用 OAuth 令牌」「违规后果限于暂停该产品访问权」等边界）已在 12 月 1 日 14:00 批次的简讯中收录，本条为作者跟读逐篇保留，只补明文表述。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9976">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 23:24:45 北京时间</small></p>
+<p>频道转发的 #Update 帖称，Antigravity 的服务条款已更新，<strong>明确规定通过其他 harness 调用 Antigravity 不属于违规使用</strong>。</p>
+<p>同一条款变化的更完整版本（含「不可在官方运行时之外直接使用 OAuth 令牌」「违规后果限于暂停该产品访问权」等边界）已在 12 月 1 日 14:00 批次的简讯中收录，本条为作者跟读逐篇保留，只补明文表述。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9976">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】英伟达发布太空计算平台：Kyber Galaxy 把 Vera Rubin NVL72 送进近地轨道</title><link>https://t.me/zaihuapd/45489</link><guid isPermaLink="false">29d41d0e47fa5af487e55564e22bd760ef6c370a1762907af7352ff499a2504a</guid><pubDate>Tue, 01 Dec 2026 13:46:21 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 21:46:21 北京时间</small></p>
+<p>英伟达 12 月 1 日在华盛顿 GTC 发布 <strong>NVIDIA Space Computing</strong>，核心是与 SpaceX 共同设计的 <strong>Kyber Galaxy</strong> 轨道数据中心系统，基于 Vera Rubin NVL72——72 颗 Rubin GPU 与 36 颗 Vera CPU 经 NVLink 组成一台加速计算机。</p>
+<ul>
+<li><strong>为太空改造</strong>：体积为地面版本的三分之一，无电缆设计、低放气材料，抗辐射并可从单粒子翻转中恢复；液冷回路与可展开散热器把热量辐射进真空；配套卫星由 SpaceX 提供、完全依靠太阳能。</li>
+<li><strong>用途</strong>：承接来自地面的 AI 推理，并在数据源头处理卫星观测数据，面向灾害响应、气候监测与地理空间研究；开发者沿用同一套 CUDA 工具，另有 GeoNeMo、cuGeo、cuRF 等卫星数据工具。</li>
+<li><strong>时间与前提</strong>：英伟达没有公布首发时间、成本、重量与功耗。据路透与 CNBC 报道，目标 2027 年首飞；FCC 已在 11 月 25 日有条件批准 SpaceX 部署最多 100 万颗 Starmind 卫星。</li>
+<li><strong>边界</strong>：轨道数据中心的经济性仍未验证，发射风险、维护难度与轨道拥塞都还没有答案。</li>
+</ul>
+<p><small>依据订阅源摘录，另核对英伟达新闻稿与 The Next Web、TechRepublic 报道 · <a href="https://t.me/zaihuapd/45489">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 21:46:21 北京时间</small></p>
+<p>英伟达 12 月 1 日在华盛顿 GTC 发布 <strong>NVIDIA Space Computing</strong>，核心是与 SpaceX 共同设计的 <strong>Kyber Galaxy</strong> 轨道数据中心系统，基于 Vera Rubin NVL72——72 颗 Rubin GPU 与 36 颗 Vera CPU 经 NVLink 组成一台加速计算机。</p>
+<ul>
+<li><strong>为太空改造</strong>：体积为地面版本的三分之一，无电缆设计、低放气材料，抗辐射并可从单粒子翻转中恢复；液冷回路与可展开散热器把热量辐射进真空；配套卫星由 SpaceX 提供、完全依靠太阳能。</li>
+<li><strong>用途</strong>：承接来自地面的 AI 推理，并在数据源头处理卫星观测数据，面向灾害响应、气候监测与地理空间研究；开发者沿用同一套 CUDA 工具，另有 GeoNeMo、cuGeo、cuRF 等卫星数据工具。</li>
+<li><strong>时间与前提</strong>：英伟达没有公布首发时间、成本、重量与功耗。据路透与 CNBC 报道，目标 2027 年首飞；FCC 已在 11 月 25 日有条件批准 SpaceX 部署最多 100 万颗 Starmind 卫星。</li>
+<li><strong>边界</strong>：轨道数据中心的经济性仍未验证，发射风险、维护难度与轨道拥塞都还没有答案。</li>
+</ul>
+<p><small>依据订阅源摘录，另核对英伟达新闻稿与 The Next Web、TechRepublic 报道 · <a href="https://t.me/zaihuapd/45489">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】硅谷重新给 AI「自进化」踩刹车：谷歌靠 RSI 回到第一，Anthropic 与 OpenAI 同日发文</title><link>http://www.geekpark.net/news/374752</link><guid isPermaLink="false">cffff307cfe9bac2e9b5c576673bd8f88ce7443508f02bd7bce642e61eaeeb16</guid><pubDate>Tue, 01 Dec 2026 13:28:22 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-12-01 21:28:22 北京时间</small></p>
+<p>11 月 30 日，Anthropic 的 Dario Amodei 发文给公司定下试验性规矩：能力明显更强的新模型训练完成后，头 <strong>14 天</strong>不用于研究怎么提升下一代模型；同时把下一代模型训练从 11 月推到明年 1 月。同一天，OpenAI 的 Sam Altman 等人联名主张，超级智能比人聪明多少应当有上限。极客公园这篇把两家的动作放回谷歌的对照中。</p>
+<ul>
+<li><strong>谷歌的说法</strong>：10 月 14 日的圆桌上，联合创始人布林称 Gemini 4 之所以强，是研究进程「开始踏上 RSI 跑步机」（递归自我改进）；11 月 29 日《金融时报》报道，DeepMind 负责人 Koray Kavukcuoglu 把近期能力跃进与发布变快直接归功于 RSI 的进展，同时称不会完全放弃人的监督。</li>
+<li><strong>实际怎么做</strong>：七周连发四款 Gemini 4 并不是四次研发——Argon 从头训练，Carbon、Hydrogen、Neon 都从它调教而来；每个候选先放进内部编程工具，让十万多名工程师拿去干真活，不顺手的地方收回来变成下一版要改的方向。</li>
+<li><strong>可核对的数字</strong>：皮查伊称新写代码中由 AI 产出的比例两年里从四分之一升到四分之三；Chrome、广告、搜索团队用上 Argon 后代码多交 35%、错误少 30%。但真正从头到尾不用人管的代码改动，4 月只占 7.5%、9 月 11.9%。DeepMind 11 月 10 日的一篇论文称，五个人用四周、由 Gemini 4 Carbon 写出约 650 万行代码，为 Signal 核心代码完成一套数学证明。</li>
+<li><strong>边界</strong>：文中引述前 xAI 预训练成员的说法，让这一代模型参与训练下一代大约完成了一半——干活的一半已交给模型，自己想出新方向仍不现实；研究路线、实验设计、训练异常排查仍由人决定。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374752">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-12-01 21:28:22 北京时间</small></p>
+<p>11 月 30 日，Anthropic 的 Dario Amodei 发文给公司定下试验性规矩：能力明显更强的新模型训练完成后，头 <strong>14 天</strong>不用于研究怎么提升下一代模型；同时把下一代模型训练从 11 月推到明年 1 月。同一天，OpenAI 的 Sam Altman 等人联名主张，超级智能比人聪明多少应当有上限。极客公园这篇把两家的动作放回谷歌的对照中。</p>
+<ul>
+<li><strong>谷歌的说法</strong>：10 月 14 日的圆桌上，联合创始人布林称 Gemini 4 之所以强，是研究进程「开始踏上 RSI 跑步机」（递归自我改进）；11 月 29 日《金融时报》报道，DeepMind 负责人 Koray Kavukcuoglu 把近期能力跃进与发布变快直接归功于 RSI 的进展，同时称不会完全放弃人的监督。</li>
+<li><strong>实际怎么做</strong>：七周连发四款 Gemini 4 并不是四次研发——Argon 从头训练，Carbon、Hydrogen、Neon 都从它调教而来；每个候选先放进内部编程工具，让十万多名工程师拿去干真活，不顺手的地方收回来变成下一版要改的方向。</li>
+<li><strong>可核对的数字</strong>：皮查伊称新写代码中由 AI 产出的比例两年里从四分之一升到四分之三；Chrome、广告、搜索团队用上 Argon 后代码多交 35%、错误少 30%。但真正从头到尾不用人管的代码改动，4 月只占 7.5%、9 月 11.9%。DeepMind 11 月 10 日的一篇论文称，五个人用四周、由 Gemini 4 Carbon 写出约 650 万行代码，为 Signal 核心代码完成一套数学证明。</li>
+<li><strong>边界</strong>：文中引述前 xAI 预训练成员的说法，让这一代模型参与训练下一代大约完成了一半——干活的一半已交给模型，自己想出新方向仍不现实；研究路线、实验设计、训练异常排查仍由人决定。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374752">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】更新 Quantumult X 1.9.0（972）的 TCP 项（主要是代理部分）</title><link>https://t.me/gebaopiCloud/3781</link><guid isPermaLink="false">a43bcde6b5f449d1fd61d800d170a992eab3a570d5e263ddb8d90dd3d58b9147</guid><pubDate>Tue, 01 Dec 2026 13:23:15 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-01 21:23:15 北京时间</small></p>
+<p>频道转发的一条更新说明称，已更新 Quantumult X <strong>1.9.0（972）</strong>的 TCP 项，改动主要在代理部分。</p>
+<p>原帖只给出这一句标题，没有贴出配置内容或改动前后对比，<strong>仅取得标题</strong>，无法判断具体参数变化。</p>
+<p><small>依据订阅源摘录（仅标题） · <a href="https://t.me/gebaopiCloud/3781">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-01 21:23:15 北京时间</small></p>
+<p>频道转发的一条更新说明称，已更新 Quantumult X <strong>1.9.0（972）</strong>的 TCP 项，改动主要在代理部分。</p>
+<p>原帖只给出这一句标题，没有贴出配置内容或改动前后对比，<strong>仅取得标题</strong>，无法判断具体参数变化。</p>
+<p><small>依据订阅源摘录（仅标题） · <a href="https://t.me/gebaopiCloud/3781">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】DeepSeek 开源昇腾平台生产级推理代码：98K 输入下首字时延 277 毫秒</title><link>https://t.me/zaihuapd/45488</link><guid isPermaLink="false">b070abd18bab3ace60ef72740f32941b9d5dc642889ea9c6882c1fdb13c45ef8</guid><pubDate>Tue, 01 Dec 2026 12:34:01 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 20:34:01 北京时间</small></p>
+<p>DeepSeek 12 月 1 日开源面向华为昇腾平台的 <strong>DeepInfer</strong> 生产级推理代码，优化覆盖核心算子、通信与内存管理、推理流程及任务调度；该系统已在生产环境承接 DeepSeek V4.1 Flash 的大规模线上流量。</p>
+<ul>
+<li><strong>官方数据</strong>（昇腾 950DT-PC16 UBL128 机型）：平均输入长度 98K Tokens 时，P50 首字时延 <strong>277 ms</strong>，单流输出 <strong>138 Tokens/s</strong>；按闲时价格折算，单卡每小时收入 <strong>118 元</strong>。</li>
+<li><strong>边界</strong>：这些数字是厂商自报。社区分析指出观测窗口只有 12 月 1 日 16 时至 18 时两小时、缓存命中率高达 97.2%，单卡满载吞吐约为对照方案的三分之一（prefill）到五分之二（decode），118 元是收入而不是利润。仓库还说明最小高效部署单元为 64 卡 prefill 加 64 卡 decode，本版不含 KV cache 系统、P/D 分离与跨副本负载均衡。</li>
+<li><strong>位置</strong>：9 月底开源昇腾基础设施组件、10 月开源 DeepInfer 框架之后，这一步把「跑得通」补到「在生产里跑」。</li>
+</ul>
+<p><small>依据订阅源摘录，并用 IT之家与财联社报道核对数字 · <a href="https://t.me/zaihuapd/45488">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 20:34:01 北京时间</small></p>
+<p>DeepSeek 12 月 1 日开源面向华为昇腾平台的 <strong>DeepInfer</strong> 生产级推理代码，优化覆盖核心算子、通信与内存管理、推理流程及任务调度；该系统已在生产环境承接 DeepSeek V4.1 Flash 的大规模线上流量。</p>
+<ul>
+<li><strong>官方数据</strong>（昇腾 950DT-PC16 UBL128 机型）：平均输入长度 98K Tokens 时，P50 首字时延 <strong>277 ms</strong>，单流输出 <strong>138 Tokens/s</strong>；按闲时价格折算，单卡每小时收入 <strong>118 元</strong>。</li>
+<li><strong>边界</strong>：这些数字是厂商自报。社区分析指出观测窗口只有 12 月 1 日 16 时至 18 时两小时、缓存命中率高达 97.2%，单卡满载吞吐约为对照方案的三分之一（prefill）到五分之二（decode），118 元是收入而不是利润。仓库还说明最小高效部署单元为 64 卡 prefill 加 64 卡 decode，本版不含 KV cache 系统、P/D 分离与跨副本负载均衡。</li>
+<li><strong>位置</strong>：9 月底开源昇腾基础设施组件、10 月开源 DeepInfer 框架之后，这一步把「跑得通」补到「在生产里跑」。</li>
+</ul>
+<p><small>依据订阅源摘录，并用 IT之家与财联社报道核对数字 · <a href="https://t.me/zaihuapd/45488">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】中国台湾第三季度 GDP 年率终值 14.39%</title><link>https://t.me/lover_links/9975</link><guid isPermaLink="false">4161708f00ff04c928b9b9dabb5e9adedb3b4612842b0652118ff17eda1c114a</guid><pubDate>Tue, 01 Dec 2026 11:46:49 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 19:46:49 北京时间</small></p>
+<p>帖文只有一条数据：中国台湾第三季度 GDP 年率<strong>终值 14.39%</strong>，预期 14.4%，前值 14.36%。</p>
+<p>原帖未注明统计机构与发布日期，也没有分项或修订说明，仅保留数值与预期、前值的对照。</p>
+<p><small>依据订阅源摘录（原帖 44 字） · <a href="https://t.me/lover_links/9975">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 19:46:49 北京时间</small></p>
+<p>帖文只有一条数据：中国台湾第三季度 GDP 年率<strong>终值 14.39%</strong>，预期 14.4%，前值 14.36%。</p>
+<p>原帖未注明统计机构与发布日期，也没有分项或修订说明，仅保留数值与预期、前值的对照。</p>
+<p><small>依据订阅源摘录（原帖 44 字） · <a href="https://t.me/lover_links/9975">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】字节跳动发布 Seed TTS 3.0：80 多个情感标签、17 种中文方言，1.5 元/万计费字符</title><link>https://www.leiphone.com/category/industrynews/wXT4rwYJYNfy1zrZ.html</link><guid isPermaLink="false">e86f685d6dd731f3d58097ffdd6849dfd6d6b3a7233f5a7c1e34ad7660949af0</guid><pubDate>Tue, 01 Dec 2026 05:46:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-01 13:46:00 北京时间</small></p>
+<p>字节跳动 12 月 1 日发布新一代语音合成模型 <strong>Seed TTS 3.0</strong>，升级集中在情绪控制、声音还原、多语种与方言三项；API 经火山引擎对外开放，并已接入即梦、剪映等应用。</p>
+<ul>
+<li><strong>控制粒度</strong>：原生支持覆盖情感、副语言、声音属性三大类共 <strong>80 多个</strong>控制标签，在文本里加方括号标签即可控制每句的情绪强度、气息、停顿与发声方式。</li>
+<li><strong>声音复刻</strong>：提供 IVC（一段短录音即可生成音色）与 PVC（专门训练，长文本更稳）两档；共 1000 多个官方音色，支持 100 多种语言和 17 种中文方言。</li>
+<li><strong>定价</strong>：<strong>1.5 元/万计费字符</strong>。雷锋网称较 Seed TTS 2.0 大幅下降，中文场景约为 Eleven V4 的一半、其他语种约为四分之一——这一横向比较为媒体口径。</li>
+<li><strong>分工</strong>：与 11 月 30 日的 Seed Audio 1.5 互补，后者面向视频整段音频生成，Seed TTS 3.0 侧重逐句调控人声。</li>
+</ul>
+<p><small>依据订阅源摘录，另用科创板日报与 IT之家报道核对定价 · <a href="https://www.leiphone.com/category/industrynews/wXT4rwYJYNfy1zrZ.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-01 13:46:00 北京时间</small></p>
+<p>字节跳动 12 月 1 日发布新一代语音合成模型 <strong>Seed TTS 3.0</strong>，升级集中在情绪控制、声音还原、多语种与方言三项；API 经火山引擎对外开放，并已接入即梦、剪映等应用。</p>
+<ul>
+<li><strong>控制粒度</strong>：原生支持覆盖情感、副语言、声音属性三大类共 <strong>80 多个</strong>控制标签，在文本里加方括号标签即可控制每句的情绪强度、气息、停顿与发声方式。</li>
+<li><strong>声音复刻</strong>：提供 IVC（一段短录音即可生成音色）与 PVC（专门训练，长文本更稳）两档；共 1000 多个官方音色，支持 100 多种语言和 17 种中文方言。</li>
+<li><strong>定价</strong>：<strong>1.5 元/万计费字符</strong>。雷锋网称较 Seed TTS 2.0 大幅下降，中文场景约为 Eleven V4 的一半、其他语种约为四分之一——这一横向比较为媒体口径。</li>
+<li><strong>分工</strong>：与 11 月 30 日的 Seed Audio 1.5 互补，后者面向视频整段音频生成，Seed TTS 3.0 侧重逐句调控人声。</li>
+</ul>
+<p><small>依据订阅源摘录，另用科创板日报与 IT之家报道核对定价 · <a href="https://www.leiphone.com/category/industrynews/wXT4rwYJYNfy1zrZ.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette 1.0a45：表页与行页支持多对多关系的展示和编辑</title><link>https://simonwillison.net/2026/Dec/1/datasette/</link><guid isPermaLink="false">e09c1eebcceb240b89daea2f9ce193eaf447cfe693741a9d8f289d2e4f6d2ab1</guid><pubDate>Tue, 01 Dec 2026 00:04:32 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-01 08:04:32 北京时间</small></p>
+<p>datasette 发布 <strong>1.0a45</strong>（alpha）。这一版引入的主要新功能，是在表页和行页上都支持<strong>多对多关系</strong>的展示与编辑。</p>
+<p>作者在文中指向文档里的说明与截图，以及该功能 PR 中的演示视频。这是 1.0 正式版之前继续补齐编辑能力的迭代。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/datasette/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-01 08:04:32 北京时间</small></p>
+<p>datasette 发布 <strong>1.0a45</strong>（alpha）。这一版引入的主要新功能，是在表页和行页上都支持<strong>多对多关系</strong>的展示与编辑。</p>
+<p>作者在文中指向文档里的说明与截图，以及该功能 PR 中的演示视频。这是 1.0 正式版之前继续补齐编辑能力的迭代。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/datasette/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（14 条）</title><guid isPermaLink="false">unselected-3f64cb1f55529a760ae17000118e2a2bcf03d36bde48b5f23e9e7c0e5713b714</guid><pubDate>Tue, 01 Dec 2026 20:45:10 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】谷歌内部路线图拟把搜索做成「个人知识智能体」，2027 年起覆盖学习、建议与行动</strong><br />
+<small>The Verge · 2026-12-02 04:45:10 北京时间 · <a href="https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report">原文</a></small></p>
+<p><strong>【AI 应用】Android 12 月更新：手语转文字下放到更多机型，点按分享接入 Google Photos</strong><br />
+<small>The Verge · 2026-12-02 03:00:00 北京时间 · <a href="https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl">原文</a></small></p>
+<p><strong>【AI 应用】Meta 的 Muse Charm 定价 299 美元，本周四在门店开售</strong><br />
+<small>The Verge · 2026-12-02 01:34:13 北京时间 · <a href="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date">原文</a></small></p>
+<p><strong>【AI 产业】OpenAI 与 AWS 扩大合作：GPT-6 Cyber 上 Bedrock，合格客户可获最高 2500 万美元额度</strong><br />
+<small>OpenAI News · 2026-12-02 00:30:00 北京时间 · <a href="https://openai.com/index/openai-aws-reinvent-2026">原文</a></small></p>
+<p><strong>【制度与治理】黄仁勋在国会听证为婚外情道歉，称未向 Alice Huang 提供敏感信息</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 23:53:26 北京时间 · <a href="https://t.me/zaihuapd/45493">原文</a></small></p>
+<p><strong>【产业与科技发展】影石 Ace Pro 3 把超广角主摄做成可拆配件，街拍手柄把月激活量推到四倍</strong><br />
+<small>极客公园-GeekPark · 2026-12-01 22:31:48 北京时间 · <a href="http://www.geekpark.net/news/374753">原文</a></small></p>
+<p><strong>【投资与金融】《金融时报》称 OpenAI 200 亿美元融资遇阻，估值从 1.4 万亿降至 1.25 万亿美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 20:33:34 北京时间 · <a href="https://t.me/zaihuapd/45487">原文</a></small></p>
+<p><strong>【AI 应用】LibTV 12 月 1 日推出手机 App，把无限画布与 Agent 搬到移动端</strong><br />
+<small>极客公园-GeekPark · 2026-12-01 20:01:09 北京时间 · <a href="http://www.geekpark.net/news/374751">原文</a></small></p>
+<p><strong>【制度与治理】中国将法国等 49 国单方面免签延长至 2028 年底</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 19:10:03 北京时间 · <a href="https://t.me/zaihuapd/45485">原文</a></small></p>
+<p><strong>【AI 应用】树根科技展出五大工业智能体与无人叉车，称焊接探伤合格率超 99%</strong><br />
+<small>雷锋网 · 2026-12-01 18:30:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html">原文</a></small></p>
+<p><strong>【产业与科技发展】地平线 HSD 三年：近半公司人力投入，2025 年 4 月车展前切换到感知团队的端到端方案</strong><br />
+<small>雷锋网 · 2026-12-01 17:58:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/smEWOSnOltaYHI4V.html">原文</a></small></p>
+<p><strong>【AI 产业】前地平线、爱芯元智高管龚惠民创办观界启策，切入检验检测实验室</strong><br />
+<small>雷锋网 · 2026-12-01 17:46:00 北京时间 · <a href="https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html">原文</a></small></p>
+<p><strong>【AI 应用】豆包工作独家接入即梦插件与即梦短剧创作插件</strong><br />
+<small>雷锋网 · 2026-12-01 15:11:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/b3kSubkM8CAMahIS.html">原文</a></small></p>
+<p><strong>【开发工具】字节 TRAE 宝升级 2.0：任务可交给云端电脑，手机端交办与查看产物</strong><br />
+<small>雷锋网 · 2026-12-01 15:08:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】谷歌内部路线图拟把搜索做成「个人知识智能体」，2027 年起覆盖学习、建议与行动</strong><br />
+<small>The Verge · 2026-12-02 04:45:10 北京时间 · <a href="https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report">原文</a></small></p>
+<p><strong>【AI 应用】Android 12 月更新：手语转文字下放到更多机型，点按分享接入 Google Photos</strong><br />
+<small>The Verge · 2026-12-02 03:00:00 北京时间 · <a href="https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl">原文</a></small></p>
+<p><strong>【AI 应用】Meta 的 Muse Charm 定价 299 美元，本周四在门店开售</strong><br />
+<small>The Verge · 2026-12-02 01:34:13 北京时间 · <a href="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date">原文</a></small></p>
+<p><strong>【AI 产业】OpenAI 与 AWS 扩大合作：GPT-6 Cyber 上 Bedrock，合格客户可获最高 2500 万美元额度</strong><br />
+<small>OpenAI News · 2026-12-02 00:30:00 北京时间 · <a href="https://openai.com/index/openai-aws-reinvent-2026">原文</a></small></p>
+<p><strong>【制度与治理】黄仁勋在国会听证为婚外情道歉，称未向 Alice Huang 提供敏感信息</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 23:53:26 北京时间 · <a href="https://t.me/zaihuapd/45493">原文</a></small></p>
+<p><strong>【产业与科技发展】影石 Ace Pro 3 把超广角主摄做成可拆配件，街拍手柄把月激活量推到四倍</strong><br />
+<small>极客公园-GeekPark · 2026-12-01 22:31:48 北京时间 · <a href="http://www.geekpark.net/news/374753">原文</a></small></p>
+<p><strong>【投资与金融】《金融时报》称 OpenAI 200 亿美元融资遇阻，估值从 1.4 万亿降至 1.25 万亿美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 20:33:34 北京时间 · <a href="https://t.me/zaihuapd/45487">原文</a></small></p>
+<p><strong>【AI 应用】LibTV 12 月 1 日推出手机 App，把无限画布与 Agent 搬到移动端</strong><br />
+<small>极客公园-GeekPark · 2026-12-01 20:01:09 北京时间 · <a href="http://www.geekpark.net/news/374751">原文</a></small></p>
+<p><strong>【制度与治理】中国将法国等 49 国单方面免签延长至 2028 年底</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 19:10:03 北京时间 · <a href="https://t.me/zaihuapd/45485">原文</a></small></p>
+<p><strong>【AI 应用】树根科技展出五大工业智能体与无人叉车，称焊接探伤合格率超 99%</strong><br />
+<small>雷锋网 · 2026-12-01 18:30:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html">原文</a></small></p>
+<p><strong>【产业与科技发展】地平线 HSD 三年：近半公司人力投入，2025 年 4 月车展前切换到感知团队的端到端方案</strong><br />
+<small>雷锋网 · 2026-12-01 17:58:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/smEWOSnOltaYHI4V.html">原文</a></small></p>
+<p><strong>【AI 产业】前地平线、爱芯元智高管龚惠民创办观界启策，切入检验检测实验室</strong><br />
+<small>雷锋网 · 2026-12-01 17:46:00 北京时间 · <a href="https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html">原文</a></small></p>
+<p><strong>【AI 应用】豆包工作独家接入即梦插件与即梦短剧创作插件</strong><br />
+<small>雷锋网 · 2026-12-01 15:11:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/b3kSubkM8CAMahIS.html">原文</a></small></p>
+<p><strong>【开发工具】字节 TRAE 宝升级 2.0：任务可交给云端电脑，手机端交办与查看产物</strong><br />
+<small>雷锋网 · 2026-12-01 15:08:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
