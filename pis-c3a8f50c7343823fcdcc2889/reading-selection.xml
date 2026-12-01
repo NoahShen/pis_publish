@@ -3392,5 +3392,70 @@
 <small>极客公园-GeekPark · 2026-11-30 22:10:44 北京时间 · <a href="http://www.geekpark.net/news/374703">原文</a></small></p>
 <p><strong>【AI 产业】从 DeepMind 出走的机器人团队正在形成「机器人黑手党」</strong><br />
 <small>雷锋网 · 2026-11-30 21:20:00 北京时间 · <a href="https://www.leiphone.com/category/robot/UkImYjWVGQylI4iz.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】英伟达扩大出口管制合规计划，要求非美新型云服务商用 Fleet Intelligence 核验设备</title><link>https://t.me/zaihuapd/45469</link><guid isPermaLink="false">6154d6be4eb2e224c1bc4908ceb39c36053c66c84ced199c78dbe7b0de4f5d66</guid><pubDate>Tue, 01 Dec 2026 01:30:04 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 09:30:04 北京时间</small></p>
+<p>英伟达宣布扩大国家安全与出口管制合规计划，加强对自身技术在全球销售、部署和访问的监督。为防范走私与违规转移，公司将要求美国以外的新型云服务商使用 <strong>Fleet Intelligence</strong> 核验设备标识和位置，以配合美国商务部工业与安全局（BIS）的审计。</p>
+<ul>
+<li><strong>覆盖规模</strong>：该工具已覆盖逾 10 万颗数据中心 GPU；除工具核验外，英伟达还将继续在出货后赴客户现场核查。</li>
+<li><strong>制度层面</strong>：公司称正在全球落实美国商务部的远程访问新规。</li>
+<li><strong>人事安排</strong>：新设首席合规官与全球情报及国家安全副总裁两个职位；首席安全官今后直接向 CEO 汇报。</li>
+</ul>
+<p><strong>边界</strong>：摘录没有给出核验的生效时间表、涉及的国家或客户名单，以及核验不通过时的处置方式；信息来源为英伟达新闻室，经订阅频道转述。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45469">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 09:30:04 北京时间</small></p>
+<p>英伟达宣布扩大国家安全与出口管制合规计划，加强对自身技术在全球销售、部署和访问的监督。为防范走私与违规转移，公司将要求美国以外的新型云服务商使用 <strong>Fleet Intelligence</strong> 核验设备标识和位置，以配合美国商务部工业与安全局（BIS）的审计。</p>
+<ul>
+<li><strong>覆盖规模</strong>：该工具已覆盖逾 10 万颗数据中心 GPU；除工具核验外，英伟达还将继续在出货后赴客户现场核查。</li>
+<li><strong>制度层面</strong>：公司称正在全球落实美国商务部的远程访问新规。</li>
+<li><strong>人事安排</strong>：新设首席合规官与全球情报及国家安全副总裁两个职位；首席安全官今后直接向 CEO 汇报。</li>
+</ul>
+<p><strong>边界</strong>：摘录没有给出核验的生效时间表、涉及的国家或客户名单，以及核验不通过时的处置方式；信息来源为英伟达新闻室，经订阅频道转述。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45469">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开发工具】Cursor 更名为 Grok Build 并完成重写，官方称速度提升 3 到 10 倍</title><link>https://t.me/zaihuapd/45468</link><guid isPermaLink="false">5fe9b8e85e10d1ce80cfc1e70433db80da79e62794b90538f2609f635e5ac52d</guid><pubDate>Tue, 01 Dec 2026 00:24:39 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 08:24:39 北京时间</small></p>
+<p>Cursor 于 11 月 30 日更名为 Grok Build，与终端产品 Grok Build TUI 统一品牌，Cursor 标志保留。官方称产品是从头重写的。</p>
+<ul>
+<li><strong>性能口径</strong>：官方称重写后速度提升 3 到 10 倍、内存占用更低。</li>
+<li><strong>能力延续</strong>：终端版改用 Cursor 的智能体框架，支持 Anthropic、谷歌等第三方模型；IDE 与云端智能体照常使用。</li>
+<li><strong>迁移节奏</strong>：重写后的 Agents Window 当天开放公测，未来几周扩大推送；12 月 7 日起，在 Slack、GitHub 等应用中需把 Cursor 改为 Build，命令行和 API 自动化不受影响。</li>
+</ul>
+<p><strong>边界</strong>：3 到 10 倍是官方说法，摘要未给出测试基准、任务类型与对比版本；同日 AIHOT 日报也记录了这一更名，两条来源均为转述而非官方公告原文。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45468">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 08:24:39 北京时间</small></p>
+<p>Cursor 于 11 月 30 日更名为 Grok Build，与终端产品 Grok Build TUI 统一品牌，Cursor 标志保留。官方称产品是从头重写的。</p>
+<ul>
+<li><strong>性能口径</strong>：官方称重写后速度提升 3 到 10 倍、内存占用更低。</li>
+<li><strong>能力延续</strong>：终端版改用 Cursor 的智能体框架，支持 Anthropic、谷歌等第三方模型；IDE 与云端智能体照常使用。</li>
+<li><strong>迁移节奏</strong>：重写后的 Agents Window 当天开放公测，未来几周扩大推送；12 月 7 日起，在 Slack、GitHub 等应用中需把 Cursor 改为 Build，命令行和 API 自动化不受影响。</li>
+</ul>
+<p><strong>边界</strong>：3 到 10 倍是官方说法，摘要未给出测试基准、任务类型与对比版本；同日 AIHOT 日报也记录了这一更名，两条来源均为转述而非官方公告原文。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45468">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Anthropic 发布四篇格密码论文：量子算法有理论加速，现实密钥长度下仍无实际威胁</title><link>https://t.me/zaihuapd/45467</link><guid isPermaLink="false">10bc4626f60482b5d866d7f443eaeb8a74acdd75ac97b0c19fdcc95458b8a009</guid><pubDate>Mon, 30 Nov 2026 23:32:40 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 07:32:40 北京时间</small></p>
+<p>Anthropic 发布四篇格密码理论论文。其中一篇提出的量子算法，在理论上能以更快的<strong>渐近速度</strong>求解后量子标准 ML-KEM 与 ML-DSA 背后的部分数学问题。</p>
+<ul>
+<li><strong>为什么不构成现实威胁</strong>：该算法只在密钥长度远超实际使用时成立；在现实密钥长度下仍比现有方法慢得多。Anthropic 称尝试把它扩展为实际威胁没有成功，仍认为这两项标准属于最强公钥算法之列。</li>
+<li><strong>对研究方向的判断</strong>：公司称这些结果降低了它对结构化格的长期信心，另外三篇论文则提高了对非结构化格的信心。</li>
+<li><strong>方法与审阅</strong>：结果由未发布的 Claude 模型发现；草稿此前已交给外部密码学家和美国政府审阅。</li>
+<li><strong>给出的建议</strong>：继续向后量子密码迁移，采用混合方案与可快速切换的系统。</li>
+</ul>
+<p><strong>边界</strong>：这是理论结果，Anthropic 自述对当今安全系统没有实际的现实后果；摘录未给出具体密钥规模、加速倍数量级与四篇论文的分工。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45467">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 07:32:40 北京时间</small></p>
+<p>Anthropic 发布四篇格密码理论论文。其中一篇提出的量子算法，在理论上能以更快的<strong>渐近速度</strong>求解后量子标准 ML-KEM 与 ML-DSA 背后的部分数学问题。</p>
+<ul>
+<li><strong>为什么不构成现实威胁</strong>：该算法只在密钥长度远超实际使用时成立；在现实密钥长度下仍比现有方法慢得多。Anthropic 称尝试把它扩展为实际威胁没有成功，仍认为这两项标准属于最强公钥算法之列。</li>
+<li><strong>对研究方向的判断</strong>：公司称这些结果降低了它对结构化格的长期信心，另外三篇论文则提高了对非结构化格的信心。</li>
+<li><strong>方法与审阅</strong>：结果由未发布的 Claude 模型发现；草稿此前已交给外部密码学家和美国政府审阅。</li>
+<li><strong>给出的建议</strong>：继续向后量子密码迁移，采用混合方案与可快速切换的系统。</li>
+</ul>
+<p><strong>边界</strong>：这是理论结果，Anthropic 自述对当今安全系统没有实际的现实后果；摘录未给出具体密钥规模、加速倍数量级与四篇论文的分工。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45467">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】周进度（Week Progress）</title><link>https://simonwillison.net/2026/Nov/30/week-progress/</link><guid isPermaLink="false">35edfc0b35ede69df55d9f677475dbef93e6d7f4c82409298978e55626a9d188</guid><pubDate>Mon, 30 Nov 2026 19:57:27 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-01 03:57:27 北京时间</small></p>
+<p>作者做了一个小工具解决自己的具体烦恼：他的 Anthropic 订阅限额每周三上午 11 点重置，而 Claude Code 只按百分比报告配额用量。他当时是周一 14:30，已经用掉 72% 的额度，于是把「一周过了多少」也做成百分比，与配额百分比放在一起对照。</p>
+<p><small>依据订阅源摘要 · <a href="https://simonwillison.net/2026/Nov/30/week-progress/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-01 03:57:27 北京时间</small></p>
+<p>作者做了一个小工具解决自己的具体烦恼：他的 Anthropic 订阅限额每周三上午 11 点重置，而 Claude Code 只按百分比报告配额用量。他当时是周一 14:30，已经用掉 72% 的额度，于是把「一周过了多少」也做成百分比，与配额百分比放在一起对照。</p>
+<p><small>依据订阅源摘要 · <a href="https://simonwillison.net/2026/Nov/30/week-progress/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（2 条）</title><guid isPermaLink="false">unselected-45451906034f09eb6d53c439a894c9281bfa78aa66a62b0eebb46ab9e4bce503</guid><pubDate>Tue, 01 Dec 2026 00:20:38 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】极客早知道：黄仁勋或因国会听证缺席 GTC 主题演讲，SpaceX 与特斯拉商谈换股合并</strong><br />
+<small>极客公园-GeekPark · 2026-12-01 08:20:38 北京时间 · <a href="http://www.geekpark.net/news/374705">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-01：字节发布 Seed Audio 1.5、Mistral 多模态嵌入模型与 Ai2 Olmicro</strong><br />
+<small>AIHOT AI 日报 · 2026-12-01 08:00:34 北京时间 · <a href="https://aihot.news/daily/2026-12-01">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】极客早知道：黄仁勋或因国会听证缺席 GTC 主题演讲，SpaceX 与特斯拉商谈换股合并</strong><br />
+<small>极客公园-GeekPark · 2026-12-01 08:20:38 北京时间 · <a href="http://www.geekpark.net/news/374705">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-01：字节发布 Seed Audio 1.5、Mistral 多模态嵌入模型与 Ai2 Olmicro</strong><br />
+<small>AIHOT AI 日报 · 2026-12-01 08:00:34 北京时间 · <a href="https://aihot.news/daily/2026-12-01">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
