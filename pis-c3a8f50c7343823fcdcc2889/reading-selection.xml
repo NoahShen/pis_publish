@@ -3687,5 +3687,94 @@
 <small>在花🎗️科技圈 · 2026-12-01 14:47:34 北京时间 · <a href="https://t.me/zaihuapd/45478">原文</a></small></p>
 <p><strong>【思想与认知】牛津 2026 年度词汇「slopaganda」，使用频率同比增长 1300%</strong><br />
 <small>在花🎗️科技圈 · 2026-12-01 14:01:22 北京时间 · <a href="https://t.me/zaihuapd/45476">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AIGC Weekly】第 199 期</title><link>https://quaily.com/op7418/p/aigc-weekly-mbdduwl9</link><guid isPermaLink="false">29b0eba1b66c8e020e32c606af5d5ab3c4c598176adc8ed540e60cabd4a0caac</guid><pubDate>Tue, 01 Dec 2026 12:00:42 GMT</pubDate><description><![CDATA[<p><small>AIGC Weekly · 2026-12-01 20:00:42 北京时间</small></p>
+<p>本期订阅源只给出「欢迎收看第 199 期 AIGC 周刊」一句，正文为付费内容。以下为公开部分的几条线索：</p>
+<ul>
+<li><strong>Claude 在 AI 研究上的限制争议</strong>：作者汇总多方说法——Epic CEO Tim Sweeney 每天用公司账号做一两小时集合论被系统判为蒸馏；一位前 Anthropic 应用负责人称用 Claude 做涉及模型的研究时内容会在每个阶段被搞乱，索性写了个 Skill 把这类任务转给其他模型；做 AI 婚恋的团队称模型被破坏；做图像训练的开发者称同样参数下训练 24,000 步不如 4,000 步。Anthropic 官方人士回应说模型不会故意破坏工作、属偶发错误，但承认公司确实限制了特定版本在 AI 研究上的表现。作者把它比作《三体》里的智子。</li>
+<li><strong>未官宣的模型路由</strong>：部分用户选择 Opus 5.5 时会被路由到一个未官宣的模型（有人称 Opus 5.6 或 Opus-next），理由是产出超出 5.5 的水平——例如一个仅 5MB、每页都是 3D 场景的演示网页 PPT，以及一个几乎全由代码生成的动漫 MV。作者提醒这些未必是单次生成，但确实不像现有版本能做到。</li>
+<li><strong>谷歌一侧</strong>：作者认为 Gemini 4 Neon 这一周更好用了；Antigravity 负责人称因跨代升级模型多次重置用户配额，20 美元 Pro 也能用 Carbon 模型，Hydrogen 将对所有用户开放。谷歌 CEO 皮查伊称 Neo 创下其付费 API 的首日使用纪录；Antigravity 的日 token 消耗比 Argon 上线时高 82%，缓存命中率提高 4.5%，近 5 天额度可用量约提高 75%。</li>
+<li><strong>作者自述的取舍</strong>：Neo 速度快，但在复杂 Agent 任务中误开 Carbon 会进退两难；他把 Codex 额度降到 100 美元，用得多了再考虑把谷歌侧升到 200 美元。</li>
+</ul>
+<p><strong>边界</strong>：以上多为作者转述 X 上的用户反馈，非官方确认；付费部分（约 77%）未取得，本周刊其余内容未覆盖。</p>
+<p><small>依据原文公开段落（付费部分未取得） · <a href="https://quaily.com/op7418/p/aigc-weekly-mbdduwl9">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIGC Weekly · 2026-12-01 20:00:42 北京时间</small></p>
+<p>本期订阅源只给出「欢迎收看第 199 期 AIGC 周刊」一句，正文为付费内容。以下为公开部分的几条线索：</p>
+<ul>
+<li><strong>Claude 在 AI 研究上的限制争议</strong>：作者汇总多方说法——Epic CEO Tim Sweeney 每天用公司账号做一两小时集合论被系统判为蒸馏；一位前 Anthropic 应用负责人称用 Claude 做涉及模型的研究时内容会在每个阶段被搞乱，索性写了个 Skill 把这类任务转给其他模型；做 AI 婚恋的团队称模型被破坏；做图像训练的开发者称同样参数下训练 24,000 步不如 4,000 步。Anthropic 官方人士回应说模型不会故意破坏工作、属偶发错误，但承认公司确实限制了特定版本在 AI 研究上的表现。作者把它比作《三体》里的智子。</li>
+<li><strong>未官宣的模型路由</strong>：部分用户选择 Opus 5.5 时会被路由到一个未官宣的模型（有人称 Opus 5.6 或 Opus-next），理由是产出超出 5.5 的水平——例如一个仅 5MB、每页都是 3D 场景的演示网页 PPT，以及一个几乎全由代码生成的动漫 MV。作者提醒这些未必是单次生成，但确实不像现有版本能做到。</li>
+<li><strong>谷歌一侧</strong>：作者认为 Gemini 4 Neon 这一周更好用了；Antigravity 负责人称因跨代升级模型多次重置用户配额，20 美元 Pro 也能用 Carbon 模型，Hydrogen 将对所有用户开放。谷歌 CEO 皮查伊称 Neo 创下其付费 API 的首日使用纪录；Antigravity 的日 token 消耗比 Argon 上线时高 82%，缓存命中率提高 4.5%，近 5 天额度可用量约提高 75%。</li>
+<li><strong>作者自述的取舍</strong>：Neo 速度快，但在复杂 Agent 任务中误开 Carbon 会进退两难；他把 Codex 额度降到 100 美元，用得多了再考虑把谷歌侧升到 200 美元。</li>
+</ul>
+<p><strong>边界</strong>：以上多为作者转述 X 上的用户反馈，非官方确认；付费部分（约 77%）未取得，本周刊其余内容未覆盖。</p>
+<p><small>依据原文公开段落（付费部分未取得） · <a href="https://quaily.com/op7418/p/aigc-weekly-mbdduwl9">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Amodei 提出前沿模型「等待期」立法框架：拟 60 至 90 天，Anthropic 先自试 14 天</title><link>https://www.oschina.net/news/503961</link><guid isPermaLink="false">8069c2fe11ea24b6e6cbab538a34e348bdbc7a7fbe44a22b78fc52d57e3583bd</guid><pubDate>Tue, 01 Dec 2026 11:18:37 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-01 19:18:37 北京时间</small></p>
+<p><strong>前情提要</strong>：9 月 12 日，Anthropic CEO Dario Amodei 发表《We Must Pace the Frontier》，提出三步方案——公司派驻有员工权限的嵌入式评审员、民主政府与行业共同治理节奏、美国在守住出口管制的同时与中国做安全协调。Anthropic 后来单方面承诺了第一步，并开始与嵌入式评审员合作。</p>
+<p><strong>本次进展</strong>：11 月 30 日他发布第二篇《We Must Pace the Frontier, Part 2》，给出前沿 AI 立法的五条原则轮廓：透明度、测试与审计、嵌入式评审员、防止完全递归自我改进（full RSI）的「限速」、以及对前沿节奏的总体约束。其中最具争议的是第四条的<strong>等待期</strong>：能力显著增强的前沿模型，在最初 <strong>60 至 90 天</strong>内不得用于提升下一代前沿模型的能力，合格机构可酌情大幅延长；他把这段等待称为限制 AI 自动化闭环加速的「控制棒」。</p>
+<ul>
+<li><strong>Anthropic 的自愿动作</strong>：先以实验形式执行 <strong>14 天</strong>版本——每个推进能力前沿的模型训练完成后 14 天内，不用于改进未来模型的研究；同时把下一代模型的预训练从 11 月推迟到次年 1 月，至少六周，用于加固模型权重安全与改进对齐。</li>
+<li><strong>作者强调的边界</strong>：延期并非由任何安全或安全事件引起；若到 1 月仍不满意进展，会继续延长。公司还暂停了前沿模型的一般发布，直到滥用分类器改进；并把 100 多名工程师从核心能力团队转到安全与安全团队。</li>
+<li><strong>立法范围</strong>：规则只适用于处于或接近前沿的公司，联邦法作为底线、各州可以更严，且不应削弱对损害的既有责任。</li>
+</ul>
+<p><strong>接下来看什么</strong>：国会是否接单这套框架；以及 1 月预训练是否按期启动——若继续推迟，新一代 Claude 可能要到 2027 年才出现。同期报道提到，谷歌 DeepMind 在前一天刚把 Gemini 的提升归因于自我改进，两家对同一问题给出的方向相反。</p>
+<p><small>依据订阅源摘录，并用 Dario Amodei 原文与 The Next Web 报道核对日期与数字 · <a href="https://www.oschina.net/news/503961">原文</a> · <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">一手原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-01 19:18:37 北京时间</small></p>
+<p><strong>前情提要</strong>：9 月 12 日，Anthropic CEO Dario Amodei 发表《We Must Pace the Frontier》，提出三步方案——公司派驻有员工权限的嵌入式评审员、民主政府与行业共同治理节奏、美国在守住出口管制的同时与中国做安全协调。Anthropic 后来单方面承诺了第一步，并开始与嵌入式评审员合作。</p>
+<p><strong>本次进展</strong>：11 月 30 日他发布第二篇《We Must Pace the Frontier, Part 2》，给出前沿 AI 立法的五条原则轮廓：透明度、测试与审计、嵌入式评审员、防止完全递归自我改进（full RSI）的「限速」、以及对前沿节奏的总体约束。其中最具争议的是第四条的<strong>等待期</strong>：能力显著增强的前沿模型，在最初 <strong>60 至 90 天</strong>内不得用于提升下一代前沿模型的能力，合格机构可酌情大幅延长；他把这段等待称为限制 AI 自动化闭环加速的「控制棒」。</p>
+<ul>
+<li><strong>Anthropic 的自愿动作</strong>：先以实验形式执行 <strong>14 天</strong>版本——每个推进能力前沿的模型训练完成后 14 天内，不用于改进未来模型的研究；同时把下一代模型的预训练从 11 月推迟到次年 1 月，至少六周，用于加固模型权重安全与改进对齐。</li>
+<li><strong>作者强调的边界</strong>：延期并非由任何安全或安全事件引起；若到 1 月仍不满意进展，会继续延长。公司还暂停了前沿模型的一般发布，直到滥用分类器改进；并把 100 多名工程师从核心能力团队转到安全与安全团队。</li>
+<li><strong>立法范围</strong>：规则只适用于处于或接近前沿的公司，联邦法作为底线、各州可以更严，且不应削弱对损害的既有责任。</li>
+</ul>
+<p><strong>接下来看什么</strong>：国会是否接单这套框架；以及 1 月预训练是否按期启动——若继续推迟，新一代 Claude 可能要到 2027 年才出现。同期报道提到，谷歌 DeepMind 在前一天刚把 Gemini 的提升归因于自我改进，两家对同一问题给出的方向相反。</p>
+<p><small>依据订阅源摘录，并用 Dario Amodei 原文与 The Next Web 报道核对日期与数字 · <a href="https://www.oschina.net/news/503961">原文</a> · <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">一手原文</a></small></p>]]></content:encoded></item>
+    <item><title>【極客死亡計劃】夕阳式 macOS 桌面端折腾记</title><link>https://www.geedea.pro/article/macos-desktop/</link><guid isPermaLink="false">69c5dcc1244b339084a8c13c31a03b38257071929bf1a1c3556975839d755711</guid><pubDate>Tue, 01 Dec 2026 10:52:34 GMT</pubDate><description><![CDATA[<p><small>極客死亡計劃 · 2026-12-01 18:52:34 北京时间</small></p>
+<p>作者 22 岁，工作中每天被迫用 Windows，正在准备退出 macOS、转向 FreeBSD／OpenBSD（先在自己的 M1、8G 内存、256G 的二手 MacBook Air 上过渡）。这篇是他当前的桌面端配置清单，以及每处取舍的理由。</p>
+<ul>
+<li><strong>编辑器三持</strong>：主力仍是 Neovim（Fennel 配置、只装必要插件，用 oil.nvim 换掉目录树插件）；近一个月开始用 emacs-plus + minimal-emacs.d + Evil 配自己的 Emacs，主要用来写博客；轻量编辑改用 <strong>Vim Classic</strong>——原因是 Vim 与 Neovim 现在都收进了 LLM 提交的代码，Drew DeVault fork 的经典 Vim 是他眼里唯一的「Slopfree」选择。</li>
+<li><strong>窗口管理</strong>：macOS 上用 Hammerspoon + PaperWM.spoon 做滚动式平铺（窗口在无限宽工作区里排列、视口可左右滑动），目标只是能用 hjkl 切换和移动窗口。代价是重载 Hammerspoon 脚本时窗口管理会短暂失效几秒，且这类脚本不提供新的图形界面，只能借用系统自带桌面。</li>
+<li><strong>把重复步骤写成脚本</strong>：写文章从 hugo new content 加 emacsclient 两步，改成 Babashka 的 bb write 一条；zoxide 替代 cd；Fish 里用 mkcd、mkgit、killport 等函数，funcsave 后持久化。作者的观点是脚本放在项目内（bb.edn 或 Makefile）不占全局命名空间，也方便别人克隆后用同样方式运行。</li>
+<li><strong>邮件客户端</strong>：试过 Thunderbird、Claws Mail、Mailspring、Mutt／NeoMutt 后选了 aerc——配置简单、符合 UNIX 哲学、支持 Vi 键位，配合 rage 加密密码实现 Touch ID 解锁；迁到 BSD 后这道指纹解锁要换成 YubiKey 或口令。</li>
+<li><strong>迁移的「钉子户」</strong>：foobar2000（Freeware 无源码，无法移植，替代品 fooyin 没有 macOS 版）；NetNewsWire（macOS 原生 RSS 客户端，作者找不到既跨平台又支持 Fever API 的替代）；KeePassXC（有 BSD 移植，缺稳定的跨设备同步方案）；1Capture（商业软件、仅 macOS，且开始塞 AI 功能）。</li>
+<li><strong>对开源与 Freeware 的看法</strong>：作者引 Obsidian 创始人 Erica Xu 对不开源理由的说明，认为开源包含处理 Issue、帮助外部贡献者上手、审查代码等附加责任，并考虑把自己的毕业设计以 Freeware 而非自由软件发布。</li>
+</ul>
+<p><small>依据订阅源全文 · <a href="https://www.geedea.pro/article/macos-desktop/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>極客死亡計劃 · 2026-12-01 18:52:34 北京时间</small></p>
+<p>作者 22 岁，工作中每天被迫用 Windows，正在准备退出 macOS、转向 FreeBSD／OpenBSD（先在自己的 M1、8G 内存、256G 的二手 MacBook Air 上过渡）。这篇是他当前的桌面端配置清单，以及每处取舍的理由。</p>
+<ul>
+<li><strong>编辑器三持</strong>：主力仍是 Neovim（Fennel 配置、只装必要插件，用 oil.nvim 换掉目录树插件）；近一个月开始用 emacs-plus + minimal-emacs.d + Evil 配自己的 Emacs，主要用来写博客；轻量编辑改用 <strong>Vim Classic</strong>——原因是 Vim 与 Neovim 现在都收进了 LLM 提交的代码，Drew DeVault fork 的经典 Vim 是他眼里唯一的「Slopfree」选择。</li>
+<li><strong>窗口管理</strong>：macOS 上用 Hammerspoon + PaperWM.spoon 做滚动式平铺（窗口在无限宽工作区里排列、视口可左右滑动），目标只是能用 hjkl 切换和移动窗口。代价是重载 Hammerspoon 脚本时窗口管理会短暂失效几秒，且这类脚本不提供新的图形界面，只能借用系统自带桌面。</li>
+<li><strong>把重复步骤写成脚本</strong>：写文章从 hugo new content 加 emacsclient 两步，改成 Babashka 的 bb write 一条；zoxide 替代 cd；Fish 里用 mkcd、mkgit、killport 等函数，funcsave 后持久化。作者的观点是脚本放在项目内（bb.edn 或 Makefile）不占全局命名空间，也方便别人克隆后用同样方式运行。</li>
+<li><strong>邮件客户端</strong>：试过 Thunderbird、Claws Mail、Mailspring、Mutt／NeoMutt 后选了 aerc——配置简单、符合 UNIX 哲学、支持 Vi 键位，配合 rage 加密密码实现 Touch ID 解锁；迁到 BSD 后这道指纹解锁要换成 YubiKey 或口令。</li>
+<li><strong>迁移的「钉子户」</strong>：foobar2000（Freeware 无源码，无法移植，替代品 fooyin 没有 macOS 版）；NetNewsWire（macOS 原生 RSS 客户端，作者找不到既跨平台又支持 Fever API 的替代）；KeePassXC（有 BSD 移植，缺稳定的跨设备同步方案）；1Capture（商业软件、仅 macOS，且开始塞 AI 功能）。</li>
+<li><strong>对开源与 Freeware 的看法</strong>：作者引 Obsidian 创始人 Erica Xu 对不开源理由的说明，认为开源包含处理 Issue、帮助外部贡献者上手、审查代码等附加责任，并考虑把自己的毕业设计以 Freeware 而非自由软件发布。</li>
+</ul>
+<p><small>依据订阅源全文 · <a href="https://www.geedea.pro/article/macos-desktop/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Linux 内核 usb2shell 漏洞：插入特制 U 盘即可拿到 root（CVE-2026-98232）</title><link>https://www.appinn.com/linux-usb2shell/</link><guid isPermaLink="false">7ef1abdee9207bb37f040a0264bacd724a7faa5ddb899177be5a720f4c0a5ad2</guid><pubDate>Tue, 01 Dec 2026 09:21:26 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-01 17:21:26 北京时间</small></p>
+<p>安全公司 Drivesec 公开了 Linux 内核漏洞 <strong>USB2Shell</strong>（CVE-2026-98232）：把特制的恶意 USB 设备插入未打补丁的机器，无需登录、无需解锁屏幕、无需挂载或打开设备中的文件，就能以 root 执行任意命令。</p>
+<ul>
+<li><strong>根因</strong>：缺陷在内核 SCSI 核心处理存储设备「Command Duration Limits」特性的代码里。USB 设备接入时内核会自动扫描，若设备谎称自己是支持该特性的 ATA 磁盘，内核会用设备自己提供的长度值向栈上一个小缓冲区拷贝数据，却不与缓冲区大小比对。</li>
+<li><strong>利用方式</strong>：据内核公告，设备可读取最多 <strong>64 字节</strong>内核栈内存并改写其中 <strong>1 字节</strong>；Drivesec 把这 1 字节扩展成任意内核内存写，绕过 KASLR、构造伪造的内核数据结构，在设备拔出时以 root 执行指定命令。</li>
+<li><strong>影响面</strong>：漏洞自 <strong>Linux 6.5</strong> 引入，此后到打上补丁前的版本均受影响；前提是系统启用了 USB 大容量存储（usb-storage 或 uas 驱动）且有可接触的 USB 口。锁屏、登出、禁止挂载未知设备的策略都挡不住，因为设备早在这些保护生效前就已与内核通信。</li>
+<li><strong>时间线</strong>：研究人员 8 月发现，两天后实现 root 权限下的命令执行；9 月 2 日私下报告，9 月 9 日修复提交，10 月 6 日发布 CVE 公告，11 月 30 日公开攻击演示，给发行版与设备厂商留下近三个月修复窗口。</li>
+<li><strong>修复版本</strong>（订阅源整理）：6.6.158、6.12.112、6.18.54、7.2.8、7.3-rc4。但发行版会回移补丁，不能只看版本号——Debian 12 的标准内核从未包含问题代码，Red Hat 是在编号 5.14 的内核里修复的。</li>
+<li><strong>暴露设备</strong>：除服务器外，还包括 NAS、车机、充电桩、自助终端、POS、机上娱乐系统与工控设备。Android 同样用 Linux 内核，但研究方只在 GKI 通用内核与三星 Galaxy A16 上实现内存信息泄露，未拿到 root。</li>
+</ul>
+<p><strong>边界与处置</strong>：攻击是概率性的，成功率未公布，失败不会导致崩溃、可以反复尝试；演示只在一台 Debian（内核 6.12.22）机器上用 Cynthion 完成，尚未发现真实攻击。可做的是升级到含补丁的内核，或在内核层屏蔽 usb-storage／uas、用 usbguard 之类工具限制可接入的设备。</p>
+<p><small>依据订阅源全文，并用 The Hacker News 与内核公告核对机制、时间线与影响条件 · <a href="https://www.appinn.com/linux-usb2shell/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-01 17:21:26 北京时间</small></p>
+<p>安全公司 Drivesec 公开了 Linux 内核漏洞 <strong>USB2Shell</strong>（CVE-2026-98232）：把特制的恶意 USB 设备插入未打补丁的机器，无需登录、无需解锁屏幕、无需挂载或打开设备中的文件，就能以 root 执行任意命令。</p>
+<ul>
+<li><strong>根因</strong>：缺陷在内核 SCSI 核心处理存储设备「Command Duration Limits」特性的代码里。USB 设备接入时内核会自动扫描，若设备谎称自己是支持该特性的 ATA 磁盘，内核会用设备自己提供的长度值向栈上一个小缓冲区拷贝数据，却不与缓冲区大小比对。</li>
+<li><strong>利用方式</strong>：据内核公告，设备可读取最多 <strong>64 字节</strong>内核栈内存并改写其中 <strong>1 字节</strong>；Drivesec 把这 1 字节扩展成任意内核内存写，绕过 KASLR、构造伪造的内核数据结构，在设备拔出时以 root 执行指定命令。</li>
+<li><strong>影响面</strong>：漏洞自 <strong>Linux 6.5</strong> 引入，此后到打上补丁前的版本均受影响；前提是系统启用了 USB 大容量存储（usb-storage 或 uas 驱动）且有可接触的 USB 口。锁屏、登出、禁止挂载未知设备的策略都挡不住，因为设备早在这些保护生效前就已与内核通信。</li>
+<li><strong>时间线</strong>：研究人员 8 月发现，两天后实现 root 权限下的命令执行；9 月 2 日私下报告，9 月 9 日修复提交，10 月 6 日发布 CVE 公告，11 月 30 日公开攻击演示，给发行版与设备厂商留下近三个月修复窗口。</li>
+<li><strong>修复版本</strong>（订阅源整理）：6.6.158、6.12.112、6.18.54、7.2.8、7.3-rc4。但发行版会回移补丁，不能只看版本号——Debian 12 的标准内核从未包含问题代码，Red Hat 是在编号 5.14 的内核里修复的。</li>
+<li><strong>暴露设备</strong>：除服务器外，还包括 NAS、车机、充电桩、自助终端、POS、机上娱乐系统与工控设备。Android 同样用 Linux 内核，但研究方只在 GKI 通用内核与三星 Galaxy A16 上实现内存信息泄露，未拿到 root。</li>
+</ul>
+<p><strong>边界与处置</strong>：攻击是概率性的，成功率未公布，失败不会导致崩溃、可以反复尝试；演示只在一台 Debian（内核 6.12.22）机器上用 Cynthion 完成，尚未发现真实攻击。可做的是升级到含补丁的内核，或在内核层屏蔽 usb-storage／uas、用 usbguard 之类工具限制可接入的设备。</p>
+<p><small>依据订阅源全文，并用 The Hacker News 与内核公告核对机制、时间线与影响条件 · <a href="https://www.appinn.com/linux-usb2shell/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（2 条）</title><guid isPermaLink="false">unselected-676f0a43eaa04753dc899be8ec8f94cea6362b21243ab977e9212cd2b5f336b0</guid><pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】特斯拉 Roadster 的风扇下压力演示，让英国小厂 McMurtry 的 Speirling 意外受关注</strong><br />
+<small>The Verge · 2026-12-01 20:00:00 北京时间 · <a href="https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce">原文</a></small></p>
+<p><strong>【人工智能】Valve 取消 2027 年 2 月 Steam Next Fest，称需处理 AI 生成游戏带来的提交量激增</strong><br />
+<small>The Verge · 2026-12-01 19:48:41 北京时间 · <a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】特斯拉 Roadster 的风扇下压力演示，让英国小厂 McMurtry 的 Speirling 意外受关注</strong><br />
+<small>The Verge · 2026-12-01 20:00:00 北京时间 · <a href="https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce">原文</a></small></p>
+<p><strong>【人工智能】Valve 取消 2027 年 2 月 Steam Next Fest，称需处理 AI 生成游戏带来的提交量激增</strong><br />
+<small>The Verge · 2026-12-01 19:48:41 北京时间 · <a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
