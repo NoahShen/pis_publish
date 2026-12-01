@@ -3615,5 +3615,77 @@
 <small>雷锋网 · 2026-12-01 08:44:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/Cyp6n59gOJyaae2q.html">原文</a></small></p>
 <p><strong>【人工智能】Agili 的 Hacker Podcast 2026-11-30：Claude 参与找到矮行星候选体</strong><br />
 <small>Hacker News 每日播报 · 2026-12-01 08:26:29 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-11-30">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】Nscale 与腾讯、字节签下至少 30MW 算力租约，已进入美方许可审查</title><link>https://t.me/zaihuapd/45482</link><guid isPermaLink="false">db2a6b80dd3444a049466d9a71ec3a246317f2b81a924ac35c6375d25dc71510</guid><pubDate>Tue, 01 Dec 2026 09:18:24 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 17:18:24 北京时间</small></p>
+<p>英国算力租赁商 <strong>Nscale</strong> 与腾讯、字节跳动签下租约，容量至少 <strong>30MW</strong>，条款未公开；《金融时报》估算价值约 <strong>30 亿美元</strong>。两家中国公司通过海外站点租用在中国买不到的先进 AI 芯片。</p>
+<ul>
+<li><strong>腾讯</strong>：在 Nscale 印尼站点获得 <strong>6,000 张英伟达 GB300</strong>，占该站初始 24MW 容量的一半，2027 年初交付。</li>
+<li><strong>字节跳动</strong>：为 Nscale 冰岛与挪威站点的客户，容量与金额未披露。</li>
+<li><strong>监管</strong>：美国 11 月 19 日生效的新规要求向中国客户出租芯片算力的交易申请许可证，这批租约已进入审查范围。</li>
+<li><strong>同串前一条</strong>：转述《金融时报》称腾讯另与甲骨文签约约 <strong>70 亿美元</strong>、五年期，租用约 10 万枚先进 AI 芯片，覆盖东南亚多个数据中心，约 30% 款项需预付。</li>
+</ul>
+<p><strong>边界</strong>：30 亿美元为《金融时报》估算，Nscale 与两家公司都没有公开合同金额、单价与租期；卡数与交付时间来自报道转述；许可审查结果尚未见披露，交易能否执行仍待观察。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45482">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-01 17:18:24 北京时间</small></p>
+<p>英国算力租赁商 <strong>Nscale</strong> 与腾讯、字节跳动签下租约，容量至少 <strong>30MW</strong>，条款未公开；《金融时报》估算价值约 <strong>30 亿美元</strong>。两家中国公司通过海外站点租用在中国买不到的先进 AI 芯片。</p>
+<ul>
+<li><strong>腾讯</strong>：在 Nscale 印尼站点获得 <strong>6,000 张英伟达 GB300</strong>，占该站初始 24MW 容量的一半，2027 年初交付。</li>
+<li><strong>字节跳动</strong>：为 Nscale 冰岛与挪威站点的客户，容量与金额未披露。</li>
+<li><strong>监管</strong>：美国 11 月 19 日生效的新规要求向中国客户出租芯片算力的交易申请许可证，这批租约已进入审查范围。</li>
+<li><strong>同串前一条</strong>：转述《金融时报》称腾讯另与甲骨文签约约 <strong>70 亿美元</strong>、五年期，租用约 10 万枚先进 AI 芯片，覆盖东南亚多个数据中心，约 30% 款项需预付。</li>
+</ul>
+<p><strong>边界</strong>：30 亿美元为《金融时报》估算，Nscale 与两家公司都没有公开合同金额、单价与租期；卡数与交付时间来自报道转述；许可审查结果尚未见披露，交易能否执行仍待观察。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45482">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开源软件】File Browser 归档，社区分支 Quantum 2.0 删掉命令执行、加了权限与 WebDAV</title><link>https://www.appinn.com/file-browser-quantum/</link><guid isPermaLink="false">b8c8c1e192c162fb3548c6d9d26be5f3d7dc0d0bc8b58a2999a2da0de2cbf9ac</guid><pubDate>Tue, 01 Dec 2026 08:58:47 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-01 16:58:47 北京时间</small></p>
+<p>拥有 3.58 万 GitHub Star 的网页文件管理器 <strong>File Browser</strong> 已停止更新：原作者 Henrique Dias 在 7 月 28 日发布告别文《Goodbye File Browser, for Real This Time》，7 月 27 日发出最后一个计划版本，文中同一处把正式归档记为 8 月 31 日、另一处记为 9 月 1 日，两个日期并列保留。项目始于他 15 岁时想要一个单可执行文件、能用浏览器管理文件的工具。</p>
+<ul>
+<li><strong>不再修的两类问题</strong>：命令执行功能存在多项安全隐患，须彻底重写才能解决；JWT 登录令牌无法主动撤销，退出登录或改密码后，此前签发的令牌仍可能在到期前有效。</li>
+<li><strong>作者给出的用法边界</strong>：不要直接暴露公网，前面加带独立身份验证的反向代理；保持命令执行关闭；用非特权用户在容器里运行，只挂载需要访问的目录。</li>
+<li><strong>接手的社区分支</strong>：<strong>File Browser Quantum</strong> 以 Apache 2.0 继续开发，已发布 2.0 稳定版，新增多文件源、WebDAV、实时搜索与索引、Office 文档预览、双因素认证、OIDC／LDAP 登录、分享链接有效期与配额、长期 API Token，并彻底删除命令执行。</li>
+<li><strong>代价</strong>：最低内存从 128MB 升到 512MB，Docker 镜像从 31MB 升到 180MB（含 FFmpeg）；配置方式、数据库与权限体系变动大，不能直接替换镜像升级，建议备份后再迁移。</li>
+</ul>
+<p><strong>边界</strong>：Quantum 不是原作者指定的继任项目，而是独立维护的分支；功能对比与体积、内存数字来自分支维护方和作者介绍，没有第三方测试；原文自带第三方 AI 提炼的免责声明，具体细节以原文为准。</p>
+<p><small>依据订阅源全文 · <a href="https://www.appinn.com/file-browser-quantum/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-01 16:58:47 北京时间</small></p>
+<p>拥有 3.58 万 GitHub Star 的网页文件管理器 <strong>File Browser</strong> 已停止更新：原作者 Henrique Dias 在 7 月 28 日发布告别文《Goodbye File Browser, for Real This Time》，7 月 27 日发出最后一个计划版本，文中同一处把正式归档记为 8 月 31 日、另一处记为 9 月 1 日，两个日期并列保留。项目始于他 15 岁时想要一个单可执行文件、能用浏览器管理文件的工具。</p>
+<ul>
+<li><strong>不再修的两类问题</strong>：命令执行功能存在多项安全隐患，须彻底重写才能解决；JWT 登录令牌无法主动撤销，退出登录或改密码后，此前签发的令牌仍可能在到期前有效。</li>
+<li><strong>作者给出的用法边界</strong>：不要直接暴露公网，前面加带独立身份验证的反向代理；保持命令执行关闭；用非特权用户在容器里运行，只挂载需要访问的目录。</li>
+<li><strong>接手的社区分支</strong>：<strong>File Browser Quantum</strong> 以 Apache 2.0 继续开发，已发布 2.0 稳定版，新增多文件源、WebDAV、实时搜索与索引、Office 文档预览、双因素认证、OIDC／LDAP 登录、分享链接有效期与配额、长期 API Token，并彻底删除命令执行。</li>
+<li><strong>代价</strong>：最低内存从 128MB 升到 512MB，Docker 镜像从 31MB 升到 180MB（含 FFmpeg）；配置方式、数据库与权限体系变动大，不能直接替换镜像升级，建议备份后再迁移。</li>
+</ul>
+<p><strong>边界</strong>：Quantum 不是原作者指定的继任项目，而是独立维护的分支；功能对比与体积、内存数字来自分支维护方和作者介绍，没有第三方测试；原文自带第三方 AI 提炼的免责声明，具体细节以原文为准。</p>
+<p><small>依据订阅源全文 · <a href="https://www.appinn.com/file-browser-quantum/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Claude 订阅会不会被封，权重最高的是支付卡</title><link>https://t.me/lover_links/9974</link><guid isPermaLink="false">d573f804085ef51ac4264e65885449fa06a2815b916ced7eba09b1d7334641fc</guid><pubDate>Tue, 01 Dec 2026 07:20:14 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 15:20:14 北京时间</small></p>
+<p>作者回应读者提问：Claude 订阅会不会被封，权重最高的因素是支付卡——最好用正规银行的<strong>实体支付卡</strong>，不要用虚拟卡。他本人长期使用新加坡渣打银行与欧洲 N26 的支付卡。</p>
+<p><small>帖末附 monk.party 的境外开户推荐链接，属作者自有推广 · 依据订阅源摘录 · <a href="https://t.me/lover_links/9974">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 15:20:14 北京时间</small></p>
+<p>作者回应读者提问：Claude 订阅会不会被封，权重最高的因素是支付卡——最好用正规银行的<strong>实体支付卡</strong>，不要用虚拟卡。他本人长期使用新加坡渣打银行与欧洲 N26 的支付卡。</p>
+<p><small>帖末附 monk.party 的境外开户推荐链接，属作者自有推广 · 依据订阅源摘录 · <a href="https://t.me/lover_links/9974">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】我笑了</title><link>https://t.me/lover_links/9973</link><guid isPermaLink="false">3b57decddb7b12e28050931cbaefe486ad14dfe71ad558db907701a7f0ad8389</guid><pubDate>Tue, 01 Dec 2026 07:13:34 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 15:13:34 北京时间</small></p>
+<p>作者只发了一句「我笑了」并配图，没有上下文说明，无法判断所指。</p>
+<p><small>仅取得标题与一句话，配图内容未在本轮采集范围内 · <a href="https://t.me/lover_links/9973">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 15:13:34 北京时间</small></p>
+<p>作者只发了一句「我笑了」并配图，没有上下文说明，无法判断所指。</p>
+<p><small>仅取得标题与一句话，配图内容未在本轮采集范围内 · <a href="https://t.me/lover_links/9973">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】图片帖（无文字）</title><link>https://t.me/lover_links/9972</link><guid isPermaLink="false">e5c39de6163bbffd61d3ba137fba4961d78b8bb7b9ab9dbc31c452b0d6728895</guid><pubDate>Tue, 01 Dec 2026 06:13:35 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 14:13:35 北京时间</small></p>
+<p>作者发布了一条只有图片、没有文字说明的帖子，按作者跟读保留原文入口。</p>
+<p><small>仅取得标题，图片内容未在本轮采集范围内 · <a href="https://t.me/lover_links/9972">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-01 14:13:35 北京时间</small></p>
+<p>作者发布了一条只有图片、没有文字说明的帖子，按作者跟读保留原文入口。</p>
+<p><small>仅取得标题，图片内容未在本轮采集范围内 · <a href="https://t.me/lover_links/9972">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（5 条）</title><guid isPermaLink="false">unselected-b6f30f82e47882a29a8011dec742e99675fd9f709a589fa8b4e9676371cb0f8d</guid><pubDate>Tue, 01 Dec 2026 09:07:50 GMT</pubDate><description><![CDATA[<p><strong>【开源软件】uya-agent 1.0.0 内置 tmux 式窗口管理与真 tty，仍是单文件智能体</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-01 17:07:50 北京时间 · <a href="https://www.oschina.net/news/503959">原文</a></small></p>
+<p><strong>【AI 产业】马来西亚要求美国提供英伟达芯片买家名单，称缺少执行出口管制的信息</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 16:41:07 北京时间 · <a href="https://t.me/zaihuapd/45481">原文</a></small></p>
+<p><strong>【产业与科技发展】QuestMobile：字节与腾讯合计占中国用户手机使用时长超六成</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 16:06:03 北京时间 · <a href="https://t.me/zaihuapd/45480">原文</a></small></p>
+<p><strong>【大模型】OpenAI 承认 GPT-6.2 计费过少并修复，Astra 额度消耗加快 40%，ChatGPT 明日全球重置</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 14:47:34 北京时间 · <a href="https://t.me/zaihuapd/45478">原文</a></small></p>
+<p><strong>【思想与认知】牛津 2026 年度词汇「slopaganda」，使用频率同比增长 1300%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 14:01:22 北京时间 · <a href="https://t.me/zaihuapd/45476">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【开源软件】uya-agent 1.0.0 内置 tmux 式窗口管理与真 tty，仍是单文件智能体</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-01 17:07:50 北京时间 · <a href="https://www.oschina.net/news/503959">原文</a></small></p>
+<p><strong>【AI 产业】马来西亚要求美国提供英伟达芯片买家名单，称缺少执行出口管制的信息</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 16:41:07 北京时间 · <a href="https://t.me/zaihuapd/45481">原文</a></small></p>
+<p><strong>【产业与科技发展】QuestMobile：字节与腾讯合计占中国用户手机使用时长超六成</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 16:06:03 北京时间 · <a href="https://t.me/zaihuapd/45480">原文</a></small></p>
+<p><strong>【大模型】OpenAI 承认 GPT-6.2 计费过少并修复，Astra 额度消耗加快 40%，ChatGPT 明日全球重置</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 14:47:34 北京时间 · <a href="https://t.me/zaihuapd/45478">原文</a></small></p>
+<p><strong>【思想与认知】牛津 2026 年度词汇「slopaganda」，使用频率同比增长 1300%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-01 14:01:22 北京时间 · <a href="https://t.me/zaihuapd/45476">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
