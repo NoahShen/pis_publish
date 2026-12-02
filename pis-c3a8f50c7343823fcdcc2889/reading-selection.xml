@@ -3990,5 +3990,149 @@
 <small>雷锋网 · 2026-12-01 15:11:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/b3kSubkM8CAMahIS.html">原文</a></small></p>
 <p><strong>【开发工具】字节 TRAE 宝升级 2.0：任务可交给云端电脑，手机端交办与查看产物</strong><br />
 <small>雷锋网 · 2026-12-01 15:08:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】亚马逊发布首个自研开放权重模型 Ergo：1.1 万亿参数 MoE，Bedrock 每百万 token 输入 1 美元</title><link>https://t.me/zaihuapd/45501</link><guid isPermaLink="false">9b54b74224bc9452c4d9686e465706465ea620bd5fcb834943228ae24bfb29d8</guid><pubDate>Wed, 02 Dec 2026 02:00:20 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 10:00:20 北京时间</small></p>
+<p>亚马逊 12 月 1 日在 re:Invent 大会上发布首个自研开放权重模型 <strong>Amazon Ergo</strong>，面向软件工程与智能体工作流；总参数 1.1 万亿，采用 MoE 架构，每个 token 激活 550 亿参数。</p>
+<ul>
+<li><strong>能力与规格</strong>：上下文窗口 1M tokens，最大输出 128K tokens。官方称在其报告的 7 项编程基准中，Ergo 在美国开放权重模型里排名第一，在全部开放权重模型中排第一或第二，仅次于月之暗面的 Kimi。</li>
+<li><strong>可用范围与价格</strong>：已上线 Amazon Bedrock，由 Trainium3 提供服务，官方称输出速度超过每秒 400 tokens；输入每百万 token 1 美元、输出每百万 token 3 美元。权重以 Amazon Ergo Open-Weights License 发布，可在 Hugging Face 下载并修改、商用。</li>
+<li><strong>成本口径</strong>：在花频道转述称，跑代码成本只有 Claude Opus 5.5 的十分之一，比 Kimi K3.1 Pro 低 10%。这组对比来自媒体与厂商口径，尚无独立测评。</li>
+<li><strong>边界</strong>：亚马逊称其仍落后 OpenAI 与 Anthropic 的闭源模型；开放权重模型的排名与性价比宣传需要后续第三方基准验证。</li>
+</ul>
+<p><small>依据订阅源摘录，另核对少数派派早报与极客早知道 · <a href="https://t.me/zaihuapd/45501">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 10:00:20 北京时间</small></p>
+<p>亚马逊 12 月 1 日在 re:Invent 大会上发布首个自研开放权重模型 <strong>Amazon Ergo</strong>，面向软件工程与智能体工作流；总参数 1.1 万亿，采用 MoE 架构，每个 token 激活 550 亿参数。</p>
+<ul>
+<li><strong>能力与规格</strong>：上下文窗口 1M tokens，最大输出 128K tokens。官方称在其报告的 7 项编程基准中，Ergo 在美国开放权重模型里排名第一，在全部开放权重模型中排第一或第二，仅次于月之暗面的 Kimi。</li>
+<li><strong>可用范围与价格</strong>：已上线 Amazon Bedrock，由 Trainium3 提供服务，官方称输出速度超过每秒 400 tokens；输入每百万 token 1 美元、输出每百万 token 3 美元。权重以 Amazon Ergo Open-Weights License 发布，可在 Hugging Face 下载并修改、商用。</li>
+<li><strong>成本口径</strong>：在花频道转述称，跑代码成本只有 Claude Opus 5.5 的十分之一，比 Kimi K3.1 Pro 低 10%。这组对比来自媒体与厂商口径，尚无独立测评。</li>
+<li><strong>边界</strong>：亚马逊称其仍落后 OpenAI 与 Anthropic 的闭源模型；开放权重模型的排名与性价比宣传需要后续第三方基准验证。</li>
+</ul>
+<p><small>依据订阅源摘录，另核对少数派派早报与极客早知道 · <a href="https://t.me/zaihuapd/45501">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】谷歌 DeepMind 发布开放模型 CellGemma，可在实验前虚拟筛选数千种候选疗法</title><link>https://t.me/zaihuapd/45498</link><guid isPermaLink="false">49857145e215259f62ed209fc1b95adac939110adc27df4a571ba5bc39880b77</guid><pubDate>Wed, 02 Dec 2026 01:19:02 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 09:19:02 北京时间</small></p>
+<p>谷歌 DeepMind 12 月 1 日发布基于 <strong>Gemma 4</strong> 的开放模型 <strong>CellGemma</strong>，用于预测人体细胞对药物的反应。</p>
+<p>DeepMind 称，研究人员可在开展实验前用该模型对数千种候选疗法做虚拟筛选，缩小需要进入湿实验的范围。帖子未披露模型参数量、权重许可、基准成绩与可访问方式。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45498">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 09:19:02 北京时间</small></p>
+<p>谷歌 DeepMind 12 月 1 日发布基于 <strong>Gemma 4</strong> 的开放模型 <strong>CellGemma</strong>，用于预测人体细胞对药物的反应。</p>
+<p>DeepMind 称，研究人员可在开展实验前用该模型对数千种候选疗法做虚拟筛选，缩小需要进入湿实验的范围。帖子未披露模型参数量、权重许可、基准成绩与可访问方式。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45498">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】派早报：阶跃星辰 Step 5 上线 API，1M 上下文、原生支持文本图片视频输入</title><link>https://sspai.com/post/119902</link><guid isPermaLink="false">c5472b49e8d795da94dc99dd24f23cfb301813bee2f9915da96752d10568fd4e</guid><pubDate>Wed, 02 Dec 2026 00:56:16 GMT</pubDate><description><![CDATA[<p><small>少数派 · 2026-12-02 08:56:16 北京时间</small></p>
+<p>少数派派早报称，阶跃星辰开放平台已上线旗舰模型 <strong>Step 5</strong>，API 模型 ID 为 <code>step-5</code>，与此前的 Step 5 Preview（<code>step-5-preview</code>）区分。模型面向 Agentic Work，原生支持文本、图片和视频输入，提供 1M tokens 上下文窗口、最大输出 64K tokens，按实际输入和输出 token 用量计费。</p>
+<p>同一份早报还列出：英伟达 Nemotron 4 开放模型系列将先推出 Nemotron 4 Super，预计 2027 年初上市；百度文心多模态团队以 MIT 许可开源 Unlimited SVG，可将图像重绘为可编辑的 SVG。亚马逊 Ergo 与 DeepSeek DeepInfer 的更新已在其他条目覆盖，不再重复。</p>
+<p><small>依据订阅源摘要，另核对派早报全文 · <a href="https://sspai.com/post/119902">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>少数派 · 2026-12-02 08:56:16 北京时间</small></p>
+<p>少数派派早报称，阶跃星辰开放平台已上线旗舰模型 <strong>Step 5</strong>，API 模型 ID 为 <code>step-5</code>，与此前的 Step 5 Preview（<code>step-5-preview</code>）区分。模型面向 Agentic Work，原生支持文本、图片和视频输入，提供 1M tokens 上下文窗口、最大输出 64K tokens，按实际输入和输出 token 用量计费。</p>
+<p>同一份早报还列出：英伟达 Nemotron 4 开放模型系列将先推出 Nemotron 4 Super，预计 2027 年初上市；百度文心多模态团队以 MIT 许可开源 Unlimited SVG，可将图像重绘为可编辑的 SVG。亚马逊 Ergo 与 DeepSeek DeepInfer 的更新已在其他条目覆盖，不再重复。</p>
+<p><small>依据订阅源摘要，另核对派早报全文 · <a href="https://sspai.com/post/119902">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】韩国「全民 AI」12 月 15 日上线：面向全体国民免费无限量，SK 电讯、KT、Kakao 承建</title><link>https://t.me/zaihuapd/45497</link><guid isPermaLink="false">100e753747e0409c7974a9270dfdb50b327515db8df7ca026f928f651baeb265</guid><pubDate>Wed, 02 Dec 2026 00:31:02 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 08:31:02 北京时间</small></p>
+<p>韩国科技部宣布，国家级人工智能普惠项目「全民 AI」（모두의 AI）将于 <strong>12 月 15 日</strong>上线，面向全体国民免费、无限量开放。项目基于韩国本土大模型，科技部称综合性能达到海外主流付费 AI 的 90%。</p>
+<ul>
+<li><strong>承建与入口</strong>：由 SK 电讯、KT、Kakao 三大财团承建，覆盖 46 项课题。SK 电讯支持免 App 的语音和短信接入，方便老年人；Kakao 接入 KakaoTalk；KT 联动 Daum 门户的搜索、比价、电商和房产服务。</li>
+<li><strong>配套机制</strong>：政府计划引入「AI 消费券」和「AI 数据红利」，按用户选择量向企业分配收益，并奖励优质内容创作者。</li>
+<li><strong>边界</strong>：「90% 性能」是科技部口径，未给出对照模型与评测方法；免费无限量服务能否在高峰期维持，也要看上线后的实际供给。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45497">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 08:31:02 北京时间</small></p>
+<p>韩国科技部宣布，国家级人工智能普惠项目「全民 AI」（모두의 AI）将于 <strong>12 月 15 日</strong>上线，面向全体国民免费、无限量开放。项目基于韩国本土大模型，科技部称综合性能达到海外主流付费 AI 的 90%。</p>
+<ul>
+<li><strong>承建与入口</strong>：由 SK 电讯、KT、Kakao 三大财团承建，覆盖 46 项课题。SK 电讯支持免 App 的语音和短信接入，方便老年人；Kakao 接入 KakaoTalk；KT 联动 Daum 门户的搜索、比价、电商和房产服务。</li>
+<li><strong>配套机制</strong>：政府计划引入「AI 消费券」和「AI 数据红利」，按用户选择量向企业分配收益，并奖励优质内容创作者。</li>
+<li><strong>边界</strong>：「90% 性能」是科技部口径，未给出对照模型与评测方法；免费无限量服务能否在高峰期维持，也要看上线后的实际供给。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45497">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】「这就是我拉黑所有千金风标题营销的原因」</title><link>https://t.me/lover_links/9977</link><guid isPermaLink="false">af5dfcfcaae492e35961c43fd297bd9b9bbc257f27a491325224883a8443cfac</guid><pubDate>Wed, 02 Dec 2026 00:17:05 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-02 08:17:05 北京时间</small></p>
+<p>作者贴图并写道：「这就是我拉黑所有千金风标题营销的原因。」帖子只有这一句，没有展开具体案例或对象。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/9977">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-02 08:17:05 北京时间</small></p>
+<p>作者贴图并写道：「这就是我拉黑所有千金风标题营销的原因。」帖子只有这一句，没有展开具体案例或对象。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/9977">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Datasette 支持任意大小 CSV 导入：浏览器流式解析、分批写入</title><link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</link><guid isPermaLink="false">0192e03a51136b5249f875972b7e59fa9be4dad4fa3601b59bd9e1d8e925d8dd</guid><pubDate>Tue, 01 Dec 2026 23:59:01 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-02 07:59:01 北京时间</small></p>
+<p>Simon Willison 用「降临节日历」的形式介绍 Datasette 今年新增的功能：从现在到圣诞节每天发一段短视频。第一篇讲的是几小时前刚进 <strong>Datasette 1.0a46</strong> 的大文件 CSV 导入。</p>
+<ul>
+<li><strong>做法</strong>：通过浏览器上传工具导入任意大小的 CSV 或 TSV，文件在浏览器端流式解析，再分批发送到 Datasette 的插入 API。</li>
+<li><strong>演示</strong>：视频里导入 26,000 行 iNaturalist 观测数据只用了几秒，随后演示用 faceting 分析数据，以及选择、重排表格列的新界面。</li>
+<li><strong>位置</strong>：这是 1.0 正式版前继续补数据导入与编辑能力的一次更新。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-02 07:59:01 北京时间</small></p>
+<p>Simon Willison 用「降临节日历」的形式介绍 Datasette 今年新增的功能：从现在到圣诞节每天发一段短视频。第一篇讲的是几小时前刚进 <strong>Datasette 1.0a46</strong> 的大文件 CSV 导入。</p>
+<ul>
+<li><strong>做法</strong>：通过浏览器上传工具导入任意大小的 CSV 或 TSV，文件在浏览器端流式解析，再分批发送到 Datasette 的插入 API。</li>
+<li><strong>演示</strong>：视频里导入 26,000 行 iNaturalist 观测数据只用了几秒，随后演示用 faceting 分析数据，以及选择、重排表格列的新界面。</li>
+<li><strong>位置</strong>：这是 1.0 正式版前继续补数据导入与编辑能力的一次更新。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【投资与金融】伯克希尔宣布巴菲特去世，享年 96 岁</title><link>https://t.me/zaihuapd/45496</link><guid isPermaLink="false">8f52599d7025f2119e55f827704091ea72018392a27d49f4ffba011019807026</guid><pubDate>Tue, 01 Dec 2026 23:16:32 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 07:16:32 北京时间</small></p>
+<p>伯克希尔·哈撒韦当地时间 12 月 1 日发布讣告，公司名誉董事长沃伦·巴菲特当日去世，享年 96 岁。声明称，公司及巴菲特家族将在下一届年度股东大会上纪念他。</p>
+<p>巴菲特 1965 年接管伯克希尔，今年 9 月 18 日卸任董事长、转任名誉董事长，由其子霍华德·巴菲特接任。帖子同时转述了 11 月 10 日巴菲特「谢幕信」的内容：已捐出超过 13 亿美元伯克希尔股份，并加速向子女基金会转移遗产。</p>
+<p><small>依据订阅源摘录（原始来源为 Businesswire） · <a href="https://t.me/zaihuapd/45496">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-02 07:16:32 北京时间</small></p>
+<p>伯克希尔·哈撒韦当地时间 12 月 1 日发布讣告，公司名誉董事长沃伦·巴菲特当日去世，享年 96 岁。声明称，公司及巴菲特家族将在下一届年度股东大会上纪念他。</p>
+<p>巴菲特 1965 年接管伯克希尔，今年 9 月 18 日卸任董事长、转任名誉董事长，由其子霍华德·巴菲特接任。帖子同时转述了 11 月 10 日巴菲特「谢幕信」的内容：已捐出超过 13 亿美元伯克希尔股份，并加速向子女基金会转移遗产。</p>
+<p><small>依据订阅源摘录（原始来源为 Businesswire） · <a href="https://t.me/zaihuapd/45496">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette 1.0a46 发布：大 CSV 导入、行页列出入站多对一外键</title><link>https://simonwillison.net/2026/Dec/1/datasette-2/</link><guid isPermaLink="false">db3ba0c078de3c00e09bcd93b582a56f3df60f2b665775d10614f666c083f938</guid><pubDate>Tue, 01 Dec 2026 23:08:10 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-02 07:08:10 北京时间</small></p>
+<p>datasette 发布 <strong>1.0a46</strong>（alpha）。这一版最大的新功能是<strong>大文件 CSV 导入</strong>，作者在「降临节日历」系列的第一段视频里做了演示。</p>
+<p>此外，行页现在会列出指向该行的<strong>多对一外键</strong>记录，格式与此前的多对多关系展示类似；作者举例了 legislators 数据库中 Alexandria Ocasio-Cortez 的页面。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/datasette-2/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-02 07:08:10 北京时间</small></p>
+<p>datasette 发布 <strong>1.0a46</strong>（alpha）。这一版最大的新功能是<strong>大文件 CSV 导入</strong>，作者在「降临节日历」系列的第一段视频里做了演示。</p>
+<p>此外，行页现在会列出指向该行的<strong>多对一外键</strong>记录，格式与此前的多对多关系展示类似；作者举例了 legislators 数据库中 Alexandria Ocasio-Cortez 的页面。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/1/datasette-2/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】美国国会通过 BAAJA 基建法案：为 AI 数据中心加速供电，同时削弱环境审查</title><link>https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers</link><guid isPermaLink="false">497eb5cc99490cbdf6f4c714b2f6b10439be0fa2db3fbc9f088de227119db723</guid><pubDate>Tue, 01 Dec 2026 22:59:01 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-02 06:59:01 北京时间</small></p>
+<p>美国众议院通过《两党美国可负担性与就业法案》（BAAJA），总统特朗普预计将签署成法。法案旨在加快电力项目建设——包括为耗电巨大的 AI 数据中心供电——并抑制上涨的电费，代价是削弱沿用数十年的环境审查规则。</p>
+<ul>
+<li><strong>加速机制</strong>：法案让项目更难在法庭上被挑战，并豁免部分项目的《国家环境政策法》（NEPA）审查；即使联邦机构违反 NEPA，法院也只能要求纠正，不能叫停项目。</li>
+<li><strong>对数据中心的约束</strong>：大型数据中心需按「and pricing」模式为现有基础设施和新增输电线路付费，开工前要向电力公司提供财务保证，即使数据中心提前关闭也要承担未付清的基础设施成本；电力公司须披露对数据中心的售电情况。</li>
+<li><strong>两方评估</strong>：智库 Resources for the Future 建模称，到 2041 年平均发电成本最多下降 7%；Rhodium Group 估算到 2040 年家庭电费每年减少 50–78 美元。NRDC 则认为这是「过去 50 年最剧烈的环境法倒退」，并称若政府继续压制可再生能源，法案最终会带来更多温室气体排放。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-02 06:59:01 北京时间</small></p>
+<p>美国众议院通过《两党美国可负担性与就业法案》（BAAJA），总统特朗普预计将签署成法。法案旨在加快电力项目建设——包括为耗电巨大的 AI 数据中心供电——并抑制上涨的电费，代价是削弱沿用数十年的环境审查规则。</p>
+<ul>
+<li><strong>加速机制</strong>：法案让项目更难在法庭上被挑战，并豁免部分项目的《国家环境政策法》（NEPA）审查；即使联邦机构违反 NEPA，法院也只能要求纠正，不能叫停项目。</li>
+<li><strong>对数据中心的约束</strong>：大型数据中心需按「and pricing」模式为现有基础设施和新增输电线路付费，开工前要向电力公司提供财务保证，即使数据中心提前关闭也要承担未付清的基础设施成本；电力公司须披露对数据中心的售电情况。</li>
+<li><strong>两方评估</strong>：智库 Resources for the Future 建模称，到 2041 年平均发电成本最多下降 7%；Rhodium Group 估算到 2040 年家庭电费每年减少 50–78 美元。NRDC 则认为这是「过去 50 年最剧烈的环境法倒退」，并称若政府继续压制可再生能源，法案最终会带来更多温室气体排放。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】黄仁勋本周首场国会质询结束：四名议员闭门问询数小时，出口管制与 Megaspeed 调查受追问</title><link>https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill</link><guid isPermaLink="false">6886bc3d95dd0aaab12f0dcdeee1cffa7451a9848f2fe6d223ea333ca7b5b004</guid><pubDate>Tue, 01 Dec 2026 22:53:54 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-02 06:53:54 北京时间</small></p>
+<p><strong>前情提要</strong></p>
+<p>黄仁勋 12 月 1 日在国会闭门听证的开场陈述中为婚外情道歉，称「我犯了严重错误」，并否认向 Alice Huang 提供敏感信息、称 Megaspeed 未向中国转运芯片。此前有报道称，Megaspeed 记录了 133 亿美元的英伟达 AI 硬件合同，美国司法部与商务部正对其展开调查。</p>
+<p><strong>本次进展</strong></p>
+<p>The Verge 报道，黄仁勋在本周首场质询中接受众议院外交事务委员会与中国委员会的四名主席/首席成员闭门问询数小时。记者在入场时追问英伟达对 AI 芯片出口管制的合规情况，以及与他本人相关、涉及疑似中国情报人员 Alice Huang 的国家安全疑虑。会后议员大多拒绝向记者置评；众议院情报委员会退出原本的联合问询，可能另行举行机密简报。民主党议员 Gabe Amo 质疑黄仁勋的辩解，并指出英伟达到几天前才设立首席合规官。</p>
+<p><strong>接下来看什么</strong></p>
+<p>问询文字记录预计最快周三公布；英伟达总法律顾问 Tim Teter 同日接受同类问询；黄仁勋周四将在参议院银行委员会公开作证。Megaspeed 调查与英伟达出口合规的后续证据，是判断这场听证影响的关键。</p>
+<p><small>依据订阅源正文，另核对 The Verge 报道全文 · <a href="https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-02 06:53:54 北京时间</small></p>
+<p><strong>前情提要</strong></p>
+<p>黄仁勋 12 月 1 日在国会闭门听证的开场陈述中为婚外情道歉，称「我犯了严重错误」，并否认向 Alice Huang 提供敏感信息、称 Megaspeed 未向中国转运芯片。此前有报道称，Megaspeed 记录了 133 亿美元的英伟达 AI 硬件合同，美国司法部与商务部正对其展开调查。</p>
+<p><strong>本次进展</strong></p>
+<p>The Verge 报道，黄仁勋在本周首场质询中接受众议院外交事务委员会与中国委员会的四名主席/首席成员闭门问询数小时。记者在入场时追问英伟达对 AI 芯片出口管制的合规情况，以及与他本人相关、涉及疑似中国情报人员 Alice Huang 的国家安全疑虑。会后议员大多拒绝向记者置评；众议院情报委员会退出原本的联合问询，可能另行举行机密简报。民主党议员 Gabe Amo 质疑黄仁勋的辩解，并指出英伟达到几天前才设立首席合规官。</p>
+<p><strong>接下来看什么</strong></p>
+<p>问询文字记录预计最快周三公布；英伟达总法律顾问 Tim Teter 同日接受同类问询；黄仁勋周四将在参议院银行委员会公开作证。Megaspeed 调查与英伟达出口合规的后续证据，是判断这场听证影响的关键。</p>
+<p><small>依据订阅源正文，另核对 The Verge 报道全文 · <a href="https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】谷歌允许用户保留搜索历史的同时拒绝数据用于 AI 训练</title><link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link><guid isPermaLink="false">b49585765b2b106b39108c7a505fddc9aac64ccde6d867b965f839d7c0f8466f</guid><pubDate>Tue, 01 Dec 2026 22:15:33 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-02 06:15:33 北京时间</small></p>
+<p>谷歌正在推出一项新设置：用户可以保留「搜索服务历史记录」，同时拒绝让后续活动数据用于训练生成式 AI 模型。这是对今年早些时候政策的逆转——当时要阻止 AI 训练，只能关闭搜索服务历史。</p>
+<ul>
+<li><strong>适用范围</strong>：新开关覆盖 Google 搜索、地图、购物等服务；设置将在未来几个月内面向全球逐步推出，入口在「搜索服务历史记录」页面。</li>
+<li><strong>保留的功能</strong>：不开 AI 训练后，用户仍可保留自动补全、回看过去搜索记录等个性化功能。</li>
+<li><strong>边界</strong>：The Verge 称该消息此前由 TechCrunch 报道，谷歌博客给出了设置说明；具体上线时间表尚未公布。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-02 06:15:33 北京时间</small></p>
+<p>谷歌正在推出一项新设置：用户可以保留「搜索服务历史记录」，同时拒绝让后续活动数据用于训练生成式 AI 模型。这是对今年早些时候政策的逆转——当时要阻止 AI 训练，只能关闭搜索服务历史。</p>
+<ul>
+<li><strong>适用范围</strong>：新开关覆盖 Google 搜索、地图、购物等服务；设置将在未来几个月内面向全球逐步推出，入口在「搜索服务历史记录」页面。</li>
+<li><strong>保留的功能</strong>：不开 AI 训练后，用户仍可保留自动补全、回看过去搜索记录等个性化功能。</li>
+<li><strong>边界</strong>：The Verge 称该消息此前由 TechCrunch 报道，谷歌博客给出了设置说明；具体上线时间表尚未公布。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（5 条）</title><guid isPermaLink="false">unselected-505eabe1f717530f7d694e89d1db0a1db145508ec1cf0f418236d2e68ea874cc</guid><pubDate>Wed, 02 Dec 2026 01:24:14 GMT</pubDate><description><![CDATA[<p><strong>【AI 应用】Claude 已适配 Apple Watch</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 09:24:14 北京时间 · <a href="https://t.me/zaihuapd/45499">原文</a></small></p>
+<p><strong>【产业与科技发展】极客早知道：B 站推 AI 开源先锋计划，PICO Space Pro 今日发布，小鹏称 IRON 出口计划不变</strong><br />
+<small>极客公园-GeekPark · 2026-12-02 08:26:51 北京时间 · <a href="http://www.geekpark.net/news/374758">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-02：Ai2 开源 DR Tulu 2 深度研究智能体，Gemini 4 求解 3D Hadwiger 覆盖猜想</strong><br />
+<small>AIHOT AI 日报 · 2026-12-02 08:00:20 北京时间 · <a href="https://aihot.news/daily/2026-12-02">原文</a></small></p>
+<p><strong>【产业与科技发展】Itch.io 在 Steam 取消 2 月新品节次日宣布举办未发行游戏节</strong><br />
+<small>The Verge · 2026-12-02 06:30:58 北京时间 · <a href="https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest">原文</a></small></p>
+<p><strong>【开发工具】ProcHub v0.9.0：断电不丢进程列表，配置可跨设备导入导出</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-01 21:38:01 北京时间 · <a href="https://www.oschina.net/news/503962">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 应用】Claude 已适配 Apple Watch</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 09:24:14 北京时间 · <a href="https://t.me/zaihuapd/45499">原文</a></small></p>
+<p><strong>【产业与科技发展】极客早知道：B 站推 AI 开源先锋计划，PICO Space Pro 今日发布，小鹏称 IRON 出口计划不变</strong><br />
+<small>极客公园-GeekPark · 2026-12-02 08:26:51 北京时间 · <a href="http://www.geekpark.net/news/374758">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-02：Ai2 开源 DR Tulu 2 深度研究智能体，Gemini 4 求解 3D Hadwiger 覆盖猜想</strong><br />
+<small>AIHOT AI 日报 · 2026-12-02 08:00:20 北京时间 · <a href="https://aihot.news/daily/2026-12-02">原文</a></small></p>
+<p><strong>【产业与科技发展】Itch.io 在 Steam 取消 2 月新品节次日宣布举办未发行游戏节</strong><br />
+<small>The Verge · 2026-12-02 06:30:58 北京时间 · <a href="https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest">原文</a></small></p>
+<p><strong>【开发工具】ProcHub v0.9.0：断电不丢进程列表，配置可跨设备导入导出</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-01 21:38:01 北京时间 · <a href="https://www.oschina.net/news/503962">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
