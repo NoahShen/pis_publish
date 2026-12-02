@@ -4443,5 +4443,86 @@
 <small>少数派 · 2026-12-02 17:31:00 北京时间 · <a href="https://sspai.com/post/119918">原文</a></small></p>
 <p><strong>【AI 应用】巡影：开源 AI 影视搜片、转存与自动追更工具，内置 Agent API</strong><br />
 <small>小众软件 · 2026-12-02 17:22:18 北京时间 · <a href="https://www.appinn.com/mediaryscout/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Google 发布 Gemini 4 Live 语音模型：称响应快三倍，向开发者开放「主动视频」</title><link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link><guid isPermaLink="false">88c812175f1a377bf278511d1acd8b2be0ca59a16af3efa5a4263b421aa68377</guid><pubDate>Wed, 02 Dec 2026 19:01:43 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-03 03:01:43 北京时间</small></p>
+<p>Google 发布 <strong>Gemini 4 Live</strong>，称其响应速度是上一代语音模型的三倍。随这次更新，Google 向开发者开放 <strong>「主动视频」（proactive video）</strong>选项：模型可分析实时摄像头画面或屏幕，在画面出现变化时主动提醒，而不必等用户先提问。</p>
+<ul>
+<li><strong>开放范围</strong>：主动视频现可在 Google AI Studio 与 Gemini Live API 中使用，供开发者构建「在恰当时机主动介入」的实时助手。</li>
+<li><strong>试用方</strong>：为盲人与低视力用户提供远程视觉解读的 Aira 已在试用，用它将用户周围环境描述出来、识别进入画面的物体。</li>
+<li><strong>翻译</strong>：Gemini 4 Live Translate 同步更新，Google 称翻译等待时间从 3 秒以上降到 2 秒。</li>
+<li><strong>可调项</strong>：开发者可调整思考层级，简单请求更快回答、多步提示则多花时间；模型在后台处理时保持对话自然。开发者可选 2000 多种预设声音，Gemini 应用内提供美国、英国、印度、印度尼西亚、韩国、巴西的本地口音。</li>
+<li><strong>上线位置</strong>：Gemini 4 Live 现已在 Gemini 应用与 Search Live 中可用；Live Translate 将进入 Android 与 iOS 的 Google 翻译应用。两模型的音频都带 SynthID 水印，标记为 AI 生成。</li>
+<li><strong>时间点</strong>：更新赶在 12 月 10 日 Google 智能眼镜发布之前；Search Live 也将在未来几周加入语音回答，与屏幕文字、图像并列。</li>
+</ul>
+<p><small>依据订阅源全文 · <a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-03 03:01:43 北京时间</small></p>
+<p>Google 发布 <strong>Gemini 4 Live</strong>，称其响应速度是上一代语音模型的三倍。随这次更新，Google 向开发者开放 <strong>「主动视频」（proactive video）</strong>选项：模型可分析实时摄像头画面或屏幕，在画面出现变化时主动提醒，而不必等用户先提问。</p>
+<ul>
+<li><strong>开放范围</strong>：主动视频现可在 Google AI Studio 与 Gemini Live API 中使用，供开发者构建「在恰当时机主动介入」的实时助手。</li>
+<li><strong>试用方</strong>：为盲人与低视力用户提供远程视觉解读的 Aira 已在试用，用它将用户周围环境描述出来、识别进入画面的物体。</li>
+<li><strong>翻译</strong>：Gemini 4 Live Translate 同步更新，Google 称翻译等待时间从 3 秒以上降到 2 秒。</li>
+<li><strong>可调项</strong>：开发者可调整思考层级，简单请求更快回答、多步提示则多花时间；模型在后台处理时保持对话自然。开发者可选 2000 多种预设声音，Gemini 应用内提供美国、英国、印度、印度尼西亚、韩国、巴西的本地口音。</li>
+<li><strong>上线位置</strong>：Gemini 4 Live 现已在 Gemini 应用与 Search Live 中可用；Live Translate 将进入 Android 与 iOS 的 Google 翻译应用。两模型的音频都带 SynthID 水印，标记为 AI 生成。</li>
+<li><strong>时间点</strong>：更新赶在 12 月 10 日 Google 智能眼镜发布之前；Search Live 也将在未来几周加入语音回答，与屏幕文字、图像并列。</li>
+</ul>
+<p><small>依据订阅源全文 · <a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Blog | Growth Engineer】超越 Coding Agent：重新构建一个持续运转的 Loop 软件工厂</title><link>http://www.phodal.com/blog/software-factory-beyond-coding-agent/</link><guid isPermaLink="false">f045088074c6c0da756be42e1d1e8d685b08e88829768fdc3d4cbbfa0030ac04</guid><pubDate>Wed, 02 Dec 2026 14:25:00 GMT</pubDate><description><![CDATA[<p><small>Blog | Growth Engineer · 2026-12-02 22:25:00 北京时间</small></p>
+<p>作者从 AutoDev、Qoder 到 Routa 的实践出发，提出 Coding Agent 正变成可接入、可替换、可组合的通用生产能力，真正的问题因此从「Agent 能不能把代码改对」转向<strong>如何组织这种生产力</strong>。</p>
+<ul>
+<li><strong>换了动力系统，还没重排工厂</strong>：借用 20 世纪初美国工厂从蒸汽传动轴换成电动机、却因沿用旧布局而没有提效的历史，作者指出今天把 Agent 塞进 IDE、PR 评审与 CI/CD，任务仍由同一个人分派、PR 仍等同一人评审，写得越快评审队列越长。真正的瓶颈转移到可信交付：哪些成果值得上生产、能否及时终止无价值的工作、能否验证大量并行的变更。</li>
+<li><strong>Managed Agent</strong>：在 Routa 里通过 ACP 等协议接入不同 Agent，平台负责任务管理、角色分工、Harness，Coding Agent 从产品变成可调度的执行能力；产品重心从对话转向任务，平台管理环境、上下文、权限、状态、异常与结果验证——作者类比 Kubernetes 与容器的关系。</li>
+<li><strong>三种上下文</strong>：任务上下文（完成一次具体任务需要什么）、职责上下文（长期履行岗位职责要积累什么，如架构约束、历史决策）、项目上下文（多角色共享的目标、需求与交付历史）。「Task 定义一次工作，Responsibility 定义长期职责，Project 连接不同角色」。</li>
+<li><strong>Spec 当生产订单</strong>：不照搬 Kiro、SDD 那套完整阶段与文档流程，只要求写清生产目标、生产边界与交付标准（例如勾选十份报告、两份无导出权限时是整体失败还是导出八份并说明跳过），由工厂决定怎么生产。</li>
+<li><strong>闭环反馈</strong>：验证产生信任（在真实环境跑，收集日志、截图与运行结果作为可检查证据）；指标衡量结果（看验收通过率、变更回退率与人工返工，而不是 token、代码行和 PR 数）；反馈调整自治（表现稳定的环节扩大自治，风险高的保留人工检查）。</li>
+</ul>
+<p>作者的落点很具体：过去一次失败的测试只让眼前这个 PR 亮红灯，现在它还能让另一个正在埋头写代码的 Agent 停下来。</p>
+<p><small>依据订阅源摘录，另核对博客全文 · <a href="http://www.phodal.com/blog/software-factory-beyond-coding-agent/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Blog | Growth Engineer · 2026-12-02 22:25:00 北京时间</small></p>
+<p>作者从 AutoDev、Qoder 到 Routa 的实践出发，提出 Coding Agent 正变成可接入、可替换、可组合的通用生产能力，真正的问题因此从「Agent 能不能把代码改对」转向<strong>如何组织这种生产力</strong>。</p>
+<ul>
+<li><strong>换了动力系统，还没重排工厂</strong>：借用 20 世纪初美国工厂从蒸汽传动轴换成电动机、却因沿用旧布局而没有提效的历史，作者指出今天把 Agent 塞进 IDE、PR 评审与 CI/CD，任务仍由同一个人分派、PR 仍等同一人评审，写得越快评审队列越长。真正的瓶颈转移到可信交付：哪些成果值得上生产、能否及时终止无价值的工作、能否验证大量并行的变更。</li>
+<li><strong>Managed Agent</strong>：在 Routa 里通过 ACP 等协议接入不同 Agent，平台负责任务管理、角色分工、Harness，Coding Agent 从产品变成可调度的执行能力；产品重心从对话转向任务，平台管理环境、上下文、权限、状态、异常与结果验证——作者类比 Kubernetes 与容器的关系。</li>
+<li><strong>三种上下文</strong>：任务上下文（完成一次具体任务需要什么）、职责上下文（长期履行岗位职责要积累什么，如架构约束、历史决策）、项目上下文（多角色共享的目标、需求与交付历史）。「Task 定义一次工作，Responsibility 定义长期职责，Project 连接不同角色」。</li>
+<li><strong>Spec 当生产订单</strong>：不照搬 Kiro、SDD 那套完整阶段与文档流程，只要求写清生产目标、生产边界与交付标准（例如勾选十份报告、两份无导出权限时是整体失败还是导出八份并说明跳过），由工厂决定怎么生产。</li>
+<li><strong>闭环反馈</strong>：验证产生信任（在真实环境跑，收集日志、截图与运行结果作为可检查证据）；指标衡量结果（看验收通过率、变更回退率与人工返工，而不是 token、代码行和 PR 数）；反馈调整自治（表现稳定的环节扩大自治，风险高的保留人工检查）。</li>
+</ul>
+<p>作者的落点很具体：过去一次失败的测试只让眼前这个 PR 亮红灯，现在它还能让另一个正在埋头写代码的 Agent 停下来。</p>
+<p><small>依据订阅源摘录，另核对博客全文 · <a href="http://www.phodal.com/blog/software-factory-beyond-coding-agent/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（10 条）</title><guid isPermaLink="false">unselected-9a49a436636b84cbe13087ed68486add6bad03315ccdd3a1e6b7397457448150</guid><pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】OpenAI 研究：企业用户对大型推理模型的周请求量七个月增至 3.5 倍</strong><br />
+<small>OpenAI News · 2026-12-03 04:00:00 北京时间 · <a href="https://openai.com/index/the-demand-for-frontier-intelligence">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 模型可经 AWS AI Factories 在客户自有数据中心运行</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 03:49:17 北京时间 · <a href="https://t.me/zaihuapd/45521">原文</a></small></p>
+<p><strong>【软件工程】GitHub Actions 发生重大故障，官方称与数据库有关、正部署修复</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 02:19:02 北京时间 · <a href="https://t.me/zaihuapd/45520">原文</a></small></p>
+<p><strong>【产业与科技发展】Twitch CEO Dan Clancy 宣布卸任，未公布继任者</strong><br />
+<small>The Verge · 2026-12-03 01:47:21 北京时间 · <a href="https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down">原文</a></small></p>
+<p><strong>【软件工程】Mastodon 发布 5.0 改版：弹出式发帖框、Inter 字体与可选主题色</strong><br />
+<small>The Verge · 2026-12-03 01:42:27 北京时间 · <a href="https://www.theverge.com/tech/1048839/mastodon-redesign-5-update">原文</a></small></p>
+<p><strong>【人工智能】Instagram 将未标注的写实 AI 内容排除出推荐</strong><br />
+<small>The Verge · 2026-12-03 00:00:00 北京时间 · <a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked">原文</a></small></p>
+<p><strong>【产业与科技发展】京东方或在苹果批准前投产 11 英寸 iPad Air OLED 面板</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 23:45:35 北京时间 · <a href="https://t.me/zaihuapd/45519">原文</a></small></p>
+<p><strong>【软件工程】Proton 推出永久免费的团队密码管理器，上限 30 人</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 22:02:46 北京时间 · <a href="https://t.me/zaihuapd/45517">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 与 Salesforce 扩大合作，把销售等工作流接入 ChatGPT 与 dots</strong><br />
+<small>OpenAI News · 2026-12-02 09:05:00 北京时间 · <a href="https://openai.com/index/expanding-our-salesforce-partnership">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 把 dots 扩展到全球 ChatGPT Plus 用户</strong><br />
+<small>OpenAI News · 2026-12-02 08:00:00 北京时间 · <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】OpenAI 研究：企业用户对大型推理模型的周请求量七个月增至 3.5 倍</strong><br />
+<small>OpenAI News · 2026-12-03 04:00:00 北京时间 · <a href="https://openai.com/index/the-demand-for-frontier-intelligence">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 模型可经 AWS AI Factories 在客户自有数据中心运行</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 03:49:17 北京时间 · <a href="https://t.me/zaihuapd/45521">原文</a></small></p>
+<p><strong>【软件工程】GitHub Actions 发生重大故障，官方称与数据库有关、正部署修复</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 02:19:02 北京时间 · <a href="https://t.me/zaihuapd/45520">原文</a></small></p>
+<p><strong>【产业与科技发展】Twitch CEO Dan Clancy 宣布卸任，未公布继任者</strong><br />
+<small>The Verge · 2026-12-03 01:47:21 北京时间 · <a href="https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down">原文</a></small></p>
+<p><strong>【软件工程】Mastodon 发布 5.0 改版：弹出式发帖框、Inter 字体与可选主题色</strong><br />
+<small>The Verge · 2026-12-03 01:42:27 北京时间 · <a href="https://www.theverge.com/tech/1048839/mastodon-redesign-5-update">原文</a></small></p>
+<p><strong>【人工智能】Instagram 将未标注的写实 AI 内容排除出推荐</strong><br />
+<small>The Verge · 2026-12-03 00:00:00 北京时间 · <a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked">原文</a></small></p>
+<p><strong>【产业与科技发展】京东方或在苹果批准前投产 11 英寸 iPad Air OLED 面板</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 23:45:35 北京时间 · <a href="https://t.me/zaihuapd/45519">原文</a></small></p>
+<p><strong>【软件工程】Proton 推出永久免费的团队密码管理器，上限 30 人</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 22:02:46 北京时间 · <a href="https://t.me/zaihuapd/45517">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 与 Salesforce 扩大合作，把销售等工作流接入 ChatGPT 与 dots</strong><br />
+<small>OpenAI News · 2026-12-02 09:05:00 北京时间 · <a href="https://openai.com/index/expanding-our-salesforce-partnership">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 把 dots 扩展到全球 ChatGPT Plus 用户</strong><br />
+<small>OpenAI News · 2026-12-02 08:00:00 北京时间 · <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
