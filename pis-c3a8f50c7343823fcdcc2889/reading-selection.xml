@@ -4355,5 +4355,93 @@
 <small>雷锋网 · 2026-12-02 12:51:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/yzlMjBtan9KPFoaC.html">原文</a></small></p>
 <p><strong>【产业与科技发展】李斌谈蔚来 2027 年：近 200 家三品牌共店，AI 经营效率目标 15%</strong><br />
 <small>雷锋网 · 2026-12-02 12:23:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Kotlin 2.5.0 发布，Kotlin/Wasm 转为稳定</title><link>https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/</link><guid isPermaLink="false">8076aeedfa9f27f8a03f1b23340f36b864524590c854687dd7a60548a3bb40f9</guid><pubDate>Wed, 02 Dec 2026 12:15:24 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-02 20:15:24 北京时间</small></p>
+<p>Kotlin 2.5.0 正式发布，这一版最受关注的变化是 <strong>Kotlin/Wasm 进入 Stable</strong>；此外语言、标准库与各平台目标都有一批更新。</p>
+<ul>
+<li><strong>语言</strong>：only-syntax 模式下的名称式解构（name-based destructuring）转稳定；新增未使用返回值检查器；编译期常量得到改进。</li>
+<li><strong>标准库</strong>：新增一批实验函数，用于简化 if 表达式的常见写法；实验性支持 Unicode 码点。</li>
+<li><strong>Kotlin/JVM</strong>：支持 Java 28。</li>
+<li><strong>Kotlin/Native</strong>：Swift export 进入 Beta，并提供新的 DSL。</li>
+<li><strong>Kotlin Multiplatform</strong>：多平台库采用新的发布格式。</li>
+<li><strong>Kotlin/JS</strong>：支持 es2020 目标。</li>
+<li><strong>编译器</strong>：klib 编译期间的 inline 函数行为更一致。</li>
+</ul>
+<p>升级方式：把 IDE 更新到最新版后，在构建脚本里把 Kotlin 版本改为 2.5.0；需要命令行编译器可从 GitHub 发布页下载。JetBrains 同时上线了月度《Kotlin 安全通讯》，汇总 Kotlin 及生态的安全修复。</p>
+<p><small>依据订阅源全文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-02 20:15:24 北京时间</small></p>
+<p>Kotlin 2.5.0 正式发布，这一版最受关注的变化是 <strong>Kotlin/Wasm 进入 Stable</strong>；此外语言、标准库与各平台目标都有一批更新。</p>
+<ul>
+<li><strong>语言</strong>：only-syntax 模式下的名称式解构（name-based destructuring）转稳定；新增未使用返回值检查器；编译期常量得到改进。</li>
+<li><strong>标准库</strong>：新增一批实验函数，用于简化 if 表达式的常见写法；实验性支持 Unicode 码点。</li>
+<li><strong>Kotlin/JVM</strong>：支持 Java 28。</li>
+<li><strong>Kotlin/Native</strong>：Swift export 进入 Beta，并提供新的 DSL。</li>
+<li><strong>Kotlin Multiplatform</strong>：多平台库采用新的发布格式。</li>
+<li><strong>Kotlin/JS</strong>：支持 es2020 目标。</li>
+<li><strong>编译器</strong>：klib 编译期间的 inline 函数行为更一致。</li>
+</ul>
+<p>升级方式：把 IDE 更新到最新版后，在构建脚本里把 Kotlin 版本改为 2.5.0；需要命令行编译器可从 GitHub 发布页下载。JetBrains 同时上线了月度《Kotlin 安全通讯》，汇总 Kotlin 及生态的安全修复。</p>
+<p><small>依据订阅源全文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】magpie-remote：给 magpie 做的原生 iOS / iPadOS 控制中心</title><link>https://t.me/lover_links/9984</link><guid isPermaLink="false">cad26715bda197cd4117c8d215f58372f67d331f081a5bf9d59572700a3623f3</guid><pubDate>Wed, 02 Dec 2026 12:08:45 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-02 20:08:45 北京时间</small></p>
+<p>频道转发一个 GitHub 项目：<strong>zxfccmm4/magpie-remote</strong>，为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心，可以管理 Provider、路由、用量、会话与插件。</p>
+<p>项目用 SwiftUI 与 Liquid Glass 界面实现，标注零第三方依赖。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9984">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-02 20:08:45 北京时间</small></p>
+<p>频道转发一个 GitHub 项目：<strong>zxfccmm4/magpie-remote</strong>，为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心，可以管理 Provider、路由、用量、会话与插件。</p>
+<p>项目用 SwiftUI 与 Liquid Glass 界面实现，标注零第三方依赖。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9984">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Kotlin 2.5.0 的 full value class：Alpha 阶段，JDK 28 起可编译为 JVM value class</title><link>https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</link><guid isPermaLink="false">b76ddd80c07db0345dbb466785af1132722ad33f417e708578c33df3becb9953</guid><pubDate>Wed, 02 Dec 2026 11:35:32 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-02 19:35:32 北京时间</small></p>
+<p>Kotlin 2.5.0 引入完整的 value class（full value classes），目前处于 <strong>Alpha</strong>：官方明确说还不适合生产，接口可能变化，建议先在玩具项目里试用。</p>
+<ul>
+<li><strong>定义</strong>：主属性数量不受限制的不可变类，语法与 data class 几乎一样，只把 data 换成 value；除主属性外不允许有带 backing field 的属性，其他属性必须是计算属性。</li>
+<li><strong>编译器生成物更少</strong>：只生成 equals()、hashCode() 与 toString()，不生成 copy() 和 componentN()；解构改用名称匹配而非位置匹配（名称式解构自 2.5.0 起在 only-syntax 模式稳定）。</li>
+<li><strong>与 Valhalla 的关系</strong>：JDK 28 起可把 Kotlin value class 编译成 JVM value class 以获得 Valhalla 的性能收益；但 full value class 本身在所有平台与旧 JDK 上都可用。两个开关分别是 <code>-Xfull-value-classes</code> 与 <code>-Xvalhalla-value-classes</code>，后者编译和运行都需要 JDK 28 及以上。</li>
+<li><strong>还在路上的部分</strong>：易用的不可变更新语法（copy properties）计划在 Kotlin 2.6.0 出首个 Alpha；2.5.20 起 inline value class 可在统一 inline 修饰符下跨平台使用，并新增 @WillBecomeValue 迁移标注；身份、相等性与 lambda 捕获的更好诊断从 2.5.20 起提供，2.5.0 已可用 <code>-Xstrict-equality-for-structural-classes</code> 收紧结构类的相等比较。</li>
+</ul>
+<p><small>依据订阅源全文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-02 19:35:32 北京时间</small></p>
+<p>Kotlin 2.5.0 引入完整的 value class（full value classes），目前处于 <strong>Alpha</strong>：官方明确说还不适合生产，接口可能变化，建议先在玩具项目里试用。</p>
+<ul>
+<li><strong>定义</strong>：主属性数量不受限制的不可变类，语法与 data class 几乎一样，只把 data 换成 value；除主属性外不允许有带 backing field 的属性，其他属性必须是计算属性。</li>
+<li><strong>编译器生成物更少</strong>：只生成 equals()、hashCode() 与 toString()，不生成 copy() 和 componentN()；解构改用名称匹配而非位置匹配（名称式解构自 2.5.0 起在 only-syntax 模式稳定）。</li>
+<li><strong>与 Valhalla 的关系</strong>：JDK 28 起可把 Kotlin value class 编译成 JVM value class 以获得 Valhalla 的性能收益；但 full value class 本身在所有平台与旧 JDK 上都可用。两个开关分别是 <code>-Xfull-value-classes</code> 与 <code>-Xvalhalla-value-classes</code>，后者编译和运行都需要 JDK 28 及以上。</li>
+<li><strong>还在路上的部分</strong>：易用的不可变更新语法（copy properties）计划在 Kotlin 2.6.0 出首个 Alpha；2.5.20 起 inline value class 可在统一 inline 修饰符下跨平台使用，并新增 @WillBecomeValue 迁移标注；身份、相等性与 lambda 捕获的更好诊断从 2.5.20 起提供，2.5.0 已可用 <code>-Xstrict-equality-for-structural-classes</code> 收紧结构类的相等比较。</li>
+</ul>
+<p><small>依据订阅源全文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（10 条）</title><guid isPermaLink="false">unselected-d8e3de9d028b9cd6b69507d9dfe1a3c770461f73fec99e509ec8e737f41304e8</guid><pubDate>Wed, 02 Dec 2026 12:27:57 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】Google 在搜索、Discover 与 AI Mode 推出统一的「收藏」来源功能</strong><br />
+<small>The Verge · 2026-12-02 20:27:57 北京时间 · <a href="https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries">原文</a></small></p>
+<p><strong>【宏观与社会】美国 2026 年总人口或出现 1790 年有统计以来首次年度下降</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 19:59:19 北京时间 · <a href="https://t.me/zaihuapd/45515">原文</a></small></p>
+<p><strong>【人工智能】小米发布具身多视角生成与编辑模型 Xiaomi-Robotics-U1</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 19:42:28 北京时间 · <a href="https://t.me/zaihuapd/45514">原文</a></small></p>
+<p><strong>【人工智能】谷歌 DeepMind 开源细胞反应预测模型 CellGemma</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-02 19:14:28 北京时间 · <a href="https://www.oschina.net/news/504003/google-deepmind-cellgemma">原文</a></small></p>
+<p><strong>【软件工程】壁纸引擎创意工坊被指出现伪装成壁纸的 EXE，投稿称各分区均遭入侵</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 19:06:14 北京时间 · <a href="https://t.me/zaihuapd/45513">原文</a></small></p>
+<p><strong>【产业与科技发展】中科院空天院完成 1 Tbps 激光通信实验，称刷新国内速率纪录</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 18:40:09 北京时间 · <a href="https://t.me/zaihuapd/45512">原文</a></small></p>
+<p><strong>【产业与科技发展】富士发布 X-T6：40.2MP 传感器加入白色像素改善低光对焦</strong><br />
+<small>The Verge · 2026-12-02 18:00:00 北京时间 · <a href="https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor">原文</a></small></p>
+<p><strong>【开发工具】OpenCode 相关团队为编程 Agent 定制开源等宽字体 OpenMono</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-02 17:59:41 北京时间 · <a href="https://www.oschina.net/news/504002">原文</a></small></p>
+<p><strong>【开发工具】Windows 11 新版搜索与运行对话框可手动提前启用</strong><br />
+<small>少数派 · 2026-12-02 17:31:00 北京时间 · <a href="https://sspai.com/post/119918">原文</a></small></p>
+<p><strong>【AI 应用】巡影：开源 AI 影视搜片、转存与自动追更工具，内置 Agent API</strong><br />
+<small>小众软件 · 2026-12-02 17:22:18 北京时间 · <a href="https://www.appinn.com/mediaryscout/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】Google 在搜索、Discover 与 AI Mode 推出统一的「收藏」来源功能</strong><br />
+<small>The Verge · 2026-12-02 20:27:57 北京时间 · <a href="https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries">原文</a></small></p>
+<p><strong>【宏观与社会】美国 2026 年总人口或出现 1790 年有统计以来首次年度下降</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 19:59:19 北京时间 · <a href="https://t.me/zaihuapd/45515">原文</a></small></p>
+<p><strong>【人工智能】小米发布具身多视角生成与编辑模型 Xiaomi-Robotics-U1</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 19:42:28 北京时间 · <a href="https://t.me/zaihuapd/45514">原文</a></small></p>
+<p><strong>【人工智能】谷歌 DeepMind 开源细胞反应预测模型 CellGemma</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-02 19:14:28 北京时间 · <a href="https://www.oschina.net/news/504003/google-deepmind-cellgemma">原文</a></small></p>
+<p><strong>【软件工程】壁纸引擎创意工坊被指出现伪装成壁纸的 EXE，投稿称各分区均遭入侵</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 19:06:14 北京时间 · <a href="https://t.me/zaihuapd/45513">原文</a></small></p>
+<p><strong>【产业与科技发展】中科院空天院完成 1 Tbps 激光通信实验，称刷新国内速率纪录</strong><br />
+<small>在花🎗️科技圈 · 2026-12-02 18:40:09 北京时间 · <a href="https://t.me/zaihuapd/45512">原文</a></small></p>
+<p><strong>【产业与科技发展】富士发布 X-T6：40.2MP 传感器加入白色像素改善低光对焦</strong><br />
+<small>The Verge · 2026-12-02 18:00:00 北京时间 · <a href="https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor">原文</a></small></p>
+<p><strong>【开发工具】OpenCode 相关团队为编程 Agent 定制开源等宽字体 OpenMono</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-02 17:59:41 北京时间 · <a href="https://www.oschina.net/news/504002">原文</a></small></p>
+<p><strong>【开发工具】Windows 11 新版搜索与运行对话框可手动提前启用</strong><br />
+<small>少数派 · 2026-12-02 17:31:00 北京时间 · <a href="https://sspai.com/post/119918">原文</a></small></p>
+<p><strong>【AI 应用】巡影：开源 AI 影视搜片、转存与自动追更工具，内置 Agent API</strong><br />
+<small>小众软件 · 2026-12-02 17:22:18 北京时间 · <a href="https://www.appinn.com/mediaryscout/">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
