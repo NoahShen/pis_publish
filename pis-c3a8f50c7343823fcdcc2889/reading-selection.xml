@@ -4582,5 +4582,97 @@
 <small>The Verge · 2026-12-03 07:04:30 北京时间 · <a href="https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs">原文</a></small></p>
 <p><strong>【软件工程】Google Meet 网页版上线统一「Capturing」录制提示徽标</strong><br />
 <small>The Verge · 2026-12-03 06:02:39 北京时间 · <a href="https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】引用 Matthew Prince：应尽快把加密系统迁移到后量子（后 AI）标准</title><link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link><guid isPermaLink="false">11add05f5180710a48574d411e1e5175b20337776fd3401590051a04b394667f</guid><pubDate>Thu, 03 Dec 2026 05:06:41 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-03 13:06:41 北京时间</small></p>
+<p>Simon Willison 摘录 Cloudflare CEO Matthew Prince 对八家公司后量子密码联合声明的评论：</p>
+<blockquote><p>「不要忽视这件事，不要低估它。是的，我们听取了某种简报。是的，这是件大事。不，我们还不能给出全部细节。但把加密系统迁移到后量子（也许更合适的说法是『后 AI』）标准已经十分紧迫。」</p></blockquote>
+<p>该条目标签涵盖 apple、anthropic、encryption、openai、oracle、microsoft、security、google、ai-security-research、amazon、cloudflare。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/3/matthew-prince/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-03 13:06:41 北京时间</small></p>
+<p>Simon Willison 摘录 Cloudflare CEO Matthew Prince 对八家公司后量子密码联合声明的评论：</p>
+<blockquote><p>「不要忽视这件事，不要低估它。是的，我们听取了某种简报。是的，这是件大事。不，我们还不能给出全部细节。但把加密系统迁移到后量子（也许更合适的说法是『后 AI』）标准已经十分紧迫。」</p></blockquote>
+<p>该条目标签涵盖 apple、anthropic、encryption、openai、oracle、microsoft、security、google、ai-security-research、amazon、cloudflare。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/3/matthew-prince/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】谷歌扩大封禁可疑 Gemini 账号，拟增加反蒸馏措施</title><link>https://t.me/zaihuapd/45528</link><guid isPermaLink="false">61948370a2deaa20f54a2a4598660aff71f20920db98c5407bd9105e05b3b7f4</guid><pubDate>Thu, 03 Dec 2026 02:50:35 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-03 10:50:35 北京时间</small></p>
+<p>据美国媒体报道，在 Anthropic 与 OpenAI 近几个月加强封堵后，多家中国 AI 企业正转向蒸馏谷歌 <strong>Gemini 4 Carbon</strong> 与 <strong>Neon</strong> 模型；谷歌 DeepMind 监测到疑似蒸馏的需求激增，正封禁可疑账号，并准备增加反蒸馏措施、扩大封禁力度。谷歌 DeepMind 发言人称，公司持续追踪相关企图，一旦发现企业账号存在蒸馏证据将停用账号。</p>
+<p>报道还称，OpenAI、Anthropic 与谷歌已开始通过 <strong>Frontier Model Forum</strong> 共享「对抗性蒸馏」信息，试图遏制中国竞争对手未经授权提取美国前沿模型输出；OpenAI 确认参与，并提到其近期提交给美国国会的备忘录。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45528">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-03 10:50:35 北京时间</small></p>
+<p>据美国媒体报道，在 Anthropic 与 OpenAI 近几个月加强封堵后，多家中国 AI 企业正转向蒸馏谷歌 <strong>Gemini 4 Carbon</strong> 与 <strong>Neon</strong> 模型；谷歌 DeepMind 监测到疑似蒸馏的需求激增，正封禁可疑账号，并准备增加反蒸馏措施、扩大封禁力度。谷歌 DeepMind 发言人称，公司持续追踪相关企图，一旦发现企业账号存在蒸馏证据将停用账号。</p>
+<p>报道还称，OpenAI、Anthropic 与谷歌已开始通过 <strong>Frontier Model Forum</strong> 共享「对抗性蒸馏」信息，试图遏制中国竞争对手未经授权提取美国前沿模型输出；OpenAI 确认参与，并提到其近期提交给美国国会的备忘录。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45528">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】dudu：基于 DSH 的多智能体高效协作助手</title><link>https://github.com/weiwenhao/dudu</link><guid isPermaLink="false">d364334739836500c7ebece41686da796864486777f2aadc8208ef3cda219268</guid><pubDate>Thu, 03 Dec 2026 02:37:32 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-03 10:37:32 北京时间</small></p>
+<p>扫地僧分享了一个 GitHub 开源项目 <strong>dudu</strong>，项目简介为「基于 DSH 的多智能体高效协作助手」。</p>
+<p>订阅源仅给出项目链接与一句话简介，仓库暂未提供更多功能、发布时间或可用范围说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://github.com/weiwenhao/dudu">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-03 10:37:32 北京时间</small></p>
+<p>扫地僧分享了一个 GitHub 开源项目 <strong>dudu</strong>，项目简介为「基于 DSH 的多智能体高效协作助手」。</p>
+<p>订阅源仅给出项目链接与一句话简介，仓库暂未提供更多功能、发布时间或可用范围说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://github.com/weiwenhao/dudu">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【家庭与生活】两办发布基础教育高质量发展意见：探索延长义务教育年限</title><link>https://www.gov.cn/zhengce/202612/content_7087837.htm</link><guid isPermaLink="false">d0729c7091bc8760ee8e9cacd4a0725b4486f6e7f62dbc3054dbb64e4b99582e</guid><pubDate>Thu, 03 Dec 2026 01:54:15 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-03 09:54:15 北京时间</small></p>
+<p>中办、国办 12 月 2 日对外发布《关于深入推进基础教育高质量发展的意见》，提出到 2030 年九年义务教育优质均衡水平显著提升、免费教育范围稳步扩大、普通高中学位供给持续增加；到 2035 年全面建成高质量基础教育体系。</p>
+<ul>
+<li><strong>延长义务教育</strong>：文件提出「探索延长义务教育年限」，深化普职融通，将技工学校纳入高中阶段教育，并提高公办幼儿园占比。</li>
+<li><strong>健康与课程</strong>：落实每天一节体育课与不少于 2 小时综合体育活动；加强课程十二年一体化设计，减少课程门类、提高体艺劳比重。</li>
+<li><strong>教师与评价</strong>：保障义务教育教师平均工资不低于当地公务员水平；严禁下达升学指标和炒作「状元」升学率，推进中考改革与普高扩招。</li>
+<li><strong>人工智能</strong>：稳慎推进人工智能应用，建好国家教育大数据中心与智慧教育平台，加强 AI 素养教育。</li>
+</ul>
+<p><small>依据订阅源摘录，另核对中国政府网全文 · <a href="https://www.gov.cn/zhengce/202612/content_7087837.htm">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-03 09:54:15 北京时间</small></p>
+<p>中办、国办 12 月 2 日对外发布《关于深入推进基础教育高质量发展的意见》，提出到 2030 年九年义务教育优质均衡水平显著提升、免费教育范围稳步扩大、普通高中学位供给持续增加；到 2035 年全面建成高质量基础教育体系。</p>
+<ul>
+<li><strong>延长义务教育</strong>：文件提出「探索延长义务教育年限」，深化普职融通，将技工学校纳入高中阶段教育，并提高公办幼儿园占比。</li>
+<li><strong>健康与课程</strong>：落实每天一节体育课与不少于 2 小时综合体育活动；加强课程十二年一体化设计，减少课程门类、提高体艺劳比重。</li>
+<li><strong>教师与评价</strong>：保障义务教育教师平均工资不低于当地公务员水平；严禁下达升学指标和炒作「状元」升学率，推进中考改革与普高扩招。</li>
+<li><strong>人工智能</strong>：稳慎推进人工智能应用，建好国家教育大数据中心与智慧教育平台，加强 AI 素养教育。</li>
+</ul>
+<p><small>依据订阅源摘录，另核对中国政府网全文 · <a href="https://www.gov.cn/zhengce/202612/content_7087837.htm">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】八家公司联合支持加速后量子密码迁移，NSA 同日建议立即行动</title><link>https://openai.com/index/joint-statement-post-quantum-cryptography</link><guid isPermaLink="false">659cf444cd3c9c1e2a193592cfc0611a7f02e5bcef823d9d6a2fd65f9b812671</guid><pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-02 16:00:00 北京时间</small></p>
+<p><strong>前情提要</strong>：11 月 30 日，Anthropic 发布四篇关于格密码的数学论文，称其 AI 模型发现了针对 ML-KEM、ML-DSA 所依赖格问题的量子算法，但属纯理论研究、不影响现网。12 月 1 日，Cloudflare 发文<a href="https://blog.cloudflare.com/pq-is-still-safe">《后量子密码仍然安全》</a>，称该攻击需要至少数十亿逻辑量子比特、运行时间比银河系寿命还长，Cloudflare 网络上 73% 的人类流量已使用后量子加密。此前 11 月底还有「AI 实验室或已找到破解 RSA 算法」的传闻，以及 21 位密码学家组建应急小组。</p>
+<p><strong>本次进展</strong>：12 月 2 日，美国国家安全局（NSA）发布<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">新闻稿</a>，建议国家安全系统（NSS）的所有者、运营者与供应商立即加速向后量子密码（PQC）迁移。新闻稿给出的新理由是「前沿 SI 公司（SI 指 Super Intelligence）已与美国政府接触，负责任地披露了影响部分在用密码系统安全的最新发现」，但没有说明涉及哪些公司或算法；同日发布的《Immediate Actions to Push Toward Post-Quantum》清单要求清点密码依赖、将 TLS 升级至 1.3 并启用合规 PQC 配置、落实 CNSA 2.0、优先处理固件签名与硬件信任根、在采购中写明要求并制定迁移计划。同日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 发表联合声明，强烈支持美国政府加快采用 NIST 后量子密码标准的指导，并表示正协助各组织与政府实施迁移；声明未给出产品清单或时间表。Cloudflare CEO Matthew Prince 称：「是的，我们听取了某种简报；是的，这是件大事；不，我们还不能给出全部细节。但把加密系统迁移到后量子（也许更合适的说法是『后 AI』）标准已经十分紧迫。」</p>
+<p><strong>接下来看什么</strong>：八家公司所称「简报」以及 NSA 所提「影响在用密码系统的最新发现」具体指什么，目前均未公开；同日白宫国家网络主任办公室（ONCD）、NSA 与 CISA 的另一份联合声明又称近期 SI 进展「不构成即时且广泛的威胁」，两者如何协调、以及 CNSA 2.0 的采购与淘汰时间表是否会提前，值得跟踪。</p>
+<p><small>依据 OpenAI 官方联合声明，另核对 NSA 新闻稿与 Cloudflare 博文 · <a href="https://openai.com/index/joint-statement-post-quantum-cryptography">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-02 16:00:00 北京时间</small></p>
+<p><strong>前情提要</strong>：11 月 30 日，Anthropic 发布四篇关于格密码的数学论文，称其 AI 模型发现了针对 ML-KEM、ML-DSA 所依赖格问题的量子算法，但属纯理论研究、不影响现网。12 月 1 日，Cloudflare 发文<a href="https://blog.cloudflare.com/pq-is-still-safe">《后量子密码仍然安全》</a>，称该攻击需要至少数十亿逻辑量子比特、运行时间比银河系寿命还长，Cloudflare 网络上 73% 的人类流量已使用后量子加密。此前 11 月底还有「AI 实验室或已找到破解 RSA 算法」的传闻，以及 21 位密码学家组建应急小组。</p>
+<p><strong>本次进展</strong>：12 月 2 日，美国国家安全局（NSA）发布<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">新闻稿</a>，建议国家安全系统（NSS）的所有者、运营者与供应商立即加速向后量子密码（PQC）迁移。新闻稿给出的新理由是「前沿 SI 公司（SI 指 Super Intelligence）已与美国政府接触，负责任地披露了影响部分在用密码系统安全的最新发现」，但没有说明涉及哪些公司或算法；同日发布的《Immediate Actions to Push Toward Post-Quantum》清单要求清点密码依赖、将 TLS 升级至 1.3 并启用合规 PQC 配置、落实 CNSA 2.0、优先处理固件签名与硬件信任根、在采购中写明要求并制定迁移计划。同日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 发表联合声明，强烈支持美国政府加快采用 NIST 后量子密码标准的指导，并表示正协助各组织与政府实施迁移；声明未给出产品清单或时间表。Cloudflare CEO Matthew Prince 称：「是的，我们听取了某种简报；是的，这是件大事；不，我们还不能给出全部细节。但把加密系统迁移到后量子（也许更合适的说法是『后 AI』）标准已经十分紧迫。」</p>
+<p><strong>接下来看什么</strong>：八家公司所称「简报」以及 NSA 所提「影响在用密码系统的最新发现」具体指什么，目前均未公开；同日白宫国家网络主任办公室（ONCD）、NSA 与 CISA 的另一份联合声明又称近期 SI 进展「不构成即时且广泛的威胁」，两者如何协调、以及 CNSA 2.0 的采购与淘汰时间表是否会提前，值得跟踪。</p>
+<p><small>依据 OpenAI 官方联合声明，另核对 NSA 新闻稿与 Cloudflare 博文 · <a href="https://openai.com/index/joint-statement-post-quantum-cryptography">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（11 条）</title><guid isPermaLink="false">unselected-e8e0c7fd68118596805693735ccb51bf5cb48f82dc7e6f26fdb05e61dad98b3c</guid><pubDate>Thu, 03 Dec 2026 04:01:56 GMT</pubDate><description><![CDATA[<p><strong>【家庭与生活】特朗普政府提议学校午餐减糖增蛋白，公布首个超加工食品定义</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 12:01:56 北京时间 · <a href="https://t.me/zaihuapd/45530">原文</a></small></p>
+<p><strong>【软件工程】WireGuard v2 开始规划开发：AI 数学进展可能影响密码学安全</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-03 11:46:10 北京时间 · <a href="https://www.oschina.net/news/504011">原文</a></small></p>
+<p><strong>【产业与科技发展】特斯拉放弃下一代车载 AI 芯片 AI 4.5：受内存带宽限制</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 11:40:00 北京时间 · <a href="https://t.me/zaihuapd/45529">原文</a></small></p>
+<p><strong>【产业与科技发展】马克龙召集 ASML、西门子、空客等欧洲巨头，联手发展 AI</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 10:33:00 北京时间 · <a href="https://t.me/zaihuapd/45527">原文</a></small></p>
+<p><strong>【宏观与社会】欧盟实施 AI「脱衣」应用禁令：最高罚全球年营业额 7%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 09:19:08 北京时间 · <a href="https://t.me/zaihuapd/45525">原文</a></small></p>
+<p><strong>【人工智能】Perplexity 限时免费开放 DeepSeek V4.1 Flash 与 GLM 5.3 Flash</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 09:00:00 北京时间 · <a href="https://t.me/zaihuapd/45524">原文</a></small></p>
+<p><strong>【人工智能】极客早知道：Meta 拟数百亿美元租赁 Crux AI 与谷歌 TPU，美国家长起诉谷歌课堂 Gemini</strong><br />
+<small>极客公园-GeekPark · 2026-12-03 08:49:32 北京时间 · <a href="http://www.geekpark.net/news/374816">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 与 SpaceX 达成协议，向 Build（原 Cursor）提供 Astra 等模型</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 08:22:41 北京时间 · <a href="https://t.me/zaihuapd/45523">原文</a></small></p>
+<p><strong>【人工智能】Telegram 推送新闻标签页，杜罗夫公布 AI 智能体 Dictator</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 07:57:41 北京时间 · <a href="https://t.me/zaihuapd/45522">原文</a></small></p>
+<p><strong>【人工智能】Agili 的 Hacker Podcast 2026-12-02：CellGemma 预演药物反应、游戏玩家数据识别 IBD 细菌</strong><br />
+<small>Hacker News 每日播报 · 2026-12-03 07:57:08 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-02">原文</a></small></p>
+<p><strong>【开发工具】Verre 0.5.3 发布：新增额度总览与会话选项记忆</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-03 06:54:25 北京时间 · <a href="https://www.oschina.net/news/504004">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【家庭与生活】特朗普政府提议学校午餐减糖增蛋白，公布首个超加工食品定义</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 12:01:56 北京时间 · <a href="https://t.me/zaihuapd/45530">原文</a></small></p>
+<p><strong>【软件工程】WireGuard v2 开始规划开发：AI 数学进展可能影响密码学安全</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-03 11:46:10 北京时间 · <a href="https://www.oschina.net/news/504011">原文</a></small></p>
+<p><strong>【产业与科技发展】特斯拉放弃下一代车载 AI 芯片 AI 4.5：受内存带宽限制</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 11:40:00 北京时间 · <a href="https://t.me/zaihuapd/45529">原文</a></small></p>
+<p><strong>【产业与科技发展】马克龙召集 ASML、西门子、空客等欧洲巨头，联手发展 AI</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 10:33:00 北京时间 · <a href="https://t.me/zaihuapd/45527">原文</a></small></p>
+<p><strong>【宏观与社会】欧盟实施 AI「脱衣」应用禁令：最高罚全球年营业额 7%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 09:19:08 北京时间 · <a href="https://t.me/zaihuapd/45525">原文</a></small></p>
+<p><strong>【人工智能】Perplexity 限时免费开放 DeepSeek V4.1 Flash 与 GLM 5.3 Flash</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 09:00:00 北京时间 · <a href="https://t.me/zaihuapd/45524">原文</a></small></p>
+<p><strong>【人工智能】极客早知道：Meta 拟数百亿美元租赁 Crux AI 与谷歌 TPU，美国家长起诉谷歌课堂 Gemini</strong><br />
+<small>极客公园-GeekPark · 2026-12-03 08:49:32 北京时间 · <a href="http://www.geekpark.net/news/374816">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 与 SpaceX 达成协议，向 Build（原 Cursor）提供 Astra 等模型</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 08:22:41 北京时间 · <a href="https://t.me/zaihuapd/45523">原文</a></small></p>
+<p><strong>【人工智能】Telegram 推送新闻标签页，杜罗夫公布 AI 智能体 Dictator</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 07:57:41 北京时间 · <a href="https://t.me/zaihuapd/45522">原文</a></small></p>
+<p><strong>【人工智能】Agili 的 Hacker Podcast 2026-12-02：CellGemma 预演药物反应、游戏玩家数据识别 IBD 细菌</strong><br />
+<small>Hacker News 每日播报 · 2026-12-03 07:57:08 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-02">原文</a></small></p>
+<p><strong>【开发工具】Verre 0.5.3 发布：新增额度总览与会话选项记忆</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-03 06:54:25 北京时间 · <a href="https://www.oschina.net/news/504004">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
