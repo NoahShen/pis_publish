@@ -4524,5 +4524,63 @@
 <small>OpenAI News · 2026-12-02 09:05:00 北京时间 · <a href="https://openai.com/index/expanding-our-salesforce-partnership">原文</a></small></p>
 <p><strong>【人工智能】OpenAI 把 dots 扩展到全球 ChatGPT Plus 用户</strong><br />
 <small>OpenAI News · 2026-12-02 08:00:00 北京时间 · <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Perplexity 披露拦截自主 AI 智能体攻击：13 分钟峰值 4.8 万次请求，调查称另两家公司被侵入</title><link>https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker</link><guid isPermaLink="false">b458c259924cadd99ad3ec714ebc13ba372e26bb349a8e15d64f004c91617d21</guid><pubDate>Thu, 03 Dec 2026 00:00:29 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-03 08:00:29 北京时间</small></p>
+<p>Perplexity 12 月 2 日发布安全报告，披露在 10 月下旬至 11 月初拦截了一起由自主 AI 智能体驱动的凭据窃取行动：攻击者用大模型智能体轮换一次性账号与代理，反复探测其基础设施，目标是取得能调用 Amazon Bedrock 上两款前沿模型的云凭据。</p>
+<ul>
+<li><strong>规模</strong>：11 月 2 日的探测峰值约为 13 分钟 4.8 万次请求，覆盖 2.8 万条猜测的 API 路径，峰值超过每秒 200 次；截至 11 月 4 日，攻击者轮换了 40 多个一次性邮箱账号与约 290 个住宅及云代理地址。</li>
+<li><strong>手法与被拦下的环节</strong>：针对取链功能的 SSRF（包括把 169.254.169.254 写成十进制或十六进制、用 DNS rebinding 绕过校验）、对象存储枚举（14 小时内 3,681 次失败的 S3 查询、3,300 多个键名，含 .env.production、.aws/credentials、state.tfstate）、API 路由爆破、权限提升与跨租户访问；出站 URL 校验与授权检查把它们全部挡下，未触及内部服务、客户数据或平台密钥。</li>
+<li><strong>攻击框架</strong>：攻击者使用开源智能体框架 Cairn，把行动组织成 fact 与 intent 的图；在针对另一家公司的记录里，一个 worker 在 19.5 小时内自行创建 276 个后续任务，最多 14 个并行，失败分支也会被后续任务引用。</li>
+<li><strong>另外两家公司</strong>：Perplexity 在攻击者一台暴露服务器上发现 207 个开放端口与 1 万多个文件，其中包括针对另外两家公司的活动工作区。A 公司一条已删除 git 历史里的客户 OAuth 凭据被利用，攻击者取得客户工作区管理权与短期 AWS 凭据，但无权调用 Bedrock；B 公司的演示环境管理 API 被登录，部署了持续回连的命令执行器，15 小时内约 1,000 次回连，并收集了本地密码库、Kubernetes secret 与 EC2 实例角色凭据。两家公司已于 11 月 4 日获通知。</li>
+</ul>
+<p>报告也给出边界：关于另外两家公司的结论来自智能体自己记录的任务输出，Perplexity 未对窃得的凭据做第三方验证，攻击者的最终用途不明。其结论是，智能体框架让全天候探测变得廉价，防守方可以用同样的能力主动扫描自己的代码与外部资产。</p>
+<p><small>依据 AIHOT 日报条目，另核对 Perplexity 官方报告 · <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-03 08:00:29 北京时间</small></p>
+<p>Perplexity 12 月 2 日发布安全报告，披露在 10 月下旬至 11 月初拦截了一起由自主 AI 智能体驱动的凭据窃取行动：攻击者用大模型智能体轮换一次性账号与代理，反复探测其基础设施，目标是取得能调用 Amazon Bedrock 上两款前沿模型的云凭据。</p>
+<ul>
+<li><strong>规模</strong>：11 月 2 日的探测峰值约为 13 分钟 4.8 万次请求，覆盖 2.8 万条猜测的 API 路径，峰值超过每秒 200 次；截至 11 月 4 日，攻击者轮换了 40 多个一次性邮箱账号与约 290 个住宅及云代理地址。</li>
+<li><strong>手法与被拦下的环节</strong>：针对取链功能的 SSRF（包括把 169.254.169.254 写成十进制或十六进制、用 DNS rebinding 绕过校验）、对象存储枚举（14 小时内 3,681 次失败的 S3 查询、3,300 多个键名，含 .env.production、.aws/credentials、state.tfstate）、API 路由爆破、权限提升与跨租户访问；出站 URL 校验与授权检查把它们全部挡下，未触及内部服务、客户数据或平台密钥。</li>
+<li><strong>攻击框架</strong>：攻击者使用开源智能体框架 Cairn，把行动组织成 fact 与 intent 的图；在针对另一家公司的记录里，一个 worker 在 19.5 小时内自行创建 276 个后续任务，最多 14 个并行，失败分支也会被后续任务引用。</li>
+<li><strong>另外两家公司</strong>：Perplexity 在攻击者一台暴露服务器上发现 207 个开放端口与 1 万多个文件，其中包括针对另外两家公司的活动工作区。A 公司一条已删除 git 历史里的客户 OAuth 凭据被利用，攻击者取得客户工作区管理权与短期 AWS 凭据，但无权调用 Bedrock；B 公司的演示环境管理 API 被登录，部署了持续回连的命令执行器，15 小时内约 1,000 次回连，并收集了本地密码库、Kubernetes secret 与 EC2 实例角色凭据。两家公司已于 11 月 4 日获通知。</li>
+</ul>
+<p>报告也给出边界：关于另外两家公司的结论来自智能体自己记录的任务输出，Perplexity 未对窃得的凭据做第三方验证，攻击者的最终用途不明。其结论是，智能体框架让全天候探测变得廉价，防守方可以用同样的能力主动扫描自己的代码与外部资产。</p>
+<p><small>依据 AIHOT 日报条目，另核对 Perplexity 官方报告 · <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Datasette Charts：Datasette 降临节日历第 2 天</title><link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link><guid isPermaLink="false">7fd8f3b8434db6442fd4678d64be29117c16e2149ba8137a8b509aedefe0298e</guid><pubDate>Wed, 02 Dec 2026 23:59:03 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-03 07:59:03 北京时间</small></p>
+<p>作者发布全新插件 <strong>Datasette Charts</strong>：它会根据数据的形态自动建议合适的图表。</p>
+<p>在「Datasette 降临节日历」第 2 天的演示视频里，作者用 iNaturalist 上的褐鹈鹕（brown pelican）观测记录做示例，依次用<strong>地图、折线图、柱状图、日历热力图与箱线图</strong>探索这批数据。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-03 07:59:03 北京时间</small></p>
+<p>作者发布全新插件 <strong>Datasette Charts</strong>：它会根据数据的形态自动建议合适的图表。</p>
+<p>在「Datasette 降临节日历」第 2 天的演示视频里，作者用 iNaturalist 上的褐鹈鹕（brown pelican）观测记录做示例，依次用<strong>地图、折线图、柱状图、日历热力图与箱线图</strong>探索这批数据。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette 1.0a47：列顺序可拖拽混排，关联行支持多列标签模板</title><link>https://simonwillison.net/2026/Dec/2/datasette/</link><guid isPermaLink="false">7b1bac264a9c1d01c14382bf24d44494d813d928508c7329fb1d8fa01af604ba</guid><pubDate>Wed, 02 Dec 2026 20:09:05 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-03 04:09:05 北京时间</small></p>
+<p>datasette 发布 <strong>1.0a47</strong>（alpha），这一版集中改进了表页的列与关联行展示：</p>
+<ul>
+<li><strong>入站多对一</strong>：表页上的入站多对一记录，改为与 Datasette 1.0a46 中多对多关系相同的呈现方式。</li>
+<li><strong>列顺序可混排</strong>：可以把关系列与普通列混在一起重新排序；此前关系列总排在末尾。</li>
+<li><strong>桌面端拖拽</strong>：在桌面端直接拖动列即可调整相对顺序，不必再打开单独的排序弹窗。</li>
+<li><strong>记住偏好</strong>：新的列顺序会写进 URL，也会保存到 localStorage，下次回到同一张表时仍然生效。</li>
+<li><strong>关联行标签模板</strong>：关联行用标签展示；此前默认取 name 或 column 表，这一版可配置 <code>{first_name} {last_name}</code> 这类模板，从多列拼出标签，并能在界面里设置。</li>
+</ul>
+<p>作者附了一段短视频演示新的列排序界面。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/2/datasette/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-03 04:09:05 北京时间</small></p>
+<p>datasette 发布 <strong>1.0a47</strong>（alpha），这一版集中改进了表页的列与关联行展示：</p>
+<ul>
+<li><strong>入站多对一</strong>：表页上的入站多对一记录，改为与 Datasette 1.0a46 中多对多关系相同的呈现方式。</li>
+<li><strong>列顺序可混排</strong>：可以把关系列与普通列混在一起重新排序；此前关系列总排在末尾。</li>
+<li><strong>桌面端拖拽</strong>：在桌面端直接拖动列即可调整相对顺序，不必再打开单独的排序弹窗。</li>
+<li><strong>记住偏好</strong>：新的列顺序会写进 URL，也会保存到 localStorage，下次回到同一张表时仍然生效。</li>
+<li><strong>关联行标签模板</strong>：关联行用标签展示；此前默认取 name 或 column 表，这一版可配置 <code>{first_name} {last_name}</code> 这类模板，从多列拼出标签，并能在界面里设置。</li>
+</ul>
+<p>作者附了一段短视频演示新的列排序界面。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/2/datasette/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（3 条）</title><guid isPermaLink="false">unselected-e8cb75e67207455f69727df995b9dff021e2297e827f853a809f3094e40cea4c</guid><pubDate>Wed, 02 Dec 2026 23:35:33 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】派早报：PICO 发布 Space Pro MR 头显并接入豆包，阿里 Qoder 推出智能体 QBot</strong><br />
+<small>少数派 · 2026-12-03 07:35:33 北京时间 · <a href="https://sspai.com/post/119930">原文</a></small></p>
+<p><strong>【产业与科技发展】iPhone Duo 再报铰链问题：屏幕下方鼓起、外壳松动错位</strong><br />
+<small>The Verge · 2026-12-03 07:04:30 北京时间 · <a href="https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs">原文</a></small></p>
+<p><strong>【软件工程】Google Meet 网页版上线统一「Capturing」录制提示徽标</strong><br />
+<small>The Verge · 2026-12-03 06:02:39 北京时间 · <a href="https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】派早报：PICO 发布 Space Pro MR 头显并接入豆包，阿里 Qoder 推出智能体 QBot</strong><br />
+<small>少数派 · 2026-12-03 07:35:33 北京时间 · <a href="https://sspai.com/post/119930">原文</a></small></p>
+<p><strong>【产业与科技发展】iPhone Duo 再报铰链问题：屏幕下方鼓起、外壳松动错位</strong><br />
+<small>The Verge · 2026-12-03 07:04:30 北京时间 · <a href="https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs">原文</a></small></p>
+<p><strong>【软件工程】Google Meet 网页版上线统一「Capturing」录制提示徽标</strong><br />
+<small>The Verge · 2026-12-03 06:02:39 北京时间 · <a href="https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
