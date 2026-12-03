@@ -4674,5 +4674,136 @@
 <small>Hacker News 每日播报 · 2026-12-03 07:57:08 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-02">原文</a></small></p>
 <p><strong>【开发工具】Verre 0.5.3 发布：新增额度总览与会话选项记忆</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-03 06:54:25 北京时间 · <a href="https://www.oschina.net/news/504004">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】作者发布一张图片</title><link>https://t.me/lover_links/9987</link><guid isPermaLink="false">046ea22096af4435450b7e55beb116433eeb332d2199a3568f9c79b6afed37fa</guid><pubDate>Thu, 03 Dec 2026 10:00:20 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-03 18:00:20 北京时间</small></p>
+<p>原帖仅一张图片，订阅源未提供文字说明，按订阅意愿保留条目与原文入口。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/9987">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-03 18:00:20 北京时间</small></p>
+<p>原帖仅一张图片，订阅源未提供文字说明，按订阅意愿保留条目与原文入口。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/9987">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Spring AI Agent 对 Koog 用户意味着什么</title><link>https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/</link><guid isPermaLink="false">75a8541f602738a12221a489d03cbd2747d40ad04f2d8d6836d2283c28b20332</guid><pubDate>Thu, 03 Dec 2026 09:15:39 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-03 17:15:39 北京时间</small></p>
+<p>JetBrains 说明 Koog 的后续安排：核心思路转入 Spring AI Agent，Koog 不再增加新功能；v1 继续以 Apache 2.0 在 Maven Central 提供，2026 年 5 月「稳定模块至少一年不破坏兼容」的承诺仍然有效，现有应用可继续运行，不强制迁移。</p>
+<ul>
+<li><strong>Spring 项目</strong>：今天无需改动；若需要持续的新功能，可在 2027 年 5 月 Spring AI Agent 稳定版发布后迁移，官方计划 2027 年一季度发布 agent skills 来自动化这次迁移。</li>
+<li><strong>迁移成本</strong>：Spring AI Agent 是新库而不是改名，智能体层需要重写一部分；类型化图与子图的思路保留，多模态、结构化输出、提示与客户端缓存、chat memory、MCP、OpenTelemetry 等能力已有，但 API 与配置不同。</li>
+<li><strong>Ktor / KMP / Android</strong>：官方没有直接替代。Ktor 项目可考虑 LangChain4j、LangGraph4j 或 Google ADK；Android 可看 Google 的 Kotlin ADK；KMP 侧列出 RunAnywhere、Firebase AI Logic、LiteRT-LM、ML Kit、Llamatik 等路径，并公开征集使用场景。</li>
+</ul>
+<p><small>依据 JetBrains Kotlin Blog 原文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-03 17:15:39 北京时间</small></p>
+<p>JetBrains 说明 Koog 的后续安排：核心思路转入 Spring AI Agent，Koog 不再增加新功能；v1 继续以 Apache 2.0 在 Maven Central 提供，2026 年 5 月「稳定模块至少一年不破坏兼容」的承诺仍然有效，现有应用可继续运行，不强制迁移。</p>
+<ul>
+<li><strong>Spring 项目</strong>：今天无需改动；若需要持续的新功能，可在 2027 年 5 月 Spring AI Agent 稳定版发布后迁移，官方计划 2027 年一季度发布 agent skills 来自动化这次迁移。</li>
+<li><strong>迁移成本</strong>：Spring AI Agent 是新库而不是改名，智能体层需要重写一部分；类型化图与子图的思路保留，多模态、结构化输出、提示与客户端缓存、chat memory、MCP、OpenTelemetry 等能力已有，但 API 与配置不同。</li>
+<li><strong>Ktor / KMP / Android</strong>：官方没有直接替代。Ktor 项目可考虑 LangChain4j、LangGraph4j 或 Google ADK；Android 可看 Google 的 Kotlin ADK；KMP 侧列出 RunAnywhere、Firebase AI Logic、LiteRT-LM、ML Kit、Llamatik 等路径，并公开征集使用场景。</li>
+</ul>
+<p><small>依据 JetBrains Kotlin Blog 原文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Spring AI Agent：JetBrains 与 Spring 合作进入智能体开发</title><link>https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/</link><guid isPermaLink="false">4d88dd67a3482372ef8919386897770941c21964538c1723630b8453ff5fee37</guid><pubDate>Thu, 03 Dec 2026 09:15:32 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-03 17:15:32 北京时间</small></p>
+<p><strong>前情提要</strong>：JetBrains 于 2025 年 5 月发布开源 JVM 智能体框架 Koog，并与 Spring 团队建立战略合作，目标是让 Kotlin 成为 Spring 应用的一等语言。多数在生产环境使用 Koog 的团队本身就运行在 Spring 上。</p>
+<p><strong>本次进展</strong>：12 月 3 日，Spring 团队与 JetBrains 合作发布 <strong>Spring AI Agent</strong>，一个在 Spring Boot 应用内构建 AI 智能体的实验性项目，设计原则沿用 Koog：把智能体显式建模为带类型的图（ModelGraphAgent / GraphAgent），每个节点可单独做单元测试；内置子图、子智能体、A2A 协议支持与 CheckpointFeature 持久化，长任务可在崩溃后恢复或暂停等待人工审批；用虚拟线程提供命令式流式 API（Source&lt;T&gt;），不必强制引入响应式管线。Spring 团队维护核心项目，JetBrains 负责 Kotlin DSL 与文档，目前孵化于 spring-projects-experimental，计划并入 2027 年 5 月的 Spring AI 3.0。</p>
+<p><strong>接下来看什么</strong>：同日 JetBrains 明确 Koog 不再增加新功能；现有 Koog 项目无需立即迁移，官方称 2027 年一季度发布帮助迁移的 agent skills。Spring AI Agent 稳定版能否补上 Koog 的 Kotlin Multiplatform 与 Android 能力，以及企业项目实际迁移成本，值得跟踪。</p>
+<p><small>依据 JetBrains Kotlin Blog 原文，另核对该团队同日发布的 Koog 说明 · <a href="https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-03 17:15:32 北京时间</small></p>
+<p><strong>前情提要</strong>：JetBrains 于 2025 年 5 月发布开源 JVM 智能体框架 Koog，并与 Spring 团队建立战略合作，目标是让 Kotlin 成为 Spring 应用的一等语言。多数在生产环境使用 Koog 的团队本身就运行在 Spring 上。</p>
+<p><strong>本次进展</strong>：12 月 3 日，Spring 团队与 JetBrains 合作发布 <strong>Spring AI Agent</strong>，一个在 Spring Boot 应用内构建 AI 智能体的实验性项目，设计原则沿用 Koog：把智能体显式建模为带类型的图（ModelGraphAgent / GraphAgent），每个节点可单独做单元测试；内置子图、子智能体、A2A 协议支持与 CheckpointFeature 持久化，长任务可在崩溃后恢复或暂停等待人工审批；用虚拟线程提供命令式流式 API（Source&lt;T&gt;），不必强制引入响应式管线。Spring 团队维护核心项目，JetBrains 负责 Kotlin DSL 与文档，目前孵化于 spring-projects-experimental，计划并入 2027 年 5 月的 Spring AI 3.0。</p>
+<p><strong>接下来看什么</strong>：同日 JetBrains 明确 Koog 不再增加新功能；现有 Koog 项目无需立即迁移，官方称 2027 年一季度发布帮助迁移的 agent skills。Spring AI Agent 稳定版能否补上 Koog 的 Kotlin Multiplatform 与 Android 能力，以及企业项目实际迁移成本，值得跟踪。</p>
+<p><small>依据 JetBrains Kotlin Blog 原文，另核对该团队同日发布的 Koog 说明 · <a href="https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】美国科技巨头联合声明呼吁尽快进行后量子加密迁移</title><link>https://t.me/gebaopiCloud/3786</link><guid isPermaLink="false">3255f81e235cdf720e24c5790ed8a60074d9d22718b89160aaa5fe4ba9a8f034</guid><pubDate>Thu, 03 Dec 2026 08:41:54 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-03 16:41:54 北京时间</small></p>
+<p>频道转发路透社报道：Anthropic、亚马逊、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文发表联合声明，支持美国政府敦促各机构采用 NIST 后量子密码（PQC）标准并尽快加速迁移的指导意见；报道同时提到美国国家安全局同日发布公告，建议立即转向后量子密码以保护国家安全系统。</p>
+<p>同一事件（八家公司联合声明、NSA 建议、Cloudflare 与 Anthropic 的研究评估）已在 12 月 3 日更早的批次单列，本条按跟读保留转发来源与原话。</p>
+<p><small>依据频道转发路透社报道 · <a href="https://t.me/gebaopiCloud/3786">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-03 16:41:54 北京时间</small></p>
+<p>频道转发路透社报道：Anthropic、亚马逊、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文发表联合声明，支持美国政府敦促各机构采用 NIST 后量子密码（PQC）标准并尽快加速迁移的指导意见；报道同时提到美国国家安全局同日发布公告，建议立即转向后量子密码以保护国家安全系统。</p>
+<p>同一事件（八家公司联合声明、NSA 建议、Cloudflare 与 Anthropic 的研究评估）已在 12 月 3 日更早的批次单列，本条按跟读保留转发来源与原话。</p>
+<p><small>依据频道转发路透社报道 · <a href="https://t.me/gebaopiCloud/3786">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】Web3 完蛋了</title><link>https://t.me/weekly_books/2651</link><guid isPermaLink="false">4e47b4cf6a7f31f9b50f210e0eaef1fdf9b2758bc6129cbee2c1b6832cbc4955</guid><pubDate>Thu, 03 Dec 2026 07:42:50 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-12-03 15:42:50 北京时间</small></p>
+<p>作者从 2017 年接触加密世界，针对八家科技巨头呼吁加速后量子密码迁移写道：当年 Crypto 的口头禅是「Don't trust, verify」，不相信银行、政府与机构，只相信数学；现在 AI 开始研究数学本身，近半年多种数学难题被证明。</p>
+<p>作者认为这不意味着明天钱包就被掏空，但银行清算、电子合同、数字证书、军事通信、身份认证，乃至未来 Agent 之间的交易与授权，都建立在一系列密码学安全假设上；传统互联网还能组织工程师连夜打补丁，去中心化的世界却找不到中本聪来升级系统。文章还指出 AI 正从两头夹击信任：一头是数学层面动摇机器与机器之间的信任基础，另一头是低成本伪造声音、图像、视频乃至人格。</p>
+<p>结论是未来十年一个庞大的产业命题是「重建信任」（Rebuilding Trust）：密码学、数字身份、资产确权、信息溯源、Agent 授权都值得重新做一遍；结尾提醒多露脸、面对面交谈。</p>
+<p><small>依据订阅源全文 · <a href="https://t.me/weekly_books/2651">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-12-03 15:42:50 北京时间</small></p>
+<p>作者从 2017 年接触加密世界，针对八家科技巨头呼吁加速后量子密码迁移写道：当年 Crypto 的口头禅是「Don't trust, verify」，不相信银行、政府与机构，只相信数学；现在 AI 开始研究数学本身，近半年多种数学难题被证明。</p>
+<p>作者认为这不意味着明天钱包就被掏空，但银行清算、电子合同、数字证书、军事通信、身份认证，乃至未来 Agent 之间的交易与授权，都建立在一系列密码学安全假设上；传统互联网还能组织工程师连夜打补丁，去中心化的世界却找不到中本聪来升级系统。文章还指出 AI 正从两头夹击信任：一头是数学层面动摇机器与机器之间的信任基础，另一头是低成本伪造声音、图像、视频乃至人格。</p>
+<p>结论是未来十年一个庞大的产业命题是「重建信任」（Rebuilding Trust）：密码学、数字身份、资产确权、信息溯源、Agent 授权都值得重新做一遍；结尾提醒多露脸、面对面交谈。</p>
+<p><small>依据订阅源全文 · <a href="https://t.me/weekly_books/2651">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】遇到问题可看 google-qr-sms 项目</title><link>https://t.me/lover_links/9986</link><guid isPermaLink="false">b3ef9f50bd24e1173d8199a135beef530d04e6e0f5981f5676690370d34fb6ed</guid><pubDate>Thu, 03 Dec 2026 07:31:39 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-03 15:31:39 北京时间</small></p>
+<p>帖子只有一句「如果你遇到这个问题，看看 https://github.com/giauphan/google-qr-sms」并配图，未说明具体是什么问题。所链接项目是一个 Chrome MV3 扩展，作用是把 Google 的跨设备二维码验证改回 6 位短信验证码；仓库约 110 stars，2026 年 11 月 23 日创建，11 月 26 日仍有提交。</p>
+<p><small>依据订阅源摘录，另核对项目仓库 · <a href="https://t.me/lover_links/9986">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-03 15:31:39 北京时间</small></p>
+<p>帖子只有一句「如果你遇到这个问题，看看 https://github.com/giauphan/google-qr-sms」并配图，未说明具体是什么问题。所链接项目是一个 Chrome MV3 扩展，作用是把 Google 的跨设备二维码验证改回 6 位短信验证码；仓库约 110 stars，2026 年 11 月 23 日创建，11 月 26 日仍有提交。</p>
+<p><small>依据订阅源摘录，另核对项目仓库 · <a href="https://t.me/lover_links/9986">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】企业 AI Coding 落地难在哪：阿里云提出「AI Coding Ready」四条标准</title><link>http://www.geekpark.net/news/374844</link><guid isPermaLink="false">b1be96938435e01d47cf480a418c9a563c347c2aac4bb42b1c738c9c9ff1bebb</guid><pubDate>Thu, 03 Dec 2026 06:08:50 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-12-03 14:08:50 北京时间</small></p>
+<p>阿里云智能集团资深副总裁、公共云事业部总裁刘伟光称过去一年拜访了近 200 家企业，共同困惑是：工具买了、代码生成变快，但真实业务交付效率没涨多少。他在「码上 2027」大会上提出判断企业是否真正进入 AI Coding 时代的四条标准：旧资产可激活（把老系统代码与业务规则变成 Agent 可调用的资产）、能力可集成（编程内核嵌入专业软件）、全流程可交付（贯穿需求、开发、测试、上线、运维）、系统可自主进化（把修复过的问题沉淀为下一次任务的前置约束）。</p>
+<p>与之配套的是「模型＋工程化＋Agent infra＋企业转型路径」，以及面向 2027 年的「433」体系：前场四项工程能力、中场三项技术驱动（Coding 工具、Qwen4-max 模型底座、AgentCore 基础设施）、后场三项落地保障（价值可度量、安全治理、组织能力）。</p>
+<p>文中给出的海信案例：2023 年引入智能编码工具，2024 年与阿里云做大规模 POC，2025 年才以 Qoder CN 专属版完成全研发体系推广，真正部署只用一周、此前准备花了两年；此后海信商城月均有效新增代码超 20 万行，版本缺陷两个月内从 330 个降至 218 个，TMS 单需求平均 Bug 数从 5 月的 2.14 个降到 10 月的 0.77 个。这些数字由阿里云与客户在大会上给出，尚无独立验证。</p>
+<p><small>依据极客公园对阿里云大会的报道 · <a href="http://www.geekpark.net/news/374844">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-12-03 14:08:50 北京时间</small></p>
+<p>阿里云智能集团资深副总裁、公共云事业部总裁刘伟光称过去一年拜访了近 200 家企业，共同困惑是：工具买了、代码生成变快，但真实业务交付效率没涨多少。他在「码上 2027」大会上提出判断企业是否真正进入 AI Coding 时代的四条标准：旧资产可激活（把老系统代码与业务规则变成 Agent 可调用的资产）、能力可集成（编程内核嵌入专业软件）、全流程可交付（贯穿需求、开发、测试、上线、运维）、系统可自主进化（把修复过的问题沉淀为下一次任务的前置约束）。</p>
+<p>与之配套的是「模型＋工程化＋Agent infra＋企业转型路径」，以及面向 2027 年的「433」体系：前场四项工程能力、中场三项技术驱动（Coding 工具、Qwen4-max 模型底座、AgentCore 基础设施）、后场三项落地保障（价值可度量、安全治理、组织能力）。</p>
+<p>文中给出的海信案例：2023 年引入智能编码工具，2024 年与阿里云做大规模 POC，2025 年才以 Qoder CN 专属版完成全研发体系推广，真正部署只用一周、此前准备花了两年；此后海信商城月均有效新增代码超 20 万行，版本缺陷两个月内从 330 个降至 218 个，TMS 单需求平均 Bug 数从 5 月的 2.14 个降到 10 月的 0.77 个。这些数字由阿里云与客户在大会上给出，尚无独立验证。</p>
+<p><small>依据极客公园对阿里云大会的报道 · <a href="http://www.geekpark.net/news/374844">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【美团技术团队】从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title><link>https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</link><guid isPermaLink="false">7ba8de482fa8d98457d1ec3e5b2f8d2f5a1d0753ed9d7a193f4db45b1dcd6f89</guid><pubDate>Thu, 03 Dec 2026 10:00:29 GMT</pubDate><description><![CDATA[<p><small>美团技术团队 · 来源未提供发布时间</small></p>
+<p>本文由美团技术团队在 QCon 的分享整理，讲 AIDE 如何把跨 6+ 个系统、20+ 次操作的数据研发流程改成面向 Agent 的流程：核心操作精简为 5 个命令，标准化绑定与注册 3 步批量完成。</p>
+<ul>
+<li><strong>人机边界</strong>：方案确认、关键开发变更与上线由人确认；权限、安全与运行状态由平台校验。文中强调用户确认不能替代平台安全检查，模型判断也不能替代真实测试与状态查询；风险分级决定哪些操作可以自动推进。</li>
+<li><strong>架构</strong>：单 Agent 主控、专家按需委派；区分 User（身份、角色、习惯）、Rule（全局／业务线／项目组多层规范）与资产（表、字段、血缘、权限）三类信息。用户过去访问过某张表只能说明习惯，不能证明当前仍有权限，权限与结构以平台当前事实为准。</li>
+<li><strong>知识沉淀</strong>：语义层按业务域组织术语、指标口径、实体关系与资产映射；开发中的方案、代码、测试经确认后编译为 LLM Wiki 与资产白皮书；被采纳和被纠错的知识都留反馈并进入评测。官方称结合场景知识与召回策略改进，准确率从 73% 提升到 90%+。</li>
+<li><strong>效果</strong>：AIDE 7 日留存约 70%+，其中数据开发角色约 90%+；上线以来经 AIDE 完成安全生产约 13 万次，回滚率与人工 Coding 基本持平。</li>
+</ul>
+<p><small>依据美团技术团队原文 · <a href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>美团技术团队 · 来源未提供发布时间</small></p>
+<p>本文由美团技术团队在 QCon 的分享整理，讲 AIDE 如何把跨 6+ 个系统、20+ 次操作的数据研发流程改成面向 Agent 的流程：核心操作精简为 5 个命令，标准化绑定与注册 3 步批量完成。</p>
+<ul>
+<li><strong>人机边界</strong>：方案确认、关键开发变更与上线由人确认；权限、安全与运行状态由平台校验。文中强调用户确认不能替代平台安全检查，模型判断也不能替代真实测试与状态查询；风险分级决定哪些操作可以自动推进。</li>
+<li><strong>架构</strong>：单 Agent 主控、专家按需委派；区分 User（身份、角色、习惯）、Rule（全局／业务线／项目组多层规范）与资产（表、字段、血缘、权限）三类信息。用户过去访问过某张表只能说明习惯，不能证明当前仍有权限，权限与结构以平台当前事实为准。</li>
+<li><strong>知识沉淀</strong>：语义层按业务域组织术语、指标口径、实体关系与资产映射；开发中的方案、代码、测试经确认后编译为 LLM Wiki 与资产白皮书；被采纳和被纠错的知识都留反馈并进入评测。官方称结合场景知识与召回策略改进，准确率从 73% 提升到 90%+。</li>
+<li><strong>效果</strong>：AIDE 7 日留存约 70%+，其中数据开发角色约 90%+；上线以来经 AIDE 完成安全生产约 13 万次，回滚率与人工 Coding 基本持平。</li>
+</ul>
+<p><small>依据美团技术团队原文 · <a href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（14 条）</title><guid isPermaLink="false">unselected-21a2df11fd00e4ce31d0e5bde36dc8bba059d5e87f11cbddd0e9061e6d0c5552</guid><pubDate>Thu, 03 Dec 2026 09:58:58 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】拼多多免费送货入村满一年：覆盖十余省级行政区，Q3 营收 1083.41 亿元</strong><br />
+<small>极客公园-GeekPark · 2026-12-03 17:58:58 北京时间 · <a href="http://www.geekpark.net/news/374869">原文</a></small></p>
+<p><strong>【人工智能】韩国政府称“全民 AI”达海外付费服务九成性能，独立评测最大差距 58 分</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 17:26:51 北京时间 · <a href="https://t.me/zaihuapd/45538">原文</a></small></p>
+<p><strong>【人工智能】SemiAnalysis 测算：200 美元 AI 订阅等效 API 价值最高超 1 万美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 16:35:12 北京时间 · <a href="https://t.me/zaihuapd/45537">原文</a></small></p>
+<p><strong>【家庭与生活】二手平台向税务部门报送卖家收入，律师称报送不等于纳税</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 16:05:00 北京时间 · <a href="https://t.me/zaihuapd/45536">原文</a></small></p>
+<p><strong>【软件工程】Laravel 两天内连发 Rust 与 Go 版本，押注 AI 写代码的未来</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-03 15:39:08 北京时间 · <a href="https://www.oschina.net/news/504036/laravel-for-rust-golang">原文</a></small></p>
+<p><strong>【人工智能】Anthropic 经 AWS AI Factories 开放 Claude 本地部署</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 15:00:00 北京时间 · <a href="https://t.me/zaihuapd/45534">原文</a></small></p>
+<p><strong>【软件工程】开源版 qOntology v1.1.5：新增自然语言查询知识图谱的智能问答</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-03 14:50:17 北京时间 · <a href="https://www.oschina.net/news/504023">原文</a></small></p>
+<p><strong>【产业与科技发展】Cloudflare 在中国大陆推出 Turnstile，称验证速度提升 10 倍</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 14:23:39 北京时间 · <a href="https://t.me/zaihuapd/45533">原文</a></small></p>
+<p><strong>【人工智能】智谱 GLM-5.4 上架百度词元所，支持 1M 上下文与视觉理解</strong><br />
+<small>雷锋网 · 2026-12-03 11:44:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html">原文</a></small></p>
+<p><strong>【人工智能】千诀 PoliAct 在 LADDER-Lite 取 75.7% 成功率，为官网公开最高成绩</strong><br />
+<small>雷锋网 · 2026-12-02 18:23:00 北京时间 · <a href="https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html">原文</a></small></p>
+<p><strong>【人工智能】Memories.ai 沈俊潇：AI 视频理解将迎“Claude 时刻”，机器人数据是杀手级场景</strong><br />
+<small>雷锋网 · 2026-12-02 17:44:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html">原文</a></small></p>
+<p><strong>【人工智能】ACM MM 2026 最佳论文 DesignAsCode：用 HTML/CSS 让 AI 海报可编辑</strong><br />
+<small>雷锋网 · 2026-12-02 17:37:00 北京时间 · <a href="https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html">原文</a></small></p>
+<p><strong>【人工智能】NeurIPS 2026 首次跨三洲办会，刘铁岩成国内高校院所特邀演讲第一人</strong><br />
+<small>雷锋网 · 2026-12-02 17:32:00 北京时间 · <a href="https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html">原文</a></small></p>
+<p><strong>【人工智能】AAAI 2027 录用率降至 13.19%，投稿量同比增 77.5%</strong><br />
+<small>雷锋网 · 2026-12-02 17:25:00 北京时间 · <a href="https://www.leiphone.com/category/private/UboslrC1S5X6Hrfq.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】拼多多免费送货入村满一年：覆盖十余省级行政区，Q3 营收 1083.41 亿元</strong><br />
+<small>极客公园-GeekPark · 2026-12-03 17:58:58 北京时间 · <a href="http://www.geekpark.net/news/374869">原文</a></small></p>
+<p><strong>【人工智能】韩国政府称“全民 AI”达海外付费服务九成性能，独立评测最大差距 58 分</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 17:26:51 北京时间 · <a href="https://t.me/zaihuapd/45538">原文</a></small></p>
+<p><strong>【人工智能】SemiAnalysis 测算：200 美元 AI 订阅等效 API 价值最高超 1 万美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 16:35:12 北京时间 · <a href="https://t.me/zaihuapd/45537">原文</a></small></p>
+<p><strong>【家庭与生活】二手平台向税务部门报送卖家收入，律师称报送不等于纳税</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 16:05:00 北京时间 · <a href="https://t.me/zaihuapd/45536">原文</a></small></p>
+<p><strong>【软件工程】Laravel 两天内连发 Rust 与 Go 版本，押注 AI 写代码的未来</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-03 15:39:08 北京时间 · <a href="https://www.oschina.net/news/504036/laravel-for-rust-golang">原文</a></small></p>
+<p><strong>【人工智能】Anthropic 经 AWS AI Factories 开放 Claude 本地部署</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 15:00:00 北京时间 · <a href="https://t.me/zaihuapd/45534">原文</a></small></p>
+<p><strong>【软件工程】开源版 qOntology v1.1.5：新增自然语言查询知识图谱的智能问答</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-03 14:50:17 北京时间 · <a href="https://www.oschina.net/news/504023">原文</a></small></p>
+<p><strong>【产业与科技发展】Cloudflare 在中国大陆推出 Turnstile，称验证速度提升 10 倍</strong><br />
+<small>在花🎗️科技圈 · 2026-12-03 14:23:39 北京时间 · <a href="https://t.me/zaihuapd/45533">原文</a></small></p>
+<p><strong>【人工智能】智谱 GLM-5.4 上架百度词元所，支持 1M 上下文与视觉理解</strong><br />
+<small>雷锋网 · 2026-12-03 11:44:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html">原文</a></small></p>
+<p><strong>【人工智能】千诀 PoliAct 在 LADDER-Lite 取 75.7% 成功率，为官网公开最高成绩</strong><br />
+<small>雷锋网 · 2026-12-02 18:23:00 北京时间 · <a href="https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html">原文</a></small></p>
+<p><strong>【人工智能】Memories.ai 沈俊潇：AI 视频理解将迎“Claude 时刻”，机器人数据是杀手级场景</strong><br />
+<small>雷锋网 · 2026-12-02 17:44:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html">原文</a></small></p>
+<p><strong>【人工智能】ACM MM 2026 最佳论文 DesignAsCode：用 HTML/CSS 让 AI 海报可编辑</strong><br />
+<small>雷锋网 · 2026-12-02 17:37:00 北京时间 · <a href="https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html">原文</a></small></p>
+<p><strong>【人工智能】NeurIPS 2026 首次跨三洲办会，刘铁岩成国内高校院所特邀演讲第一人</strong><br />
+<small>雷锋网 · 2026-12-02 17:32:00 北京时间 · <a href="https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html">原文</a></small></p>
+<p><strong>【人工智能】AAAI 2027 录用率降至 13.19%，投稿量同比增 77.5%</strong><br />
+<small>雷锋网 · 2026-12-02 17:25:00 北京时间 · <a href="https://www.leiphone.com/category/private/UboslrC1S5X6Hrfq.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
