@@ -4998,5 +4998,50 @@
 <small>雷锋网 · 2026-12-03 18:55:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html">原文</a></small></p>
 <p><strong>【制度与治理】「罗小黑」诉拓竹 MakerWorld 一审：法院驳回全部诉求，认定模型分享平台未侵权</strong><br />
 <small>雷锋网 · 2026-12-03 16:35:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/SVg08XHDUhOI1OKQ.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】成就打卡</title><link>https://t.me/lover_links/9992</link><guid isPermaLink="false">025f43ae498b2ce31d70e9b137343c600bcc7313c920bee702171a7a275e58ac</guid><pubDate>Fri, 04 Dec 2026 00:31:01 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-04 08:31:01 北京时间</small></p>
+<p>作者发布图片帖「成就打卡」。订阅源仅提供标题与图片，未提供更多文字说明，按「仅取得标题」处理。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9992">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-04 08:31:01 北京时间</small></p>
+<p>作者发布图片帖「成就打卡」。订阅源仅提供标题与图片，未提供更多文字说明，按「仅取得标题」处理。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/9992">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【阮一峰的网络日志】科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</title><link>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</link><guid isPermaLink="false">3f1f0e4c122eb26d109d24e81283242ba656a019090af25698d0982f087682f0</guid><pubDate>Fri, 04 Dec 2026 00:08:05 GMT</pubDate><description><![CDATA[<p><small>阮一峰的网络日志 · 2026-12-04 08:08:05 北京时间</small></p>
+<p>本期封面为成都蜀锦文化馆。编者整理了一段 Anthropic 员工 Tao Lin 的专访：他在 Anthropic 工作了一年半，先做自动化对齐研究，现负责模型的安全护栏；他判断全面超越人类智能的 AI 将在 2027 年底前后出现，认为多数人可能变得永久难以就业、需依赖国家经济支持，建议 AI 公司把研究速度降到目前的约四分之一，并把 AI 安全变成头号政治议题。编者注明这些是受访者个人观点，但其称同事的看法与之接近。</p>
+<p>其他值得翻看：Let's Encrypt 修改使用条款、明确执行美国制裁，受制裁实体将无法获得免费证书；「AI 马尔萨斯主义」提出智能供给可能超过人类消费速度的两种前景；以及 Passkey 的缺点、把 Vibe Coding 放进远程虚拟机并用凭证代理管理密钥的更安全设置、Dijkstra 经典短文《为什么编号应该从零开始》与一批开源工具。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>阮一峰的网络日志 · 2026-12-04 08:08:05 北京时间</small></p>
+<p>本期封面为成都蜀锦文化馆。编者整理了一段 Anthropic 员工 Tao Lin 的专访：他在 Anthropic 工作了一年半，先做自动化对齐研究，现负责模型的安全护栏；他判断全面超越人类智能的 AI 将在 2027 年底前后出现，认为多数人可能变得永久难以就业、需依赖国家经济支持，建议 AI 公司把研究速度降到目前的约四分之一，并把 AI 安全变成头号政治议题。编者注明这些是受访者个人观点，但其称同事的看法与之接近。</p>
+<p>其他值得翻看：Let's Encrypt 修改使用条款、明确执行美国制裁，受制裁实体将无法获得免费证书；「AI 马尔萨斯主义」提出智能供给可能超过人类消费速度的两种前景；以及 Passkey 的缺点、把 Vibe Coding 放进远程虚拟机并用凭证代理管理密钥的更安全设置、Dijkstra 经典短文《为什么编号应该从零开始》与一批开源工具。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Datasette 降临节日历第 3 天：建表、录入与关联关系</title><link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link><guid isPermaLink="false">d98ea583190a5971437c1f07260883dcb9a591562cbc55bc08e3092f33c6319b</guid><pubDate>Thu, 03 Dec 2026 23:59:21 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-04 07:59:21 北京时间</small></p>
+<p>Datasette Advent 第 3 天的视频演示在 Datasette 中<strong>建表、插入与更新数据、修改表结构</strong>，并设置外键与多对多关系；还演示了 1.0a47 新增的「标签列」设置，使表被关联时能按指定列汇总显示。</p>
+<p>作者用 <code>uvx --pre datasette sightings.db --create --root</code> 免安装启动：<code>--pre</code> 取最新 alpha，<code>--create</code> 在数据库不存在时创建，<code>--root</code> 在终端给出以 root 登录的链接，确保有建表、改表与写入权限。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-04 07:59:21 北京时间</small></p>
+<p>Datasette Advent 第 3 天的视频演示在 Datasette 中<strong>建表、插入与更新数据、修改表结构</strong>，并设置外键与多对多关系；还演示了 1.0a47 新增的「标签列」设置，使表被关联时能按指定列汇总显示。</p>
+<p>作者用 <code>uvx --pre datasette sightings.db --create --root</code> 免安装启动：<code>--pre</code> 取最新 alpha，<code>--create</code> 在数据库不存在时创建，<code>--root</code> 在终端给出以 root 登录的链接，确保有建表、改表与写入权限。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-graphql 3.1a0：GraphQL 查询以登录身份运行</title><link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link><guid isPermaLink="false">42d92b7570a5f177ef3a0d4cf9a6ca8d2225bf05841c9b4ce2987d625485a246</guid><pubDate>Thu, 03 Dec 2026 19:04:57 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-04 03:04:57 北京时间</small></p>
+<p>datasette-graphql 3.1a0 的主要变化：GraphQL 查询现在<strong>以已登录的 actor 身份执行</strong>，因此可用于需要认证的实例与表（cookie 或 API token 登录均可）；内置 GraphiQL 从 1.5.1 升级到 4.1.2，并在 Datasette 配置了 base_url（含 Datasette Lite）时向正确端点发送查询；新版本要求 Datasette 1.0a47 及以上。</p>
+<p>作者说明没有升到 GraphiQL 5/6，是因为新版用 Monaco 替换 CodeMirror，而 Monaco 在手机上仍没有好的运行方案；升级后可直接链接 Datasette Lite 中的实时查询演示。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-04 03:04:57 北京时间</small></p>
+<p>datasette-graphql 3.1a0 的主要变化：GraphQL 查询现在<strong>以已登录的 actor 身份执行</strong>，因此可用于需要认证的实例与表（cookie 或 API token 登录均可）；内置 GraphiQL 从 1.5.1 升级到 4.1.2，并在 Datasette 配置了 base_url（含 Datasette Lite）时向正确端点发送查询；新版本要求 Datasette 1.0a47 及以上。</p>
+<p>作者说明没有升到 GraphiQL 5/6，是因为新版用 Monaco 替换 CodeMirror，而 Monaco 在手机上仍没有好的运行方案；升级后可直接链接 Datasette Lite 中的实时查询演示。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（5 条）</title><guid isPermaLink="false">unselected-390dd0a158f2bd745098c226973cee29f909eb6271067e8125ad6f4ba933c2f4</guid><pubDate>Fri, 04 Dec 2026 01:53:33 GMT</pubDate><description><![CDATA[<p><strong>【AI 产业】GTA 6 非官方移植项目叫停：创始人称利用 Claude 漏洞被索赔逾 60 万美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-04 09:53:33 北京时间 · <a href="https://t.me/zaihuapd/45552">原文</a></small></p>
+<p><strong>【宏观与社会】美国放宽电力设施建设监管：数据中心须承担全部输电费用</strong><br />
+<small>在花🎗️科技圈 · 2026-12-04 09:20:30 北京时间 · <a href="https://t.me/zaihuapd/45551">原文</a></small></p>
+<p><strong>【人工智能】极客早知道：ChatGPT 周活超 12 亿、混元 Hy4 单日调用破 100 万亿 token、MiniCPM5 获 CMO 金牌</strong><br />
+<small>极客公园-GeekPark · 2026-12-04 08:48:00 北京时间 · <a href="http://www.geekpark.net/news/374873">原文</a></small></p>
+<p><strong>【产业与科技发展】特斯拉股东大会避谈 SpaceX 合并：董事会称尚未达成协议，Denholm 连任至 2029</strong><br />
+<small>The Verge · 2026-12-04 08:06:25 北京时间 · <a href="https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-04：Cognition 融资 30 亿美元估值 780 亿；FLUX 3.1 Image、MedGemma 2 与 MAI Transcribe 2.5 发布</strong><br />
+<small>AIHOT AI 日报 · 2026-12-04 08:00:25 北京时间 · <a href="https://aihot.news/daily/2026-12-04">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 产业】GTA 6 非官方移植项目叫停：创始人称利用 Claude 漏洞被索赔逾 60 万美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-04 09:53:33 北京时间 · <a href="https://t.me/zaihuapd/45552">原文</a></small></p>
+<p><strong>【宏观与社会】美国放宽电力设施建设监管：数据中心须承担全部输电费用</strong><br />
+<small>在花🎗️科技圈 · 2026-12-04 09:20:30 北京时间 · <a href="https://t.me/zaihuapd/45551">原文</a></small></p>
+<p><strong>【人工智能】极客早知道：ChatGPT 周活超 12 亿、混元 Hy4 单日调用破 100 万亿 token、MiniCPM5 获 CMO 金牌</strong><br />
+<small>极客公园-GeekPark · 2026-12-04 08:48:00 北京时间 · <a href="http://www.geekpark.net/news/374873">原文</a></small></p>
+<p><strong>【产业与科技发展】特斯拉股东大会避谈 SpaceX 合并：董事会称尚未达成协议，Denholm 连任至 2029</strong><br />
+<small>The Verge · 2026-12-04 08:06:25 北京时间 · <a href="https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-04：Cognition 融资 30 亿美元估值 780 亿；FLUX 3.1 Image、MedGemma 2 与 MAI Transcribe 2.5 发布</strong><br />
+<small>AIHOT AI 日报 · 2026-12-04 08:00:25 北京时间 · <a href="https://aihot.news/daily/2026-12-04">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
