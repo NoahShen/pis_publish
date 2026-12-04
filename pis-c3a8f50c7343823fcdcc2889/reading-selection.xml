@@ -5158,5 +5158,114 @@
 <small>开源中国社区最新新闻 · 2026-12-03 22:46:22 北京时间 · <a href="https://www.oschina.net/news/504042">原文</a></small></p>
 <p><strong>【开源软件】百密 100pass v0.1.11：本地加密的开源密码管理器，安装包 3 MB</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-03 22:46:12 北京时间 · <a href="https://www.oschina.net/news/504041">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】GLM-5.4 在 monk.party 上线：五天限量，可能路由到 DeepSeek V4.1 Flash</title><link>https://t.me/lover_links/9994</link><guid isPermaLink="false">2e06278916c1a0e5e51b73b7827369e9c6891c9852224a8de2a1e0fc8aec15ab</guid><pubDate>Fri, 04 Dec 2026 09:29:12 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-04 17:29:12 北京时间</small></p>
+<p>作者称 <strong>GLM-5.4</strong> 已在 monk.party 上线，接下来五天限量供应；请求有可能会被路由到 <strong>DeepSeek V4.1 Flash</strong> 上。</p>
+<p><small>依据原帖 · <a href="https://t.me/lover_links/9994">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-04 17:29:12 北京时间</small></p>
+<p>作者称 <strong>GLM-5.4</strong> 已在 monk.party 上线，接下来五天限量供应；请求有可能会被路由到 <strong>DeepSeek V4.1 Flash</strong> 上。</p>
+<p><small>依据原帖 · <a href="https://t.me/lover_links/9994">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Louiscard' blog】2026 CW#49｜AI 生产率账本、15,000 个仓库、AI 大使、销售 Agent、Warm Worktrees、RemCTL</title><link>https://www.louiscard.com/2063.html</link><guid isPermaLink="false">92006f13c54c799cf32e8b10300274f3c96b7c1a9391de6909c9439890c356ff</guid><pubDate>Fri, 04 Dec 2026 09:03:25 GMT</pubDate><description><![CDATA[<p><small>Louiscard' blog · 2026-12-04 17:03:25 北京时间</small></p>
+<p>本期开篇指出，AI 落地最容易算的是省了多少时间，最容易漏掉的是工作质量有没有提高、风险有没有转移、经验能不能复用；作者认为这一周值得关注的不是又多了几个 Agent，而是大家开始为 Agent 补齐测量、运行时、组织传播和共同接口。</p>
+<p><strong>观点</strong>：Google 首席经济学家 Fabien Curto Millet 与剑桥大学经济学家 Diane Coyle 提醒，GDP 与传统劳动生产率本来就不是为 AI 时代设计的，AI 可能先改变任务质量、家庭活动和决策速度，宏观指标却暂时看不见；对企业来说，除节省工时外还要同时看返工、质量、采用率和新增能力。另一篇对 100 多家公司的观察发现，很多团队已有少数「AI 大使」会搭自动化、存提示词、教同事，但个人探索不会自动长成组织能力，管理者真正要给的是明确授权、固定时间、同伴网络和一个能复制的首个工作流。</p>
+<p><strong>案例</strong>：iFood 已让 Coding Agent 在 <strong>15,000 个代码仓库</strong>里执行超过 <strong>25,000 次任务</strong>，平均推理成本约 <strong>0.04 美元</strong>；关键不是模型会写代码，而是团队做了共享运行时——REST API 接单、隔离沙箱执行、Merge Request 交付，再用 Structured Outputs 按契约验收。另一份销售案例把品牌复盘、营销资源追踪、填数和催办交给 AI，把商户需求判断与客户沟通留给人，并给出判断岗位能否 Agent 化的四项条件：数据是否授权、标准是否清晰、结果是否可验收、流程是否能沉淀。</p>
+<p><strong>产品</strong>：Warm Worktrees 用文件系统 block cloning 共享并行 Agent 的构建缓存，只为变化的块增加空间；RemCTL 先把 Apple Reminders 的完整能力开放给 CLI 和 Agent，又加入 Raycast 扩展，让人和 Agent 共用同一套任务接口。</p>
+<p><small>依据原文整理 · <a href="https://www.louiscard.com/2063.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Louiscard' blog · 2026-12-04 17:03:25 北京时间</small></p>
+<p>本期开篇指出，AI 落地最容易算的是省了多少时间，最容易漏掉的是工作质量有没有提高、风险有没有转移、经验能不能复用；作者认为这一周值得关注的不是又多了几个 Agent，而是大家开始为 Agent 补齐测量、运行时、组织传播和共同接口。</p>
+<p><strong>观点</strong>：Google 首席经济学家 Fabien Curto Millet 与剑桥大学经济学家 Diane Coyle 提醒，GDP 与传统劳动生产率本来就不是为 AI 时代设计的，AI 可能先改变任务质量、家庭活动和决策速度，宏观指标却暂时看不见；对企业来说，除节省工时外还要同时看返工、质量、采用率和新增能力。另一篇对 100 多家公司的观察发现，很多团队已有少数「AI 大使」会搭自动化、存提示词、教同事，但个人探索不会自动长成组织能力，管理者真正要给的是明确授权、固定时间、同伴网络和一个能复制的首个工作流。</p>
+<p><strong>案例</strong>：iFood 已让 Coding Agent 在 <strong>15,000 个代码仓库</strong>里执行超过 <strong>25,000 次任务</strong>，平均推理成本约 <strong>0.04 美元</strong>；关键不是模型会写代码，而是团队做了共享运行时——REST API 接单、隔离沙箱执行、Merge Request 交付，再用 Structured Outputs 按契约验收。另一份销售案例把品牌复盘、营销资源追踪、填数和催办交给 AI，把商户需求判断与客户沟通留给人，并给出判断岗位能否 Agent 化的四项条件：数据是否授权、标准是否清晰、结果是否可验收、流程是否能沉淀。</p>
+<p><strong>产品</strong>：Warm Worktrees 用文件系统 block cloning 共享并行 Agent 的构建缓存，只为变化的块增加空间；RemCTL 先把 Apple Reminders 的完整能力开放给 CLI 和 Agent，又加入 Raycast 扩展，让人和 Agent 共用同一套任务接口。</p>
+<p><small>依据原文整理 · <a href="https://www.louiscard.com/2063.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Kotlin 生态安全摘要第 1 期：Kotlin 2.5.0、Ktor、Exposed 等修复</title><link>https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/</link><guid isPermaLink="false">666ec7d860f759e4f701cc0bdd636f17996f3706987ad022a7851bfe5811b76d</guid><pubDate>Fri, 04 Dec 2026 08:31:16 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-04 16:31:16 北京时间</small></p>
+<p>JetBrains 发布首期 Kotlin 生态安全摘要，汇总 Kotlin 2.5.0、Ktor、kotlinx.serialization、kotlinx-io 与 Exposed 的安全修复，并给出各修复所在的最低版本。</p>
+<ul>
+<li><strong>Kotlin 2.5.0</strong> 修复四个问题：Kotlin Multiplatform 依赖元数据路径穿越（高危，CVE-2026-135284）、KAPT classpath 快照可能导致的代码执行（CVE-2026-135282）、解压 Kotlin/Native 发行包时的路径穿越（CVE-2026-135283）、Kotlin/JS 库包名相关路径穿越（CVE-2026-135285）；2.5.0 之前的版本均受影响。</li>
+<li><strong>Ktor 3.6.2</strong> 含七项修复，包括 LDAP 认证绕过与 JWT 签发者校验不当（CVE-2026-142044、CVE-2026-142047）、servlet 静态资源信息泄露（CVE-2026-142043）、嵌套认证块或多认证提供者场景的认证绕过（CVE-2026-142046、CVE-2026-142048）、共享客户端缓存与 CIO 引擎代理凭据泄露（CVE-2026-142045、CVE-2026-142049）；部分修复也进入 3.5.3 与 3.4.4。</li>
+<li><strong>kotlinx.serialization</strong> 1.12.0 之前存在递归 JSON 解码拒绝服务（CVE-2026-135271）；<strong>kotlinx-io</strong> 0.9.3 之前存在 Node.js 部分写文件导致的信息泄露（CVE-2026-135272）。</li>
+<li>更早的修复：<strong>Exposed</strong> 1.5.1 之前存在严重 SQL 注入（CVE-2026-108474）；Kotlin 构建工具 2.4.20 之前存在可导致代码执行的构建缓存问题（CVE-2026-53914）；Ktor WebSockets 3.4.1 之前存在解压拒绝服务（CVE-2026-68762）。</li>
+</ul>
+<p>文中建议按项目实际使用的版本对照公告，升级到包含所需修复的最新版本。</p>
+<p><small>依据原文整理 · <a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-04 16:31:16 北京时间</small></p>
+<p>JetBrains 发布首期 Kotlin 生态安全摘要，汇总 Kotlin 2.5.0、Ktor、kotlinx.serialization、kotlinx-io 与 Exposed 的安全修复，并给出各修复所在的最低版本。</p>
+<ul>
+<li><strong>Kotlin 2.5.0</strong> 修复四个问题：Kotlin Multiplatform 依赖元数据路径穿越（高危，CVE-2026-135284）、KAPT classpath 快照可能导致的代码执行（CVE-2026-135282）、解压 Kotlin/Native 发行包时的路径穿越（CVE-2026-135283）、Kotlin/JS 库包名相关路径穿越（CVE-2026-135285）；2.5.0 之前的版本均受影响。</li>
+<li><strong>Ktor 3.6.2</strong> 含七项修复，包括 LDAP 认证绕过与 JWT 签发者校验不当（CVE-2026-142044、CVE-2026-142047）、servlet 静态资源信息泄露（CVE-2026-142043）、嵌套认证块或多认证提供者场景的认证绕过（CVE-2026-142046、CVE-2026-142048）、共享客户端缓存与 CIO 引擎代理凭据泄露（CVE-2026-142045、CVE-2026-142049）；部分修复也进入 3.5.3 与 3.4.4。</li>
+<li><strong>kotlinx.serialization</strong> 1.12.0 之前存在递归 JSON 解码拒绝服务（CVE-2026-135271）；<strong>kotlinx-io</strong> 0.9.3 之前存在 Node.js 部分写文件导致的信息泄露（CVE-2026-135272）。</li>
+<li>更早的修复：<strong>Exposed</strong> 1.5.1 之前存在严重 SQL 注入（CVE-2026-108474）；Kotlin 构建工具 2.4.20 之前存在可导致代码执行的构建缓存问题（CVE-2026-53914）；Ktor WebSockets 3.4.1 之前存在解压拒绝服务（CVE-2026-68762）。</li>
+</ul>
+<p>文中建议按项目实际使用的版本对照公告，升级到包含所需修复的最新版本。</p>
+<p><small>依据原文整理 · <a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】抖音开放 CLI：AI Agent 可连接并操作抖音账号</title><link>https://t.me/zaihuapd/45562</link><guid isPermaLink="false">03632666e16d156385a845f24e968cdd0d9513c6052f57a459fbbc4dcd452dd9</guid><pubDate>Fri, 04 Dec 2026 08:12:08 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-04 16:12:08 北京时间</small></p>
+<p>抖音推出官方命令行工具（CLI）插件，支持 macOS、Linux 和 Windows，包含「抖音 CLI」与「抖音 AI 分身 CLI」两部分。按其说明，用户可让 <strong>AI Agent 连接并操作自己的抖音账号</strong>，用于分析作品、投稿、评论互动等场景。</p>
+<p>订阅源仅给出上述功能范围，未列出具体命令、权限边界与开放条件。</p>
+<p><small>依据订阅源摘要 · <a href="https://t.me/zaihuapd/45562">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-04 16:12:08 北京时间</small></p>
+<p>抖音推出官方命令行工具（CLI）插件，支持 macOS、Linux 和 Windows，包含「抖音 CLI」与「抖音 AI 分身 CLI」两部分。按其说明，用户可让 <strong>AI Agent 连接并操作自己的抖音账号</strong>，用于分析作品、投稿、评论互动等场景。</p>
+<p>订阅源仅给出上述功能范围，未列出具体命令、权限边界与开放条件。</p>
+<p><small>依据订阅源摘要 · <a href="https://t.me/zaihuapd/45562">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】为 monk.party/store 的服务增加提示页面</title><link>https://t.me/lover_links/9993</link><guid isPermaLink="false">b3aa71166d0726af9eb8c5c23b4375b9b3d298cbdaab059a2202fcf9fdc8a9f0</guid><pubDate>Fri, 04 Dec 2026 07:23:00 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-04 15:23:00 北京时间</small></p>
+<p>作者表示为 <strong>monk.party/store</strong> 的服务加了提示页面，并劝不熟悉相关配置的用户「请绕道走吧」，称「搞不定这个事情，终究就搞不定的」。</p>
+<p><small>依据原帖 · <a href="https://t.me/lover_links/9993">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-04 15:23:00 北京时间</small></p>
+<p>作者表示为 <strong>monk.party/store</strong> 的服务加了提示页面，并劝不熟悉相关配置的用户「请绕道走吧」，称「搞不定这个事情，终究就搞不定的」。</p>
+<p><small>依据原帖 · <a href="https://t.me/lover_links/9993">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【工程实践】Chrome 将于 2027 年 3 月 15 日起停止信任 ECDSA P-256 的 CA 密钥</title><link>https://www.oschina.net/news/504065</link><guid isPermaLink="false">03f87c465f3ca5a0c111ff73f475044589380e199bd0d14335ec5a76404f5139</guid><pubDate>Fri, 04 Dec 2026 06:49:12 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-04 14:49:12 北京时间</small></p>
+<p>Chrome 安全团队宣布，自 <strong>2027 年 3 月 15 日</strong>起停止信任使用 <strong>ECDSA P-256（secp256r1）</strong>算法的证书颁发机构（CA）密钥。证书链挂在这类 CA 下的网站，届时会显示整页安全警告，除非在此前更换证书。</p>
+<p>Chrome 的说法是，受影响证书的新证书必须由不使用 ECDSA P-256 密钥的 CA 签发，「最好是符合 CNSA 1.0 的那一类」。同日 Mozilla 表示，因美国国安局建议立即向后量子密码迁移，Firefox 将调整密钥共享配置，在无法使用混合后量子方案时优先 <strong>P-384</strong> 而非 P-256。</p>
+<p>实际影响是站点需要在截止日期前核对证书链上 CA 的密钥算法，并由符合要求的 CA 重新签发证书。</p>
+<p><small>依据订阅源摘要整理 · <a href="https://www.oschina.net/news/504065">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-04 14:49:12 北京时间</small></p>
+<p>Chrome 安全团队宣布，自 <strong>2027 年 3 月 15 日</strong>起停止信任使用 <strong>ECDSA P-256（secp256r1）</strong>算法的证书颁发机构（CA）密钥。证书链挂在这类 CA 下的网站，届时会显示整页安全警告，除非在此前更换证书。</p>
+<p>Chrome 的说法是，受影响证书的新证书必须由不使用 ECDSA P-256 密钥的 CA 签发，「最好是符合 CNSA 1.0 的那一类」。同日 Mozilla 表示，因美国国安局建议立即向后量子密码迁移，Firefox 将调整密钥共享配置，在无法使用混合后量子方案时优先 <strong>P-384</strong> 而非 P-256。</p>
+<p>实际影响是站点需要在截止日期前核对证书链上 CA 的密钥算法，并由符合要求的 CA 重新签发证书。</p>
+<p><small>依据订阅源摘要整理 · <a href="https://www.oschina.net/news/504065">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】作者发布 Nowhere 机场套餐截图与测评</title><link>https://t.me/gebaopiCloud/3787</link><guid isPermaLink="false">b64cdf6e9837b8c30194d9ef1c336f863efe54108405e9b51a0abc015132ab97</guid><pubDate>Fri, 04 Dec 2026 03:59:29 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-04 11:59:29 北京时间</small></p>
+<p>作者发布 5 张截图（IMG_5722–5726）并附 <strong>Nowhere</strong> 机场的套餐与点评：</p>
+<ul>
+<li>周期订阅：Origin 每月 128G、5 台设备、不限速，年付 18 元；Horizon 每月 512G，年付 32 元。</li>
+<li>一次性流量包：Mirage 500G / 26 元、Ultra 1000G / 52 元、Ultimate 2000G / 78 元，均 5 台设备、不限速。</li>
+<li>点评称其支持自选入口与透传，有 AWS/GCP 入口，高级系列节点 1 倍率、基础系列 0.6 倍率，适合日常或应急。</li>
+</ul>
+<p><small>依据原帖整理 · <a href="https://t.me/gebaopiCloud/3787">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-04 11:59:29 北京时间</small></p>
+<p>作者发布 5 张截图（IMG_5722–5726）并附 <strong>Nowhere</strong> 机场的套餐与点评：</p>
+<ul>
+<li>周期订阅：Origin 每月 128G、5 台设备、不限速，年付 18 元；Horizon 每月 512G，年付 32 元。</li>
+<li>一次性流量包：Mirage 500G / 26 元、Ultra 1000G / 52 元、Ultimate 2000G / 78 元，均 5 台设备、不限速。</li>
+<li>点评称其支持自选入口与透传，有 AWS/GCP 入口，高级系列节点 1 倍率、基础系列 0.6 倍率，适合日常或应急。</li>
+</ul>
+<p><small>依据原帖整理 · <a href="https://t.me/gebaopiCloud/3787">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【tw93.fun】2026 年我买到的 36 件好东西</title><link>https://tw93.fun/2026-12-04/goods.html</link><guid isPermaLink="false">15740b9d7eab4484fcde62384e2dad296e2a33b027780174c2da05befcb94be0</guid><pubDate>Fri, 04 Dec 2026 10:00:28 GMT</pubDate><description><![CDATA[<p><small>tw93.fun · 来源未提供发布时间</small></p>
+<p>作者按「想到哪个说哪个」整理今年买到的 36 件好东西，覆盖电子设备、生活用品、吃喝、穿衣与纸质书，并逐项给出使用感受与取舍。</p>
+<p><strong>电子设备</strong>：MacBook Pro 16 英寸 M5 Pro（48G + 1T，后悔没选 2T）、iPhone Air（为轻薄手感放弃拍照与视频）、大疆 Pocket 4P（随身拍摄与手机传输体验好）、OPPO Pad Mini 8.8 英寸（作者眼中 AI Coding + 娱乐 + 携带最均衡的 Android 小平板）、Apple Studio Display、中兴 F50 Pro 随身 WiFi、大疆 140W 充电头与数显线、兄弟 DCP-T735DW 打印机。</p>
+<p><strong>生活与吃喝</strong>：TheraBreath 漱口水、盖帝虎快锁地漏芯、新秀丽 20 寸双开口登机箱、蔡司擦镜湿巾、无印良品敏感肌乳液、泽普思氟比洛芬贴膏、京东洗鞋与上门保洁、网易严选茶垢清洁剂、可悠然沐浴露、禾下观赏鱼；桂语山房桂花九曲红梅、八马清香型铁观音、三麟柠檬苏打水、蔡澜黑椒牛肉纸皮烧卖、齐云山南酸枣糕、百乐顺巧克力夹心饼干。</p>
+<p><strong>穿衣与书</strong>：山姆桑蚕丝套装、无印良品双层纱睡衣、安踏冠军 G03、哥伦比亚 UPF50 T 恤、迪桑特 CHRON 一脚蹬、科柔防滑拖鞋、全棉时代保暖套装、KEEN Jasper Zionic；《启示录》第一版、《艺术：让人成为人》、《人月神话》英文版与王小波杂文集。</p>
+<p><small>依据原文整理 · <a href="https://tw93.fun/2026-12-04/goods.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>tw93.fun · 来源未提供发布时间</small></p>
+<p>作者按「想到哪个说哪个」整理今年买到的 36 件好东西，覆盖电子设备、生活用品、吃喝、穿衣与纸质书，并逐项给出使用感受与取舍。</p>
+<p><strong>电子设备</strong>：MacBook Pro 16 英寸 M5 Pro（48G + 1T，后悔没选 2T）、iPhone Air（为轻薄手感放弃拍照与视频）、大疆 Pocket 4P（随身拍摄与手机传输体验好）、OPPO Pad Mini 8.8 英寸（作者眼中 AI Coding + 娱乐 + 携带最均衡的 Android 小平板）、Apple Studio Display、中兴 F50 Pro 随身 WiFi、大疆 140W 充电头与数显线、兄弟 DCP-T735DW 打印机。</p>
+<p><strong>生活与吃喝</strong>：TheraBreath 漱口水、盖帝虎快锁地漏芯、新秀丽 20 寸双开口登机箱、蔡司擦镜湿巾、无印良品敏感肌乳液、泽普思氟比洛芬贴膏、京东洗鞋与上门保洁、网易严选茶垢清洁剂、可悠然沐浴露、禾下观赏鱼；桂语山房桂花九曲红梅、八马清香型铁观音、三麟柠檬苏打水、蔡澜黑椒牛肉纸皮烧卖、齐云山南酸枣糕、百乐顺巧克力夹心饼干。</p>
+<p><strong>穿衣与书</strong>：山姆桑蚕丝套装、无印良品双层纱睡衣、安踏冠军 G03、哥伦比亚 UPF50 T 恤、迪桑特 CHRON 一脚蹬、科柔防滑拖鞋、全棉时代保暖套装、KEEN Jasper Zionic；《启示录》第一版、《艺术：让人成为人》、《人月神话》英文版与王小波杂文集。</p>
+<p><small>依据原文整理 · <a href="https://tw93.fun/2026-12-04/goods.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（7 条）</title><guid isPermaLink="false">unselected-dcc0b0183afceea928405ff0e69b29d4f6520d38c10f45bd5ae2ffb63f7ed69f</guid><pubDate>Fri, 04 Dec 2026 09:03:37 GMT</pubDate><description><![CDATA[<p><strong>【AI 产业】Meta 称正考虑开发以 AI 助手 Muse 为核心的类智能手机设备</strong><br />
+<small>在花🎗️科技圈 · 2026-12-04 17:03:37 北京时间 · <a href="https://t.me/zaihuapd/45563">原文</a></small></p>
+<p><strong>【AI 产业】面壁智能周树峰：密度定律推动智能从云端走向端侧</strong><br />
+<small>雷锋网 · 2026-12-04 15:40:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/zsTsif3G5uJLZLse.html">原文</a></small></p>
+<p><strong>【产业与科技发展】中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱</strong><br />
+<small>雷锋网 · 2026-12-04 15:19:00 北京时间 · <a href="https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html">原文</a></small></p>
+<p><strong>【工程实践】向 PQC 迁移：一行命令为 Windows 的 SSH 启用后量子加密</strong><br />
+<small>小众软件 · 2026-12-04 14:21:08 北京时间 · <a href="https://www.appinn.com/windows-ssh-post-quantum-cryptography/">原文</a></small></p>
+<p><strong>【开发工具】Jync v2.6.0：多实例集群、ETL 运行监控与统一变更日志</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-04 14:04:33 北京时间 · <a href="https://www.oschina.net/news/504060">原文</a></small></p>
+<p><strong>【制度与治理】Getty 诉 Stability AI 案复盘：模型权重定性等待上诉裁决</strong><br />
+<small>雷锋网 · 2026-12-04 10:20:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html">原文</a></small></p>
+<p><strong>【AI 产业】雷峰早报：ChatGPT 付费用户破 1 亿、豆包工作推出 AI 同事、富士康遭 1500 万美元勒索</strong><br />
+<small>雷锋网 · 2026-12-04 10:12:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 产业】Meta 称正考虑开发以 AI 助手 Muse 为核心的类智能手机设备</strong><br />
+<small>在花🎗️科技圈 · 2026-12-04 17:03:37 北京时间 · <a href="https://t.me/zaihuapd/45563">原文</a></small></p>
+<p><strong>【AI 产业】面壁智能周树峰：密度定律推动智能从云端走向端侧</strong><br />
+<small>雷锋网 · 2026-12-04 15:40:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/zsTsif3G5uJLZLse.html">原文</a></small></p>
+<p><strong>【产业与科技发展】中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱</strong><br />
+<small>雷锋网 · 2026-12-04 15:19:00 北京时间 · <a href="https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html">原文</a></small></p>
+<p><strong>【工程实践】向 PQC 迁移：一行命令为 Windows 的 SSH 启用后量子加密</strong><br />
+<small>小众软件 · 2026-12-04 14:21:08 北京时间 · <a href="https://www.appinn.com/windows-ssh-post-quantum-cryptography/">原文</a></small></p>
+<p><strong>【开发工具】Jync v2.6.0：多实例集群、ETL 运行监控与统一变更日志</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-04 14:04:33 北京时间 · <a href="https://www.oschina.net/news/504060">原文</a></small></p>
+<p><strong>【制度与治理】Getty 诉 Stability AI 案复盘：模型权重定性等待上诉裁决</strong><br />
+<small>雷锋网 · 2026-12-04 10:20:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html">原文</a></small></p>
+<p><strong>【AI 产业】雷峰早报：ChatGPT 付费用户破 1 亿、豆包工作推出 AI 同事、富士康遭 1500 万美元勒索</strong><br />
+<small>雷锋网 · 2026-12-04 10:12:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
