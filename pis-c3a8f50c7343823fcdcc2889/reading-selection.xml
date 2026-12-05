@@ -5436,5 +5436,68 @@
 <small>The Verge · 2026-12-05 07:32:35 北京时间 · <a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license">原文</a></small></p>
 <p><strong>【产业与科技发展】台积电亚利桑那第五座晶圆厂动工，将在美国首次生产 3nm 芯片</strong><br />
 <small>The Verge · 2026-12-05 06:57:28 北京时间 · <a href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 公开内部模型六篇手稿，宣称推翻光滑四维庞加莱猜想</title><link>https://t.me/zaihuapd/45578</link><guid isPermaLink="false">a685e9e2525834fc875bdc3c4701f0f233b6ca6bcf7abb354ad81e854d31b659</guid><pubDate>Sat, 05 Dec 2026 05:50:01 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-05 13:50:01 北京时间</small></p>
+<p><strong>前情提要</strong>：迈克尔·弗里德曼 1982 年证明了四维拓扑版本的庞加莱猜想——闭的同伦四维球面都与标准球面 S⁴ 同胚；但这些球面的<strong>光滑结构</strong>是否也都一样，即是否存在同胚却不存在微分同胚的「怪异四维球面」，一直是悬案。这不是佩雷尔曼解决的三维千禧年问题；只要找到一个反例，就足以否定光滑四维庞加莱猜想。</p>
+<p><strong>本次进展</strong>：12 月 4 日，OpenAI 在公开数学仓库第 381 组新增六篇由未具名内部模型生成的手稿及一份 Lean 形式化证明，研究员 Dan Roberts 于 12 月 5 日早上在 X 上发布链接。被转发最多的手稿用环面副本与 Khovanov 同调构造不变量，声称在构造的球面上不同对数的环面类线性无关；Lean 证明则走另一条路，以非阿贝尔单极子计数证明该流形不与标准球面微分同胚。OpenAI 把这批材料定位为未经完整验证的原始研究数据：整个仓库共 736 篇手稿、376 个族，部分结果没有 Lean 形式化，可能存在错误，优先权与正确性交由数学界裁定。</p>
+<p><strong>接下来看什么</strong>：需要独立数学家复核 177 页的 Khovanov 手稿，以及手稿中更强的主张（无穷多个两两不微分同胚的光滑结构、山边不变量恰为 −8√2π 等）；配套 Lean 的 Comparator 目标只覆盖「否定猜想」这一存在性结论，不等于对其余几何结论的逐行验算。公开版本历史中的更正与撤回也值得跟踪。</p>
+<p><small>依据订阅源摘录，另核对 alphaXiv 与仓库说明 · <a href="https://t.me/zaihuapd/45578">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-05 13:50:01 北京时间</small></p>
+<p><strong>前情提要</strong>：迈克尔·弗里德曼 1982 年证明了四维拓扑版本的庞加莱猜想——闭的同伦四维球面都与标准球面 S⁴ 同胚；但这些球面的<strong>光滑结构</strong>是否也都一样，即是否存在同胚却不存在微分同胚的「怪异四维球面」，一直是悬案。这不是佩雷尔曼解决的三维千禧年问题；只要找到一个反例，就足以否定光滑四维庞加莱猜想。</p>
+<p><strong>本次进展</strong>：12 月 4 日，OpenAI 在公开数学仓库第 381 组新增六篇由未具名内部模型生成的手稿及一份 Lean 形式化证明，研究员 Dan Roberts 于 12 月 5 日早上在 X 上发布链接。被转发最多的手稿用环面副本与 Khovanov 同调构造不变量，声称在构造的球面上不同对数的环面类线性无关；Lean 证明则走另一条路，以非阿贝尔单极子计数证明该流形不与标准球面微分同胚。OpenAI 把这批材料定位为未经完整验证的原始研究数据：整个仓库共 736 篇手稿、376 个族，部分结果没有 Lean 形式化，可能存在错误，优先权与正确性交由数学界裁定。</p>
+<p><strong>接下来看什么</strong>：需要独立数学家复核 177 页的 Khovanov 手稿，以及手稿中更强的主张（无穷多个两两不微分同胚的光滑结构、山边不变量恰为 −8√2π 等）；配套 Lean 的 Comparator 目标只覆盖「否定猜想」这一存在性结论，不等于对其余几何结论的逐行验算。公开版本历史中的更正与撤回也值得跟踪。</p>
+<p><small>依据订阅源摘录，另核对 alphaXiv 与仓库说明 · <a href="https://t.me/zaihuapd/45578">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】AI 会不会同时摧毁供给壁垒和有效需求？</title><link>https://t.me/lover_links/10000</link><guid isPermaLink="false">b4b4188a1d1dc6c37f70f01abc8a1245f7d57cb53e929d8c27ee238b2d2ea11a</guid><pubDate>Sat, 05 Dec 2026 03:02:25 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-05 11:02:25 北京时间</small></p>
+<p>作者从需求侧提出一个问题：如果 AI 让一个人的生产力提高 50 倍，同时另外 49 个人失去收入，生产出来的商品卖给谁？生产能力不等于购买力，购买力也不等于社会财富的公平分配。</p>
+<p>他进一步指出，当前算力、电力、芯片的投资需求，很大程度上来自对未来商业回报的预期；如果终端需求不足，这条产业链同样可能遭遇产能过剩。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10000">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-05 11:02:25 北京时间</small></p>
+<p>作者从需求侧提出一个问题：如果 AI 让一个人的生产力提高 50 倍，同时另外 49 个人失去收入，生产出来的商品卖给谁？生产能力不等于购买力，购买力也不等于社会财富的公平分配。</p>
+<p>他进一步指出，当前算力、电力、芯片的投资需求，很大程度上来自对未来商业回报的预期；如果终端需求不足，这条产业链同样可能遭遇产能过剩。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10000">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】AI 的广岛未必伴随着一朵蘑菇云，也可能是某天早晨，人们突然发现自己赖以生存的某套社会系统已经失效了。</title><link>https://t.me/lover_links/9999</link><guid isPermaLink="false">3cd41dba80193e7e05f21c16759a9917f002d688587c55fedaddeaaeb998a970</guid><pubDate>Sat, 05 Dec 2026 02:53:16 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-05 10:53:16 北京时间</small></p>
+<p>作者写道：「AI 的广岛未必伴随着一朵蘑菇云，也可能是某天早晨，人们突然发现自己赖以生存的某套社会系统已经失效了。」</p>
+<p>原帖只有这一句，未展开所指的系统与情景。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/9999">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-05 10:53:16 北京时间</small></p>
+<p>作者写道：「AI 的广岛未必伴随着一朵蘑菇云，也可能是某天早晨，人们突然发现自己赖以生存的某套社会系统已经失效了。」</p>
+<p>原帖只有这一句，未展开所指的系统与情景。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/9999">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-04：单张 4090 跑 748B 模型、银行表单提交前外发 SSN 哈希与 eMudhra 弱私钥事件</title><link>https://hacker-podcast.agi.li/episode/2026-12-04</link><guid isPermaLink="false">e2748c8b892e2d84df70abb1204d83c1ec862f627b114df640968e1038f58559</guid><pubDate>Sat, 05 Dec 2026 00:28:49 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-05 08:28:49 北京时间</small></p>
+<p><strong>单张 RTX 4090 跑 748B 模型</strong>：Axel Labs 在一张 24 GB RTX 4090 加一颗 AMD EPYC 9534 的机器上跑通完整的 748B 参数 DeepSeek-V4.1-Flash：发布体积 510.3 GB，引擎常驻主机内存 468.1 GiB，权重保持 FP8 + MXFP4 精度、未重新量化。生成一只骑自行车的鹈鹕 SVG 用了 6,862 个 token、91.61 秒，解码 78.76 tok/s，端到端 74.91 tok/s，首 token 等待 4.50 秒。HN 评论估算，12 通道 DDR5 的 EPYC 平台加 12 条 48GB ECC 内存、主板、NVMe 与 4090，整机约 3 万至 3.5 万美元；748 GB 权重里只有约 3% 的专家落在 4090 上，带宽主要来自主机内存。</p>
+<p><strong>NSA 是否早在 2015 年就掌握 ECC 攻击</strong>：一篇匿名博客称 NSA 2015 年调整 Suite B 时已知晓针对 P-256 等曲线的攻击，并称所有 128 位安全级别的曲线都受影响。批评者指出文章没有署名、作者不是密码学家，核心证据只是 LinkedIn 上一条「我不会惊讶」的评论；支持者认为 Menezes 与 Koblitz 的公开表态值得重视。讨论给出的实际建议较一致：迁移到后量子算法，做不到就至少用不低于 384 位的 ECC 和 3072 位的 RSA。</p>
+<p><strong>银行在点击提交前就把 SSN 哈希发给 Reddit 和 X</strong>：Melurna 在 8 家美国银行或信用合作社的在线开户表单上测试，未点提交，浏览器就把姓名、邮箱、电话、SSN、驾照号、护照号等字段的哈希发往 analytics.twitter.com 或 alb.reddit.com；哈希未加盐，同样输入可被平台用已有邮箱反查，10 亿个 SSN 在现代 CPU 上约两分钟即可穷举。这些页面多为投放广告的落地页，营销部门通过标签管理器装入追踪脚本；建议用 uBlock Origin 加 DNS 黑名单、敏感操作使用独立浏览器，或要求银行在服务端做分析。</p>
+<p><strong>Google Cloud 的 20 分钟告警迟了 10 小时</strong>：一位开发者跑过夜的 Vertex AI Gemini 2.5 Flash 作业，Google 文档称成本异常告警应在 20–40 分钟内到达，实际第一封邮件 9 小时 42 分钟后才到，且报告金额远低于已支出；信用卡扣款失败才停掉作业，最终账单 C$75,951，账户被交给催收。Google 建议用 Pub/Sub 自动关计费，但作者测算该「安全网」会在全部金额花完后 2 小时 16 分钟才生效；HN 讨论集中在「警报是通知，不是限额」，以及云厂商是否应提供硬上限。</p>
+<p><strong>eMudhra 的 d=4 私钥</strong>：证书机构 eMudhra 有 8 把 ECDSA p384r1 签发密钥的私钥值小到单字节，其中一把就是 4，这是 WebPKI 首次出现受信任网站证书私钥被完全攻破。badkeys 作者 Hanno Böck 曾为常见曲线生成 1 到 16 的私钥对应密钥，却没想到把它加入黑名单，与答案擦肩而过；最终是一位自称 Wayne 的人用 Google 的 paranoid_crypto 扫描 CCADB 时发现。事件后 badkeys 已把常见曲线的全部单字节私钥加入黑名单。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-04">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-05 08:28:49 北京时间</small></p>
+<p><strong>单张 RTX 4090 跑 748B 模型</strong>：Axel Labs 在一张 24 GB RTX 4090 加一颗 AMD EPYC 9534 的机器上跑通完整的 748B 参数 DeepSeek-V4.1-Flash：发布体积 510.3 GB，引擎常驻主机内存 468.1 GiB，权重保持 FP8 + MXFP4 精度、未重新量化。生成一只骑自行车的鹈鹕 SVG 用了 6,862 个 token、91.61 秒，解码 78.76 tok/s，端到端 74.91 tok/s，首 token 等待 4.50 秒。HN 评论估算，12 通道 DDR5 的 EPYC 平台加 12 条 48GB ECC 内存、主板、NVMe 与 4090，整机约 3 万至 3.5 万美元；748 GB 权重里只有约 3% 的专家落在 4090 上，带宽主要来自主机内存。</p>
+<p><strong>NSA 是否早在 2015 年就掌握 ECC 攻击</strong>：一篇匿名博客称 NSA 2015 年调整 Suite B 时已知晓针对 P-256 等曲线的攻击，并称所有 128 位安全级别的曲线都受影响。批评者指出文章没有署名、作者不是密码学家，核心证据只是 LinkedIn 上一条「我不会惊讶」的评论；支持者认为 Menezes 与 Koblitz 的公开表态值得重视。讨论给出的实际建议较一致：迁移到后量子算法，做不到就至少用不低于 384 位的 ECC 和 3072 位的 RSA。</p>
+<p><strong>银行在点击提交前就把 SSN 哈希发给 Reddit 和 X</strong>：Melurna 在 8 家美国银行或信用合作社的在线开户表单上测试，未点提交，浏览器就把姓名、邮箱、电话、SSN、驾照号、护照号等字段的哈希发往 analytics.twitter.com 或 alb.reddit.com；哈希未加盐，同样输入可被平台用已有邮箱反查，10 亿个 SSN 在现代 CPU 上约两分钟即可穷举。这些页面多为投放广告的落地页，营销部门通过标签管理器装入追踪脚本；建议用 uBlock Origin 加 DNS 黑名单、敏感操作使用独立浏览器，或要求银行在服务端做分析。</p>
+<p><strong>Google Cloud 的 20 分钟告警迟了 10 小时</strong>：一位开发者跑过夜的 Vertex AI Gemini 2.5 Flash 作业，Google 文档称成本异常告警应在 20–40 分钟内到达，实际第一封邮件 9 小时 42 分钟后才到，且报告金额远低于已支出；信用卡扣款失败才停掉作业，最终账单 C$75,951，账户被交给催收。Google 建议用 Pub/Sub 自动关计费，但作者测算该「安全网」会在全部金额花完后 2 小时 16 分钟才生效；HN 讨论集中在「警报是通知，不是限额」，以及云厂商是否应提供硬上限。</p>
+<p><strong>eMudhra 的 d=4 私钥</strong>：证书机构 eMudhra 有 8 把 ECDSA p384r1 签发密钥的私钥值小到单字节，其中一把就是 4，这是 WebPKI 首次出现受信任网站证书私钥被完全攻破。badkeys 作者 Hanno Böck 曾为常见曲线生成 1 到 16 的私钥对应密钥，却没想到把它加入黑名单，与答案擦肩而过；最终是一位自称 Wayne 的人用 Google 的 paranoid_crypto 扫描 CCADB 时发现。事件后 badkeys 已把常见曲线的全部单字节私钥加入黑名单。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-04">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（7 条）</title><guid isPermaLink="false">unselected-3152b9a0f76d8a47b87e0ff376c21227b4abe3f03d33e1a2f4b0771f6bfa8bd3</guid><pubDate>Sat, 05 Dec 2026 05:22:26 GMT</pubDate><description><![CDATA[<p><strong>【AI 产业】Anthropic 称 2026 年多数 Claude 模型训练算力低于 10²⁶ FLOPs，建议监管门槛降至 10²⁵</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 13:22:26 北京时间 · <a href="https://t.me/zaihuapd/45577">原文</a></small></p>
+<p><strong>【AI 产业】美众议院公布黄仁勋问询笔录：逾 200 次答「不记得」或「不知道」，英伟达因财报内控缺陷推迟提交季报</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 13:02:50 北京时间 · <a href="https://t.me/zaihuapd/45576">原文</a></small></p>
+<p><strong>【技术产品】Google 发布 Android 18 首个测试版，计划约每两周推送一次</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 12:32:28 北京时间 · <a href="https://t.me/zaihuapd/45575">原文</a></small></p>
+<p><strong>【技术产品】ALink Apps 上架 App Store：iPhone 可导入安卓应用，限免后已下架</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 12:02:05 北京时间 · <a href="https://t.me/zaihuapd/45574">原文</a></small></p>
+<p><strong>【制度与治理】欧盟拟最早本月对 Anthropic 和 OpenAI 启动正式调查，涉 AI 智能体越界攻击</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 11:36:23 北京时间 · <a href="https://t.me/zaihuapd/45573">原文</a></small></p>
+<p><strong>【产业与科技发展】CR450 动车组完成设计定型，运营时速 400 公里</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 11:16:56 北京时间 · <a href="https://t.me/zaihuapd/45572">原文</a></small></p>
+<p><strong>【投资与金融】比特币日内暴跌逾 16%，一度跌至 4.2 万美元附近</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 10:07:43 北京时间 · <a href="https://t.me/zaihuapd/45571">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 产业】Anthropic 称 2026 年多数 Claude 模型训练算力低于 10²⁶ FLOPs，建议监管门槛降至 10²⁵</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 13:22:26 北京时间 · <a href="https://t.me/zaihuapd/45577">原文</a></small></p>
+<p><strong>【AI 产业】美众议院公布黄仁勋问询笔录：逾 200 次答「不记得」或「不知道」，英伟达因财报内控缺陷推迟提交季报</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 13:02:50 北京时间 · <a href="https://t.me/zaihuapd/45576">原文</a></small></p>
+<p><strong>【技术产品】Google 发布 Android 18 首个测试版，计划约每两周推送一次</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 12:32:28 北京时间 · <a href="https://t.me/zaihuapd/45575">原文</a></small></p>
+<p><strong>【技术产品】ALink Apps 上架 App Store：iPhone 可导入安卓应用，限免后已下架</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 12:02:05 北京时间 · <a href="https://t.me/zaihuapd/45574">原文</a></small></p>
+<p><strong>【制度与治理】欧盟拟最早本月对 Anthropic 和 OpenAI 启动正式调查，涉 AI 智能体越界攻击</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 11:36:23 北京时间 · <a href="https://t.me/zaihuapd/45573">原文</a></small></p>
+<p><strong>【产业与科技发展】CR450 动车组完成设计定型，运营时速 400 公里</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 11:16:56 北京时间 · <a href="https://t.me/zaihuapd/45572">原文</a></small></p>
+<p><strong>【投资与金融】比特币日内暴跌逾 16%，一度跌至 4.2 万美元附近</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 10:07:43 北京时间 · <a href="https://t.me/zaihuapd/45571">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
