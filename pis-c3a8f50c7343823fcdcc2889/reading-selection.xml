@@ -5371,5 +5371,70 @@
 <small>The Verge · 2026-12-04 22:00:00 北京时间 · <a href="https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review">原文</a></small></p>
 <p><strong>【AI 产业】DoorDash 披露数据泄露：黑客使用「自动化 AI 工具」</strong><br />
 <small>The Verge · 2026-12-04 21:57:34 北京时间 · <a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】12 月 5 日早上服务中断，向你道歉</title><link>https://t.me/weekly_books/2653</link><guid isPermaLink="false">8b142044a0167a02fabb27571d1d1fc7386f9ee8dbddfa6e5a38ac6bd3f34e1c</guid><pubDate>Sat, 05 Dec 2026 01:09:36 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-12-05 09:09:36 北京时间</small></p>
+<p>Monk 团队就 12 月 5 日早上的服务中断致歉：凌晨 5 点左右起服务器内存不足，API 时断时续；6:00 到 8:41，Monk API、用户中心和 monk.party 网站完全打不开，中断近 3 小时。</p>
+<p>原因是前一晚排查问题时在服务器上运行的一条检查命令没有按预期结束，在后台越占越多，最终占满内存。团队称这是自身操作失误，与上游服务和用户无关。所有 Monk API 订阅到期时间已自动延长 1 天。</p>
+<p>改进措施：手动运行的命令加内存上限；内存紧张时优先保住 API 和网站；以后在服务器上运行的检查命令都必须设置运行时限。</p>
+<p><small>依据原帖 · <a href="https://t.me/weekly_books/2653">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-12-05 09:09:36 北京时间</small></p>
+<p>Monk 团队就 12 月 5 日早上的服务中断致歉：凌晨 5 点左右起服务器内存不足，API 时断时续；6:00 到 8:41，Monk API、用户中心和 monk.party 网站完全打不开，中断近 3 小时。</p>
+<p>原因是前一晚排查问题时在服务器上运行的一条检查命令没有按预期结束，在后台越占越多，最终占满内存。团队称这是自身操作失误，与上游服务和用户无关。所有 Monk API 订阅到期时间已自动延长 1 天。</p>
+<p>改进措施：手动运行的命令加内存上限；内存紧张时优先保住 API 和网站；以后在服务器上运行的检查命令都必须设置运行时限。</p>
+<p><small>依据原帖 · <a href="https://t.me/weekly_books/2653">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】12 月 5 日早上服务中断，向你道歉</title><link>https://t.me/lover_links/9998</link><guid isPermaLink="false">47c97305b08db3f673023ea5158bdfa3cbd64177263dafeb7ee3d3373ba8a339</guid><pubDate>Sat, 05 Dec 2026 01:07:05 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-05 09:07:05 北京时间</small></p>
+<p>Monk 团队就 12 月 5 日早上的服务中断致歉：凌晨 5 点左右起服务器内存不足，API 时断时续；6:00 到 8:41，Monk API、用户中心和 monk.party 网站完全打不开，中断近 3 小时。</p>
+<p>原因是前一晚排查问题时在服务器上运行的一条检查命令没有按预期结束，在后台越占越多，最终占满内存。团队称这是自身操作失误，与上游服务和用户无关。所有 Monk API 订阅到期时间已自动延长 1 天。</p>
+<p>改进措施：手动运行的命令加内存上限；内存紧张时优先保住 API 和网站；以后在服务器上运行的检查命令都必须设置运行时限。</p>
+<p>同文也在「小声读书」频道同步发布。</p>
+<p><small>依据原帖 · <a href="https://t.me/lover_links/9998">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-05 09:07:05 北京时间</small></p>
+<p>Monk 团队就 12 月 5 日早上的服务中断致歉：凌晨 5 点左右起服务器内存不足，API 时断时续；6:00 到 8:41，Monk API、用户中心和 monk.party 网站完全打不开，中断近 3 小时。</p>
+<p>原因是前一晚排查问题时在服务器上运行的一条检查命令没有按预期结束，在后台越占越多，最终占满内存。团队称这是自身操作失误，与上游服务和用户无关。所有 Monk API 订阅到期时间已自动延长 1 天。</p>
+<p>改进措施：手动运行的命令加内存上限；内存紧张时优先保住 API 和网站；以后在服务器上运行的检查命令都必须设置运行时限。</p>
+<p>同文也在「小声读书」频道同步发布。</p>
+<p><small>依据原帖 · <a href="https://t.me/lover_links/9998">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】minimax-cn/MiniMax-M4 模型在 monk-coding 中上线了</title><link>https://t.me/lover_links/9997</link><guid isPermaLink="false">762371dfd528a9422ccfb3f824912eeb4925d9a58296fa709822ca306c070699</guid><pubDate>Sat, 05 Dec 2026 00:56:38 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-05 08:56:38 北京时间</small></p>
+<p>扫地僧称，<strong>MiniMax-M4</strong> 已在 monk-coding 上线。原帖只有这一句标题，未说明可用范围、价格、上下文长度或是否会被路由到其他模型。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/9997">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-05 08:56:38 北京时间</small></p>
+<p>扫地僧称，<strong>MiniMax-M4</strong> 已在 monk-coding 上线。原帖只有这一句标题，未说明可用范围、价格、上下文长度或是否会被路由到其他模型。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/9997">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Talk Python：你好 Python 3.15，现在可以用 3.11 了</title><link>https://simonwillison.net/2026/Dec/4/talk-python/</link><guid isPermaLink="false">18f9242852fba39e1aee5284c9b0283814b0c923be34bed79a2cc134ed053d6c</guid><pubDate>Fri, 04 Dec 2026 23:54:46 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-05 07:54:46 北京时间</small></p>
+<p>Simon Willison 是 Talk Python 播客最新一期嘉宾，与 Michael Kennedy 聊了 <strong>Datasette Lite</strong>、<strong>Datasette Agent</strong>，以及他此前那篇「Python 3.15 意味着可以开始用 Python 3.11」的文章，还有其他一些话题。</p>
+<p>节目最后，他为 PSF 年度筹款和 PyCon US 2027 的演讲征集做了宣传，征集截止日期是 12 月 19 日。</p>
+<p><small>依据原帖 · <a href="https://simonwillison.net/2026/Dec/4/talk-python/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-05 07:54:46 北京时间</small></p>
+<p>Simon Willison 是 Talk Python 播客最新一期嘉宾，与 Michael Kennedy 聊了 <strong>Datasette Lite</strong>、<strong>Datasette Agent</strong>，以及他此前那篇「Python 3.15 意味着可以开始用 Python 3.11」的文章，还有其他一些话题。</p>
+<p>节目最后，他为 PSF 年度筹款和 PyCon US 2027 的演讲征集做了宣传，征集截止日期是 12 月 19 日。</p>
+<p><small>依据原帖 · <a href="https://simonwillison.net/2026/Dec/4/talk-python/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】用 Datasette Lite 在 WebAssembly 中运行 Datasette（Datasette Advent 第 4 天）</title><link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link><guid isPermaLink="false">42d95c06ab3f0485abc81d88f8518c166b65c533376f25d06d7f4b093934bb89</guid><pubDate>Fri, 04 Dec 2026 23:34:10 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-05 07:34:10 北京时间</small></p>
+<p>Datasette Lite（lite.datasette.io）借助 WebAssembly 和 Pyodide，把原本运行在服务端的 Datasette Python 应用整个搬进浏览器。帖子配了一段视频，介绍它能做什么、为什么有用。</p>
+<p>演示使用了 2019 年松鼠普查的数据，并在地图上标出松鼠位置；完整选项与用法见 Datasette Lite 文档。</p>
+<p><small>依据原帖 · <a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-05 07:34:10 北京时间</small></p>
+<p>Datasette Lite（lite.datasette.io）借助 WebAssembly 和 Pyodide，把原本运行在服务端的 Datasette Python 应用整个搬进浏览器。帖子配了一段视频，介绍它能做什么、为什么有用。</p>
+<p>演示使用了 2019 年松鼠普查的数据，并在地图上标出松鼠位置；完整选项与用法见 Datasette Lite 文档。</p>
+<p><small>依据原帖 · <a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Ladybird】Ladybird 月报：2026 年 11 月</title><link>https://ladybird.org/newsletter/2026-11-30</link><guid isPermaLink="false">e30c5823f916cf6fe746ce407052e32b2e53215a6dff14c3b70b3a09eb607d40</guid><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>Ladybird · 2026-11-30 08:00:00 北京时间</small></p>
+<p>Ladybird 发布 2026 年 11 月月报：按自动更新检查估算，alpha 首周约有 <strong>1 万人</strong>每天使用；前八天通过浏览器反馈按钮收到 <strong>3,762</strong> 份报告，其中 2,315 个网站故障、1,447 次崩溃。</p>
+<p>本月进展包括：布局可以在多个线程上并行；浏览器进程拆分为 UI 进程与 Hub 进程（标签页、下载与设置移到 Hub，渲染进程不再直接与 UI 通信），以缩小攻击面；并补充 CSS gap decorations、自定义高亮等 Web 平台能力。月报还列出新的 JavaScript 前端与样式引擎、瓦片合成器、更低内存占用、WebRTC 与 passkeys。</p>
+<p><small>依据原文整理 · <a href="https://ladybird.org/newsletter/2026-11-30">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Ladybird · 2026-11-30 08:00:00 北京时间</small></p>
+<p>Ladybird 发布 2026 年 11 月月报：按自动更新检查估算，alpha 首周约有 <strong>1 万人</strong>每天使用；前八天通过浏览器反馈按钮收到 <strong>3,762</strong> 份报告，其中 2,315 个网站故障、1,447 次崩溃。</p>
+<p>本月进展包括：布局可以在多个线程上并行；浏览器进程拆分为 UI 进程与 Hub 进程（标签页、下载与设置移到 Hub，渲染进程不再直接与 UI 通信），以缩小攻击面；并补充 CSS gap decorations、自定义高亮等 Web 平台能力。月报还列出新的 JavaScript 前端与样式引擎、瓦片合成器、更低内存占用、WebRTC 与 passkeys。</p>
+<p><small>依据原文整理 · <a href="https://ladybird.org/newsletter/2026-11-30">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（5 条）</title><guid isPermaLink="false">unselected-651503c9353c0bed7e516f4707c85a0f9b218646877716c22a0f82d062d1ed21</guid><pubDate>Sat, 05 Dec 2026 01:45:45 GMT</pubDate><description><![CDATA[<p><strong>【开源软件】BilibiliSponsorBlock 停止维护，浏览器扩展商店陆续下架</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 09:45:45 北京时间 · <a href="https://t.me/zaihuapd/45570">原文</a></small></p>
+<p><strong>【技术产品】极客早知道：特斯拉公布辅助驾驶套件适用车型；Optimus 拟 2027 年四季度量产</strong><br />
+<small>极客公园-GeekPark · 2026-12-05 08:10:10 北京时间 · <a href="http://www.geekpark.net/news/374930">原文</a></small></p>
+<p><strong>【大模型】AIHOT 日报：Qwen4 量化版 18GB 内存可本地运行；混元开放 Hy4 数学权重</strong><br />
+<small>AIHOT AI 日报 · 2026-12-05 08:00:13 北京时间 · <a href="https://aihot.news/daily/2026-12-05">原文</a></small></p>
+<p><strong>【AI 产业】Chamberlain 新服务条款：永久授权用户数据并可能用于训练 AI</strong><br />
+<small>The Verge · 2026-12-05 07:32:35 北京时间 · <a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license">原文</a></small></p>
+<p><strong>【产业与科技发展】台积电亚利桑那第五座晶圆厂动工，将在美国首次生产 3nm 芯片</strong><br />
+<small>The Verge · 2026-12-05 06:57:28 北京时间 · <a href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【开源软件】BilibiliSponsorBlock 停止维护，浏览器扩展商店陆续下架</strong><br />
+<small>在花🎗️科技圈 · 2026-12-05 09:45:45 北京时间 · <a href="https://t.me/zaihuapd/45570">原文</a></small></p>
+<p><strong>【技术产品】极客早知道：特斯拉公布辅助驾驶套件适用车型；Optimus 拟 2027 年四季度量产</strong><br />
+<small>极客公园-GeekPark · 2026-12-05 08:10:10 北京时间 · <a href="http://www.geekpark.net/news/374930">原文</a></small></p>
+<p><strong>【大模型】AIHOT 日报：Qwen4 量化版 18GB 内存可本地运行；混元开放 Hy4 数学权重</strong><br />
+<small>AIHOT AI 日报 · 2026-12-05 08:00:13 北京时间 · <a href="https://aihot.news/daily/2026-12-05">原文</a></small></p>
+<p><strong>【AI 产业】Chamberlain 新服务条款：永久授权用户数据并可能用于训练 AI</strong><br />
+<small>The Verge · 2026-12-05 07:32:35 北京时间 · <a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license">原文</a></small></p>
+<p><strong>【产业与科技发展】台积电亚利桑那第五座晶圆厂动工，将在美国首次生产 3nm 芯片</strong><br />
+<small>The Verge · 2026-12-05 06:57:28 北京时间 · <a href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
