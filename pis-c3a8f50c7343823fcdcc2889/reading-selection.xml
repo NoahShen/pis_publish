@@ -5625,5 +5625,68 @@
 <small>在花🎗️科技圈 · 2026-12-05 18:33:53 北京时间 · <a href="https://t.me/zaihuapd/45584">原文</a></small></p>
 <p><strong>【工程实践】具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证</strong><br />
 <small>少数派 · 2026-12-05 17:01:11 北京时间 · <a href="https://sspai.com/prime/story/inside-release-notes-261205">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】引用 OpenAI 与 Anthropic 关于密码学近期进展的联合声明</title><link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link><guid isPermaLink="false">044eb1114ad0d03e4064b3a7c41ea95ba00fb4b6539d8b9386932eca9fff2a82</guid><pubDate>Sat, 05 Dec 2026 18:13:53 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-06 02:13:53 北京时间</small></p>
+<p>Simon Willison 摘录 OpenAI 与 Anthropic 联合声明的核心段落：两家在测试未发布模型时，分别发现现行互联网加密的部分数学弱点；这些弱点一直存在，不影响 NIST 的后量子标准，对公众也不构成即时威胁。声明支持政府加快后量子密码迁移的呼吁，并称相关弱点与 Anthropic 近期的格密码论文无关。</p>
+<p>帖子本身只做引用与标签（cryptography、ai-security-research 等），未加评论。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-06 02:13:53 北京时间</small></p>
+<p>Simon Willison 摘录 OpenAI 与 Anthropic 联合声明的核心段落：两家在测试未发布模型时，分别发现现行互联网加密的部分数学弱点；这些弱点一直存在，不影响 NIST 的后量子标准，对公众也不构成即时威胁。声明支持政府加快后量子密码迁移的呼吁，并称相关弱点与 Anthropic 近期的格密码论文无关。</p>
+<p>帖子本身只做引用与标签（cryptography、ai-security-research 等），未加评论。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】如何训练你的机器人：对话 Odyssey CEO Oliver Cameron</title><link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link><guid isPermaLink="false">158f2ea652dcdfda881608a633e980ea761aa7f9b1151d9b8baa8f7f7561dc4c</guid><pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-05 23:00:00 北京时间</small></p>
+<p>The Verge《Decoder》在 AWS re:Invent 现场对话 Odyssey CEO Oliver Cameron（曾任 Cruise 产品副总裁），主题是世界模型与机器人。</p>
+<ul>
+<li><strong>路线之争</strong>：Cameron 称「我们一直把无人驾驶汽车造错了」，也「一直把所有机器人造错了」；传统方案是只懂开车的窄模型，需要数十万小时驾驶数据，仍会卡在笨拙场景。世界模型从大量视频中学习世界如何随时间演化，目标是通用物理智能。</li>
+<li><strong>数据市场</strong>：训练世界模型需要海量视频。节目结束后有数据供应商追到后台，报价每小时视频 100 美元，Cameron 称这价格相当高。</li>
+<li><strong>安全与部署</strong>：家用机器人质量大，可能压到宠物或孩子；安全主要靠机器人本体的冗余与物理约束（限制关节速度与可举重量），加上模型侧的多层防护。他预计不到一年，美国部分地区就会有家庭用上人形机器人，做卸洗碗机、收拾孩子房间等任务。</li>
+<li><strong>供应链</strong>：致动器等机器人硬件目前由中国主导；过去半年，美国与西方机器人公司因预期中的限制，已加速自建人形机器人与机械臂方案。</li>
+<li><strong>五年后的计算机</strong>：Cameron 的答案是接近《星际迷航》的全息甲板（Holodeck）——用世界模型模拟可交互的世界，而不是让模型即时生成所有软件。</li>
+</ul>
+<p><strong>边界</strong>：以上为访谈观点与预测；Odyssey 未披露模型细节与评测数据，「一年内进入家庭」为受访者判断，尚无独立证据。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-05 23:00:00 北京时间</small></p>
+<p>The Verge《Decoder》在 AWS re:Invent 现场对话 Odyssey CEO Oliver Cameron（曾任 Cruise 产品副总裁），主题是世界模型与机器人。</p>
+<ul>
+<li><strong>路线之争</strong>：Cameron 称「我们一直把无人驾驶汽车造错了」，也「一直把所有机器人造错了」；传统方案是只懂开车的窄模型，需要数十万小时驾驶数据，仍会卡在笨拙场景。世界模型从大量视频中学习世界如何随时间演化，目标是通用物理智能。</li>
+<li><strong>数据市场</strong>：训练世界模型需要海量视频。节目结束后有数据供应商追到后台，报价每小时视频 100 美元，Cameron 称这价格相当高。</li>
+<li><strong>安全与部署</strong>：家用机器人质量大，可能压到宠物或孩子；安全主要靠机器人本体的冗余与物理约束（限制关节速度与可举重量），加上模型侧的多层防护。他预计不到一年，美国部分地区就会有家庭用上人形机器人，做卸洗碗机、收拾孩子房间等任务。</li>
+<li><strong>供应链</strong>：致动器等机器人硬件目前由中国主导；过去半年，美国与西方机器人公司因预期中的限制，已加速自建人形机器人与机械臂方案。</li>
+<li><strong>五年后的计算机</strong>：Cameron 的答案是接近《星际迷航》的全息甲板（Holodeck）——用世界模型模拟可交互的世界，而不是让模型即时生成所有软件。</li>
+</ul>
+<p><strong>边界</strong>：以上为访谈观点与预测；Odyssey 未披露模型细节与评测数据，「一年内进入家庭」为受访者判断，尚无独立证据。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】NIST 将修订时间表，加快淘汰易受量子攻击的加密标准</title><link>https://t.me/gebaopiCloud/3792</link><guid isPermaLink="false">6572114356305d49a336374bd48237efd197dd6cab005350ad9a84d96a12acd2</guid><pubDate>Sat, 05 Dec 2026 14:19:18 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-05 22:19:18 北京时间</small></p>
+<p>频道转发 NIST 消息：美国国家标准与技术研究院（NIST）2026 年 12 月 3 日表示，将很快发布修订后的时间表，加快淘汰易受量子攻击的现行加密标准，但未公布具体发布日期。</p>
+<p>NIST 称，在评估 Anthropic 报告的研究结果后，仍对本机构制定的后量子密码标准的安全性有信心，并呼吁各机构加快向后量子密码迁移，优先考虑高风险和关键应用及系统。</p>
+<p>同一消息亦见于「在花🎗️科技圈」（22:16 发布），本条按作者跟读保留转发来源。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3792">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-05 22:19:18 北京时间</small></p>
+<p>频道转发 NIST 消息：美国国家标准与技术研究院（NIST）2026 年 12 月 3 日表示，将很快发布修订后的时间表，加快淘汰易受量子攻击的现行加密标准，但未公布具体发布日期。</p>
+<p>NIST 称，在评估 Anthropic 报告的研究结果后，仍对本机构制定的后量子密码标准的安全性有信心，并呼吁各机构加快向后量子密码迁移，优先考虑高风险和关键应用及系统。</p>
+<p>同一消息亦见于「在花🎗️科技圈」（22:16 发布），本条按作者跟读保留转发来源。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3792">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27</title><link>http://www.geekpark.net/news/374938</link><guid isPermaLink="false">b983047cc7002ac802870a766716bef507bc3977ea32bb9363439d88bd2253e8</guid><pubDate>Sat, 05 Dec 2026 14:16:46 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-12-05 22:16:46 北京时间</small></p>
+<p>12 月 5 日，极客公园创新大会 IF 2027 对谈：极客公园创始人张鹏主持，影石 Insta360 创始人刘靖康与影视飓风创始人 Tim 谈 AI 时代的影像、记录与创造。</p>
+<ul>
+<li><strong>商业判断复盘</strong>：刘靖康称「纯靠差异化产品创新赢得竞争」过去一年被证伪——差异化不是充分条件，「甚至只是必要条件里的一小部分」；供应链、品牌、渠道与人才密度更关键。</li>
+<li><strong>新影像形态</strong>：Tim 团队用 4D 高斯技术拍摄的《鸽环》获威尼斯电影节沉浸单元大奖；影石推出单机 3D 高斯功能「3D 时光舱」，用一台相机保留空间与时间。</li>
+<li><strong>AI 剪辑与云业务</strong>：影石 AI 剪辑「每给客户推荐两个片子，就会有超过一个片子被导出」，今年再提升 10% 至六成多；影石云 ARR 已超过九位数、月环比增速 10%–20%，是公司历史上增长最快的业务；刘靖康提出「摄影机器人」概念，让设备像摄影师一样取景抓拍。</li>
+<li><strong>软件与 IP</strong>：Tim 的飓风相机 App 已有 1000 万用户，定价 20 元永久使用；他的判断是「AI 太容易做出一个工具」，做工具危险而低效，重点要做情绪与体验，IP 与市场能力和产品能力同样重要。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374938">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-12-05 22:16:46 北京时间</small></p>
+<p>12 月 5 日，极客公园创新大会 IF 2027 对谈：极客公园创始人张鹏主持，影石 Insta360 创始人刘靖康与影视飓风创始人 Tim 谈 AI 时代的影像、记录与创造。</p>
+<ul>
+<li><strong>商业判断复盘</strong>：刘靖康称「纯靠差异化产品创新赢得竞争」过去一年被证伪——差异化不是充分条件，「甚至只是必要条件里的一小部分」；供应链、品牌、渠道与人才密度更关键。</li>
+<li><strong>新影像形态</strong>：Tim 团队用 4D 高斯技术拍摄的《鸽环》获威尼斯电影节沉浸单元大奖；影石推出单机 3D 高斯功能「3D 时光舱」，用一台相机保留空间与时间。</li>
+<li><strong>AI 剪辑与云业务</strong>：影石 AI 剪辑「每给客户推荐两个片子，就会有超过一个片子被导出」，今年再提升 10% 至六成多；影石云 ARR 已超过九位数、月环比增速 10%–20%，是公司历史上增长最快的业务；刘靖康提出「摄影机器人」概念，让设备像摄影师一样取景抓拍。</li>
+<li><strong>软件与 IP</strong>：Tim 的飓风相机 App 已有 1000 万用户，定价 20 元永久使用；他的判断是「AI 太容易做出一个工具」，做工具危险而低效，重点要做情绪与体验，IP 与市场能力和产品能力同样重要。</li>
+</ul>
+<p><small>依据订阅源摘录 · <a href="http://www.geekpark.net/news/374938">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 与 Anthropic 关于密码学近期进展的联合声明</title><link>https://openai.com/index/joint-statement-recent-advances-cryptography</link><guid isPermaLink="false">c21ebdb0690c57924b9b19e1abee463167c5dafd88de0a6b9954d98587b35cb6</guid><pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-05 17:00:00 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 2 日，美国国家安全局（NSA）发布<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">新闻稿</a>，建议国家安全系统立即加速向后量子密码（PQC）迁移，并称「前沿 SI 公司」已向美国政府披露影响在用密码系统的最新发现；同日亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 八家公司发表联合声明支持加快迁移。12 月 3 日，NIST 表示将修订时间表、加快淘汰易受量子攻击的现行加密标准。此前 11 月 30 日，Anthropic 发布四篇格密码论文，称其模型发现的量子算法在现实密钥长度下没有实际威胁。</p>
+<p><strong>本次进展</strong>：12 月 5 日，OpenAI 与 Anthropic 发表联合声明：近几个月在测试未发布模型时，两家公司的研究人员分别发现现行互联网加密的部分算法存在弱点；弱点位于底层数学、一直存在，不影响 NIST 的后量子标准，对公众不构成即时威胁。两家称已及时向美国政府报告并持续协作，包括就披露内容与时机密切磋商；政府 12 月 2 日的公告即指这些发现。声明支持政府加快后量子迁移的呼吁，并称这些弱点与 Anthropic 近期的格密码论文无关。两家公司还把自身系统的迁移时间从「数年后」提前到 2027 年上半年，关键系统更早完成；同时限制相关发现的访问、收紧最强模型的安全措施，不公布方法与具体发现时间线，并加强对商用与内部模型的防护，防止其帮助开发针对广泛使用密码的新攻击。</p>
+<p><strong>接下来看什么</strong>：NIST 修订后的淘汰时间表何时发布、提前多少；OpenAI 与 Anthropic 2027 年上半年的迁移里程碑能否按期；以及未公布的方法与时间线是否有独立密码学家能复现或给出外部评估——NSA 同时提醒，攻击者可能已在收集加密数据、留待日后解密。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 官方声明全文与 The Verge 报道 · <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-05 17:00:00 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 2 日，美国国家安全局（NSA）发布<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">新闻稿</a>，建议国家安全系统立即加速向后量子密码（PQC）迁移，并称「前沿 SI 公司」已向美国政府披露影响在用密码系统的最新发现；同日亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 八家公司发表联合声明支持加快迁移。12 月 3 日，NIST 表示将修订时间表、加快淘汰易受量子攻击的现行加密标准。此前 11 月 30 日，Anthropic 发布四篇格密码论文，称其模型发现的量子算法在现实密钥长度下没有实际威胁。</p>
+<p><strong>本次进展</strong>：12 月 5 日，OpenAI 与 Anthropic 发表联合声明：近几个月在测试未发布模型时，两家公司的研究人员分别发现现行互联网加密的部分算法存在弱点；弱点位于底层数学、一直存在，不影响 NIST 的后量子标准，对公众不构成即时威胁。两家称已及时向美国政府报告并持续协作，包括就披露内容与时机密切磋商；政府 12 月 2 日的公告即指这些发现。声明支持政府加快后量子迁移的呼吁，并称这些弱点与 Anthropic 近期的格密码论文无关。两家公司还把自身系统的迁移时间从「数年后」提前到 2027 年上半年，关键系统更早完成；同时限制相关发现的访问、收紧最强模型的安全措施，不公布方法与具体发现时间线，并加强对商用与内部模型的防护，防止其帮助开发针对广泛使用密码的新攻击。</p>
+<p><strong>接下来看什么</strong>：NIST 修订后的淘汰时间表何时发布、提前多少；OpenAI 与 Anthropic 2027 年上半年的迁移里程碑能否按期；以及未公布的方法与时间线是否有独立密码学家能复现或给出外部评估——NSA 同时提醒，攻击者可能已在收集加密数据、留待日后解密。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 官方声明全文与 The Verge 报道 · <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
