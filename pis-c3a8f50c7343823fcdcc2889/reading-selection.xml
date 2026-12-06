@@ -5896,7 +5896,7 @@
 <ul><li>用 Datasette Apps 针对 iNaturalist 的鹈鹕目击数据搭建一个自定义仪表盘。</li>
 <li>插件用法见 datasette-apps 的 README，文章另附视频演示。</li></ul>
 <p><small>依据作者原文 · <a href="https://simonwillison.net/2026/Dec/6/datasette-apps/">原文</a></small></p>]]></content:encoded></item>
-    <item><title>【人工智能】LLM 蜜罐四周记录 42.7 万次请求：仅 6% 想用模型，MCP 探测地址多于模型调用</title><link>https://vectoral.com/blog/llm-honeypot-network</link><guid isPermaLink="false">581f14b58bebc01002e59ca5e8524f1ca322ecd16c05020d5f3b10fa59628b52</guid><pubDate>Sun, 06 Dec 2026 21:13:14 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-07 05:13:14 北京时间</small></p>
+    <item><title>【人工智能】LLM 蜜罐四周记录 426,832 次请求：仅约 6% 地址调用模型，MCP 探测地址更多</title><link>https://vectoral.com/blog/llm-honeypot-network</link><guid isPermaLink="false">581f14b58bebc01002e59ca5e8524f1ca322ecd16c05020d5f3b10fa59628b52</guid><pubDate>Sun, 06 Dec 2026 21:13:14 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-07 05:13:14 北京时间</small></p>
 <p>Vectoral 团队用 LiteLLM、vLLM、Ollama 搭建无鉴权的假 LLM 服务器，四周收到来自 11,312 个地址的 426,832 次请求。首个恶意请求在 5 小时内出现，一周内每天有 700–1,000 个地址到访。</p>
 <p><strong>流量构成</strong></p>
 <ul><li>76.5% 是模型列表、版本与健康检查等盘点；仅约 6% 的地址真正请求模型生成内容。</li>
@@ -5909,7 +5909,7 @@
 <li>7.5% 在找 .env、.git/config 与云凭证；6.4% 是针对 WordPress、Fortinet 等无关软件的漏洞利用。</li>
 <li>探测 MCP/agent 工具服务器的地址有 2,161 个，多于请求模型的 630 个；约 16% 流量、22% 地址明显恶意。</li></ul>
 <p><small>依据 Vectoral 原文与 Monk 摘要 · <a href="https://vectoral.com/blog/llm-honeypot-network">原文</a></small></p>]]></content:encoded></item>
-    <item><title>【人工智能】Cactus 发布 22MB 端侧视觉模型 Mirage：手机 NPU 74ms 完成描述、检测、OCR 与分割</title><link>https://cactuscompute.com/blog/mirage</link><guid isPermaLink="false">28e29f137a0f308f27b3639b011c4eaa4fa20e932200f7fb9ab91e25868065a7</guid><pubDate>Sun, 06 Dec 2026 18:13:55 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-07 02:13:55 北京时间</small></p>
+    <item><title>【人工智能】Cactus 发布约 22MB 端侧视觉模型 Mirage：手机 NPU 74ms 完成描述、检测、OCR 与分割</title><link>https://cactuscompute.com/blog/mirage</link><guid isPermaLink="false">28e29f137a0f308f27b3639b011c4eaa4fa20e932200f7fb9ab91e25868065a7</guid><pubDate>Sun, 06 Dec 2026 18:13:55 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-07 02:13:55 北京时间</small></p>
 <p>Cactus Compute 在 11 月 6 日的博客中发布端侧视觉模型 Mirage：51.3M 参数，用 2-bit Cactus Quants 量化后约 22MB，在三星 Galaxy S26 NPU 上单次端到端 74ms、CPU 上 107ms，可一次完成场景描述、目标检测、OCR、分割、关系判断与表单决策。</p>
 <p><strong>能力与边界</strong></p>
 <ul><li>描述支持英、德、法、西、意、荷、波七种语言；OCR 只支持拉丁字母，字符集为 306 个字符。</li>
