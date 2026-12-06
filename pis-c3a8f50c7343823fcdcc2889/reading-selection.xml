@@ -5723,5 +5723,31 @@
 <small>极客公园-GeekPark · 2026-12-06 08:38:58 北京时间 · <a href="http://www.geekpark.net/news/374941">原文</a></small></p>
 <p><strong>【人工智能】AIHOT 日报 12-06：Replit 全部已发布应用启用后量子加密</strong><br />
 <small>AIHOT AI 日报 · 2026-12-06 08:00:39 北京时间 · <a href="https://aihot.news/daily/2026-12-06">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-05：微软 FreeHand 给 agent 框架做减法、MMM-Bench 15 家 AI 公司全部亏损</title><link>https://hacker-podcast.agi.li/episode/2026-12-05</link><guid isPermaLink="false">8a36b56b62d99842d83b1cffd55f51921a3c7737265bac722d9b68be616da9a9</guid><pubDate>Sun, 06 Dec 2026 00:21:19 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-06 08:21:19 北京时间</small></p>
+<p>本期以「迁移与边界」为主题：密码学在换算法，AI 在试探自主做事的范围，平台在重新划定设备信任与人工客服的规则。以下按值得翻看的具体内容分点。</p>
+<p><strong>微软 FreeHand：把 agent 框架做减法</strong>：FreeHand 只留约 200 词的运行时说明、一个 bash 接口、由模型自己设置每条命令的超时，以及一份模型可编辑的对话历史文件。在 Terminal-Bench 4、TBScience、Agents' Last Exam、OSWorld 2.1、AutomationBench 五个领域、三个前沿模型家族的 11 个设置里，它得分最高、成本最低，平均高 5.1 分、成本低 49%。OSWorld 2.1 订票任务中，Codex 用 430 次调用、76 分钟、5070 万 token、57.45 美元仍失败；FreeHand 用 139 次调用、21 分钟、286 万 token、9.95 美元成功。</p>
+<p><strong>MMM-Bench：15 家 AI 公司全部亏损</strong>：Andon Labs 让三个前沿模型各开五家公司，每家 1000 美元启动资金、77 小时内自负盈亏，结果 15 家全部亏损。GPT-6.2 Astra 亏得最少（平均 -$89，广告只花 $65、零销售），Claude Fable 5.2 第二（-$203，但唯一持续出单，11 笔销售带来 $698 收入），Gemini 4 Neon 第三（-$256）。所有销售都来自 Google Ads；差距主要在产品与流程，例如 Fable 先免费发图纸、确认合规后再收钱，Neon 要求先付款。</p>
+<p><strong>OpenAI Dot 自主改进常重量码下界</strong>：作者只让 Dot 盯着几个问题有没有新进展，12 月 4 日它主动构造出 633 个码字的 A(32,12,15) 常重量码，把 Brouwer 表里的 630 推到 633，检查了全部 200,028 对码字并给出针对 630 码字种子的十六进制补丁；计算都在托管 JavaScript 运行时用普通 CPU 完成，找到 633 的那轮约 12 秒，后续扫描与验证约 17 秒。讨论集中在「自主」究竟是邮件提示还是事先设好的触发器。</p>
+<p><strong>OpenSSH 默认密钥改为 ECDSA P-384</strong>：12 月 3 日的提交 5b63da24 把 DEFAULT_KEY_TYPE_NAME 从 ed25519 改成 ecdsa、DEFAULT_BITS_ECDSA 从 256 改成 384，新生成密钥默认是 ECDSA NIST P-384；同一批改动还把默认首选签名算法换成 ML-DSA 44/ed25519 混合方案。没有直接跳到后量子，是因为 PQC 类型不被旧服务器和旧客户端支持；Google 已宣布 2027 年 3 月 17 日后不再接受 ECDSA P-256 的根证书与中间 CA。真正紧迫的是先把密钥交换切到后量子混合算法。</p>
+<p><strong>OpenAI 矩阵乘法论文里的布尔电路下界</strong>：论文原本解决矩阵乘法问题，途中给出了一个略高于线性的布尔电路下界，此前没有人对任何布尔电路问题证明过超过线性的下界；这不是 P != NP 的证明。社区讨论认为，下界的直接用处是知道在某个方向可以停止投入，也说明问题本身的结构。</p>
+<p><strong>平台信任与人工客服的边界</strong>：Google Play Integrity 让 GrapheneOS 等替代系统被大众汽车 App、欧盟数字身份钱包挡在门外，争论落在信任根归谁；加州 AB 1609 则要求年营收超过 5 亿美元的企业，在客户要求转人工后「善意努力」15 分钟内接通，首次违规最高 5000 美元、之后每次最高 1 万美元。</p>
+<p><strong>比特币与市场猜测</strong>：保密正在助长操纵猜测——比特币市值已蒸发约 5000 亿美元；按单次攻击约 1 亿美元、2^85 次运算约 10 TWh 电费估算，攻击单个钱包的成本与钱包价值在同一量级。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-05">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-06 08:21:19 北京时间</small></p>
+<p>本期以「迁移与边界」为主题：密码学在换算法，AI 在试探自主做事的范围，平台在重新划定设备信任与人工客服的规则。以下按值得翻看的具体内容分点。</p>
+<p><strong>微软 FreeHand：把 agent 框架做减法</strong>：FreeHand 只留约 200 词的运行时说明、一个 bash 接口、由模型自己设置每条命令的超时，以及一份模型可编辑的对话历史文件。在 Terminal-Bench 4、TBScience、Agents' Last Exam、OSWorld 2.1、AutomationBench 五个领域、三个前沿模型家族的 11 个设置里，它得分最高、成本最低，平均高 5.1 分、成本低 49%。OSWorld 2.1 订票任务中，Codex 用 430 次调用、76 分钟、5070 万 token、57.45 美元仍失败；FreeHand 用 139 次调用、21 分钟、286 万 token、9.95 美元成功。</p>
+<p><strong>MMM-Bench：15 家 AI 公司全部亏损</strong>：Andon Labs 让三个前沿模型各开五家公司，每家 1000 美元启动资金、77 小时内自负盈亏，结果 15 家全部亏损。GPT-6.2 Astra 亏得最少（平均 -$89，广告只花 $65、零销售），Claude Fable 5.2 第二（-$203，但唯一持续出单，11 笔销售带来 $698 收入），Gemini 4 Neon 第三（-$256）。所有销售都来自 Google Ads；差距主要在产品与流程，例如 Fable 先免费发图纸、确认合规后再收钱，Neon 要求先付款。</p>
+<p><strong>OpenAI Dot 自主改进常重量码下界</strong>：作者只让 Dot 盯着几个问题有没有新进展，12 月 4 日它主动构造出 633 个码字的 A(32,12,15) 常重量码，把 Brouwer 表里的 630 推到 633，检查了全部 200,028 对码字并给出针对 630 码字种子的十六进制补丁；计算都在托管 JavaScript 运行时用普通 CPU 完成，找到 633 的那轮约 12 秒，后续扫描与验证约 17 秒。讨论集中在「自主」究竟是邮件提示还是事先设好的触发器。</p>
+<p><strong>OpenSSH 默认密钥改为 ECDSA P-384</strong>：12 月 3 日的提交 5b63da24 把 DEFAULT_KEY_TYPE_NAME 从 ed25519 改成 ecdsa、DEFAULT_BITS_ECDSA 从 256 改成 384，新生成密钥默认是 ECDSA NIST P-384；同一批改动还把默认首选签名算法换成 ML-DSA 44/ed25519 混合方案。没有直接跳到后量子，是因为 PQC 类型不被旧服务器和旧客户端支持；Google 已宣布 2027 年 3 月 17 日后不再接受 ECDSA P-256 的根证书与中间 CA。真正紧迫的是先把密钥交换切到后量子混合算法。</p>
+<p><strong>OpenAI 矩阵乘法论文里的布尔电路下界</strong>：论文原本解决矩阵乘法问题，途中给出了一个略高于线性的布尔电路下界，此前没有人对任何布尔电路问题证明过超过线性的下界；这不是 P != NP 的证明。社区讨论认为，下界的直接用处是知道在某个方向可以停止投入，也说明问题本身的结构。</p>
+<p><strong>平台信任与人工客服的边界</strong>：Google Play Integrity 让 GrapheneOS 等替代系统被大众汽车 App、欧盟数字身份钱包挡在门外，争论落在信任根归谁；加州 AB 1609 则要求年营收超过 5 亿美元的企业，在客户要求转人工后「善意努力」15 分钟内接通，首次违规最高 5000 美元、之后每次最高 1 万美元。</p>
+<p><strong>比特币与市场猜测</strong>：保密正在助长操纵猜测——比特币市值已蒸发约 5000 亿美元；按单次攻击约 1 亿美元、2^85 次运算约 10 TWh 电费估算，攻击单个钱包的成本与钱包价值在同一量级。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-05">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（2 条）</title><guid isPermaLink="false">unselected-9fb81eb8e2f025f880eaccd46de9485177be2f901f9a414811a6a6bff587509a</guid><pubDate>Sun, 06 Dec 2026 05:33:29 GMT</pubDate><description><![CDATA[<p><strong>【制度与治理】广电总局微短剧治理落地：红果短剧撤下「重生」「穿越」题材标签</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 13:33:29 北京时间 · <a href="https://t.me/zaihuapd/45594">原文</a></small></p>
+<p><strong>【人工智能】爆料：疑似 GPT-6.3 Astra/Sol 灰度测试（未经证实）</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 11:58:52 北京时间 · <a href="https://t.me/zaihuapd/45591">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【制度与治理】广电总局微短剧治理落地：红果短剧撤下「重生」「穿越」题材标签</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 13:33:29 北京时间 · <a href="https://t.me/zaihuapd/45594">原文</a></small></p>
+<p><strong>【人工智能】爆料：疑似 GPT-6.3 Astra/Sol 灰度测试（未经证实）</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 11:58:52 北京时间 · <a href="https://t.me/zaihuapd/45591">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
