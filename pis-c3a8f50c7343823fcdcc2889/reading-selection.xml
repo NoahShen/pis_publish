@@ -5688,5 +5688,40 @@
 <p><strong>本次进展</strong>：12 月 5 日，OpenAI 与 Anthropic 发表联合声明：近几个月在测试未发布模型时，两家公司的研究人员分别发现现行互联网加密的部分算法存在弱点；弱点位于底层数学、一直存在，不影响 NIST 的后量子标准，对公众不构成即时威胁。两家称已及时向美国政府报告并持续协作，包括就披露内容与时机密切磋商；政府 12 月 2 日的公告即指这些发现。声明支持政府加快后量子迁移的呼吁，并称这些弱点与 Anthropic 近期的格密码论文无关。两家公司还把自身系统的迁移时间从「数年后」提前到 2027 年上半年，关键系统更早完成；同时限制相关发现的访问、收紧最强模型的安全措施，不公布方法与具体发现时间线，并加强对商用与内部模型的防护，防止其帮助开发针对广泛使用密码的新攻击。</p>
 <p><strong>接下来看什么</strong>：NIST 修订后的淘汰时间表何时发布、提前多少；OpenAI 与 Anthropic 2027 年上半年的迁移里程碑能否按期；以及未公布的方法与时间线是否有独立密码学家能复现或给出外部评估——NSA 同时提醒，攻击者可能已在收集加密数据、留待日后解密。</p>
 <p><small>依据订阅源摘录，另核对 OpenAI 官方声明全文与 The Verge 报道 · <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】许愿式编程（图片帖）</title><link>https://t.me/lover_links/10006</link><guid isPermaLink="false">84709436d4a459880c2d69b5f8e22b9b714be47d042f6e86fe40a5a69b341052</guid><pubDate>Sun, 06 Dec 2026 01:24:02 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-06 09:24:02 北京时间</small></p>
+<p>图片帖：作者发布一张图片，配文「许愿式编程」，无更多文字；按「仅取得标题」如实列出并保留原文入口。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10006">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-06 09:24:02 北京时间</small></p>
+<p>图片帖：作者发布一张图片，配文「许愿式编程」，无更多文字；按「仅取得标题」如实列出并保留原文入口。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10006">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Antigravity 正在快速增长，刚刚突破每周 500 万活跃用户</title><link>https://t.me/lover_links/10005</link><guid isPermaLink="false">6b87f591518ad3b15910a2760f916f4db09bfaebe3e66fd9b12871904ce8dd14</guid><pubDate>Sun, 06 Dec 2026 00:14:52 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-06 08:14:52 北京时间</small></p>
+<p>Antigravity 周活跃用户突破 500 万。帖子称将「为所有用户重置 Gemini 配额」，感谢支持并邀请继续提供反馈，称还有更多新内容即将推出。</p>
+<p>同一消息亦见于「在花🎗️科技圈」（09:41，注明数据由 Varun Mohan 在 X 公布），本条按作者跟读保留。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10005">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-06 08:14:52 北京时间</small></p>
+<p>Antigravity 周活跃用户突破 500 万。帖子称将「为所有用户重置 Gemini 配额」，感谢支持并邀请继续提供反馈，称还有更多新内容即将推出。</p>
+<p>同一消息亦见于「在花🎗️科技圈」（09:41，注明数据由 Varun Mohan 在 X 公布），本条按作者跟读保留。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10005">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Datasette Agent：分析 SQLite 数据的 AI 助手（Datasette Advent 第 4 天）</title><link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link><guid isPermaLink="false">d2b0aea43f0335fa80f3bf71f2ee89ae52fe4ae3c293ecfde772a6b6d632de0f</guid><pubDate>Sat, 05 Dec 2026 23:57:34 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-06 07:57:34 北京时间</small></p>
+<p>Simon Willison 发布 Datasette Advent 日历第 4 天内容：Datasette Agent 的视频介绍——一个可帮助分析、探索 SQLite 数据库数据的 AI 助手。</p>
+<p>演示还展示 Datasette Agent 与 Datasette Charts 的集成：可以让 agent 在图表上添加注释，解释可视化数据中的缺口。</p>
+<p>视频录自 agent.datasette.io 预览实例，可用 GitHub 登录试用（认证仅用于防滥用）；他还更新了 datasette.io 首页以展示 advent 日历。</p>
+<p><small>依据订阅源正文 · <a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-06 07:57:34 北京时间</small></p>
+<p>Simon Willison 发布 Datasette Advent 日历第 4 天内容：Datasette Agent 的视频介绍——一个可帮助分析、探索 SQLite 数据库数据的 AI 助手。</p>
+<p>演示还展示 Datasette Agent 与 Datasette Charts 的集成：可以让 agent 在图表上添加注释，解释可视化数据中的缺口。</p>
+<p>视频录自 agent.datasette.io 预览实例，可用 GitHub 登录试用（认证仅用于防滥用）；他还更新了 datasette.io 首页以展示 advent 日历。</p>
+<p><small>依据订阅源正文 · <a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-llm 0.2a0</title><link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link><guid isPermaLink="false">eb9f3b54726e1fe341aa21f8ee10e6920aca0592135aa8f396eca01842b61d0b</guid><pubDate>Sat, 05 Dec 2026 23:12:52 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-06 07:12:52 北京时间</small></p>
+<p>Simon Willison 发布 datasette-llm 0.2a0：安装 Datasette Agent 会拉入 datasette-llm，后者再拉入 LLM。</p>
+<p>新版本为 Datasette 增加 <code>datasette llm</code> 子命令，提供全部标准 LLM 命令，可直接配置 API key（如 <code>datasette llm keys set openai</code>）。此前需直接使用 LLM，但若通过 Homebrew 或 <code>uv tool install datasette</code> 再安装插件，LLM 不在 <code>$PATH</code> 上。</p>
+<p><small>依据订阅源正文 · <a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-06 07:12:52 北京时间</small></p>
+<p>Simon Willison 发布 datasette-llm 0.2a0：安装 Datasette Agent 会拉入 datasette-llm，后者再拉入 LLM。</p>
+<p>新版本为 Datasette 增加 <code>datasette llm</code> 子命令，提供全部标准 LLM 命令，可直接配置 API key（如 <code>datasette llm keys set openai</code>）。此前需直接使用 LLM，但若通过 Homebrew 或 <code>uv tool install datasette</code> 再安装插件，LLM 不在 <code>$PATH</code> 上。</p>
+<p><small>依据订阅源正文 · <a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（2 条）</title><guid isPermaLink="false">unselected-6b4d0864da5b21609251057f355e0e9cf52e28ae2f3011b667c6cc6bd54cbeb2</guid><pubDate>Sun, 06 Dec 2026 00:38:58 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】极客早知道：霍兹自认编程能力不如 AI；马斯克称 AI5 先给 Optimus；高德发布杭州全空间无人智能底座</strong><br />
+<small>极客公园-GeekPark · 2026-12-06 08:38:58 北京时间 · <a href="http://www.geekpark.net/news/374941">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-06：Replit 全部已发布应用启用后量子加密</strong><br />
+<small>AIHOT AI 日报 · 2026-12-06 08:00:39 北京时间 · <a href="https://aihot.news/daily/2026-12-06">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】极客早知道：霍兹自认编程能力不如 AI；马斯克称 AI5 先给 Optimus；高德发布杭州全空间无人智能底座</strong><br />
+<small>极客公园-GeekPark · 2026-12-06 08:38:58 北京时间 · <a href="http://www.geekpark.net/news/374941">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-06：Replit 全部已发布应用启用后量子加密</strong><br />
+<small>AIHOT AI 日报 · 2026-12-06 08:00:39 北京时间 · <a href="https://aihot.news/daily/2026-12-06">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
