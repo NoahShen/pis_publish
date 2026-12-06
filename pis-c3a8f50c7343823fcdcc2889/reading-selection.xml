@@ -5827,5 +5827,63 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-06 01:13:41 北京时间 · <a href="https://monk.party/news/?id=5e0b8e738453">原文</a></small></p>
 <p><strong>【家庭与生活】研究：增肌主要靠减少蛋白质分解，而非加速合成</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-06 00:13:31 北京时间 · <a href="https://monk.party/news/?id=eb5a01f78d3b">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】FrontierCS 2：删掉论文核心代码，让 AI 重写并跑赢原作者</title><link>https://bair.berkeley.edu/blog/2026/12/03/fcs2</link><guid isPermaLink="false">c14537492b20c3ae4113dc3b3f37b88ed23ff8297f643a19f7581a5df19a6130</guid><pubDate>Sun, 06 Dec 2026 12:13:53 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-06 20:13:53 北京时间</small></p>
+<p>加州大学伯克利分校 BAIR 12 月 3 日发布 FrontierCS 2 基准：48 个开放式研发任务覆盖 13 个计算机领域（机器学习系统、高性能计算、数据库、密码学、机器人等），每个任务从一篇已发表论文的仓库里删掉核心贡献代码，要求 agent 在 5 小时内写回去，只有在全部指标和隐藏负载上超过作者原码才算通过。</p>
+<p><strong>模型成绩</strong></p>
+<ul><li>评测 20 个模型：Claude Opus 5.5 通过 28/48（58%），Gemini 4 Carbon 与 Gemini 4 Argon 各 26 个，Claude Sonnet 5.5 24 个。</li>
+<li>前三名在能力指数（FCI）上相差不到 1 分，领先幅度很窄。</li></ul>
+<p><strong>为什么值得看</strong>：它测的不是解题，而是接手陌生代码库、替换一个部件、再跑赢原作者——与多数研发岗的日常接近。评估 AI 工作流时，可以看它能否在现有仓库里改出更快的版本，而不只是能否写对。</p>
+<p><small>依据 Monk 摘要与 BAIR 原文 · <a href="https://bair.berkeley.edu/blog/2026/12/03/fcs2">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-06 20:13:53 北京时间</small></p>
+<p>加州大学伯克利分校 BAIR 12 月 3 日发布 FrontierCS 2 基准：48 个开放式研发任务覆盖 13 个计算机领域（机器学习系统、高性能计算、数据库、密码学、机器人等），每个任务从一篇已发表论文的仓库里删掉核心贡献代码，要求 agent 在 5 小时内写回去，只有在全部指标和隐藏负载上超过作者原码才算通过。</p>
+<p><strong>模型成绩</strong></p>
+<ul><li>评测 20 个模型：Claude Opus 5.5 通过 28/48（58%），Gemini 4 Carbon 与 Gemini 4 Argon 各 26 个，Claude Sonnet 5.5 24 个。</li>
+<li>前三名在能力指数（FCI）上相差不到 1 分，领先幅度很窄。</li></ul>
+<p><strong>为什么值得看</strong>：它测的不是解题，而是接手陌生代码库、替换一个部件、再跑赢原作者——与多数研发岗的日常接近。评估 AI 工作流时，可以看它能否在现有仓库里改出更快的版本，而不只是能否写对。</p>
+<p><small>依据 Monk 摘要与 BAIR 原文 · <a href="https://bair.berkeley.edu/blog/2026/12/03/fcs2">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Baeldung】Java Weekly 第 674 期：Spring AI 会话 API、Spring Boot 4.2 升级清单与 Quarkus 4</title><link>https://feeds.feedblitz.com/~/976075757/0/baeldung</link><guid isPermaLink="false">a326bdee71a88ce2473d863227e3fd2de22531617156632b80d6a455ff882c1d</guid><pubDate>Sun, 06 Dec 2026 11:20:01 GMT</pubDate><description><![CDATA[<p><small>Baeldung · 2026-12-06 19:20:01 北京时间</small></p>
+<p>本期重点是 Spring AI 2.1 把 ChatMemory 标记为弃用，改用 Session API：完整对话按事件日志保存，压缩不再丢失历史，附迁移指南与可运行示例。另有 Spring Boot 4.2 的「只升版本会改变什么」检查清单。</p>
+<p><strong>值得翻看</strong></p>
+<ul><li>Stream-Source：面向虚拟线程的数据流方案；Spring AI 2.1 的决策模型（是、否与把握程度）。</li>
+<li>Quarkus 4 的变更与破坏性改动；Quarkus LangChain4j 上下文压缩的八种策略与一次故障复盘。</li>
+<li>Kotlin 2.5.0、Compose Multiplatform 1.13.0 发布；Maven 4 的无样板、无警告、可复现构建。</li></ul>
+<p><strong>本周精选</strong>：Slack 把架构迁移为蜂窝式（cellular）架构的工程复盘。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/976075757/0/baeldung">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Baeldung · 2026-12-06 19:20:01 北京时间</small></p>
+<p>本期重点是 Spring AI 2.1 把 ChatMemory 标记为弃用，改用 Session API：完整对话按事件日志保存，压缩不再丢失历史，附迁移指南与可运行示例。另有 Spring Boot 4.2 的「只升版本会改变什么」检查清单。</p>
+<p><strong>值得翻看</strong></p>
+<ul><li>Stream-Source：面向虚拟线程的数据流方案；Spring AI 2.1 的决策模型（是、否与把握程度）。</li>
+<li>Quarkus 4 的变更与破坏性改动；Quarkus LangChain4j 上下文压缩的八种策略与一次故障复盘。</li>
+<li>Kotlin 2.5.0、Compose Multiplatform 1.13.0 发布；Maven 4 的无样板、无警告、可复现构建。</li></ul>
+<p><strong>本周精选</strong>：Slack 把架构迁移为蜂窝式（cellular）架构的工程复盘。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/976075757/0/baeldung">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Knuth 与 Claude 同台：把领域知识写成 AI 读得懂、改得动的文本</title><link>https://t.me/lover_links/10007</link><guid isPermaLink="false">d05ef7d63fb7d7279ffeeb0998b7a4cd1e796a6b81fba283caf95668db2c959c</guid><pubDate>Sun, 06 Dec 2026 10:25:10 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-06 18:25:10 北京时间</small></p>
+<p>作者说，Knuth 一辈子在意的是「程序即文学」，如今他和 Claude 同台，说明 AI 已经进入最挑剔的写作现场。</p>
+<p>由此给做产品的人一个问题：你能不能把自己的领域知识写成 Claude 读得懂、改得动的文本，而不是散在脑子里。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10007">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-06 18:25:10 北京时间</small></p>
+<p>作者说，Knuth 一辈子在意的是「程序即文学」，如今他和 Claude 同台，说明 AI 已经进入最挑剔的写作现场。</p>
+<p>由此给做产品的人一个问题：你能不能把自己的领域知识写成 Claude 读得懂、改得动的文本，而不是散在脑子里。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10007">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（6 条）</title><guid isPermaLink="false">unselected-d3ba22c02335cf682e6216536355d5ea4855d9033835878573a276cc16044ac1</guid><pubDate>Sun, 06 Dec 2026 13:46:48 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】奔驰与劳方达成协议：保留德国全部工厂，每周多工作 2.5 小时不加薪</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 21:46:48 北京时间 · <a href="https://t.me/zaihuapd/45603">原文</a></small></p>
+<p><strong>【产业与科技发展】SK 海力士明年暂停生产 24GB LPDDR5X，手机转向 12–16GB</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 21:16:48 北京时间 · <a href="https://t.me/zaihuapd/45602">原文</a></small></p>
+<p><strong>【人工智能】闫俊杰：MiniMax M4 内部评分仅 50 分，用稀疏注意力、把 KV 放到 SSD 绕开 HBM 短缺</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 20:31:48 北京时间 · <a href="https://t.me/zaihuapd/45601">原文</a></small></p>
+<p><strong>【人工智能】Intel Xe3 核显 bf16 矩阵乘 17.3 TFLOPS，比 M2 快 13.8 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-06 20:13:53 北京时间 · <a href="https://monk.party/news/?id=d308a5ecac5b">原文</a></small></p>
+<p><strong>【软件工程】Forester 6 完整构建从 15.6 秒降到 1.4 秒</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-06 19:12:56 北京时间 · <a href="https://monk.party/news/?id=6a96bcee8637">原文</a></small></p>
+<p><strong>【产业与科技发展】法拉第未来收到纳斯达克摘牌通知，拟申请听证</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 18:55:58 北京时间 · <a href="https://t.me/zaihuapd/45599">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】奔驰与劳方达成协议：保留德国全部工厂，每周多工作 2.5 小时不加薪</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 21:46:48 北京时间 · <a href="https://t.me/zaihuapd/45603">原文</a></small></p>
+<p><strong>【产业与科技发展】SK 海力士明年暂停生产 24GB LPDDR5X，手机转向 12–16GB</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 21:16:48 北京时间 · <a href="https://t.me/zaihuapd/45602">原文</a></small></p>
+<p><strong>【人工智能】闫俊杰：MiniMax M4 内部评分仅 50 分，用稀疏注意力、把 KV 放到 SSD 绕开 HBM 短缺</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 20:31:48 北京时间 · <a href="https://t.me/zaihuapd/45601">原文</a></small></p>
+<p><strong>【人工智能】Intel Xe3 核显 bf16 矩阵乘 17.3 TFLOPS，比 M2 快 13.8 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-06 20:13:53 北京时间 · <a href="https://monk.party/news/?id=d308a5ecac5b">原文</a></small></p>
+<p><strong>【软件工程】Forester 6 完整构建从 15.6 秒降到 1.4 秒</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-06 19:12:56 北京时间 · <a href="https://monk.party/news/?id=6a96bcee8637">原文</a></small></p>
+<p><strong>【产业与科技发展】法拉第未来收到纳斯达克摘牌通知，拟申请听证</strong><br />
+<small>在花🎗️科技圈 · 2026-12-06 18:55:58 北京时间 · <a href="https://t.me/zaihuapd/45599">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
