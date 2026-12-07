@@ -6161,5 +6161,116 @@
 <small>开源中国社区最新新闻 · 2026-12-06 18:48:22 北京时间 · <a href="https://www.oschina.net/news/504081">原文</a></small></p>
 <p><strong>【软件工程】Verre 0.6.0 发布：降低后台空闲占用，新增手机推送</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-05 06:58:11 北京时间 · <a href="https://www.oschina.net/news/504076">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】LLM 界面也有「AI 味」：一份可交给 agent 自查的 UI 模式清单</title><link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link><guid isPermaLink="false">1985ec5c9f2b1a06b3e104f91d36e2b857f470499e34f46f69c6845b28a1c9f8</guid><pubDate>Mon, 07 Dec 2026 05:33:18 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-07 13:33:18 北京时间</small></p>
+<p>Simon Willison 转发 Taylor Finley 整理的一份 Gist，收录 Claude 等模型参与 UI 设计时反复出现的「AI 味」：全大写等宽小标题像「眉毛」、文件上传工具爱写「所有文件都在浏览器本地处理」、顶部带彩色圆角的「指甲盖」卡片，以及每个页面都像创业公司落地页的表演式营销文案。</p>
+<p><strong>可执行的用法</strong></p>
+<ul><li>这份 Gist 被设计成可直接粘进 agent，让它对现有界面做一次审查。</li><li>Simon 在自己一个项目上试过，清单找出了一处他还没清理掉的模式。</li></ul>
+<p><small>依据作者原文 · <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-07 13:33:18 北京时间</small></p>
+<p>Simon Willison 转发 Taylor Finley 整理的一份 Gist，收录 Claude 等模型参与 UI 设计时反复出现的「AI 味」：全大写等宽小标题像「眉毛」、文件上传工具爱写「所有文件都在浏览器本地处理」、顶部带彩色圆角的「指甲盖」卡片，以及每个页面都像创业公司落地页的表演式营销文案。</p>
+<p><strong>可执行的用法</strong></p>
+<ul><li>这份 Gist 被设计成可直接粘进 agent，让它对现有界面做一次审查。</li><li>Simon 在自己一个项目上试过，清单找出了一处他还没清理掉的模式。</li></ul>
+<p><small>依据作者原文 · <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】OpenSSH 新增 ML-DSA-87 + ECDSA P-384 后量子混合签名，SSH 身份密钥进入迁移期</title><link>https://www.appinn.com/openssh-post-quantum-mldsa87/</link><guid isPermaLink="false">202858b61c2680534cce51a8b7f5a60d67c843afac10e9a79868f14fa653275a</guid><pubDate>Mon, 07 Dec 2026 05:01:20 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-07 13:01:20 北京时间</small></p>
+<p>OpenSSH 在 12 月 5 日的开发版代码提交中新增 ML-DSA-87 + ECDSA P-384 后量子混合签名，以及对应的 SSH 证书类型；此前已有 ML-DSA-44 + Ed25519 方案。混合签名要求两套算法同时验证通过，任一套被破解时另一套仍提供保护。</p>
+<p><strong>具体变化</strong></p>
+<ul><li>新密钥类型可通过 <code>ssh-keygen -t mldsa87-p384</code> 生成，替代原来的 <code>ssh-keygen -t ed25519</code>。</li><li>ML-DSA-87 对应 NIST 后量子安全等级 5，传统部分 ECDSA P-384 约 192 位安全强度；代价是公钥与签名体积变大。</li><li>该算法尚未默认启用；可用 <code>ssh -Q key | grep mldsa</code> 检查本机是否支持。</li></ul>
+<p><strong>迁移边界</strong></p>
+<p>后量子签名需要客户端与服务器同时支持。大量 Ubuntu LTS、Debian 服务器不会轻易升级 OpenSSH 大版本，普及仍需时间；新旧密钥可以共存，适合逐步迁移。</p>
+<p><small>依据小众软件原文 · <a href="https://www.appinn.com/openssh-post-quantum-mldsa87/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-07 13:01:20 北京时间</small></p>
+<p>OpenSSH 在 12 月 5 日的开发版代码提交中新增 ML-DSA-87 + ECDSA P-384 后量子混合签名，以及对应的 SSH 证书类型；此前已有 ML-DSA-44 + Ed25519 方案。混合签名要求两套算法同时验证通过，任一套被破解时另一套仍提供保护。</p>
+<p><strong>具体变化</strong></p>
+<ul><li>新密钥类型可通过 <code>ssh-keygen -t mldsa87-p384</code> 生成，替代原来的 <code>ssh-keygen -t ed25519</code>。</li><li>ML-DSA-87 对应 NIST 后量子安全等级 5，传统部分 ECDSA P-384 约 192 位安全强度；代价是公钥与签名体积变大。</li><li>该算法尚未默认启用；可用 <code>ssh -Q key | grep mldsa</code> 检查本机是否支持。</li></ul>
+<p><strong>迁移边界</strong></p>
+<p>后量子签名需要客户端与服务器同时支持。大量 Ubuntu LTS、Debian 服务器不会轻易升级 OpenSSH 大版本，普及仍需时间；新旧密钥可以共存，适合逐步迁移。</p>
+<p><small>依据小众软件原文 · <a href="https://www.appinn.com/openssh-post-quantum-mldsa87/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【投资与金融】纳斯达克启动「23/5」交易：每周 5 天、每天 23 小时</title><link>https://t.me/zaihuapd/45609</link><guid isPermaLink="false">71a90c144467dabbb2f18483907d9f30dde4831acfb98b38ca088de3f7d5e058</guid><pubDate>Mon, 07 Dec 2026 02:41:23 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-07 10:41:23 北京时间</small></p>
+<p>纳斯达克于当地时间 12 月 6 日（北京时间 12 月 7 日 10:00）正式启动每周 5 天、每天 23 小时的交易模式。以北京时间计，隔夜交易为 10:00—17:00（纳斯达克至 16:55），盘前 17:00—22:30，常规交易 22:30—次日 05:00，盘后 05:00—09:00，09:00—10:00 维护暂停。</p>
+<p>这一安排使 A 股与纳斯达克出现数小时重叠交易时段，美股事件对 A 股的影响、以及 A 股对美股的反向影响，都可能更直接地体现在价格上。</p>
+<p><small>依据纳斯达克公告与在花科技圈摘要 · <a href="https://t.me/zaihuapd/45609">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-07 10:41:23 北京时间</small></p>
+<p>纳斯达克于当地时间 12 月 6 日（北京时间 12 月 7 日 10:00）正式启动每周 5 天、每天 23 小时的交易模式。以北京时间计，隔夜交易为 10:00—17:00（纳斯达克至 16:55），盘前 17:00—22:30，常规交易 22:30—次日 05:00，盘后 05:00—09:00，09:00—10:00 维护暂停。</p>
+<p>这一安排使 A 股与纳斯达克出现数小时重叠交易时段，美股事件对 A 股的影响、以及 A 股对美股的反向影响，都可能更直接地体现在价格上。</p>
+<p><small>依据纳斯达克公告与在花科技圈摘要 · <a href="https://t.me/zaihuapd/45609">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Neon + xHigh + /Swarm 会解放每一个人类。</title><link>https://t.me/lover_links/10009</link><guid isPermaLink="false">40e9c94b615584d37c7dd35744c04d27fa12ff1614313fd57e65aa16df541e5a</guid><pubDate>Mon, 07 Dec 2026 02:31:31 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-07 10:31:31 北京时间</small></p>
+<p>作者只发布了一句判断：「Neon + xHigh + /Swarm 会解放每一个人类。」订阅源未提供正文，无法确认这三个名称分别指哪款产品、功能或使用场景。</p>
+<p><small>依据订阅源摘要（仅取得标题与一句说明） · <a href="https://t.me/lover_links/10009">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-07 10:31:31 北京时间</small></p>
+<p>作者只发布了一句判断：「Neon + xHigh + /Swarm 会解放每一个人类。」订阅源未提供正文，无法确认这三个名称分别指哪款产品、功能或使用场景。</p>
+<p><small>依据订阅源摘要（仅取得标题与一句说明） · <a href="https://t.me/lover_links/10009">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】MiniMax M4 技术报告：3T 级开源模型完成大规模 RL，昇腾 950DT 单芯片解码 1589 Token/s</title><link>https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html</link><guid isPermaLink="false">fe9884fd48530a68964e6ece11e88c477c30e112efaa47efaf14fa0081b7c3c4</guid><pubDate>Mon, 07 Dec 2026 01:59:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-07 09:59:00 北京时间</small></p>
+<p>MiniMax 发布 MiniMax M4 技术报告《Scaling Model Intelligence Under Compute Constraints》，称 M4 是目前唯一可大规模 RL 的 3T 级开源模型。报告给出在国产昇腾 950DT 上的部署数据：单芯片解码吞吐 1589 Token/s，单用户生成速度 100 Token/s。</p>
+<p><strong>关键数字</strong></p>
+<ul><li>在输出速度 100TPS 时，M4 在华为 950DT 上的吞吐比英伟达 GB300 上部署的某 2.8T 级模型大 3 倍；950DT 的 HBM 容量与带宽仅为 GB300 的一半，FP8 峰值算力约为其 20%。</li><li>训练采用 Scale-Out 再 Scale-In：从同一 SFT 基模出发，在 7 个以上领域、28 条任务轨道分别做专家 RL，再用 MOPD 蒸馏回统一模型。</li><li>MSA2 让 128 个 Query Head 共享 1 个 KV Head，KV Cache 占用减少 4 倍；MFlashKV 把完整历史 KV Cache 扩展到 DRAM 与 SSD。</li><li>Post-training RL 计算预算为预训练预算的 21%，多个领域能力仍随训练提升。</li></ul>
+<p><small>依据雷锋网·AI 科技评论与 MiniMax 技术报告 · <a href="https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-07 09:59:00 北京时间</small></p>
+<p>MiniMax 发布 MiniMax M4 技术报告《Scaling Model Intelligence Under Compute Constraints》，称 M4 是目前唯一可大规模 RL 的 3T 级开源模型。报告给出在国产昇腾 950DT 上的部署数据：单芯片解码吞吐 1589 Token/s，单用户生成速度 100 Token/s。</p>
+<p><strong>关键数字</strong></p>
+<ul><li>在输出速度 100TPS 时，M4 在华为 950DT 上的吞吐比英伟达 GB300 上部署的某 2.8T 级模型大 3 倍；950DT 的 HBM 容量与带宽仅为 GB300 的一半，FP8 峰值算力约为其 20%。</li><li>训练采用 Scale-Out 再 Scale-In：从同一 SFT 基模出发，在 7 个以上领域、28 条任务轨道分别做专家 RL，再用 MOPD 蒸馏回统一模型。</li><li>MSA2 让 128 个 Query Head 共享 1 个 KV Head，KV Cache 占用减少 4 倍；MFlashKV 把完整历史 KV Cache 扩展到 DRAM 与 SSD。</li><li>Post-training RL 计算预算为预训练预算的 21%，多个领域能力仍随训练提升。</li></ul>
+<p><small>依据雷锋网·AI 科技评论与 MiniMax 技术报告 · <a href="https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-06：Agent 记忆的「苦涩教训」、Gaia 20 亿颗恒星三维地图与 100 美元无人机上的 Claude</title><link>https://hacker-podcast.agi.li/episode/2026-12-06</link><guid isPermaLink="false">e75ecac8e4ff3409198340f3dd8705f93a76269a9390c3485a66e47e0628dfd2</guid><pubDate>Sun, 06 Dec 2026 23:55:01 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-07 07:55:01 北京时间</small></p>
+<p>本期围绕「记忆与边界」：Agent 记忆是否该做压缩与巩固、天文数据如何被重新组织，以及大模型在真实硬件上的控制闭环。以下只保留本轮未在其他条目覆盖的内容。</p>
+<p><strong>Agent 记忆的「苦涩教训」</strong></p>
+<ul><li>Hatchery 的 Arjun Kumar 主张不做编码或巩固，每轮对话原样追加到事件日志；跨会话检索交给 agent 自己，提供列出会话、FTS5 全文搜索、按序号读取原始轮次、对全局索引执行只读 SQL 四个工具。</li><li>五个基准（DolphinBench、LongMemEval V1/V2、BEAM、Continual Learning Bench）上，原始日志方案几乎都位于成本-准确率帕累托前沿最前：DolphinBench 用 GPT-5.6 Luna 通过率 85.7%、花费 4.73 美元，Mem0 为 70.7%、96.21 美元。</li><li>作者回应称每个查询都查日志「太浪费」，更看好睡眠期的权重空间编程；评论区则提醒「记忆」不只是检索，还包括形成概括性观察与假设。</li></ul>
+<p><strong>Gaia DR4：20 亿颗恒星的三维地图</strong></p>
+<ul><li>欧洲空间局 Gaia 发布 Data Release 4，覆盖 66 个月、新增超过 400 TB 数据，对 28 亿颗恒星和其他天体做了 1.5 万亿次观测；下次 DR5 不早于 2030 年底。</li><li>新增 23 颗休眠恒星级黑洞，总数达 26 颗；其中包括迄今质量最大的休眠黑洞（37 个太阳质量）和离地球最近的一颗（约 650 光年）。</li><li>首次系统清点银河系温带巨行星，初始名单数千颗候选、数百颗基本确认；还包括迄今最大的双星与多星目录。</li></ul>
+<p><strong>给 Claude 100 美元无人机</strong></p>
+<ul><li>Oleksandr Gorpynich 用 100 美元的 Ryze Tello，把最新一帧画面交给 Claude 决策，让它在房间里寻找并居中一幅画；Claude 不直接发指令，中间层用 Depth Anything V2 把画面转成米制距离，碰撞守卫拒绝会让无人机停在已见物体 0.35 米以内的移动。</li><li>单步延迟约 9 秒：取图 0.5 秒、深度模型 0.1 秒、Claude 思考 5.6 秒、执行 2—3 秒；作者认为「空中智能」是物理 AI 的一个子集，但实时控制与机载功耗是额外约束。</li></ul>
+<p><strong>其他值得翻看</strong></p>
+<ul><li>Gonçalo Valério 认为移动端需要 Android/iOS 之外的第三个可行选项：Google 正收紧 Android 开放性，应用开发者和公司被激励把应用锁在两个系统上，他把这视为数字主权问题。</li></ul>
+<p><small>依据 Hacker News 每日播报原文与节目摘要 · <a href="https://hacker-podcast.agi.li/episode/2026-12-06">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-07 07:55:01 北京时间</small></p>
+<p>本期围绕「记忆与边界」：Agent 记忆是否该做压缩与巩固、天文数据如何被重新组织，以及大模型在真实硬件上的控制闭环。以下只保留本轮未在其他条目覆盖的内容。</p>
+<p><strong>Agent 记忆的「苦涩教训」</strong></p>
+<ul><li>Hatchery 的 Arjun Kumar 主张不做编码或巩固，每轮对话原样追加到事件日志；跨会话检索交给 agent 自己，提供列出会话、FTS5 全文搜索、按序号读取原始轮次、对全局索引执行只读 SQL 四个工具。</li><li>五个基准（DolphinBench、LongMemEval V1/V2、BEAM、Continual Learning Bench）上，原始日志方案几乎都位于成本-准确率帕累托前沿最前：DolphinBench 用 GPT-5.6 Luna 通过率 85.7%、花费 4.73 美元，Mem0 为 70.7%、96.21 美元。</li><li>作者回应称每个查询都查日志「太浪费」，更看好睡眠期的权重空间编程；评论区则提醒「记忆」不只是检索，还包括形成概括性观察与假设。</li></ul>
+<p><strong>Gaia DR4：20 亿颗恒星的三维地图</strong></p>
+<ul><li>欧洲空间局 Gaia 发布 Data Release 4，覆盖 66 个月、新增超过 400 TB 数据，对 28 亿颗恒星和其他天体做了 1.5 万亿次观测；下次 DR5 不早于 2030 年底。</li><li>新增 23 颗休眠恒星级黑洞，总数达 26 颗；其中包括迄今质量最大的休眠黑洞（37 个太阳质量）和离地球最近的一颗（约 650 光年）。</li><li>首次系统清点银河系温带巨行星，初始名单数千颗候选、数百颗基本确认；还包括迄今最大的双星与多星目录。</li></ul>
+<p><strong>给 Claude 100 美元无人机</strong></p>
+<ul><li>Oleksandr Gorpynich 用 100 美元的 Ryze Tello，把最新一帧画面交给 Claude 决策，让它在房间里寻找并居中一幅画；Claude 不直接发指令，中间层用 Depth Anything V2 把画面转成米制距离，碰撞守卫拒绝会让无人机停在已见物体 0.35 米以内的移动。</li><li>单步延迟约 9 秒：取图 0.5 秒、深度模型 0.1 秒、Claude 思考 5.6 秒、执行 2—3 秒；作者认为「空中智能」是物理 AI 的一个子集，但实时控制与机载功耗是额外约束。</li></ul>
+<p><strong>其他值得翻看</strong></p>
+<ul><li>Gonçalo Valério 认为移动端需要 Android/iOS 之外的第三个可行选项：Google 正收紧 Android 开放性，应用开发者和公司被激励把应用锁在两个系统上，他把这视为数字主权问题。</li></ul>
+<p><small>依据 Hacker News 每日播报原文与节目摘要 · <a href="https://hacker-podcast.agi.li/episode/2026-12-06">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（12 条）</title><guid isPermaLink="false">unselected-bf2516cbb39096419df4387e470bc22d21bee46a66cf09b1bc64763bf53d128d</guid><pubDate>Mon, 07 Dec 2026 05:58:16 GMT</pubDate><description><![CDATA[<p><strong>【软件工程】开发者用 LLM 写模拟器，复刻 1980 年代 Symbolics XL1200 Lisp 工作站</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-07 13:58:16 北京时间 · <a href="https://www.oschina.net/news/504106/lisp-machines-the-parentheses-of-history">原文</a></small></p>
+<p><strong>【人工智能】纽约时报评论：RSA 风波是又一场「假 AI 恐慌」，批评 Anthropic 沉默</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 13:38:45 北京时间 · <a href="https://t.me/zaihuapd/45612">原文</a></small></p>
+<p><strong>【软件工程】FreeCAD 26.3 发布：改为每年三次发版，加入后台重算与多文档并行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 13:12:26 北京时间 · <a href="https://monk.party/news/?id=34b6cb99c4dc">原文</a></small></p>
+<p><strong>【人工智能】达里奥：Anthropic 与美国不应单方面暂停 AI 研发，若含中国的可核查全球暂停则应参与</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 12:19:00 北京时间 · <a href="https://t.me/zaihuapd/45611">原文</a></small></p>
+<p><strong>【人工智能】CNAS 报告：区分「持续型」与「主权型」智能体，后者分散部署后没有 kill switch</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 12:13:34 北京时间 · <a href="https://monk.party/news/?id=3b8c7c12b8db">原文</a></small></p>
+<p><strong>【家庭与生活】开发者用 AI 做夜间磨牙监听 app：一晚截出近百段录音，先拿数据再决定是否就医</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 12:13:34 北京时间 · <a href="https://monk.party/news/?id=b3b511a8e45f">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 将于 12 月 17 日至 20 日在首尔开设首个 ChatGPT 快闪店</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 11:43:18 北京时间 · <a href="https://t.me/zaihuapd/45610">原文</a></small></p>
+<p><strong>【人工智能】具身数据采集风向变化：模型公司自研数采设备，量产可用性取决于传感器精度与工程细节</strong><br />
+<small>雷锋网 · 2026-12-07 11:16:00 北京时间 · <a href="https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html">原文</a></small></p>
+<p><strong>【软件工程】C 动态数组扩容与内存碎片：realloc 搬家留下的空洞，arena 分配器能缓解多少</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 11:14:01 北京时间 · <a href="https://monk.party/news/?id=072e015035e1">原文</a></small></p>
+<p><strong>【软件工程】LaunchOS：8.2MB 的纯原生启动台替代，为 macOS 26 找回旧版体验</strong><br />
+<small>少数派 · 2026-12-07 10:32:45 北京时间 · <a href="https://sspai.com/post/103701">原文</a></small></p>
+<p><strong>【人工智能】开发者：Agent 开发本质是 LLM + 工具调用，真正的门槛在 Harness</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 10:13:22 北京时间 · <a href="https://monk.party/news/?id=a69d3ec3a891">原文</a></small></p>
+<p><strong>【人工智能】字节回应不蒸馏：捷径会带来长期问题；腾讯取消外部模型额度比例限制；摩尔线程交付 2 万卡智算集群</strong><br />
+<small>雷锋网 · 2026-12-07 08:40:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【软件工程】开发者用 LLM 写模拟器，复刻 1980 年代 Symbolics XL1200 Lisp 工作站</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-07 13:58:16 北京时间 · <a href="https://www.oschina.net/news/504106/lisp-machines-the-parentheses-of-history">原文</a></small></p>
+<p><strong>【人工智能】纽约时报评论：RSA 风波是又一场「假 AI 恐慌」，批评 Anthropic 沉默</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 13:38:45 北京时间 · <a href="https://t.me/zaihuapd/45612">原文</a></small></p>
+<p><strong>【软件工程】FreeCAD 26.3 发布：改为每年三次发版，加入后台重算与多文档并行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 13:12:26 北京时间 · <a href="https://monk.party/news/?id=34b6cb99c4dc">原文</a></small></p>
+<p><strong>【人工智能】达里奥：Anthropic 与美国不应单方面暂停 AI 研发，若含中国的可核查全球暂停则应参与</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 12:19:00 北京时间 · <a href="https://t.me/zaihuapd/45611">原文</a></small></p>
+<p><strong>【人工智能】CNAS 报告：区分「持续型」与「主权型」智能体，后者分散部署后没有 kill switch</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 12:13:34 北京时间 · <a href="https://monk.party/news/?id=3b8c7c12b8db">原文</a></small></p>
+<p><strong>【家庭与生活】开发者用 AI 做夜间磨牙监听 app：一晚截出近百段录音，先拿数据再决定是否就医</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 12:13:34 北京时间 · <a href="https://monk.party/news/?id=b3b511a8e45f">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 将于 12 月 17 日至 20 日在首尔开设首个 ChatGPT 快闪店</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 11:43:18 北京时间 · <a href="https://t.me/zaihuapd/45610">原文</a></small></p>
+<p><strong>【人工智能】具身数据采集风向变化：模型公司自研数采设备，量产可用性取决于传感器精度与工程细节</strong><br />
+<small>雷锋网 · 2026-12-07 11:16:00 北京时间 · <a href="https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html">原文</a></small></p>
+<p><strong>【软件工程】C 动态数组扩容与内存碎片：realloc 搬家留下的空洞，arena 分配器能缓解多少</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 11:14:01 北京时间 · <a href="https://monk.party/news/?id=072e015035e1">原文</a></small></p>
+<p><strong>【软件工程】LaunchOS：8.2MB 的纯原生启动台替代，为 macOS 26 找回旧版体验</strong><br />
+<small>少数派 · 2026-12-07 10:32:45 北京时间 · <a href="https://sspai.com/post/103701">原文</a></small></p>
+<p><strong>【人工智能】开发者：Agent 开发本质是 LLM + 工具调用，真正的门槛在 Harness</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 10:13:22 北京时间 · <a href="https://monk.party/news/?id=a69d3ec3a891">原文</a></small></p>
+<p><strong>【人工智能】字节回应不蒸馏：捷径会带来长期问题；腾讯取消外部模型额度比例限制；摩尔线程交付 2 万卡智算集群</strong><br />
+<small>雷锋网 · 2026-12-07 08:40:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
