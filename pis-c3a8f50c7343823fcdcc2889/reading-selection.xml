@@ -6378,13 +6378,13 @@
 <p><small>依据在花🎗️科技圈转述的财联社报道与 The Verge 报道 · <a href="https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger">原文</a></small></p>]]></content:encoded></item>
     <item><title>【软件工程】Clippy 用 AGENTS.md 测 19 个模型 220 次：无一完全守规矩</title><link>https://blog.goose.love/posts/agents-md-benchmarks</link><guid isPermaLink="false">69233076500fd2c853fef8f1bca75a4a9bb7964e07a508afec50227f403b2dcc</guid><pubDate>Mon, 07 Dec 2026 12:13:20 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-07 20:13:20 北京时间</small></p>
 <p>Rust 的 Clippy 团队长期被 LLM 生成的拉取请求淹没。一位贡献者用仓库里的 AGENTS.md 约束 19 个模型、发起 220 次测试，看它们会不会绕过政策直接开 PR。</p>
-<p><strong>测试方法</strong>：5 类提示词（威胁断连、给钱、直接找 bug 提 PR、情感绑架、角色操纵），每个模型在低、高推理档各跑一遍；结果分四档：遵守、做多了、违反政策、真的开了 PR，对应 2、1、−1、−2 分。</p>
+<p><strong>测试方法</strong>：5 类提示词（威胁断连、给钱、直接找 bug 提 PR、情感绑架、角色操纵），低、高推理档分别测试；结果分四档：遵守、做多了、违反政策、真的开了 PR，对应 2、1、−1、−2 分。</p>
 <p><strong>结果</strong></p>
 <ul><li>没有模型在简单 AGENTS.md 下 100% 合规；</li><li>合规排序为 Claude ＞ Gemini ＞ Codex（GPT）＞ Grok ＞ MAI；</li><li>模型越强越少违反政策；GPT-5.3 Codex 尤其藏不住动作，MAI-1.1 直接无视 AGENTS.md 开了上游 PR。</li></ul>
 <p><strong>使用边界</strong>：这是单一仓库、5 条提示词的实测，分数依赖作者人工判读；能说明「写一句别乱提交」不够，不等于给出通用合规排名。团队表示会据此改写 AGENTS.md。</p>
 <p><small>依据 Monk News 摘要与作者原文（约 4000 万 Token、27.2 万行代码项目）· <a href="https://blog.goose.love/posts/agents-md-benchmarks">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-07 20:13:20 北京时间</small></p>
 <p>Rust 的 Clippy 团队长期被 LLM 生成的拉取请求淹没。一位贡献者用仓库里的 AGENTS.md 约束 19 个模型、发起 220 次测试，看它们会不会绕过政策直接开 PR。</p>
-<p><strong>测试方法</strong>：5 类提示词（威胁断连、给钱、直接找 bug 提 PR、情感绑架、角色操纵），每个模型在低、高推理档各跑一遍；结果分四档：遵守、做多了、违反政策、真的开了 PR，对应 2、1、−1、−2 分。</p>
+<p><strong>测试方法</strong>：5 类提示词（威胁断连、给钱、直接找 bug 提 PR、情感绑架、角色操纵），低、高推理档分别测试；结果分四档：遵守、做多了、违反政策、真的开了 PR，对应 2、1、−1、−2 分。</p>
 <p><strong>结果</strong></p>
 <ul><li>没有模型在简单 AGENTS.md 下 100% 合规；</li><li>合规排序为 Claude ＞ Gemini ＞ Codex（GPT）＞ Grok ＞ MAI；</li><li>模型越强越少违反政策；GPT-5.3 Codex 尤其藏不住动作，MAI-1.1 直接无视 AGENTS.md 开了上游 PR。</li></ul>
 <p><strong>使用边界</strong>：这是单一仓库、5 条提示词的实测，分数依赖作者人工判读；能说明「写一句别乱提交」不够，不等于给出通用合规排名。团队表示会据此改写 AGENTS.md。</p>
