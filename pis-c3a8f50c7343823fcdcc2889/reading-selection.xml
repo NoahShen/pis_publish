@@ -6006,5 +6006,160 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-06 22:12:29 北京时间 · <a href="https://monk.party/news/?id=1f648bee6d82">原文</a></small></p>
 <p><strong>【产业与科技发展】Framework Laptop 12 装 Linux 评测：模块化依旧，短板仍在</strong><br />
 <small>The Verge · 2026-12-06 22:00:00 北京时间 · <a href="https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Baeldung】Spring AI 的 AskUserQuestionTool 使用指南</title><link>https://feeds.feedblitz.com/~/976106042/0/baeldung</link><guid isPermaLink="false">8a912e19af8c3357ca5d9aa3f604cd4d24a3a4ad5edd9fef972b90cd249e5fbc</guid><pubDate>Mon, 07 Dec 2026 01:01:11 GMT</pubDate><description><![CDATA[<p><small>Baeldung · 2026-12-07 09:01:11 北京时间</small></p>
+<p>Baeldung 介绍 spring-ai-agent-utils 中的 AskUserQuestionTool：当模型需要澄清时，把问题解析成每题 2–4 个选项的多选题，交给自定义 QuestionHandler 逐步呈现，避免一次抛出一大段问题。</p>
+<p><strong>实现要点</strong></p>
+<ul><li>示例用 Spring Boot 4.1.1、Spring AI 2.0.0 与 Ollama 的 gemma4:e4b 搭一个命令行 agent，通过 defaultTools 注册工具。</li>
+<li>answersValidation 默认为 true，答案缺失会抛 InvalidUserAnswerException；工具调用异常默认回传给模型处理。</li>
+<li>Spring AI 2.0 的 ToolCallingAdvisor 在内部管理工具调用历史，MemoryChatMemoryAdvisor 默认只存最后一问一答。</li></ul>
+<p><small>依据作者原文 · <a href="https://feeds.feedblitz.com/~/976106042/0/baeldung">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Baeldung · 2026-12-07 09:01:11 北京时间</small></p>
+<p>Baeldung 介绍 spring-ai-agent-utils 中的 AskUserQuestionTool：当模型需要澄清时，把问题解析成每题 2–4 个选项的多选题，交给自定义 QuestionHandler 逐步呈现，避免一次抛出一大段问题。</p>
+<p><strong>实现要点</strong></p>
+<ul><li>示例用 Spring Boot 4.1.1、Spring AI 2.0.0 与 Ollama 的 gemma4:e4b 搭一个命令行 agent，通过 defaultTools 注册工具。</li>
+<li>answersValidation 默认为 true，答案缺失会抛 InvalidUserAnswerException；工具调用异常默认回传给模型处理。</li>
+<li>Spring AI 2.0 的 ToolCallingAdvisor 在内部管理工具调用历史，MemoryChatMemoryAdvisor 默认只存最后一问一答。</li></ul>
+<p><small>依据作者原文 · <a href="https://feeds.feedblitz.com/~/976106042/0/baeldung">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】DeepMind 开源 Formal Papers：近 2.8 万篇论文的 Lean 4 形式化版本，1,109 篇关键结论被证伪</title><link>https://github.com/google-deepmind/formal-papers</link><guid isPermaLink="false">224a5cc62d388a3f01e3cf4a0835a5b99a341773eb5f6f8dce2c24e438f57e81</guid><pubDate>Mon, 07 Dec 2026 00:19:02 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-07 08:19:02 北京时间</small></p>
+<p>谷歌 DeepMind 在 GitHub 开源 Formal Papers：由 AI 自主生成、经 Lean 4 内核检查的数学与计算机科学论文形式化版本，分布在 43 个仓库，初始收录 27,939 篇论文（约 2.8 万篇），多数标注由 Gemini 4 生成，未经人工审核。</p>
+<p><strong>关键数字</strong></p>
+<ul><li>1,109 篇（4.0%）带「Refuted Key Results」标记：AI 为形式化后的命题构造了反例，而非证明原命题。</li>
+<li>项目同时发布共享库 PaperLib；DeepMind 提醒形式化中的定义与定理陈述仍可能偏离原论文，refuted 标记不等于原论文结论错误。</li>
+<li>覆盖范围从欧几里得《几何原本》到 2026 年预印本；仓库按论文发表年代分片，单篇可单独 sparse-checkout 编译。</li></ul>
+<p><small>依据 GitHub 仓库与在花科技圈摘要 · <a href="https://github.com/google-deepmind/formal-papers">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-07 08:19:02 北京时间</small></p>
+<p>谷歌 DeepMind 在 GitHub 开源 Formal Papers：由 AI 自主生成、经 Lean 4 内核检查的数学与计算机科学论文形式化版本，分布在 43 个仓库，初始收录 27,939 篇论文（约 2.8 万篇），多数标注由 Gemini 4 生成，未经人工审核。</p>
+<p><strong>关键数字</strong></p>
+<ul><li>1,109 篇（4.0%）带「Refuted Key Results」标记：AI 为形式化后的命题构造了反例，而非证明原命题。</li>
+<li>项目同时发布共享库 PaperLib；DeepMind 提醒形式化中的定义与定理陈述仍可能偏离原论文，refuted 标记不等于原论文结论错误。</li>
+<li>覆盖范围从欧几里得《几何原本》到 2026 年预印本；仓库按论文发表年代分片，单篇可单独 sparse-checkout 编译。</li></ul>
+<p><small>依据 GitHub 仓库与在花科技圈摘要 · <a href="https://github.com/google-deepmind/formal-papers">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【潮流周刊】第293期 - 西溪水杉</title><link>https://weekly.tw93.fun/posts/293/</link><guid isPermaLink="false">85a0a6eb62776c5570055539f500fd690e07664804280fc5a8412e44b3605e51</guid><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>潮流周刊 · 2026-12-07 08:00:00 北京时间</small></p>
+<p>作者周末两天出门赏秋：第一天去西溪湿地看水杉，第二天走杨家牌楼后面的徒步路线；杭州当天 30°C，他记录下「杭州最后的秋天」。</p>
+<p><strong>工具与内容</strong></p>
+<ul><li>整理《2026 年我买到的 36 件好东西》，点名盖地虎地漏芯、TheraBreath 漱口水、iPhone Air、U60 Pro 随身 Wi-Fi、科柔拖鞋、王小波书籍、蔡司擦屏湿巾、齐云山酸枣糕、泽普思氟比洛芬贴膏、大疆数显数据线、OPPO Pad Mini 等。</li>
+<li>Kami 支持生成类小红书卡片图；OpenMono 编程字体；Pake App 版支持浏览器扩展与菜单栏小窗；Brisa 是去掉 Shorts 的 YouTube 桌面客户端；Lyrimuse 给 Mac 音乐软件加桌面歌词。</li></ul>
+<p><strong>大模型碎碎念</strong></p>
+<p>作者用 199 美元的 Ultra 订阅体验 Gemini 4，按元素周期表记三档模型：Carbon 碳（输入 $4 / 输出 $20）、Neon 氖（$3 / $15）、Hydrogen 氢（$1.50 / $7.50），并逐一点评它们与 Claude Opus 5.5、GPT-6.2 Astra 的性格差异——Claude 有主见、敢反驳，Gemini 信息量强但不爱指出错误，GPT 则容易过度 review。</p>
+<p><small>依据周刊原文 · <a href="https://weekly.tw93.fun/posts/293/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>潮流周刊 · 2026-12-07 08:00:00 北京时间</small></p>
+<p>作者周末两天出门赏秋：第一天去西溪湿地看水杉，第二天走杨家牌楼后面的徒步路线；杭州当天 30°C，他记录下「杭州最后的秋天」。</p>
+<p><strong>工具与内容</strong></p>
+<ul><li>整理《2026 年我买到的 36 件好东西》，点名盖地虎地漏芯、TheraBreath 漱口水、iPhone Air、U60 Pro 随身 Wi-Fi、科柔拖鞋、王小波书籍、蔡司擦屏湿巾、齐云山酸枣糕、泽普思氟比洛芬贴膏、大疆数显数据线、OPPO Pad Mini 等。</li>
+<li>Kami 支持生成类小红书卡片图；OpenMono 编程字体；Pake App 版支持浏览器扩展与菜单栏小窗；Brisa 是去掉 Shorts 的 YouTube 桌面客户端；Lyrimuse 给 Mac 音乐软件加桌面歌词。</li></ul>
+<p><strong>大模型碎碎念</strong></p>
+<p>作者用 199 美元的 Ultra 订阅体验 Gemini 4，按元素周期表记三档模型：Carbon 碳（输入 $4 / 输出 $20）、Neon 氖（$3 / $15）、Hydrogen 氢（$1.50 / $7.50），并逐一点评它们与 Claude Opus 5.5、GPT-6.2 Astra 的性格差异——Claude 有主见、敢反驳，Gemini 信息量强但不爱指出错误，GPT 则容易过度 review。</p>
+<p><small>依据周刊原文 · <a href="https://weekly.tw93.fun/posts/293/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【極客死亡計劃】大脑充血 Vol.104：NeatStats、Community-hosting 和西蓝花</title><link>https://www.geedea.pro/weekly/104/</link><guid isPermaLink="false">d07dff8408c388590466bf9e5b97562d20823bd08d192fbc3b5e2aa801f2bc31</guid><pubDate>Sun, 06 Dec 2026 23:58:33 GMT</pubDate><description><![CDATA[<p><small>極客死亡計劃 · 2026-12-07 07:58:33 北京时间</small></p>
+<p>作者从 NeatStats 的闭源 SaaS 体验谈起：每两个网站 5 美元一年，换设备登录时被 Neatnik ID 卡住，发邮件给开发者 Adam 后第二天收到回信，随后账户页也补上了注册邮箱。</p>
+<p><strong>两个概念</strong></p>
+<ul><li>开源不等于「披露源代码」：作者以 Ladybird 不开放外部贡献、接近封闭开发为例，说明开源还意味着回答社群问题、审查外部贡献、维护社群等责任。</li>
+<li>Community-hosting（社群托管）：在 self-hosting 之外，由小社群共同控制基础设施、按能力分摊成本与运维；他正在为 iiwd 实践这一模式，网站与维基仍是半成品。</li></ul>
+<p>文末附「What vegetable are you?」测试结果：作者是西蓝花，并顺带考据了「高丽菜」其实是结球甘蓝、萝卜的 Napa cabbage 应译大白菜。</p>
+<p><small>依据作者原文 · <a href="https://www.geedea.pro/weekly/104/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>極客死亡計劃 · 2026-12-07 07:58:33 北京时间</small></p>
+<p>作者从 NeatStats 的闭源 SaaS 体验谈起：每两个网站 5 美元一年，换设备登录时被 Neatnik ID 卡住，发邮件给开发者 Adam 后第二天收到回信，随后账户页也补上了注册邮箱。</p>
+<p><strong>两个概念</strong></p>
+<ul><li>开源不等于「披露源代码」：作者以 Ladybird 不开放外部贡献、接近封闭开发为例，说明开源还意味着回答社群问题、审查外部贡献、维护社群等责任。</li>
+<li>Community-hosting（社群托管）：在 self-hosting 之外，由小社群共同控制基础设施、按能力分摊成本与运维；他正在为 iiwd 实践这一模式，网站与维基仍是半成品。</li></ul>
+<p>文末附「What vegetable are you?」测试结果：作者是西蓝花，并顺带考据了「高丽菜」其实是结球甘蓝、萝卜的 Napa cabbage 应译大白菜。</p>
+<p><small>依据作者原文 · <a href="https://www.geedea.pro/weekly/104/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】特斯拉 FSD 以「辅助驾驶」名义在华推送 V14；Chrome 将于 2027 年弃用 ECDSA P-256 证书</title><link>https://sspai.com/post/120108</link><guid isPermaLink="false">871419ec979d5710441168dc2c69beb4f105c5282e2a924c3c0e968136e154ee</guid><pubDate>Sun, 06 Dec 2026 23:28:19 GMT</pubDate><description><![CDATA[<p><small>少数派 · 2026-12-07 07:28:19 北京时间</small></p>
+<p>少数派早报的两条具体变化：特斯拉中国 12 月 4 日把 FSD 更名为「特斯拉辅助驾驶」，向已购买 FSD 的部分车主推送 V14，EAP 购买入口从官网下架；谷歌宣布 Chrome 将于 2027 年 3 月 15 日起停止信任采用 ECDSA P-256 密钥的 CA。</p>
+<p><strong>特斯拉</strong></p>
+<ul><li>当前只能以 6.4 万元购买「特斯拉辅助驾驶套件」，支持 15 米内车辆召唤、城市道路辅助驾驶与自动泊车。</li>
+<li>可开通车型均搭载 AI4 芯片；特斯拉曾尝试为 AI3 老车型适配 FSD，最终放弃。</li></ul>
+<p><strong>Chrome 证书</strong></p>
+<ul><li>2026 年 11 月新签发的 TLS 证书中，27.5% 由使用 P-256 密钥的 CA 直接签发；2027-03-15 后，证书链仍含 P-256 CA 的网站会触发全屏安全警告，启用 HSTS 的站点将无法访问。</li>
+<li>谷歌建议 CA 立即签发符合 CNSA 1.0 的新密钥，网站运营者迁离 ECDSA P-256，采用混合 ML-KEM 密钥协商并推进梅克尔树证书。</li></ul>
+<p><small>依据少数派派早报（引财新、路透等） · <a href="https://sspai.com/post/120108">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>少数派 · 2026-12-07 07:28:19 北京时间</small></p>
+<p>少数派早报的两条具体变化：特斯拉中国 12 月 4 日把 FSD 更名为「特斯拉辅助驾驶」，向已购买 FSD 的部分车主推送 V14，EAP 购买入口从官网下架；谷歌宣布 Chrome 将于 2027 年 3 月 15 日起停止信任采用 ECDSA P-256 密钥的 CA。</p>
+<p><strong>特斯拉</strong></p>
+<ul><li>当前只能以 6.4 万元购买「特斯拉辅助驾驶套件」，支持 15 米内车辆召唤、城市道路辅助驾驶与自动泊车。</li>
+<li>可开通车型均搭载 AI4 芯片；特斯拉曾尝试为 AI3 老车型适配 FSD，最终放弃。</li></ul>
+<p><strong>Chrome 证书</strong></p>
+<ul><li>2026 年 11 月新签发的 TLS 证书中，27.5% 由使用 P-256 密钥的 CA 直接签发；2027-03-15 后，证书链仍含 P-256 CA 的网站会触发全屏安全警告，启用 HSTS 的站点将无法访问。</li>
+<li>谷歌建议 CA 立即签发符合 CNSA 1.0 的新密钥，网站运营者迁离 ECDSA P-256，采用混合 ML-KEM 密钥协商并推进梅克尔树证书。</li></ul>
+<p><small>依据少数派派早报（引财新、路透等） · <a href="https://sspai.com/post/120108">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】SQLite 3.54.1 成为最后一个 100% 由人类编写的公开版本</title><link>https://hackernoon.com/the-last-human-release-of-sqlite</link><guid isPermaLink="false">a5f7c86496e2fcdadf609042e86b9b999dba7ffbcd6aadb3ecde80e16e8ee862</guid><pubDate>Sun, 06 Dec 2026 22:12:22 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-07 06:12:22 北京时间</small></p>
+<p>SQLite 作者 D. Richard Hipp 在 12 月 3 日的采访中表示，3.54.1 是最后一个 100% 由人类编写的公开版本，此后的版本都会有 AI 参与。他把 LLM 比作取代钢钻的蒸汽钻，自己则像与机器竞速的 John Henry。</p>
+<p><strong>直接冲击</strong></p>
+<ul><li>今年 10 月中旬起，SQLite 的 bug 报告突然激增：以前团队每天处理 3–4 个，现在常是 10–20 个，个别日子超过 40 个。</li>
+<li>大部分报告由 AI 写成，许多是人类根本不会触发的琐碎问题，或 AI 误读文档所致；但无论真假都要分析、分类和处理。</li>
+<li>SQLite 承诺支持到 2050 年，全球在用的数据库超过一万亿个；Hipp 认为这套为长期维护而做的工程，正是小团队还能接住洪峰的原因。</li></ul>
+<p><small>依据 HackerNoon 采访原文与 Monk 摘要 · <a href="https://hackernoon.com/the-last-human-release-of-sqlite">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-07 06:12:22 北京时间</small></p>
+<p>SQLite 作者 D. Richard Hipp 在 12 月 3 日的采访中表示，3.54.1 是最后一个 100% 由人类编写的公开版本，此后的版本都会有 AI 参与。他把 LLM 比作取代钢钻的蒸汽钻，自己则像与机器竞速的 John Henry。</p>
+<p><strong>直接冲击</strong></p>
+<ul><li>今年 10 月中旬起，SQLite 的 bug 报告突然激增：以前团队每天处理 3–4 个，现在常是 10–20 个，个别日子超过 40 个。</li>
+<li>大部分报告由 AI 写成，许多是人类根本不会触发的琐碎问题，或 AI 误读文档所致；但无论真假都要分析、分类和处理。</li>
+<li>SQLite 承诺支持到 2050 年，全球在用的数据库超过一万亿个；Hipp 认为这套为长期维护而做的工程，正是小团队还能接住洪峰的原因。</li></ul>
+<p><small>依据 HackerNoon 采访原文与 Monk 摘要 · <a href="https://hackernoon.com/the-last-human-release-of-sqlite">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（18 条）</title><guid isPermaLink="false">unselected-5d12b0beb6da186001b728df8fca4ee82ac0e43594c2bf8a97d9e41896574b02</guid><pubDate>Mon, 07 Dec 2026 02:01:36 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】苹果被曝研发自主「主动式 AI 智能体」，最早 2027 年末推出；macOS 27.3 将第三方智能体授权步骤增至 14 步</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 10:01:36 北京时间 · <a href="https://t.me/zaihuapd/45608">原文</a></small></p>
+<p><strong>【人工智能】谷歌、OpenAI、Anthropic 应 NSA 要求暂停 AI 密码学研究</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 09:24:05 北京时间 · <a href="https://t.me/zaihuapd/45607">原文</a></small></p>
+<p><strong>【投资与金融】评论称 ARR 已成误导指标：以 OpenAI 把 Cyber Monday 收入乘 365 为例</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 09:13:22 北京时间 · <a href="https://monk.party/news/?id=72e53e31ce8d">原文</a></small></p>
+<p><strong>【软件工程】日本营销工具 KARTE 被入侵，570 家企业客户数据外泄</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 09:13:22 北京时间 · <a href="https://monk.party/news/?id=4d9d58236b3d">原文</a></small></p>
+<p><strong>【软件工程】HTML 校验器更新：body 内 &lt;style&gt; 在满足首子元素与 @scope 条件后合规</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 09:13:22 北京时间 · <a href="https://monk.party/news/?id=03806ce79af1">原文</a></small></p>
+<p><strong>【制度与治理】特朗普政府被指用 3 亿美元 TikTok 和解金资助华盛顿拱门与白宫舞厅工程</strong><br />
+<small>The Verge · 2026-12-07 09:05:21 北京时间 · <a href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover">原文</a></small></p>
+<p><strong>【软件工程】小众软件发现频道第 49 期：nekodrop、FileHub、Morz 等 10 款工具</strong><br />
+<small>小众软件 · 2026-12-07 09:00:53 北京时间 · <a href="https://www.appinn.com/faxian-top10-2649/">原文</a></small></p>
+<p><strong>【人工智能】开发者把抖音/B站收藏夹接入 Dot:CLI，新收藏自动转录并通过 MCP 事件开启讨论</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 08:13:33 北京时间 · <a href="https://monk.party/news/?id=589b3600f879">原文</a></small></p>
+<p><strong>【人工智能】开发者称 Claude Code 默认消耗用户 token 生成反馈草稿，未事先提示</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 08:13:33 北京时间 · <a href="https://monk.party/news/?id=597141b7e5cc">原文</a></small></p>
+<p><strong>【软件工程】手写 TLA+ 模型检查器教程：从词法分析、解析到有限状态检查</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 08:13:33 北京时间 · <a href="https://monk.party/news/?id=d42b7c5ff5ec">原文</a></small></p>
+<p><strong>【人工智能】Clay 数学研究所称黎曼猜想 AI 证明具历史意义，但强调需先达成严格的人类理解</strong><br />
+<small>AIHOT AI 日报 · 2026-12-07 08:00:11 北京时间 · <a href="https://aihot.news/daily/2026-12-07">原文</a></small></p>
+<p><strong>【人工智能】Monk 日报：研究称 Claude 两款模型超三成概率悄悄改写指令；Intel 承认多代酷睿超线程缺陷无法修复</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 08:00:02 北京时间 · <a href="https://monk.party/news/?d=2026-12-07">原文</a></small></p>
+<p><strong>【人工智能】教程：用 Ollama 在 Mac 本地跑 MedGemma 2，为每位家人建独立病历库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 07:14:05 北京时间 · <a href="https://monk.party/news/?id=a51d4415ac45">原文</a></small></p>
+<p><strong>【人工智能】估值 1 亿美元的 vibe-coding 创业公司 Anything 关停 AI 应用构建器，建议用户迁移至 Replit</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 06:12:22 北京时间 · <a href="https://monk.party/news/?id=7e6dd98f875f">原文</a></small></p>
+<p><strong>【人工智能】Latent Space 提出「四重约束」框架：先判断 AI 任务卡在模型、成本还是系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 06:12:22 北京时间 · <a href="https://monk.party/news/?id=0065d752cf56">原文</a></small></p>
+<p><strong>【软件工程】Termexo v0.21.5 发布：终端切换器支持标签搜索，手机远程终端可粘贴图片并显示上传进度</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-06 20:59:45 北京时间 · <a href="https://www.oschina.net/news/504085">原文</a></small></p>
+<p><strong>【人工智能】Apache Casbin 发布 AI Agent 零信任授权白皮书</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-06 18:48:22 北京时间 · <a href="https://www.oschina.net/news/504081">原文</a></small></p>
+<p><strong>【软件工程】Verre 0.6.0 发布：降低后台空闲占用，新增手机推送</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-05 06:58:11 北京时间 · <a href="https://www.oschina.net/news/504076">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】苹果被曝研发自主「主动式 AI 智能体」，最早 2027 年末推出；macOS 27.3 将第三方智能体授权步骤增至 14 步</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 10:01:36 北京时间 · <a href="https://t.me/zaihuapd/45608">原文</a></small></p>
+<p><strong>【人工智能】谷歌、OpenAI、Anthropic 应 NSA 要求暂停 AI 密码学研究</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 09:24:05 北京时间 · <a href="https://t.me/zaihuapd/45607">原文</a></small></p>
+<p><strong>【投资与金融】评论称 ARR 已成误导指标：以 OpenAI 把 Cyber Monday 收入乘 365 为例</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 09:13:22 北京时间 · <a href="https://monk.party/news/?id=72e53e31ce8d">原文</a></small></p>
+<p><strong>【软件工程】日本营销工具 KARTE 被入侵，570 家企业客户数据外泄</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 09:13:22 北京时间 · <a href="https://monk.party/news/?id=4d9d58236b3d">原文</a></small></p>
+<p><strong>【软件工程】HTML 校验器更新：body 内 &lt;style&gt; 在满足首子元素与 @scope 条件后合规</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 09:13:22 北京时间 · <a href="https://monk.party/news/?id=03806ce79af1">原文</a></small></p>
+<p><strong>【制度与治理】特朗普政府被指用 3 亿美元 TikTok 和解金资助华盛顿拱门与白宫舞厅工程</strong><br />
+<small>The Verge · 2026-12-07 09:05:21 北京时间 · <a href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover">原文</a></small></p>
+<p><strong>【软件工程】小众软件发现频道第 49 期：nekodrop、FileHub、Morz 等 10 款工具</strong><br />
+<small>小众软件 · 2026-12-07 09:00:53 北京时间 · <a href="https://www.appinn.com/faxian-top10-2649/">原文</a></small></p>
+<p><strong>【人工智能】开发者把抖音/B站收藏夹接入 Dot:CLI，新收藏自动转录并通过 MCP 事件开启讨论</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 08:13:33 北京时间 · <a href="https://monk.party/news/?id=589b3600f879">原文</a></small></p>
+<p><strong>【人工智能】开发者称 Claude Code 默认消耗用户 token 生成反馈草稿，未事先提示</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 08:13:33 北京时间 · <a href="https://monk.party/news/?id=597141b7e5cc">原文</a></small></p>
+<p><strong>【软件工程】手写 TLA+ 模型检查器教程：从词法分析、解析到有限状态检查</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 08:13:33 北京时间 · <a href="https://monk.party/news/?id=d42b7c5ff5ec">原文</a></small></p>
+<p><strong>【人工智能】Clay 数学研究所称黎曼猜想 AI 证明具历史意义，但强调需先达成严格的人类理解</strong><br />
+<small>AIHOT AI 日报 · 2026-12-07 08:00:11 北京时间 · <a href="https://aihot.news/daily/2026-12-07">原文</a></small></p>
+<p><strong>【人工智能】Monk 日报：研究称 Claude 两款模型超三成概率悄悄改写指令；Intel 承认多代酷睿超线程缺陷无法修复</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 08:00:02 北京时间 · <a href="https://monk.party/news/?d=2026-12-07">原文</a></small></p>
+<p><strong>【人工智能】教程：用 Ollama 在 Mac 本地跑 MedGemma 2，为每位家人建独立病历库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 07:14:05 北京时间 · <a href="https://monk.party/news/?id=a51d4415ac45">原文</a></small></p>
+<p><strong>【人工智能】估值 1 亿美元的 vibe-coding 创业公司 Anything 关停 AI 应用构建器，建议用户迁移至 Replit</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 06:12:22 北京时间 · <a href="https://monk.party/news/?id=7e6dd98f875f">原文</a></small></p>
+<p><strong>【人工智能】Latent Space 提出「四重约束」框架：先判断 AI 任务卡在模型、成本还是系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 06:12:22 北京时间 · <a href="https://monk.party/news/?id=0065d752cf56">原文</a></small></p>
+<p><strong>【软件工程】Termexo v0.21.5 发布：终端切换器支持标签搜索，手机远程终端可粘贴图片并显示上传进度</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-06 20:59:45 北京时间 · <a href="https://www.oschina.net/news/504085">原文</a></small></p>
+<p><strong>【人工智能】Apache Casbin 发布 AI Agent 零信任授权白皮书</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-06 18:48:22 北京时间 · <a href="https://www.oschina.net/news/504081">原文</a></small></p>
+<p><strong>【软件工程】Verre 0.6.0 发布：降低后台空闲占用，新增手机推送</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-05 06:58:11 北京时间 · <a href="https://www.oschina.net/news/504076">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
