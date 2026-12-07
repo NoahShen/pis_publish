@@ -6511,5 +6511,135 @@
 <small>小众软件 · 2026-12-07 17:24:08 北京时间 · <a href="https://www.appinn.com/dew-browser/">原文</a></small></p>
 <p><strong>【产业与科技发展】商汤与昆明呈贡签约建国产智算集群：年内一期 4100P，分期扩至 10000P</strong><br />
 <small>雷锋网 · 2026-12-07 16:09:00 北京时间 · <a href="https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】用 Cohere Transcribe 2 跑实时转写的 Web 应用</title><link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link><guid isPermaLink="false">7100ee45cb2c526796bf19cce56d38837b594c24c69a7a8957909b3930f548a7</guid><pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-08 05:46:56 北京时间</small></p>
+<p>Cohere 当天发布 Transcribe 2 语音转文字模型家族：完整版 4.32GB、Nano 版 933MB，均以 Apache 2.0 许可开源，在 Hugging Face OpenASR 榜上成绩不错。Simon 用 Claude Opus 5.5 搭了一个网页应用，可上传音频、用麦克风录音，或对着两种模型同时转写。</p>
+<p><strong>实时转写怎么做</strong>：模型本身不支持流式输出，Claude 想出的办法是检测音频里的短暂停顿，把从起点到停顿的片段反复重新转写，最长累积到 20 秒；随着片段变长，界面偶尔会替换之前听错的词，比如把「ocean」改成「oceonography」。</p>
+<p>整个搭建几乎都在手机上完成：早上在手机读到发布消息，用 Claude Code Remote Control 在 MacBook Pro 上开远程会话装模型、试运行，再通过 Tailscale 在手机浏览器里预览。代码在 simonw/cohere-transcribe-ui。</p>
+<p><small>依据 Simon Willison 原文 · <a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-08 05:46:56 北京时间</small></p>
+<p>Cohere 当天发布 Transcribe 2 语音转文字模型家族：完整版 4.32GB、Nano 版 933MB，均以 Apache 2.0 许可开源，在 Hugging Face OpenASR 榜上成绩不错。Simon 用 Claude Opus 5.5 搭了一个网页应用，可上传音频、用麦克风录音，或对着两种模型同时转写。</p>
+<p><strong>实时转写怎么做</strong>：模型本身不支持流式输出，Claude 想出的办法是检测音频里的短暂停顿，把从起点到停顿的片段反复重新转写，最长累积到 20 秒；随着片段变长，界面偶尔会替换之前听错的词，比如把「ocean」改成「oceonography」。</p>
+<p>整个搭建几乎都在手机上完成：早上在手机读到发布消息，用 Claude Code Remote Control 在 MacBook Pro 上开远程会话装模型、试运行，再通过 Tailscale 在手机浏览器里预览。代码在 simonw/cohere-transcribe-ui。</p>
+<p><small>依据 Simon Willison 原文 · <a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Linux 内核 CVE-2026-143532：普通用户可劫持他人 TCP 端口</title><link>https://openwall.com/lists/oss-security/2026/12/07/3</link><guid isPermaLink="false">292c27f05911c45ef939d5b9814fa027dd73d0d7e634acfc59a98f2922f76edb</guid><pubDate>Mon, 07 Dec 2026 21:13:21 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 05:13:21 北京时间</small></p>
+<p>oss-security 12 月 7 日披露 CVE-2026-143532：Linux 内核 TCP 实现允许非特权用户、进程或沙箱应用劫持其他进程正在监听的端口，并收到该端口的全部新连接。CVSS 3.1 评分 7.8（High）；漏洞 4.11（2017）引入，所有未打补丁的内核无论什么配置都受影响，TCP 且监听 0.0.0.0 的端口最直接。</p>
+<p><strong>成因</strong>：内核为加速端口绑定，会记住一个已通过冲突检查的 socket，让相似的 SO_REUSEPORT socket 跳过检查；这条捷径忽略了决定冲突的 SO_BINDTODEVICE 与 IPV6_V6ONLY。攻击者先绑一个不冲突的 IPv6-only socket 作为「种子」，再绑一个本应冲突的 socket 就会被放行；随后用 SO_BINDTODEVICE 与 SO_INCOMING_CPU 让新连接优先落到自己身上。受害服务继续运行，不会重启或报错。</p>
+<p><strong>修复</strong>：7.4-rc4（2026-11-22），并已进入稳定版 6.1.194、6.6.164、6.12.121、6.18.67 与 7.3.8（12 月 6 日发布）。官方说明没有无副作用的通用缓解，建议直接升级内核；多用户服务器、共享沙箱与 CI 环境应优先处理。</p>
+<p><small>依据 oss-security 公告（报告者 Juan Agustin Niccolini）· <a href="https://openwall.com/lists/oss-security/2026/12/07/3">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 05:13:21 北京时间</small></p>
+<p>oss-security 12 月 7 日披露 CVE-2026-143532：Linux 内核 TCP 实现允许非特权用户、进程或沙箱应用劫持其他进程正在监听的端口，并收到该端口的全部新连接。CVSS 3.1 评分 7.8（High）；漏洞 4.11（2017）引入，所有未打补丁的内核无论什么配置都受影响，TCP 且监听 0.0.0.0 的端口最直接。</p>
+<p><strong>成因</strong>：内核为加速端口绑定，会记住一个已通过冲突检查的 socket，让相似的 SO_REUSEPORT socket 跳过检查；这条捷径忽略了决定冲突的 SO_BINDTODEVICE 与 IPV6_V6ONLY。攻击者先绑一个不冲突的 IPv6-only socket 作为「种子」，再绑一个本应冲突的 socket 就会被放行；随后用 SO_BINDTODEVICE 与 SO_INCOMING_CPU 让新连接优先落到自己身上。受害服务继续运行，不会重启或报错。</p>
+<p><strong>修复</strong>：7.4-rc4（2026-11-22），并已进入稳定版 6.1.194、6.6.164、6.12.121、6.18.67 与 7.3.8（12 月 6 日发布）。官方说明没有无副作用的通用缓解，建议直接升级内核；多用户服务器、共享沙箱与 CI 环境应优先处理。</p>
+<p><small>依据 oss-security 公告（报告者 Juan Agustin Niccolini）· <a href="https://openwall.com/lists/oss-security/2026/12/07/3">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI、英伟达、微软、Notion 发起「互操作上下文」倡议，让 Agent 共享技能与指令</title><link>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</link><guid isPermaLink="false">d558169cfbbfcf4a6caf45f454d85388f141a41b45111e0a2d1ed05fec93a12a</guid><pubDate>Mon, 07 Dec 2026 18:26:12 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-08 02:26:12 北京时间</small></p>
+<p>12 月 7 日（美东周一），OpenAI、英伟达、微软与 Notion 发布联署公开信，成立「Interoperable Context」工作组：承诺采用并扩展现有标准，在缺失处共同制定新标准，让不同厂商的 AI Agent 能复用同一套指令、技能、插件与文档。</p>
+<p><strong>已有基础</strong>：公开信点名 MCP、AGENTS.md、Agent Skills 与 Agent Plugins，称这些「只是开始」。目标是把知识库、可复用技能与文件做成可携带的上下文；对话历史、记忆与个性化等内部状态则可以留在各平台，不必互通。</p>
+<p><strong>边界</strong>：目前是一份计划与一个开放工作组，没有新规范、实现或时间表；四家之外的公司可以加入。对使用 Agent 的团队来说，把 prompt、工具说明整理成可迁移文件，仍比押注单一平台稳妥。</p>
+<p><small>依据 The Verge 报道与联署公开信 · <a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-08 02:26:12 北京时间</small></p>
+<p>12 月 7 日（美东周一），OpenAI、英伟达、微软与 Notion 发布联署公开信，成立「Interoperable Context」工作组：承诺采用并扩展现有标准，在缺失处共同制定新标准，让不同厂商的 AI Agent 能复用同一套指令、技能、插件与文档。</p>
+<p><strong>已有基础</strong>：公开信点名 MCP、AGENTS.md、Agent Skills 与 Agent Plugins，称这些「只是开始」。目标是把知识库、可复用技能与文件做成可携带的上下文；对话历史、记忆与个性化等内部状态则可以留在各平台，不必互通。</p>
+<p><strong>边界</strong>：目前是一份计划与一个开放工作组，没有新规范、实现或时间表；四家之外的公司可以加入。对使用 Agent 的团队来说，把 prompt、工具说明整理成可迁移文件，仍比押注单一平台稳妥。</p>
+<p><small>依据 The Verge 报道与联署公开信 · <a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Bento：把任意应用拆开讲给你听，免费开源</title><link>https://t.me/lover_links/10012</link><guid isPermaLink="false">1a24d7c9e074eeafdb031b6a3665fb65c22f6bf6998c36ea8447a5788c536079</guid><pubDate>Mon, 07 Dec 2026 16:47:05 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 00:47:05 北京时间</small></p>
+<p>作者分享了一个链接 takeitapart.app：Bento 能把任意公开的 GitHub 仓库拆开讲解，生成「可以跟着跑的一课」。</p>
+<p>官网自述免费、MIT 许可、无需账号；Mac 应用直接使用你已有的 AI 订阅（Claude、ChatGPT、Gemini、Copilot），不要 API key、不另收费。浏览器版在电脑、手机或 iPad 上就能用，现成课程与拆解公开仓库不需要 AI。</p>
+<p><small>依据作者帖子与 Bento 官网 · <a href="https://t.me/lover_links/10012">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 00:47:05 北京时间</small></p>
+<p>作者分享了一个链接 takeitapart.app：Bento 能把任意公开的 GitHub 仓库拆开讲解，生成「可以跟着跑的一课」。</p>
+<p>官网自述免费、MIT 许可、无需账号；Mac 应用直接使用你已有的 AI 订阅（Claude、ChatGPT、Gemini、Copilot），不要 API key、不另收费。浏览器版在电脑、手机或 iPad 上就能用，现成课程与拆解公开仓库不需要 AI。</p>
+<p><small>依据作者帖子与 Bento 官网 · <a href="https://t.me/lover_links/10012">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【POLEBUG - WHAT ARE YOU THINKING?】今年「一个月读一本」的 KPI 完不成了，只读了 8 本</title><link>https://t.me/polebugisabug/471</link><guid isPermaLink="false">11b98895168d9750e701538b436217a473575442756440f5cc63429c9f4b4519</guid><pubDate>Mon, 07 Dec 2026 15:44:49 GMT</pubDate><description><![CDATA[<p><small>POLEBUG - WHAT ARE YOU THINKING? · 2026-12-07 23:44:49 北京时间</small></p>
+<p>作者盘点今年的阅读：原本「一个月读一本」的目标只完成 8 本，感叹有些悲伤。中间几本哲学书一度很难啃，但坚持了几年的 Flag 还是倒了。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/polebugisabug/471">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>POLEBUG - WHAT ARE YOU THINKING? · 2026-12-07 23:44:49 北京时间</small></p>
+<p>作者盘点今年的阅读：原本「一个月读一本」的目标只完成 8 本，感叹有些悲伤。中间几本哲学书一度很难啃，但坚持了几年的 Flag 还是倒了。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/polebugisabug/471">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（23 条）</title><guid isPermaLink="false">unselected-683c2f13eef8edc53712bc16fc8d652d9a9d22c7c143787a7819ad3d81f6295e</guid><pubDate>Mon, 07 Dec 2026 21:13:21 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】OpenRouter 的 GPT-4 端点实际转发给 GPT-4.1 mini</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 05:13:21 北京时间 · <a href="https://monk.party/news/?id=875ef9741d19">原文</a></small></p>
+<p><strong>【人工智能】Suno 上线新标签，区分纯 AI 生成与有人工参与的歌曲</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 05:13:21 北京时间 · <a href="https://monk.party/news/?id=8e8c2c00b599">原文</a></small></p>
+<p><strong>【软件工程】gvx：把 gVisor 用户态内核装进单个无特权进程，跑 OCI 容器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 04:13:54 北京时间 · <a href="https://monk.party/news/?id=368beba93e28">原文</a></small></p>
+<p><strong>【技术产品】Kindle 上线「作者笔记」：在书里读作者批注、最爱引语与灵感</strong><br />
+<small>The Verge · 2026-12-08 03:58:19 北京时间 · <a href="https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries">原文</a></small></p>
+<p><strong>【人工智能】纽约市学校关闭 Google 搜索中的 AI 功能</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 03:13:49 北京时间 · <a href="https://monk.party/news/?id=e5b760226359">原文</a></small></p>
+<p><strong>【软件工程】30 行 C 的 UTF-8 校验器：用 SAT 求解器把查找表压到 1KB，比经典实现快 9 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 03:13:49 北京时间 · <a href="https://monk.party/news/?id=e55e2164d6af">原文</a></small></p>
+<p><strong>【思想与认知】研究：人们普遍低估一句问候或赞美在对方心里的分量</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 02:13:41 北京时间 · <a href="https://monk.party/news/?id=0e459235d6ad">原文</a></small></p>
+<p><strong>【软件工程】3 年打磨的时间追踪 App，被 AI「25 分钟克隆」版几乎不能用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 02:13:41 北京时间 · <a href="https://monk.party/news/?id=86eb71a1d8c1">原文</a></small></p>
+<p><strong>【人工智能】珊瑚保育员用 AI 给自己写标注、募款与影像分析工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 02:13:41 北京时间 · <a href="https://monk.party/news/?id=5dac6f667511">原文</a></small></p>
+<p><strong>【技术产品】Xbox 支持用 Google 或 Apple 账号创建与登录</strong><br />
+<small>The Verge · 2026-12-08 01:57:56 北京时间 · <a href="https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in">原文</a></small></p>
+<p><strong>【人工智能】极客公园实测 MiniMax M4：创意编程接近 SOTA，EUV 科普页胜过 GPT 6.2 Astra</strong><br />
+<small>极客公园-GeekPark · 2026-12-08 01:43:52 北京时间 · <a href="http://www.geekpark.net/news/375030">原文</a></small></p>
+<p><strong>【技术产品】Little Snitch 7 发布：重做菜单栏控制中心，新增实时日志</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 01:12:19 北京时间 · <a href="https://monk.party/news/?id=9acfd45bd35c">原文</a></small></p>
+<p><strong>【软件工程】namiOS Alpha：整台电脑的配置写进三个文件的声明式 Linux</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 01:12:19 北京时间 · <a href="https://monk.party/news/?id=5e8e5243b0b0">原文</a></small></p>
+<p><strong>【软件工程】论文逆向 17 家住宅代理：在 80% 校园网客户中发现出口节点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 01:12:19 北京时间 · <a href="https://monk.party/news/?id=2431274af3c4">原文</a></small></p>
+<p><strong>【技术产品】Reddit 全球启用年龄预测：13 至 17 岁账号自动受限</strong><br />
+<small>The Verge · 2026-12-08 01:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions">原文</a></small></p>
+<p><strong>【软件工程】CertiRocq：Rocq 程序编译到 C 的每一趟都有机器验证，一路验到汇编</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 00:13:05 北京时间 · <a href="https://monk.party/news/?id=9ce40ceeb371">原文</a></small></p>
+<p><strong>【技术产品】Light Phone 上线 Tool Library：40 多个开源工具免费装</strong><br />
+<small>The Verge · 2026-12-08 00:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library">原文</a></small></p>
+<p><strong>【人工智能】TechEquity 调查：78% 美国科技从业者称 AI 增加工作压力</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 23:59:31 北京时间 · <a href="https://t.me/zaihuapd/45624">原文</a></small></p>
+<p><strong>【软件工程】杜罗夫称 Telegram RCE 漏洞源自 FFmpeg，8.1.2 版已修复</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 23:20:58 北京时间 · <a href="https://t.me/zaihuapd/45623">原文</a></small></p>
+<p><strong>【人工智能】BosonAI 开源 Higgs-Multilingual：110 种语言语音克隆基准，非洲语言最难</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 22:12:51 北京时间 · <a href="https://monk.party/news/?id=5a3da60e4983">原文</a></small></p>
+<p><strong>【软件工程】反 AI 字体挡不住 AI，却让盲人读者的屏幕阅读器读到空白</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 22:12:51 北京时间 · <a href="https://monk.party/news/?id=136e7aecb037">原文</a></small></p>
+<p><strong>【人工智能】AI 改写 Arm64 机器码并用 Lean 证明等价，unzip、ICU、libsignal 平均快 1.33 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 22:12:51 北京时间 · <a href="https://monk.party/news/?id=f644069c7686">原文</a></small></p>
+<p><strong>【宏观与社会】教育部印发 2027 届高校毕业生就业通知：扩大硕士研究生招生规模</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 22:08:42 北京时间 · <a href="https://t.me/zaihuapd/45622">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】OpenRouter 的 GPT-4 端点实际转发给 GPT-4.1 mini</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 05:13:21 北京时间 · <a href="https://monk.party/news/?id=875ef9741d19">原文</a></small></p>
+<p><strong>【人工智能】Suno 上线新标签，区分纯 AI 生成与有人工参与的歌曲</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 05:13:21 北京时间 · <a href="https://monk.party/news/?id=8e8c2c00b599">原文</a></small></p>
+<p><strong>【软件工程】gvx：把 gVisor 用户态内核装进单个无特权进程，跑 OCI 容器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 04:13:54 北京时间 · <a href="https://monk.party/news/?id=368beba93e28">原文</a></small></p>
+<p><strong>【技术产品】Kindle 上线「作者笔记」：在书里读作者批注、最爱引语与灵感</strong><br />
+<small>The Verge · 2026-12-08 03:58:19 北京时间 · <a href="https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries">原文</a></small></p>
+<p><strong>【人工智能】纽约市学校关闭 Google 搜索中的 AI 功能</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 03:13:49 北京时间 · <a href="https://monk.party/news/?id=e5b760226359">原文</a></small></p>
+<p><strong>【软件工程】30 行 C 的 UTF-8 校验器：用 SAT 求解器把查找表压到 1KB，比经典实现快 9 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 03:13:49 北京时间 · <a href="https://monk.party/news/?id=e55e2164d6af">原文</a></small></p>
+<p><strong>【思想与认知】研究：人们普遍低估一句问候或赞美在对方心里的分量</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 02:13:41 北京时间 · <a href="https://monk.party/news/?id=0e459235d6ad">原文</a></small></p>
+<p><strong>【软件工程】3 年打磨的时间追踪 App，被 AI「25 分钟克隆」版几乎不能用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 02:13:41 北京时间 · <a href="https://monk.party/news/?id=86eb71a1d8c1">原文</a></small></p>
+<p><strong>【人工智能】珊瑚保育员用 AI 给自己写标注、募款与影像分析工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 02:13:41 北京时间 · <a href="https://monk.party/news/?id=5dac6f667511">原文</a></small></p>
+<p><strong>【技术产品】Xbox 支持用 Google 或 Apple 账号创建与登录</strong><br />
+<small>The Verge · 2026-12-08 01:57:56 北京时间 · <a href="https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in">原文</a></small></p>
+<p><strong>【人工智能】极客公园实测 MiniMax M4：创意编程接近 SOTA，EUV 科普页胜过 GPT 6.2 Astra</strong><br />
+<small>极客公园-GeekPark · 2026-12-08 01:43:52 北京时间 · <a href="http://www.geekpark.net/news/375030">原文</a></small></p>
+<p><strong>【技术产品】Little Snitch 7 发布：重做菜单栏控制中心，新增实时日志</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 01:12:19 北京时间 · <a href="https://monk.party/news/?id=9acfd45bd35c">原文</a></small></p>
+<p><strong>【软件工程】namiOS Alpha：整台电脑的配置写进三个文件的声明式 Linux</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 01:12:19 北京时间 · <a href="https://monk.party/news/?id=5e8e5243b0b0">原文</a></small></p>
+<p><strong>【软件工程】论文逆向 17 家住宅代理：在 80% 校园网客户中发现出口节点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 01:12:19 北京时间 · <a href="https://monk.party/news/?id=2431274af3c4">原文</a></small></p>
+<p><strong>【技术产品】Reddit 全球启用年龄预测：13 至 17 岁账号自动受限</strong><br />
+<small>The Verge · 2026-12-08 01:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions">原文</a></small></p>
+<p><strong>【软件工程】CertiRocq：Rocq 程序编译到 C 的每一趟都有机器验证，一路验到汇编</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 00:13:05 北京时间 · <a href="https://monk.party/news/?id=9ce40ceeb371">原文</a></small></p>
+<p><strong>【技术产品】Light Phone 上线 Tool Library：40 多个开源工具免费装</strong><br />
+<small>The Verge · 2026-12-08 00:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library">原文</a></small></p>
+<p><strong>【人工智能】TechEquity 调查：78% 美国科技从业者称 AI 增加工作压力</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 23:59:31 北京时间 · <a href="https://t.me/zaihuapd/45624">原文</a></small></p>
+<p><strong>【软件工程】杜罗夫称 Telegram RCE 漏洞源自 FFmpeg，8.1.2 版已修复</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 23:20:58 北京时间 · <a href="https://t.me/zaihuapd/45623">原文</a></small></p>
+<p><strong>【人工智能】BosonAI 开源 Higgs-Multilingual：110 种语言语音克隆基准，非洲语言最难</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 22:12:51 北京时间 · <a href="https://monk.party/news/?id=5a3da60e4983">原文</a></small></p>
+<p><strong>【软件工程】反 AI 字体挡不住 AI，却让盲人读者的屏幕阅读器读到空白</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 22:12:51 北京时间 · <a href="https://monk.party/news/?id=136e7aecb037">原文</a></small></p>
+<p><strong>【人工智能】AI 改写 Arm64 机器码并用 Lean 证明等价，unzip、ICU、libsignal 平均快 1.33 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-07 22:12:51 北京时间 · <a href="https://monk.party/news/?id=f644069c7686">原文</a></small></p>
+<p><strong>【宏观与社会】教育部印发 2027 届高校毕业生就业通知：扩大硕士研究生招生规模</strong><br />
+<small>在花🎗️科技圈 · 2026-12-07 22:08:42 北京时间 · <a href="https://t.me/zaihuapd/45622">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
