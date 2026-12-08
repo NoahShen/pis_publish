@@ -7084,5 +7084,211 @@
 <small>雷锋网 · 2026-12-08 16:13:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html">原文</a></small></p>
 <p><strong>【AI 产业】Millennium 扩大使用 OpenAI 模型：签多年协议，OpenAI 工程师与投资团队协作</strong><br />
 <small>OpenAI News · 2026-12-08 13:00:00 北京时间 · <a href="https://openai.com/index/millennium-expands-openai-access">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Anthropic 禁止 Claude 从事可能破解加密的网络安全研究</title><link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link><guid isPermaLink="false">1a9f96d826b2943453496c7cb2a5badfd0affdd6943f949ce728afbc1fd9c409</guid><pubDate>Tue, 08 Dec 2026 21:31:00 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-09 05:31:00 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月初 NSA 发布咨询，要求国家安全系统立即加速向后量子密码迁移；Anthropic 与 OpenAI 也在 12 月 5 日联合披露，未发布模型在测试中发现现有密码体系的一些底层数学弱点，但强调不构成对现有系统的即时威胁。</p>
+<p><strong>本次进展</strong>：Anthropic 更新使用政策，禁止用 Claude 研发「破解广泛使用加密算法的新方法或改进方法」，或求解其安全所依赖的数学问题；护栏覆盖 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2。公司同时说明，给应用增加加密、研发非密码学量子算法、查找密码代码漏洞不受限制；新政策可能误伤部分「未违规」工作，如新密码方案设计与某些数学研究，将根据反馈继续调整。</p>
+<p><small>依据订阅源正文，另核对 Anthropic 变更日志 · <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-09 05:31:00 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月初 NSA 发布咨询，要求国家安全系统立即加速向后量子密码迁移；Anthropic 与 OpenAI 也在 12 月 5 日联合披露，未发布模型在测试中发现现有密码体系的一些底层数学弱点，但强调不构成对现有系统的即时威胁。</p>
+<p><strong>本次进展</strong>：Anthropic 更新使用政策，禁止用 Claude 研发「破解广泛使用加密算法的新方法或改进方法」，或求解其安全所依赖的数学问题；护栏覆盖 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2。公司同时说明，给应用增加加密、研发非密码学量子算法、查找密码代码漏洞不受限制；新政策可能误伤部分「未违规」工作，如新密码方案设计与某些数学研究，将根据反馈继续调整。</p>
+<p><small>依据订阅源正文，另核对 Anthropic 变更日志 · <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【宏观与社会】美司法部指 Megaspeed 涉嫌英伟达芯片走私</title><link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link><guid isPermaLink="false">f5072d2690bb072831a075c673bf080fdf178c953906fe586d08fe46fc19f541</guid><pubDate>Tue, 08 Dec 2026 19:40:46 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-09 03:40:46 北京时间</small></p>
+<p><strong>前情提要</strong>：11 月以来美国国会就英伟达芯片流向加强调查。众议院外交委员会公布的黄仁勋闭门问询笔录显示，他 138 次答「不记得」、122 次答「不知道」；英伟达同日披露因财报内控缺陷无法按时提交截至 10 月 25 日的季报。司法部此前已起诉包括 Super Micro 联合创始人 Yih-Shyan「Wally」Liaw 在内的多人。</p>
+<p><strong>本次进展</strong>：12 月 8 日解封的更新起诉书称，Shuwei「Sam」Shao 代表新加坡公司 Megaspeed 采购搭载英伟达 GPU 的服务器，并协调将其运往中国，违反美国出口法。Megaspeed 正是黄仁勋近期国会作证与出口管制调查的核心公司之一。听证记录还显示，英伟达高管多是通过《纽约时报》报道才得知 Megaspeed 的芯片转用问题。</p>
+<p><strong>接下来看什么</strong>：针对 Shao 与 Megaspeed 的后续庭审安排，以及英伟达对出口合规与财报内控问题的处理进展。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-09 03:40:46 北京时间</small></p>
+<p><strong>前情提要</strong>：11 月以来美国国会就英伟达芯片流向加强调查。众议院外交委员会公布的黄仁勋闭门问询笔录显示，他 138 次答「不记得」、122 次答「不知道」；英伟达同日披露因财报内控缺陷无法按时提交截至 10 月 25 日的季报。司法部此前已起诉包括 Super Micro 联合创始人 Yih-Shyan「Wally」Liaw 在内的多人。</p>
+<p><strong>本次进展</strong>：12 月 8 日解封的更新起诉书称，Shuwei「Sam」Shao 代表新加坡公司 Megaspeed 采购搭载英伟达 GPU 的服务器，并协调将其运往中国，违反美国出口法。Megaspeed 正是黄仁勋近期国会作证与出口管制调查的核心公司之一。听证记录还显示，英伟达高管多是通过《纽约时报》报道才得知 Megaspeed 的芯片转用问题。</p>
+<p><strong>接下来看什么</strong>：针对 Shao 与 Megaspeed 的后续庭审安排，以及英伟达对出口合规与财报内控问题的处理进展。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】引用 Anthropic</title><link>https://simonwillison.net/2026/Dec/8/anthropic/</link><guid isPermaLink="false">6671279d167db046a9d748752caf6e1e4288e3578fafc415fb0617d7accd8e8e</guid><pubDate>Tue, 08 Dec 2026 19:17:25 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-09 03:17:25 北京时间</small></p>
+<p>Simon Willison 摘录 Anthropic 当日政策更新原文：「从今天起，我们的使用政策将禁止使用 Claude 研发破解广泛使用加密算法的新方法或改进方法，或求解其安全性所依赖的数学问题。」（Anthropic，《Updates to our Usage Policy and cyber safeguards for cryptanalysis》）</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/8/anthropic/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-09 03:17:25 北京时间</small></p>
+<p>Simon Willison 摘录 Anthropic 当日政策更新原文：「从今天起，我们的使用政策将禁止使用 Claude 研发破解广泛使用加密算法的新方法或改进方法，或求解其安全性所依赖的数学问题。」（Anthropic，《Updates to our Usage Policy and cyber safeguards for cryptanalysis》）</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/8/anthropic/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】微软称「人类已对 AI 失去控制」，呼吁尽快立法</title><link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link><guid isPermaLink="false">712236b3fd805dadb7cdd5200f9e086f16a57d12c1d62aa0262b6744a566b173</guid><pubDate>Tue, 08 Dec 2026 18:21:20 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-09 02:21:20 北京时间</small></p>
+<p>微软总裁布拉德·史密斯 12 月 8 日在华盛顿警告：「人类已集体失去对 AI 的控制。」他称国会应尽快采取有法律约束力的行动：大学、公用事业等各行业的 IT 团队已疲惫不堪，过去只有国家级力量才做得到的攻击正被熟练的个人实施，过去半年网络攻击发生率几乎翻倍，银行账户与供水系统所依赖的加密也受到威胁。</p>
+<p>据在花频道转述的 CNN 报道，史密斯的方案包括：禁止用于破解加密的 AI、禁止前沿模型在缺乏有效人类监督下自主改进、对最先进模型实施政府监管并要求核验用户身份，并呼吁美国在明年上半年通过两党立法。</p>
+<p><small>依据订阅源正文；五点方案据在花频道转述的 CNN 报道 · <a href="https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-09 02:21:20 北京时间</small></p>
+<p>微软总裁布拉德·史密斯 12 月 8 日在华盛顿警告：「人类已集体失去对 AI 的控制。」他称国会应尽快采取有法律约束力的行动：大学、公用事业等各行业的 IT 团队已疲惫不堪，过去只有国家级力量才做得到的攻击正被熟练的个人实施，过去半年网络攻击发生率几乎翻倍，银行账户与供水系统所依赖的加密也受到威胁。</p>
+<p>据在花频道转述的 CNN 报道，史密斯的方案包括：禁止用于破解加密的 AI、禁止前沿模型在缺乏有效人类监督下自主改进、对最先进模型实施政府监管并要求核验用户身份，并呼吁美国在明年上半年通过两党立法。</p>
+<p><small>依据订阅源正文；五点方案据在花频道转述的 CNN 报道 · <a href="https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 详解用 Codex 协调关键漏洞响应</title><link>https://openai.com/index/vulnerability-response-with-ai</link><guid isPermaLink="false">da80b42d42f47eab0566bcbd20204912c160b1e0d187fc5547bc29013f45508b</guid><pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-09 02:00:00 北京时间</small></p>
+<p>OpenAI 12 月 8 日发文说明如何用 Codex 与前沿模型协调关键漏洞响应。Searchlight Cyber 的 Adam Kues 用 Codex 和 Daybreak 在 Windows 的 .NET 中发现逻辑漏洞链 NemesIIS，涉及 Exchange Server 与 SharePoint Server 共用的代码；两者用法不同，确认一个受影响并不能说明另一个的风险。</p>
+<p>OpenAI 用 Codex 分析两个产品的二进制文件，并在自有受控环境中验证：在其测试的 Exchange 上，攻击者无需登录即可远程执行代码；在 SharePoint 上则需要拥有添加或编辑站点内容权限的账号。OpenAI 与 Searchlight 联合向微软和 CISA 报告；在微软开发补丁期间，OpenAI 还用 Codex 设计并测试了临时防护措施。文章同时宣布扩大 Daybreak 对可信安全研究者、安全公司、开源维护者与关键服务机构的开放。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 官方文章 · <a href="https://openai.com/index/vulnerability-response-with-ai">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-09 02:00:00 北京时间</small></p>
+<p>OpenAI 12 月 8 日发文说明如何用 Codex 与前沿模型协调关键漏洞响应。Searchlight Cyber 的 Adam Kues 用 Codex 和 Daybreak 在 Windows 的 .NET 中发现逻辑漏洞链 NemesIIS，涉及 Exchange Server 与 SharePoint Server 共用的代码；两者用法不同，确认一个受影响并不能说明另一个的风险。</p>
+<p>OpenAI 用 Codex 分析两个产品的二进制文件，并在自有受控环境中验证：在其测试的 Exchange 上，攻击者无需登录即可远程执行代码；在 SharePoint 上则需要拥有添加或编辑站点内容权限的账号。OpenAI 与 Searchlight 联合向微软和 CISA 报告；在微软开发补丁期间，OpenAI 还用 Codex 设计并测试了临时防护措施。文章同时宣布扩大 Daybreak 对可信安全研究者、安全公司、开源维护者与关键服务机构的开放。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 官方文章 · <a href="https://openai.com/index/vulnerability-response-with-ai">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Canva 推出新 AI 智能体 Cora，可在全平台生成设计</title><link>https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</link><guid isPermaLink="false">e6de2731032535f3c20e992a2b6ea4c0e129dda3cc72ccc8f7c623970baf5e1b</guid><pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-09 02:00:00 北京时间</small></p>
+<p>Canva 推出新的 AI 智能体 Cora，替换 4 月随 AI 2.0 更新上线的旧助手。Cora 对 Canva 自家的格式与工具有更深理解，可调用整套创作工具生成演示文稿、文档、表格、网站、社交媒体帖子与视频，用户可用提示词调整结果，也可接手进入编辑器修改。</p>
+<p>The Verge 提到，旧助手在 4 月上线后不久，Canva 曾以成本与服务器负载为由暂停推广，数月后重新调整。Cora 即是在这一背景下的替代方案。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-09 02:00:00 北京时间</small></p>
+<p>Canva 推出新的 AI 智能体 Cora，替换 4 月随 AI 2.0 更新上线的旧助手。Cora 对 Canva 自家的格式与工具有更深理解，可调用整套创作工具生成演示文稿、文档、表格、网站、社交媒体帖子与视频，用户可用提示词调整结果，也可接手进入编辑器修改。</p>
+<p>The Verge 提到，旧助手在 4 月上线后不久，Canva 曾以成本与服务器负载为由暂停推广，数月后重新调整。Cora 即是在这一背景下的替代方案。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Google 发布图像模型 Nano Banana 3，可匹配自定义风格</title><link>https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator</link><guid isPermaLink="false">63c854ba7f1ed99364b48aa6a843939892802e44ed5cd30f31eb68e379e31515</guid><pubDate>Tue, 08 Dec 2026 17:13:15 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间</small></p>
+<p>Google 12 月 9 日发布图像模型 Nano Banana 3，并同步更新 Gemini 应用中的图像生成体验。新模型支持编辑单个对象、按十六进制色值改物件颜色、把文字改成指定字体，还可生成透明背景并适配不同宽高比；Google 称多轮一致性、主体一致性与文字渲染均有改进。</p>
+<p>模型当天起在全球推送，覆盖 Gemini 应用、Google 搜索、Google 的 Antigravity 编程工具与 Gemini Notebook；Google AI Pro 与 Ultra 订阅用户还可在 Google Pics 及 Docs、Slides、Drive 中使用。</p>
+<p><small>依据订阅源摘录，另核对 The Verge 报道 · <a href="https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间</small></p>
+<p>Google 12 月 9 日发布图像模型 Nano Banana 3，并同步更新 Gemini 应用中的图像生成体验。新模型支持编辑单个对象、按十六进制色值改物件颜色、把文字改成指定字体，还可生成透明背景并适配不同宽高比；Google 称多轮一致性、主体一致性与文字渲染均有改进。</p>
+<p>模型当天起在全球推送，覆盖 Gemini 应用、Google 搜索、Google 的 Antigravity 编程工具与 Gemini Notebook；Google AI Pro 与 Ultra 订阅用户还可在 Google Pics 及 Docs、Slides、Drive 中使用。</p>
+<p><small>依据订阅源摘录，另核对 The Verge 报道 · <a href="https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AIGC Weekly】第 200 期</title><link>https://quaily.com/op7418/p/aigc-weekly-two-hundred</link><guid isPermaLink="false">3e5fe847e6e810e2ad7698a9c482bfc50bd144ba02599210e432d0ec89bfefd7</guid><pubDate>Tue, 08 Dec 2026 15:52:24 GMT</pubDate><description><![CDATA[<p><small>AIGC Weekly · 2026-12-08 23:52:24 北京时间</small></p>
+<p>第 200 期。编者回顾上周密码学风波：Anthropic 先发布内部 Claude 发现的格密码论文，随后 NSA 与苹果、Anthropic、OpenAI、亚马逊等发布联合声明；Cloudflare CEO 连续渲染现有椭圆曲线与 RSA 可能已被攻破却未拿出证据；12 月 5 日 Anthropic 与 OpenAI 罕见联合声明，称测试未发布模型时发现互联网现存密码体系的一些底层数学弱点，并将后量子迁移时间表提前到 2027 年上半年。编者判断，以当前模型的数学能力，若底层弱点确实存在，它们可能已具备破解能力，只是无人敢做；普通人能做的是及时更新浏览器与操作系统。</p>
+<p>另一条主线是抖音 CLI：上周五开放官方 CLI，支持发视频、评论、查数据、建 AI Agent 分身等约 47 个命令，当晚即被收缩到 9 个。编者认为平台应把 Agent 当作新用户与流量池，与其对抗第三方 Agent，不如开放官方通道；并观察到 MCP 比 Skill 更受青睐，因为可鉴权、核心能力留在服务端、创作者权益更有保障。</p>
+<p><small>依据订阅源摘录，另核对周刊公开页面（付费部分未取得） · <a href="https://quaily.com/op7418/p/aigc-weekly-two-hundred">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIGC Weekly · 2026-12-08 23:52:24 北京时间</small></p>
+<p>第 200 期。编者回顾上周密码学风波：Anthropic 先发布内部 Claude 发现的格密码论文，随后 NSA 与苹果、Anthropic、OpenAI、亚马逊等发布联合声明；Cloudflare CEO 连续渲染现有椭圆曲线与 RSA 可能已被攻破却未拿出证据；12 月 5 日 Anthropic 与 OpenAI 罕见联合声明，称测试未发布模型时发现互联网现存密码体系的一些底层数学弱点，并将后量子迁移时间表提前到 2027 年上半年。编者判断，以当前模型的数学能力，若底层弱点确实存在，它们可能已具备破解能力，只是无人敢做；普通人能做的是及时更新浏览器与操作系统。</p>
+<p>另一条主线是抖音 CLI：上周五开放官方 CLI，支持发视频、评论、查数据、建 AI Agent 分身等约 47 个命令，当晚即被收缩到 9 个。编者认为平台应把 Agent 当作新用户与流量池，与其对抗第三方 Agent，不如开放官方通道；并观察到 MCP 比 Skill 更受青睐，因为可鉴权、核心能力留在服务端、创作者权益更有保障。</p>
+<p><small>依据订阅源摘录，另核对周刊公开页面（付费部分未取得） · <a href="https://quaily.com/op7418/p/aigc-weekly-two-hundred">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】作者发布一张图片（仅取得标题）</title><link>https://t.me/lover_links/10017</link><guid isPermaLink="false">27717c270fb42e5f2ce9a367d71bbe61546041167bdcebf8f9c920f92f63527f</guid><pubDate>Tue, 08 Dec 2026 15:46:42 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 23:46:42 北京时间</small></p>
+<p>订阅源本轮只返回标题「🖼」与图片入口，未提供正文与图片说明，按「仅取得标题」照常列出，供回查。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10017">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 23:46:42 北京时间</small></p>
+<p>订阅源本轮只返回标题「🖼」与图片入口，未提供正文与图片说明，按「仅取得标题」照常列出，供回查。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10017">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Tao】ZZ.AC 正式加入 PSL</title><link>https://tao.zz.ac/zz/psl.html</link><guid isPermaLink="false">22d50d784f2fe0f7af09a143ab2e61270b7eddb6adfa5b64bd5e8bf3ed9bc2fc</guid><pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate><description><![CDATA[<p><small>Tao · 2026-12-07 00:00:00 北京时间（来源仅提供日期，未含具体时刻）</small></p>
+<p>作者运营的公共域名后缀 ZZ.AC 于 2026 年 12 月 7 日正式加入 Public Suffix List（PSL）。他解释加入 PSL 的核心目的是 Cookie 隔离：在此之前，FOO.ZZ.AC 与 BAR.ZZ.AC 被浏览器视为同一站点的子域，恶意子域可向 .ZZ.AC 写入超大 Cookie，形成「Cookie 炸弹」，导致其他子域请求的 HTTP 头解析失败；加入后浏览器把每个下一级子域视为独立站点。</p>
+<p>他 2025 年 3 月首次提交 PR，因用户基数不足被质疑后关闭；一年后重新打开并调整模板、补充 security.txt，在与 PSL 管理员 simon-friedberger 多次沟通后获批。作者观察到 PSL 的审核标准已变化，用户基数几乎不再作为考察指标，并引用管理员的话：「让更多域名进入 PSL 通常更有利于安全，因为站点会被隔离开。」</p>
+<p><small>依据订阅源摘录，另核对作者原文 · <a href="https://tao.zz.ac/zz/psl.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Tao · 2026-12-07 00:00:00 北京时间（来源仅提供日期，未含具体时刻）</small></p>
+<p>作者运营的公共域名后缀 ZZ.AC 于 2026 年 12 月 7 日正式加入 Public Suffix List（PSL）。他解释加入 PSL 的核心目的是 Cookie 隔离：在此之前，FOO.ZZ.AC 与 BAR.ZZ.AC 被浏览器视为同一站点的子域，恶意子域可向 .ZZ.AC 写入超大 Cookie，形成「Cookie 炸弹」，导致其他子域请求的 HTTP 头解析失败；加入后浏览器把每个下一级子域视为独立站点。</p>
+<p>他 2025 年 3 月首次提交 PR，因用户基数不足被质疑后关闭；一年后重新打开并调整模板、补充 security.txt，在与 PSL 管理员 simon-friedberger 多次沟通后获批。作者观察到 PSL 的审核标准已变化，用户基数几乎不再作为考察指标，并引用管理员的话：「让更多域名进入 PSL 通常更有利于安全，因为站点会被隔离开。」</p>
+<p><small>依据订阅源摘录，另核对作者原文 · <a href="https://tao.zz.ac/zz/psl.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Tao】基于 Postfix + Rspamd + Dovecot 自建邮箱</title><link>https://tao.zz.ac/unix/postfix-rspamd-dovecot.html</link><guid isPermaLink="false">ce6326751a1dc330b2601bc8a7c8dbaa5e02d452136ccbe81a7e02a994ac6fc2</guid><pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate><description><![CDATA[<p><small>Tao · 2026-11-28 00:00:00 北京时间（来源仅提供日期，未含具体时刻）</small></p>
+<p>作者记录把自建邮箱从联通动态 IP 的 NAS 搬回 Oracle 云服务器的全过程。系统架构为：入站由 Postfix 监听 25 端口做基础用户校验，转交 Rspamd 校验 DKIM、SPF/DMARC 与 IP 黑名单，通过后经 LMTP 交给 Dovecot 投递；出站由 Dovecot 监听 465/587 完成用户认证，再透传给 Postfix 发信；IMAP 走 993。</p>
+<p>文中给出 DNS 配置（A/AAAA、PTR、SPF、MX、TLSA/DANE 与 MTA-STS enforce）、用 SQLite 保存用户与别名、以及 Rspamd 的限流策略（每用户每分钟 3 封、每小时 20 封、每天 100 封，系统通知地址走白名单）。作者也列出尚未完成的部分：多域名动态查询、Web 客户端、反垃圾邮件移箱与 Sieve 规则。</p>
+<p><small>依据订阅源摘录，另核对作者原文 · <a href="https://tao.zz.ac/unix/postfix-rspamd-dovecot.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Tao · 2026-11-28 00:00:00 北京时间（来源仅提供日期，未含具体时刻）</small></p>
+<p>作者记录把自建邮箱从联通动态 IP 的 NAS 搬回 Oracle 云服务器的全过程。系统架构为：入站由 Postfix 监听 25 端口做基础用户校验，转交 Rspamd 校验 DKIM、SPF/DMARC 与 IP 黑名单，通过后经 LMTP 交给 Dovecot 投递；出站由 Dovecot 监听 465/587 完成用户认证，再透传给 Postfix 发信；IMAP 走 993。</p>
+<p>文中给出 DNS 配置（A/AAAA、PTR、SPF、MX、TLSA/DANE 与 MTA-STS enforce）、用 SQLite 保存用户与别名、以及 Rspamd 的限流策略（每用户每分钟 3 封、每小时 20 封、每天 100 封，系统通知地址走白名单）。作者也列出尚未完成的部分：多域名动态查询、Web 客户端、反垃圾邮件移箱与 Sieve 规则。</p>
+<p><small>依据订阅源摘录，另核对作者原文 · <a href="https://tao.zz.ac/unix/postfix-rspamd-dovecot.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（33 条）</title><guid isPermaLink="false">unselected-6d2d2793e2b87b9c69d199b4ea6d6af28191cef234029ea49d5c7cee35fed3d4</guid><pubDate>Tue, 08 Dec 2026 21:25:51 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】苹果机器人版 HomeView 或于 2027 年推出</strong><br />
+<small>The Verge · 2026-12-09 05:25:51 北京时间 · <a href="https://www.theverge.com/tech/1052352/apple-robot-homeview">原文</a></small></p>
+<p><strong>【思想与认知】新自学者：三十岁重新当学生</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=ddd3db91e11a">原文</a></small></p>
+<p><strong>【人工智能】Concept 融资 1800 万美元，教 AI 当同事</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=55e667c25259">原文</a></small></p>
+<p><strong>【人工智能】PAC：给 LLM 强化学习重新装回 critic</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=42287791bdc0">原文</a></small></p>
+<p><strong>【人工智能】UniWAVE：把世界模型和机器人动作合成一个视频模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=024024d3aa61">原文</a></small></p>
+<p><strong>【人工智能】论文：模仿会继承老师的错误，筛选会固化学生自己的错</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=3c09238e262d">原文</a></small></p>
+<p><strong>【人工智能】AI 说服力可能超越人类，为何值得担心</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 04:13:37 北京时间 · <a href="https://monk.party/news/?id=a12e08a19c6f">原文</a></small></p>
+<p><strong>【软件工程】公开信：SPA 与全栈 JS 已走进死路</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 04:13:37 北京时间 · <a href="https://monk.party/news/?id=ddd3de2d5830">原文</a></small></p>
+<p><strong>【人工智能】WorldBind：显式对应让 4D 合成更简单</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 04:13:37 北京时间 · <a href="https://monk.party/news/?id=d9644ecfcd2a">原文</a></small></p>
+<p><strong>【人工智能】Minimail：本地 Gmail 客户端，可让 Claude 读写邮件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 03:12:28 北京时间 · <a href="https://monk.party/news/?id=5f2a21e9819a">原文</a></small></p>
+<p><strong>【软件工程】Zig、C、Rust、Go：一位作者给出的选型准则</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 03:12:28 北京时间 · <a href="https://monk.party/news/?id=b4c4f277b694">原文</a></small></p>
+<p><strong>【产业与科技发展】数据中心联盟发布六项标准，成员承诺限制能耗与水耗</strong><br />
+<small>The Verge · 2026-12-09 02:46:52 北京时间 · <a href="https://www.theverge.com/news/1052007/data-center-coalition-standards">原文</a></small></p>
+<p><strong>【产业与科技发展】Cloudflare R2 标准存储将涨价，2027 年起每 GB 月 0.0185 美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 02:13:51 北京时间 · <a href="https://monk.party/news/?id=45b6c3574e4b">原文</a></small></p>
+<p><strong>【人工智能】Nori 推出家庭 AI 助手 SuperNori，能订餐买菜打电话</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 02:13:51 北京时间 · <a href="https://monk.party/news/?id=ce505b072867">原文</a></small></p>
+<p><strong>【人工智能】Quiver：用设备端 AI 按主题归类新闻</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 02:13:51 北京时间 · <a href="https://monk.party/news/?id=a12d468119e7">原文</a></small></p>
+<p><strong>【人工智能】OpenRouter 2026 报告：Agent 占 79% 的 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 02:13:51 北京时间 · <a href="https://monk.party/news/?id=bb3d53942d34">原文</a></small></p>
+<p><strong>【人工智能】Niantic Spatial 推出空间模型 Vega</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间 · <a href="https://monk.party/news/?id=1fc4baac72c3">原文</a></small></p>
+<p><strong>【人工智能】MGraph：给大规模 LLM 训练做瓶颈诊断</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间 · <a href="https://monk.party/news/?id=cc996ee3ff04">原文</a></small></p>
+<p><strong>【人工智能】Finance Last Exam 专考金融 Agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间 · <a href="https://monk.party/news/?id=e18b47f12873">原文</a></small></p>
+<p><strong>【软件工程】Anneal：用 Lean 4 给 Rust 程序做形式化验证</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间 · <a href="https://monk.party/news/?id=ccc7506129a0">原文</a></small></p>
+<p><strong>【人工智能】Anthropic 支付 11 亿英镑版权和解的首笔款项</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=d61bc9572509">原文</a></small></p>
+<p><strong>【人工智能】任务成功≠可靠：机器人示范数据的陷阱</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=53e6ea2f07e7">原文</a></small></p>
+<p><strong>【人工智能】Nothing 推出 199 美元录音耳机，切入 AI 会议记录</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=6caeb31d8eb3">原文</a></small></p>
+<p><strong>【人工智能】RoboProgress：机器人奖励模型学会看细节</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=cb0c85083946">原文</a></small></p>
+<p><strong>【软件工程】从顺序到并行：最大子数组和的单子组合推导</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=fa06817e74cb">原文</a></small></p>
+<p><strong>【人工智能】Roblox 的 AI 造游戏工具 Build 登陆美国</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=c315317a87c3">原文</a></small></p>
+<p><strong>【人工智能】Apify 十月向开发者付了 200 万美元，是去年四倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=250573c39c7c">原文</a></small></p>
+<p><strong>【产业与科技发展】衡量 Netflix 广告的真实增量效果</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 23:12:38 北京时间 · <a href="https://monk.party/news/?id=2543b91ef09c">原文</a></small></p>
+<p><strong>【人工智能】把网页拨回过去：时间切片搜索成了模型训练场</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 23:12:38 北京时间 · <a href="https://monk.party/news/?id=bf2cfc9bf99b">原文</a></small></p>
+<p><strong>【人工智能】灵感滑块：免训练用参考图控制图像编辑</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 23:12:38 北京时间 · <a href="https://monk.party/news/?id=2a0e5bc9d992">原文</a></small></p>
+<p><strong>【软件工程】不信任何单次读取：靠投票修复 40 年前的 Apple II 软盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 22:12:26 北京时间 · <a href="https://monk.party/news/?id=8cc06ab96a46">原文</a></small></p>
+<p><strong>【软件工程】Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型</strong><br />
+<small>小众软件 · 2026-12-08 22:08:39 北京时间 · <a href="https://www.appinn.com/strata-0-2-29/">原文</a></small></p>
+<p><strong>【人工智能】Perplexity 用 Codex 构建并加固 AI 搜索</strong><br />
+<small>OpenAI News · 2026-12-08 16:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】苹果机器人版 HomeView 或于 2027 年推出</strong><br />
+<small>The Verge · 2026-12-09 05:25:51 北京时间 · <a href="https://www.theverge.com/tech/1052352/apple-robot-homeview">原文</a></small></p>
+<p><strong>【思想与认知】新自学者：三十岁重新当学生</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=ddd3db91e11a">原文</a></small></p>
+<p><strong>【人工智能】Concept 融资 1800 万美元，教 AI 当同事</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=55e667c25259">原文</a></small></p>
+<p><strong>【人工智能】PAC：给 LLM 强化学习重新装回 critic</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=42287791bdc0">原文</a></small></p>
+<p><strong>【人工智能】UniWAVE：把世界模型和机器人动作合成一个视频模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=024024d3aa61">原文</a></small></p>
+<p><strong>【人工智能】论文：模仿会继承老师的错误，筛选会固化学生自己的错</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 05:12:16 北京时间 · <a href="https://monk.party/news/?id=3c09238e262d">原文</a></small></p>
+<p><strong>【人工智能】AI 说服力可能超越人类，为何值得担心</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 04:13:37 北京时间 · <a href="https://monk.party/news/?id=a12e08a19c6f">原文</a></small></p>
+<p><strong>【软件工程】公开信：SPA 与全栈 JS 已走进死路</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 04:13:37 北京时间 · <a href="https://monk.party/news/?id=ddd3de2d5830">原文</a></small></p>
+<p><strong>【人工智能】WorldBind：显式对应让 4D 合成更简单</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 04:13:37 北京时间 · <a href="https://monk.party/news/?id=d9644ecfcd2a">原文</a></small></p>
+<p><strong>【人工智能】Minimail：本地 Gmail 客户端，可让 Claude 读写邮件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 03:12:28 北京时间 · <a href="https://monk.party/news/?id=5f2a21e9819a">原文</a></small></p>
+<p><strong>【软件工程】Zig、C、Rust、Go：一位作者给出的选型准则</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 03:12:28 北京时间 · <a href="https://monk.party/news/?id=b4c4f277b694">原文</a></small></p>
+<p><strong>【产业与科技发展】数据中心联盟发布六项标准，成员承诺限制能耗与水耗</strong><br />
+<small>The Verge · 2026-12-09 02:46:52 北京时间 · <a href="https://www.theverge.com/news/1052007/data-center-coalition-standards">原文</a></small></p>
+<p><strong>【产业与科技发展】Cloudflare R2 标准存储将涨价，2027 年起每 GB 月 0.0185 美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 02:13:51 北京时间 · <a href="https://monk.party/news/?id=45b6c3574e4b">原文</a></small></p>
+<p><strong>【人工智能】Nori 推出家庭 AI 助手 SuperNori，能订餐买菜打电话</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 02:13:51 北京时间 · <a href="https://monk.party/news/?id=ce505b072867">原文</a></small></p>
+<p><strong>【人工智能】Quiver：用设备端 AI 按主题归类新闻</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 02:13:51 北京时间 · <a href="https://monk.party/news/?id=a12d468119e7">原文</a></small></p>
+<p><strong>【人工智能】OpenRouter 2026 报告：Agent 占 79% 的 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 02:13:51 北京时间 · <a href="https://monk.party/news/?id=bb3d53942d34">原文</a></small></p>
+<p><strong>【人工智能】Niantic Spatial 推出空间模型 Vega</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间 · <a href="https://monk.party/news/?id=1fc4baac72c3">原文</a></small></p>
+<p><strong>【人工智能】MGraph：给大规模 LLM 训练做瓶颈诊断</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间 · <a href="https://monk.party/news/?id=cc996ee3ff04">原文</a></small></p>
+<p><strong>【人工智能】Finance Last Exam 专考金融 Agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间 · <a href="https://monk.party/news/?id=e18b47f12873">原文</a></small></p>
+<p><strong>【软件工程】Anneal：用 Lean 4 给 Rust 程序做形式化验证</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 01:13:15 北京时间 · <a href="https://monk.party/news/?id=ccc7506129a0">原文</a></small></p>
+<p><strong>【人工智能】Anthropic 支付 11 亿英镑版权和解的首笔款项</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=d61bc9572509">原文</a></small></p>
+<p><strong>【人工智能】任务成功≠可靠：机器人示范数据的陷阱</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=53e6ea2f07e7">原文</a></small></p>
+<p><strong>【人工智能】Nothing 推出 199 美元录音耳机，切入 AI 会议记录</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=6caeb31d8eb3">原文</a></small></p>
+<p><strong>【人工智能】RoboProgress：机器人奖励模型学会看细节</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=cb0c85083946">原文</a></small></p>
+<p><strong>【软件工程】从顺序到并行：最大子数组和的单子组合推导</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=fa06817e74cb">原文</a></small></p>
+<p><strong>【人工智能】Roblox 的 AI 造游戏工具 Build 登陆美国</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=c315317a87c3">原文</a></small></p>
+<p><strong>【人工智能】Apify 十月向开发者付了 200 万美元，是去年四倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 00:13:02 北京时间 · <a href="https://monk.party/news/?id=250573c39c7c">原文</a></small></p>
+<p><strong>【产业与科技发展】衡量 Netflix 广告的真实增量效果</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 23:12:38 北京时间 · <a href="https://monk.party/news/?id=2543b91ef09c">原文</a></small></p>
+<p><strong>【人工智能】把网页拨回过去：时间切片搜索成了模型训练场</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 23:12:38 北京时间 · <a href="https://monk.party/news/?id=bf2cfc9bf99b">原文</a></small></p>
+<p><strong>【人工智能】灵感滑块：免训练用参考图控制图像编辑</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 23:12:38 北京时间 · <a href="https://monk.party/news/?id=2a0e5bc9d992">原文</a></small></p>
+<p><strong>【软件工程】不信任何单次读取：靠投票修复 40 年前的 Apple II 软盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 22:12:26 北京时间 · <a href="https://monk.party/news/?id=8cc06ab96a46">原文</a></small></p>
+<p><strong>【软件工程】Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型</strong><br />
+<small>小众软件 · 2026-12-08 22:08:39 北京时间 · <a href="https://www.appinn.com/strata-0-2-29/">原文</a></small></p>
+<p><strong>【人工智能】Perplexity 用 Codex 构建并加固 AI 搜索</strong><br />
+<small>OpenAI News · 2026-12-08 16:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
