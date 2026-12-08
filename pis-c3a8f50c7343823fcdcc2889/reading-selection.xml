@@ -6844,5 +6844,135 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-08 10:12:45 北京时间 · <a href="https://monk.party/news/?id=81b7bc2ff08e">原文</a></small></p>
 <p><strong>【产业与科技发展】雷峰早报：特斯拉上海工厂第 500 万辆下线；19 名质询黄仁勋的参议员收过 Anthropic 相关捐款</strong><br />
 <small>雷锋网 · 2026-12-08 09:23:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】agentic-awesome-skills：3,000+ 个可复用 AI Agent 技能</title><link>https://t.me/lover_links/10015</link><guid isPermaLink="false">c9d6eb237e456235cdf8a6a53c494bd654323cbdbdef388f54e247c66a35eb06</guid><pubDate>Tue, 08 Dec 2026 09:57:59 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 17:57:59 北京时间</small></p>
+<p>作者转发了一个 GitHub 项目 <strong>agentic-awesome-skills</strong>：面向 Claude Code、Codex、Cursor 与 Gemini CLI 的 3,000 多个可复用 AI Agent 技能合集。</p>
+<p>据项目自述，<strong>AAS Core</strong> 提供本地目录检索、由 Agent 自主选择技能与执行计划预览，并支持 CLI、MCP 与插件三种接入方式。原帖只给出仓库链接，没有附加评论。</p>
+<p><small>依据订阅源帖子与仓库简介 · <a href="https://t.me/lover_links/10015">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 17:57:59 北京时间</small></p>
+<p>作者转发了一个 GitHub 项目 <strong>agentic-awesome-skills</strong>：面向 Claude Code、Codex、Cursor 与 Gemini CLI 的 3,000 多个可复用 AI Agent 技能合集。</p>
+<p>据项目自述，<strong>AAS Core</strong> 提供本地目录检索、由 Agent 自主选择技能与执行计划预览，并支持 CLI、MCP 与插件三种接入方式。原帖只给出仓库链接，没有附加评论。</p>
+<p><small>依据订阅源帖子与仓库简介 · <a href="https://t.me/lover_links/10015">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【海龍說】张爱玲《对照记：散文集三，一九九〇年代》阅读随想</title><link>https://t.me/haotalk/1012</link><guid isPermaLink="false">6423c348366f944471d58196ea5579d91c8d17542239edbd0225fc92397c1c1f</guid><pubDate>Tue, 08 Dec 2026 09:57:50 GMT</pubDate><description><![CDATA[<p><small>海龍說 · 2026-12-08 17:57:50 北京时间</small></p>
+<p>作者更新博客，记录读张爱玲《对照记：散文集三，一九九〇年代》的随想：读到这里，他对张爱玲的兴趣已不在她自己的经历和由此幻化成的故事，而在于「我所看到的、经历过的，到了她眼里会变成什么样子」。</p>
+<p>他感叹实在羡慕她看世界的这双眼睛，并附上全书阅读随想的链接。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/haotalk/1012">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>海龍說 · 2026-12-08 17:57:50 北京时间</small></p>
+<p>作者更新博客，记录读张爱玲《对照记：散文集三，一九九〇年代》的随想：读到这里，他对张爱玲的兴趣已不在她自己的经历和由此幻化成的故事，而在于「我所看到的、经历过的，到了她眼里会变成什么样子」。</p>
+<p>他感叹实在羡慕她看世界的这双眼睛，并附上全书阅读随想的链接。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/haotalk/1012">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【清霜之辰-博客】使用 AccessibilityService + startLockTask 管理孩子的平板使用时间</title><link>https://h89.cn/archives/903.html</link><guid isPermaLink="false">8283b356757cc91564b82aa2dd8b5632c107e43b88108f0e87cde3fb8a47713c</guid><pubDate>Tue, 08 Dec 2026 07:41:00 GMT</pubDate><description><![CDATA[<p><small>清霜之辰-博客 · 2026-12-08 15:41:00 北京时间</small></p>
+<p>作者给出一个最小骨架：用 <strong>AccessibilityService</strong> 统计前台使用时长、到点打开锁定页并在前台调用 <strong>startLockTask()</strong>，再由 <strong>Device Owner</strong> 授权、磁盘状态与默认 Launcher 负责重启恢复。四件事各管一段，少一件孩子就能找到绕过路径。</p>
+<p>文中强调最容易漏的顺序：<strong>先把 locked=true 落盘，再打开锁定页</strong>；否则页面刚出现就重启，应用恢复时会不知道自己该锁定。Home 与最近任务以 Lock Task 为主、按键过滤为补充。</p>
+<p>代码依据 Android 官方文档与 AOSP 源码整理，尚未针对具体平板做兼容性实测，作者把实机验收列为发布前不可省的一步；完整实现可参考开源项目 SproutGuard。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/903.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>清霜之辰-博客 · 2026-12-08 15:41:00 北京时间</small></p>
+<p>作者给出一个最小骨架：用 <strong>AccessibilityService</strong> 统计前台使用时长、到点打开锁定页并在前台调用 <strong>startLockTask()</strong>，再由 <strong>Device Owner</strong> 授权、磁盘状态与默认 Launcher 负责重启恢复。四件事各管一段，少一件孩子就能找到绕过路径。</p>
+<p>文中强调最容易漏的顺序：<strong>先把 locked=true 落盘，再打开锁定页</strong>；否则页面刚出现就重启，应用恢复时会不知道自己该锁定。Home 与最近任务以 Lock Task 为主、按键过滤为补充。</p>
+<p>代码依据 Android 官方文档与 AOSP 源码整理，尚未针对具体平板做兼容性实测，作者把实机验收列为发布前不可省的一步；完整实现可参考开源项目 SproutGuard。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/903.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【POLEBUG - WHAT ARE YOU THINKING?】唯二两片叶子被红蜘蛛磕了，急得我赶紧放到我工位旁边，我每天盯着！</title><link>https://t.me/polebugisabug/473</link><guid isPermaLink="false">717010469a75f865395a65573ea89be75c8b162261faaf0481baefd2df769b29</guid><pubDate>Tue, 08 Dec 2026 06:39:11 GMT</pubDate><description><![CDATA[<p><small>POLEBUG - WHAT ARE YOU THINKING? · 2026-12-08 14:39:11 北京时间</small></p>
+<p>作者发帖说，唯二两片叶子被红蜘蛛咬了，急得赶紧搬到工位旁边，每天盯着。原帖为图片配文，未提供更多上下文。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/polebugisabug/473">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>POLEBUG - WHAT ARE YOU THINKING? · 2026-12-08 14:39:11 北京时间</small></p>
+<p>作者发帖说，唯二两片叶子被红蜘蛛咬了，急得赶紧搬到工位旁边，每天盯着。原帖为图片配文，未提供更多上下文。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/polebugisabug/473">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】微软发布本地 GUI 智能体模型 Sico-GUI：基于千问 3.5，可操作安卓应用</title><link>https://huggingface.co/microsoft/Sico-GUI-9B</link><guid isPermaLink="false">5b7627a90473c16fdcefe9ed993765361a172f92b0006584c426fdf247e0b076</guid><pubDate>Tue, 08 Dec 2026 06:05:00 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-08 14:05:00 北京时间</small></p>
+<p>微软发布本地多模态 GUI 智能体模型 <strong>Sico-GUI</strong>，可截屏识别安卓界面并按指令点击、滑动、输入。模型卡标注 12 月 4 日发布，IT之家称当地时间 12 月 5 日；共 0.8B、2B、4B、9B 四种规格。</p>
+<p>与外界预期不同，它<strong>没有基于微软自家的 Phi 或 MAI 系列</strong>，而是从阿里 Qwen3.5 微调，经七轮「数据—模型共同演化」训练，上下文 262,144 token，输入为任务文本、当前截图与前几步摘要。</p>
+<p><strong>可用范围与边界</strong>：四款模型以 MIT 协议在 Hugging Face 免费开放，但并非可直接安装的安卓 App，真机或模拟器运行需按官方 harness 配置 ADB。AndroidWorld 116 项任务中，9B 版完成 61.5%、0.8B 版仅 29.0%；本地运行截图与提示词不上传云端，误触风险仍高，目前更适合当作实验。</p>
+<p><small>依据订阅源摘录，另核对 Hugging Face 模型卡与 IT之家 · <a href="https://huggingface.co/microsoft/Sico-GUI-9B">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-08 14:05:00 北京时间</small></p>
+<p>微软发布本地多模态 GUI 智能体模型 <strong>Sico-GUI</strong>，可截屏识别安卓界面并按指令点击、滑动、输入。模型卡标注 12 月 4 日发布，IT之家称当地时间 12 月 5 日；共 0.8B、2B、4B、9B 四种规格。</p>
+<p>与外界预期不同，它<strong>没有基于微软自家的 Phi 或 MAI 系列</strong>，而是从阿里 Qwen3.5 微调，经七轮「数据—模型共同演化」训练，上下文 262,144 token，输入为任务文本、当前截图与前几步摘要。</p>
+<p><strong>可用范围与边界</strong>：四款模型以 MIT 协议在 Hugging Face 免费开放，但并非可直接安装的安卓 App，真机或模拟器运行需按官方 harness 配置 ADB。AndroidWorld 116 项任务中，9B 版完成 61.5%、0.8B 版仅 29.0%；本地运行截图与提示词不上传云端，误触风险仍高，目前更适合当作实验。</p>
+<p><small>依据订阅源摘录，另核对 Hugging Face 模型卡与 IT之家 · <a href="https://huggingface.co/microsoft/Sico-GUI-9B">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【苏格兰威士忌找不到了】价格行为学 - Rose 的微观读盘法则：Bad Signal Bar、实体重叠与配对原则</title><link>https://blog.forecho.com/price-action-rose-micro-reading-rules.html</link><guid isPermaLink="false">d2db73bf6929492cf0e9edd402b70ed3890600d34558e45bdc2e2bd6e7e640ef</guid><pubDate>Mon, 07 Dec 2026 16:08:00 GMT</pubDate><description><![CDATA[<p><small>苏格兰威士忌找不到了 · 2026-12-08 00:08:00 北京时间</small></p>
+<p>作者复盘 Rose 2026-11-30 的 ES 5 分钟图实盘视频，把 5 条微观读盘法则整理成一张看盘对照表。</p>
+<p><strong>Bad Signal Bar 与实体重叠</strong>：行情启动后大概率回测起点 K 线的高点；影线触到不算破，回踩 K 线实体是否叠进起点实体才是强弱分水岭。11-30 的 Bar 13 之后，Bar 15、19 两次回踩实体都不重叠、留出缺口，多头一路拿到 1.5R；Bar 19 之后实体深度重叠，动能衰竭。</p>
+<p><strong>配对原则与三连同向</strong>：一根孤立的强趋势 K 线通常要另一根同向 K 线配对才算走完小周期；连续 3 根同向 K 线后，至少还有两段横盘或延续，第一次反弹多为陷阱。</p>
+<p><strong>Inside Bar 与 20 EMA</strong>：弱势 K 线后的 Inside Bar 要等实体收盘站上高点再入场，止盈用 Inside Bar 自身高度算 1R/2R；震荡日只认开盘和绝大部分实体都稳稳站在 20 EMA 上方的饱满阳线。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.forecho.com/price-action-rose-micro-reading-rules.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>苏格兰威士忌找不到了 · 2026-12-08 00:08:00 北京时间</small></p>
+<p>作者复盘 Rose 2026-11-30 的 ES 5 分钟图实盘视频，把 5 条微观读盘法则整理成一张看盘对照表。</p>
+<p><strong>Bad Signal Bar 与实体重叠</strong>：行情启动后大概率回测起点 K 线的高点；影线触到不算破，回踩 K 线实体是否叠进起点实体才是强弱分水岭。11-30 的 Bar 13 之后，Bar 15、19 两次回踩实体都不重叠、留出缺口，多头一路拿到 1.5R；Bar 19 之后实体深度重叠，动能衰竭。</p>
+<p><strong>配对原则与三连同向</strong>：一根孤立的强趋势 K 线通常要另一根同向 K 线配对才算走完小周期；连续 3 根同向 K 线后，至少还有两段横盘或延续，第一次反弹多为陷阱。</p>
+<p><strong>Inside Bar 与 20 EMA</strong>：弱势 K 线后的 Inside Bar 要等实体收盘站上高点再入场，止盈用 Inside Bar 自身高度算 1R/2R；震荡日只认开盘和绝大部分实体都稳稳站在 20 EMA 上方的饱满阳线。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.forecho.com/price-action-rose-micro-reading-rules.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【苏格兰威士忌找不到了】价格行为学 - 震荡日里的 Limit Order Market 与被套解套逻辑</title><link>https://blog.forecho.com/price-action-rose-limit-order-market.html</link><guid isPermaLink="false">ba1fcd5d8a3193f7a0c164e50357040cc0ae5fc4ef08f85945e00095819bb8d8</guid><pubDate>Mon, 07 Dec 2026 15:45:00 GMT</pubDate><description><![CDATA[<p><small>苏格兰威士忌找不到了 · 2026-12-07 23:45:00 北京时间</small></p>
+<p>作者继续复盘同一期 Rose 的 ES 实盘视频，主题是震荡日的限价单市场（Limit Order Market）与被套单加仓保本逻辑。</p>
+<p><strong>两个盘面指纹</strong>：强趋势 K 线刚出跟随、实体立刻被反向吞没；或收在最低点的强阴线被直接买起、强阳线收盘被直接砸空——出现任意一个，就该把突破单收起来，预期降级为剥头皮。</p>
+<p><strong>Doji 三分之一挂单法</strong>：以最近的十字星或停顿 K 线为锚，把振幅三等分，在上/下三分之一分层挂限价单；严禁在饱满阳线头顶挂空单，要等阴线或阴十字星确认反弹停顿后再挂。</p>
+<p><strong>被套加仓保本</strong>：Bar 55 追高的多头在 Bar 59–60 加仓摊低成本，价格回到 Bar 55 高点时集体保本离场，买盘真空后空头反杀。判断要点是看收盘：只有饱满实体站上前高才算真突破，影线触到就回落多半是保本逃命盘。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.forecho.com/price-action-rose-limit-order-market.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>苏格兰威士忌找不到了 · 2026-12-07 23:45:00 北京时间</small></p>
+<p>作者继续复盘同一期 Rose 的 ES 实盘视频，主题是震荡日的限价单市场（Limit Order Market）与被套单加仓保本逻辑。</p>
+<p><strong>两个盘面指纹</strong>：强趋势 K 线刚出跟随、实体立刻被反向吞没；或收在最低点的强阴线被直接买起、强阳线收盘被直接砸空——出现任意一个，就该把突破单收起来，预期降级为剥头皮。</p>
+<p><strong>Doji 三分之一挂单法</strong>：以最近的十字星或停顿 K 线为锚，把振幅三等分，在上/下三分之一分层挂限价单；严禁在饱满阳线头顶挂空单，要等阴线或阴十字星确认反弹停顿后再挂。</p>
+<p><strong>被套加仓保本</strong>：Bar 55 追高的多头在 Bar 59–60 加仓摊低成本，价格回到 Bar 55 高点时集体保本离场，买盘真空后空头反杀。判断要点是看收盘：只有饱满实体站上前高才算真突破，影线触到就回落多半是保本逃命盘。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.forecho.com/price-action-rose-limit-order-market.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（18 条）</title><guid isPermaLink="false">unselected-6391b7c2a1fffdf2199bae5aa029d316e667f6216ef946f534aca9bc857ec830</guid><pubDate>Tue, 08 Dec 2026 09:23:13 GMT</pubDate><description><![CDATA[<p><strong>【宏观与社会】美中经济与安全审查委员会：中国黑客囤积西方加密文件，等量子计算机破解</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 17:23:13 北京时间 · <a href="https://t.me/zaihuapd/45640">原文</a></small></p>
+<p><strong>【人工智能】Bielik 11B v3.2：参数规模不变，提升多语言理解与工具调用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 17:12:49 北京时间 · <a href="https://monk.party/news/?id=deb18563cfd0">原文</a></small></p>
+<p><strong>【人工智能】TinyLoop：剪枝后让保留块循环复用，参数减半、FID 2.27→2.76</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 17:12:49 北京时间 · <a href="https://monk.party/news/?id=714b42e32062">原文</a></small></p>
+<p><strong>【人工智能】CalKV：每个 KV 头约 1 个 token 的补偿，提升缓存淘汰后的长上下文表现</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 17:12:49 北京时间 · <a href="https://monk.party/news/?id=c70d14833e7b">原文</a></small></p>
+<p><strong>【人工智能】Kyutai 的 MIRAGE：用合成图像流训练流式视频助手，学会何时主动发言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 17:12:49 北京时间 · <a href="https://monk.party/news/?id=a9f5747b0503">原文</a></small></p>
+<p><strong>【开源软件】LibreOffice 月下载量逼近 600 万次，受赠资金创历史新高</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-08 17:11:02 北京时间 · <a href="https://www.oschina.net/news/504141/record-number-of-downloads-and-donations-for-libreoffice">原文</a></small></p>
+<p><strong>【软件工程】FFmpeg 漏洞公开演示：点开一条语音即可执行程序，8.1.2 已修复</strong><br />
+<small>小众软件 · 2026-12-08 16:48:39 北京时间 · <a href="https://www.appinn.com/ffmpeg-rce-2612/">原文</a></small></p>
+<p><strong>【人工智能】数学家称借 Claude 得到 ABC、Vojta 等数论猜想结果，尚未公开验证</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=c30163424069">原文</a></small></p>
+<p><strong>【开发工具】Trigger.dev 上线 Agent 可观测性：定位失败原因并重放</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=1d20983624cd">原文</a></small></p>
+<p><strong>【思想与认知】Gwern：比对手早一两年拿到 AGI，然后打算做什么？</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=e573ed2ba9dd">原文</a></small></p>
+<p><strong>【思想与认知】哥德尔致冯·诺依曼：数学判断或可完全交给机器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=b6f075415f00">原文</a></small></p>
+<p><strong>【人工智能】英文维基百科统计类词条四年流失过半读者，降速快于全站平均</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=03138106b65f">原文</a></small></p>
+<p><strong>【AI 应用】剪映插件上线豆包工作一周，使用次数超 1000 万</strong><br />
+<small>雷锋网 · 2026-12-08 15:44:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html">原文</a></small></p>
+<p><strong>【技术产品】索尼专利：按可见区域自适应超分，串联两个 4 倍模型实现 16 倍放大</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 15:35:00 北京时间 · <a href="https://t.me/zaihuapd/45637">原文</a></small></p>
+<p><strong>【工程实践】Tokio 服务换 jemalloc：全局分配器争用让生产环境序列化慢数倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 15:12:25 北京时间 · <a href="https://monk.party/news/?id=2b08caacd9ad">原文</a></small></p>
+<p><strong>【AI 产业】谷歌招聘信息疑似显示正为 Gemini 应用开发广告功能</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 15:02:00 北京时间 · <a href="https://t.me/zaihuapd/45636">原文</a></small></p>
+<p><strong>【AI 应用】淘宝闪购「无声骑士」入选硅谷「创新图谱 2026」，研究称缩小听障骑手约三分之一小时工资差距</strong><br />
+<small>雷锋网 · 2026-12-08 14:37:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html">原文</a></small></p>
+<p><strong>【人工智能】nanolize：用 Agent 跨语言重写代码库，保留功能、削减结构性冗余</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 14:12:26 北京时间 · <a href="https://monk.party/news/?id=1a5d355e23f3">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【宏观与社会】美中经济与安全审查委员会：中国黑客囤积西方加密文件，等量子计算机破解</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 17:23:13 北京时间 · <a href="https://t.me/zaihuapd/45640">原文</a></small></p>
+<p><strong>【人工智能】Bielik 11B v3.2：参数规模不变，提升多语言理解与工具调用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 17:12:49 北京时间 · <a href="https://monk.party/news/?id=deb18563cfd0">原文</a></small></p>
+<p><strong>【人工智能】TinyLoop：剪枝后让保留块循环复用，参数减半、FID 2.27→2.76</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 17:12:49 北京时间 · <a href="https://monk.party/news/?id=714b42e32062">原文</a></small></p>
+<p><strong>【人工智能】CalKV：每个 KV 头约 1 个 token 的补偿，提升缓存淘汰后的长上下文表现</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 17:12:49 北京时间 · <a href="https://monk.party/news/?id=c70d14833e7b">原文</a></small></p>
+<p><strong>【人工智能】Kyutai 的 MIRAGE：用合成图像流训练流式视频助手，学会何时主动发言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 17:12:49 北京时间 · <a href="https://monk.party/news/?id=a9f5747b0503">原文</a></small></p>
+<p><strong>【开源软件】LibreOffice 月下载量逼近 600 万次，受赠资金创历史新高</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-08 17:11:02 北京时间 · <a href="https://www.oschina.net/news/504141/record-number-of-downloads-and-donations-for-libreoffice">原文</a></small></p>
+<p><strong>【软件工程】FFmpeg 漏洞公开演示：点开一条语音即可执行程序，8.1.2 已修复</strong><br />
+<small>小众软件 · 2026-12-08 16:48:39 北京时间 · <a href="https://www.appinn.com/ffmpeg-rce-2612/">原文</a></small></p>
+<p><strong>【人工智能】数学家称借 Claude 得到 ABC、Vojta 等数论猜想结果，尚未公开验证</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=c30163424069">原文</a></small></p>
+<p><strong>【开发工具】Trigger.dev 上线 Agent 可观测性：定位失败原因并重放</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=1d20983624cd">原文</a></small></p>
+<p><strong>【思想与认知】Gwern：比对手早一两年拿到 AGI，然后打算做什么？</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=e573ed2ba9dd">原文</a></small></p>
+<p><strong>【思想与认知】哥德尔致冯·诺依曼：数学判断或可完全交给机器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=b6f075415f00">原文</a></small></p>
+<p><strong>【人工智能】英文维基百科统计类词条四年流失过半读者，降速快于全站平均</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 16:13:23 北京时间 · <a href="https://monk.party/news/?id=03138106b65f">原文</a></small></p>
+<p><strong>【AI 应用】剪映插件上线豆包工作一周，使用次数超 1000 万</strong><br />
+<small>雷锋网 · 2026-12-08 15:44:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html">原文</a></small></p>
+<p><strong>【技术产品】索尼专利：按可见区域自适应超分，串联两个 4 倍模型实现 16 倍放大</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 15:35:00 北京时间 · <a href="https://t.me/zaihuapd/45637">原文</a></small></p>
+<p><strong>【工程实践】Tokio 服务换 jemalloc：全局分配器争用让生产环境序列化慢数倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 15:12:25 北京时间 · <a href="https://monk.party/news/?id=2b08caacd9ad">原文</a></small></p>
+<p><strong>【AI 产业】谷歌招聘信息疑似显示正为 Gemini 应用开发广告功能</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 15:02:00 北京时间 · <a href="https://t.me/zaihuapd/45636">原文</a></small></p>
+<p><strong>【AI 应用】淘宝闪购「无声骑士」入选硅谷「创新图谱 2026」，研究称缩小听障骑手约三分之一小时工资差距</strong><br />
+<small>雷锋网 · 2026-12-08 14:37:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html">原文</a></small></p>
+<p><strong>【人工智能】nanolize：用 Agent 跨语言重写代码库，保留功能、削减结构性冗余</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 14:12:26 北京时间 · <a href="https://monk.party/news/?id=1a5d355e23f3">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
