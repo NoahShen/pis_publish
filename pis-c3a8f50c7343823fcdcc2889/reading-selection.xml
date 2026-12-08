@@ -6641,5 +6641,112 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-07 22:12:51 北京时间 · <a href="https://monk.party/news/?id=f644069c7686">原文</a></small></p>
 <p><strong>【宏观与社会】教育部印发 2027 届高校毕业生就业通知：扩大硕士研究生招生规模</strong><br />
 <small>在花🎗️科技圈 · 2026-12-07 22:08:42 北京时间 · <a href="https://t.me/zaihuapd/45622">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】阿里巴巴发布视频生成模型 HappyWan：单次最长 45 秒、最多 70 个参考输入</title><link>https://t.me/zaihuapd/45626</link><guid isPermaLink="false">1a9ab7dacc7ae8a1f916845bec2945fc200278865d50a05f3ad4c07e30477958</guid><pubDate>Tue, 08 Dec 2026 01:11:44 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-08 09:11:44 北京时间</small></p>
+<p>阿里巴巴 12 月 8 日凌晨发布新一代 AI 视频生成模型 HappyWan，单次可原生生成最长 45 秒视频，最多接收 70 个多模态参考素材（含图片、视频与音频），输出支持 480P、720P 与 1080P。</p>
+<p><strong>能力与可用范围</strong>：模型由 ATH 多模态生成实验室基于 Wan 与 HappyHorse 打造，重点提升长视频叙事连贯性、多素材参考一致性与复杂动作表现，支持视频续写、多段补齐以及按时间戳修改片段；官方称支持数十种语言与方言。模型已在 HappyWan 官网、千问 AI 平台、千问办公、千问 App、LibTV 与 Flova 上线。</p>
+<p><strong>价格</strong>：API 按输出分辨率计费，480P 每秒 0.3 元、720P 每秒 0.6 元、1080P 每秒 1.2 元；按 45 秒成片计算分别为 13.5 元、27 元与 54 元。</p>
+<p><small>依据在花🎗️科技圈转述与阿里云百炼模型页 · <a href="https://t.me/zaihuapd/45626">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-08 09:11:44 北京时间</small></p>
+<p>阿里巴巴 12 月 8 日凌晨发布新一代 AI 视频生成模型 HappyWan，单次可原生生成最长 45 秒视频，最多接收 70 个多模态参考素材（含图片、视频与音频），输出支持 480P、720P 与 1080P。</p>
+<p><strong>能力与可用范围</strong>：模型由 ATH 多模态生成实验室基于 Wan 与 HappyHorse 打造，重点提升长视频叙事连贯性、多素材参考一致性与复杂动作表现，支持视频续写、多段补齐以及按时间戳修改片段；官方称支持数十种语言与方言。模型已在 HappyWan 官网、千问 AI 平台、千问办公、千问 App、LibTV 与 Flova 上线。</p>
+<p><strong>价格</strong>：API 按输出分辨率计费，480P 每秒 0.3 元、720P 每秒 0.6 元、1080P 每秒 1.2 元；按 45 秒成片计算分别为 13.5 元、27 元与 54 元。</p>
+<p><small>依据在花🎗️科技圈转述与阿里云百炼模型页 · <a href="https://t.me/zaihuapd/45626">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】作者发布一张图片</title><link>https://t.me/lover_links/10013</link><guid isPermaLink="false">c1fdab94f580064d9e6eeecc0a08f72d8e0bfc91ff580e32cf16b09b0d26ab68</guid><pubDate>Tue, 08 Dec 2026 00:55:52 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 08:55:52 北京时间</small></p>
+<p>作者发布一张图片，未附文字说明。按作者跟读逐篇保留条目与原文入口。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/lover_links/10013">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 08:55:52 北京时间</small></p>
+<p>作者发布一张图片，未附文字说明。按作者跟读逐篇保留条目与原文入口。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/lover_links/10013">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】GitHub Copilot Fusion 面向所有 Copilot 套餐开放：Max 档编程智能体排名第一、成本约为 Claude Code 三分之一</title><link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</link><guid isPermaLink="false">4d071c23e2e16f62321343867ba185abe693ea83a490bc61c580e7d08662ba17</guid><pubDate>Tue, 08 Dec 2026 00:23:05 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-08 08:23:05 北京时间</small></p>
+<p>GitHub 12 月 7 日宣布，Copilot Fusion 结束 Project HydraFusion 研究预览，面向所有 Copilot 套餐正式可用。用户不再为每个任务手选模型，而是选择 Standard、High、Max 三档投入等级，由 Fusion 在每一轮决定使用哪些模型、如何协作以及各自的推理强度。</p>
+<p><strong>工作流</strong>：Fusion 会在单模型、级联（先由高效模型起草，再由质量检查决定是否升级）与评审（一个模型起草、另一个模型审阅、原模型修订）三种模式间选择；Max 档开放 150 多种方案。</p>
+<p><strong>成绩与成本</strong>：在 Artificial Analysis Coding Agent Index v2.1 上，Fusion Max 以 60 分在 17 个智能体中排名第一，单任务成本 4.13 美元，比 Claude Code 搭配 Claude Opus 5.5（max）低约 67%；在 Terminal-Bench 4.1 上解决率 71.2%，领先 Opus 5.5 与 Fable 5.2 5.4 个百分点。</p>
+<p>Copilot Fusion 已覆盖 VS Code、GitHub Copilot 应用、Copilot CLI 与 JetBrains IDE；按所用模型的标准费率计费，付费套餐在限定时间内享 30% 折扣。企业管理员可控制 Fusion 可用的模型。</p>
+<p><small>依据 GitHub 博客与 Changelog · <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-08 08:23:05 北京时间</small></p>
+<p>GitHub 12 月 7 日宣布，Copilot Fusion 结束 Project HydraFusion 研究预览，面向所有 Copilot 套餐正式可用。用户不再为每个任务手选模型，而是选择 Standard、High、Max 三档投入等级，由 Fusion 在每一轮决定使用哪些模型、如何协作以及各自的推理强度。</p>
+<p><strong>工作流</strong>：Fusion 会在单模型、级联（先由高效模型起草，再由质量检查决定是否升级）与评审（一个模型起草、另一个模型审阅、原模型修订）三种模式间选择；Max 档开放 150 多种方案。</p>
+<p><strong>成绩与成本</strong>：在 Artificial Analysis Coding Agent Index v2.1 上，Fusion Max 以 60 分在 17 个智能体中排名第一，单任务成本 4.13 美元，比 Claude Code 搭配 Claude Opus 5.5（max）低约 67%；在 Terminal-Bench 4.1 上解决率 71.2%，领先 Opus 5.5 与 Fable 5.2 5.4 个百分点。</p>
+<p>Copilot Fusion 已覆盖 VS Code、GitHub Copilot 应用、Copilot CLI 与 JetBrains IDE；按所用模型的标准费率计费，付费套餐在限定时间内享 30% 折扣。企业管理员可控制 Fusion 可用的模型。</p>
+<p><small>依据 GitHub 博客与 Changelog · <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【宏观与社会】英国政府确认 2027 年 5 月 26 日起禁止 16 岁以下用户开设社交媒体账号</title><link>https://sspai.com/post/120177</link><guid isPermaLink="false">7f42ec42b4e561cb99c22dbbd9e961fcbafc571e904d45f74be96e3a2e93786a</guid><pubDate>Tue, 08 Dec 2026 00:15:21 GMT</pubDate><description><![CDATA[<p><small>少数派 · 2026-12-08 08:15:21 北京时间</small></p>
+<p>英国政府 12 月 8 日向议会提交法规，确认自 2027 年 5 月 26 日起，未满 16 岁用户不得在受新规约束的平台上开设或持有社交媒体账号。政府预计纳入监管的平台包括 YouTube、X、Facebook、Instagram、Snapchat、TikTok、Reddit、Threads、Twitch、Discord 与 Pinterest，Ofcom 将于 2027 年 5 月 7 日前公布大型平台名单。</p>
+<p><strong>适用范围与豁免</strong>：新规针对可浏览他人内容、并具有无限信息流或点赞、限时内容、推荐算法等诱导持续互动功能的平台；以即时通讯、网络游戏、教育健康、音频流媒体、电商等为主要用途的服务可获豁免，如 WhatsApp、Signal、Roblox、Spotify。</p>
+<p><strong>执行与罚则</strong>：受监管平台须实施有效年龄核验；违规企业最高可被罚 1800 万英镑或其全球合规营收的 10%，以较高者为准。政府还计划在 2027 年 5 月前再提交法规，限制 16 岁以下用户与陌生人通讯及直播，并为 16–17 岁用户默认开启夜间宵禁、关闭自动播放。</p>
+<p>同篇早报还提到：Apple 在南非推出 iPhone 分期购方案，逾期还款可远程限制部分功能；LG 新能源因网络攻击暂停全球生产设施，现逐步恢复。</p>
+<p><small>依据少数派派早报与英国政府公告 · <a href="https://sspai.com/post/120177">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>少数派 · 2026-12-08 08:15:21 北京时间</small></p>
+<p>英国政府 12 月 8 日向议会提交法规，确认自 2027 年 5 月 26 日起，未满 16 岁用户不得在受新规约束的平台上开设或持有社交媒体账号。政府预计纳入监管的平台包括 YouTube、X、Facebook、Instagram、Snapchat、TikTok、Reddit、Threads、Twitch、Discord 与 Pinterest，Ofcom 将于 2027 年 5 月 7 日前公布大型平台名单。</p>
+<p><strong>适用范围与豁免</strong>：新规针对可浏览他人内容、并具有无限信息流或点赞、限时内容、推荐算法等诱导持续互动功能的平台；以即时通讯、网络游戏、教育健康、音频流媒体、电商等为主要用途的服务可获豁免，如 WhatsApp、Signal、Roblox、Spotify。</p>
+<p><strong>执行与罚则</strong>：受监管平台须实施有效年龄核验；违规企业最高可被罚 1800 万英镑或其全球合规营收的 10%，以较高者为准。政府还计划在 2027 年 5 月前再提交法规，限制 16 岁以下用户与陌生人通讯及直播，并为 16–17 岁用户默认开启夜间宵禁、关闭自动播放。</p>
+<p>同篇早报还提到：Apple 在南非推出 iPhone 分期购方案，逾期还款可远程限制部分功能；LG 新能源因网络攻击暂停全球生产设施，现逐步恢复。</p>
+<p><small>依据少数派派早报与英国政府公告 · <a href="https://sspai.com/post/120177">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】蚂蚁开源 Ling-3.2-flash：560B 总参数、25B 激活的 1M 上下文多模态 MoE</title><link>https://huggingface.co/inclusionAI/Ling-3.2-flash</link><guid isPermaLink="false">067918cd6dd9d7cb8b055867fd4b94e15f46f85cb235da176318a3515f98ef9a</guid><pubDate>Tue, 08 Dec 2026 00:00:32 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-08 08:00:32 北京时间</small></p>
+<p>蚂蚁百灵（inclusionAI）已在 Hugging Face 与 ModelScope 开源原生多模态 MoE 模型 Ling-3.2-flash：总参数 560B、每 token 激活 25B，支持文本、图像与视频输入，上下文窗口 1M token，许可证为 MIT。</p>
+<p><strong>能力变化</strong>：模型采用 Hybrid-linear MoE 架构（63 层 KDA + 9 层 Gated MLA）。官方模型卡给出的对比显示，DeepSWE 多步工程任务解决率从上一代 Ling-3.1-flash-1019 的 59.7% 升至 72.1%，Terminal-Bench-Science 0.1 从 4.3% 升至 19.1%，Artificial Analysis Intelligence Index v5.0.2 从 30 分升至 33 分；GDP.pdf 全通过率从 12.6% 升至 24.8%，OmniDocBench 1.5 得分 92.1。</p>
+<p><strong>可用范围</strong>：权重已在 Hugging Face 与 ModelScope 发布，SGLang 与 vLLM 均给出部署示例；1M 上下文推荐在 8 张 141GB 级 GPU 或 4 卡 Blackwell 节点上运行。</p>
+<p><small>依据 AIHOT 日报与 Hugging Face 模型卡 · <a href="https://huggingface.co/inclusionAI/Ling-3.2-flash">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-08 08:00:32 北京时间</small></p>
+<p>蚂蚁百灵（inclusionAI）已在 Hugging Face 与 ModelScope 开源原生多模态 MoE 模型 Ling-3.2-flash：总参数 560B、每 token 激活 25B，支持文本、图像与视频输入，上下文窗口 1M token，许可证为 MIT。</p>
+<p><strong>能力变化</strong>：模型采用 Hybrid-linear MoE 架构（63 层 KDA + 9 层 Gated MLA）。官方模型卡给出的对比显示，DeepSWE 多步工程任务解决率从上一代 Ling-3.1-flash-1019 的 59.7% 升至 72.1%，Terminal-Bench-Science 0.1 从 4.3% 升至 19.1%，Artificial Analysis Intelligence Index v5.0.2 从 30 分升至 33 分；GDP.pdf 全通过率从 12.6% 升至 24.8%，OmniDocBench 1.5 得分 92.1。</p>
+<p><strong>可用范围</strong>：权重已在 Hugging Face 与 ModelScope 发布，SGLang 与 vLLM 均给出部署示例；1M 上下文推荐在 8 张 141GB 级 GPU 或 4 卡 Blackwell 节点上运行。</p>
+<p><small>依据 AIHOT 日报与 Hugging Face 模型卡 · <a href="https://huggingface.co/inclusionAI/Ling-3.2-flash">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】LLM 命令行工具：推理展示、任意 OpenAI 端点与 Datasette 集成（Datasette 降临节日历第 7 天）</title><link>https://simonwillison.net/2026/Dec/7/llm/</link><guid isPermaLink="false">07da73299368eb03a2fd82ef37fef2b40c18f2b934afa94a5a28a5a60b61752e</guid><pubDate>Mon, 07 Dec 2026 23:57:32 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-08 07:57:32 北京时间</small></p>
+<p>Simon 在 Datasette 降临节日历第 7 天介绍 LLM 命令行工具，重点演示今年 8 月 LLM 0.32 的两项主要功能。</p>
+<p><strong>推理展示</strong>：LLM 现在可以把模型的推理 token 以灰字输出到标准错误（stderr），同时记录日志并通过 Python API 提供——思考过程不会污染 stdout 的管道输出。</p>
+<p><strong>任意 OpenAI 兼容端点</strong>：llm openai endpoint 命令可用一条命令对任意 OpenAI 兼容 API 运行提示词，借助 uvx 无需预先安装。视频示例用 llama-server 在本地运行 Qwen4-35B-A3B，描述一张鹈鹕照片。</p>
+<p>视频还演示了他当天为 datasette-llm 添加的功能：管理 LLM 中哪些模型可用于哪些用途。</p>
+<p><small>依据 Simon Willison 原文 · <a href="https://simonwillison.net/2026/Dec/7/llm/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-08 07:57:32 北京时间</small></p>
+<p>Simon 在 Datasette 降临节日历第 7 天介绍 LLM 命令行工具，重点演示今年 8 月 LLM 0.32 的两项主要功能。</p>
+<p><strong>推理展示</strong>：LLM 现在可以把模型的推理 token 以灰字输出到标准错误（stderr），同时记录日志并通过 Python API 提供——思考过程不会污染 stdout 的管道输出。</p>
+<p><strong>任意 OpenAI 兼容端点</strong>：llm openai endpoint 命令可用一条命令对任意 OpenAI 兼容 API 运行提示词，借助 uvx 无需预先安装。视频示例用 llama-server 在本地运行 Qwen4-35B-A3B，描述一张鹈鹕照片。</p>
+<p>视频还演示了他当天为 datasette-llm 添加的功能：管理 LLM 中哪些模型可用于哪些用途。</p>
+<p><small>依据 Simon Willison 原文 · <a href="https://simonwillison.net/2026/Dec/7/llm/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Linux 内核 CVE-2026-139281：潜伏 21 年的 IPv6 漏洞可绕过防火墙（CVSS 9.1）</title><link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets</link><guid isPermaLink="false">c37f1213a9091f7a7081fa7670e73225ae328daf456f6c510f4cddee07fd8203</guid><pubDate>Mon, 07 Dec 2026 22:12:34 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 06:12:34 北京时间</small></p>
+<p>Linux 内核被披露一个潜伏近 21 年的 Netfilter 漏洞 CVE-2026-139281（CVSS 9.1，Red Hat 评为 Critical）：攻击者可发送带超长扩展头的特制 IPv6 分片，使 conntrack 在重组时把数据包误判为另一条连接，从而绕过依赖状态跟踪的防火墙规则，访问本应被封锁的服务。</p>
+<p><strong>成因</strong>：IPv6 分片重组代码 find_prev_fhdr() 把 Next Header 偏移存进 u8 变量，扩展头链超过 255 字节后偏移回绕，重组时改写错误的头字段；示例中数据包可被 conntrack 记为发往 UDP 53 端口，实际却投递到 UDP 9999。</p>
+<p><strong>影响与修复</strong>：漏洞 2006 年 1 月的 2.6.15 引入，凡启用 IPv6 conntrack 的 2.6.15 至 7.3.x 内核均受影响。修复版本为 5.10.275、5.15.226、6.1.193、6.6.163、6.12.119、6.18.65、7.3.6 与 7.4-rc1；建议尽快升级内核，暴露在公网且依赖 IPv6 防火墙的主机优先处理。</p>
+<p><small>依据 Red Hat 公告与 Orca 安全博客 · <a href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 06:12:34 北京时间</small></p>
+<p>Linux 内核被披露一个潜伏近 21 年的 Netfilter 漏洞 CVE-2026-139281（CVSS 9.1，Red Hat 评为 Critical）：攻击者可发送带超长扩展头的特制 IPv6 分片，使 conntrack 在重组时把数据包误判为另一条连接，从而绕过依赖状态跟踪的防火墙规则，访问本应被封锁的服务。</p>
+<p><strong>成因</strong>：IPv6 分片重组代码 find_prev_fhdr() 把 Next Header 偏移存进 u8 变量，扩展头链超过 255 字节后偏移回绕，重组时改写错误的头字段；示例中数据包可被 conntrack 记为发往 UDP 53 端口，实际却投递到 UDP 9999。</p>
+<p><strong>影响与修复</strong>：漏洞 2006 年 1 月的 2.6.15 引入，凡启用 IPv6 conntrack 的 2.6.15 至 7.3.x 内核均受影响。修复版本为 5.10.275、5.15.226、6.1.193、6.6.163、6.12.119、6.18.65、7.3.6 与 7.4-rc1；建议尽快升级内核，暴露在公网且依赖 IPv6 防火墙的主机优先处理。</p>
+<p><small>依据 Red Hat 公告与 Orca 安全博客 · <a href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-llm 0.3a0：按用途选择默认模型并限制可用模型</title><link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link><guid isPermaLink="false">7ce34e890eb6f371725ad914d14880c365f7f63bbd3242ad5e7a148975a1f30c</guid><pubDate>Mon, 07 Dec 2026 07:03:41 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-07 15:03:41 北京时间</small></p>
+<p>Simon 发布 datasette-llm 0.3a0：拥有新的 manage-llm-models 权限的用户可在 /-/llm 页面为每个用途选择默认模型，并设置允许或禁止使用的模型。</p>
+<p>datasette.yaml 中的设置优先于页面操作；改动存储在 Datasette 内部数据库中，页面会显示谁在何时改了什么。今天 Datasette 降临节日历视频的 4 分 26 秒处有该功能演示。</p>
+<p><small>依据 Simon Willison 原文 · <a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-07 15:03:41 北京时间</small></p>
+<p>Simon 发布 datasette-llm 0.3a0：拥有新的 manage-llm-models 权限的用户可在 /-/llm 页面为每个用途选择默认模型，并设置允许或禁止使用的模型。</p>
+<p>datasette.yaml 中的设置优先于页面操作；改动存储在 Datasette 内部数据库中，页面会显示谁在何时改了什么。今天 Datasette 降临节日历视频的 4 分 26 秒处有该功能演示。</p>
+<p><small>依据 Simon Willison 原文 · <a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（9 条）</title><guid isPermaLink="false">unselected-4dde71ae97d562343055e043a34ec4b5df1b506c88ac4bf4fcaa8c9c11743281</guid><pubDate>Tue, 08 Dec 2026 01:13:20 GMT</pubDate><description><![CDATA[<p><strong>【软件工程】用纯 TypeScript 类型系统验证黎曼猜想，tsc 编译即完成校验</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 09:13:20 北京时间 · <a href="https://monk.party/news/?id=92d990962796">原文</a></small></p>
+<p><strong>【软件工程】Rust 泛型爆炸：只在类型安全边界使用泛型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 09:13:20 北京时间 · <a href="https://monk.party/news/?id=c90bbbf7f4b6">原文</a></small></p>
+<p><strong>【产业与科技发展】极客早知道：蓝色起源超 100 亿美元融资；MiniMax 开源 MFlashKV；Meta 将在英国隐藏青少年好友列表</strong><br />
+<small>极客公园-GeekPark · 2026-12-08 08:41:13 北京时间 · <a href="http://www.geekpark.net/news/375031">原文</a></small></p>
+<p><strong>【产业与科技发展】乐高开始出货 3D 打印部件：可真实工作的时钟齿轮箱</strong><br />
+<small>The Verge · 2026-12-08 08:40:03 北京时间 · <a href="https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox">原文</a></small></p>
+<p><strong>【人工智能】Instinct 接入 DoorDash：发条短信让 AI 代理下单外卖</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 08:13:30 北京时间 · <a href="https://monk.party/news/?id=2343c14ddcd1">原文</a></small></p>
+<p><strong>【思想与认知】数学家 Bessis：AI 正在终结「定理经济」，黎曼猜想或于 2027–2028 年被证明</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 08:13:30 北京时间 · <a href="https://monk.party/news/?id=188da2fdeac6">原文</a></small></p>
+<p><strong>【产业与科技发展】NASA 新罗曼空间望远镜发布首批图像</strong><br />
+<small>The Verge · 2026-12-08 07:46:01 北京时间 · <a href="https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos">原文</a></small></p>
+<p><strong>【产业与科技发展】Multiply Labs：为单个病人造药的机器人工厂</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 07:13:02 北京时间 · <a href="https://monk.party/news/?id=dc2b9aee66de">原文</a></small></p>
+<p><strong>【人工智能】英伟达 2019 年与中国的非公开协议被指帮 DeepSeek 绕开芯片限制</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 06:12:34 北京时间 · <a href="https://monk.party/news/?id=efa09eb4f9bb">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【软件工程】用纯 TypeScript 类型系统验证黎曼猜想，tsc 编译即完成校验</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 09:13:20 北京时间 · <a href="https://monk.party/news/?id=92d990962796">原文</a></small></p>
+<p><strong>【软件工程】Rust 泛型爆炸：只在类型安全边界使用泛型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 09:13:20 北京时间 · <a href="https://monk.party/news/?id=c90bbbf7f4b6">原文</a></small></p>
+<p><strong>【产业与科技发展】极客早知道：蓝色起源超 100 亿美元融资；MiniMax 开源 MFlashKV；Meta 将在英国隐藏青少年好友列表</strong><br />
+<small>极客公园-GeekPark · 2026-12-08 08:41:13 北京时间 · <a href="http://www.geekpark.net/news/375031">原文</a></small></p>
+<p><strong>【产业与科技发展】乐高开始出货 3D 打印部件：可真实工作的时钟齿轮箱</strong><br />
+<small>The Verge · 2026-12-08 08:40:03 北京时间 · <a href="https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox">原文</a></small></p>
+<p><strong>【人工智能】Instinct 接入 DoorDash：发条短信让 AI 代理下单外卖</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 08:13:30 北京时间 · <a href="https://monk.party/news/?id=2343c14ddcd1">原文</a></small></p>
+<p><strong>【思想与认知】数学家 Bessis：AI 正在终结「定理经济」，黎曼猜想或于 2027–2028 年被证明</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 08:13:30 北京时间 · <a href="https://monk.party/news/?id=188da2fdeac6">原文</a></small></p>
+<p><strong>【产业与科技发展】NASA 新罗曼空间望远镜发布首批图像</strong><br />
+<small>The Verge · 2026-12-08 07:46:01 北京时间 · <a href="https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos">原文</a></small></p>
+<p><strong>【产业与科技发展】Multiply Labs：为单个病人造药的机器人工厂</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 07:13:02 北京时间 · <a href="https://monk.party/news/?id=dc2b9aee66de">原文</a></small></p>
+<p><strong>【人工智能】英伟达 2019 年与中国的非公开协议被指帮 DeepSeek 绕开芯片限制</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 06:12:34 北京时间 · <a href="https://monk.party/news/?id=efa09eb4f9bb">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
