@@ -6748,5 +6748,101 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-08 07:13:02 北京时间 · <a href="https://monk.party/news/?id=dc2b9aee66de">原文</a></small></p>
 <p><strong>【人工智能】英伟达 2019 年与中国的非公开协议被指帮 DeepSeek 绕开芯片限制</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-08 06:12:34 北京时间 · <a href="https://monk.party/news/?id=efa09eb4f9bb">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】NeurIPS 2026 投稿破3万，研究风向转回训练</title><link>https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report</link><guid isPermaLink="false">076fd883421f6ef5d0c3084812904012fd8f5b4123020e60649afb43c5515fbc</guid><pubDate>Tue, 08 Dec 2026 05:13:16 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 13:13:16 北京时间</small></p>
+<p>Latent Space 的 NeurIPS 2026 现场报道称，本届会议在悉尼举行，主线投稿 30,709 篇，同比增长 42%。作者观察研究讨论重心转回「模型怎么造、怎么训」：扩散架构、预训练与中训练、可解释性，以及持续学习、循环 Transformer、递归智能体等方向反复出现。</p>
+<p><strong>四篇推荐论文</strong>：Finetuning with Sampling（把专家示例调整得更像模型自己会生成的内容，再做监督微调）、LeJEPA（在嵌入空间预测同一输入的不同视图，并施加高斯目标分布）、Recursive Language Models（给模型一个 REPL，让它写代码切分长输入并递归调用自己，获两位推荐人同时选中）、小米 MiMo-V2.6（可查看大规模强化学习训练的完整曲线）。</p>
+<p>会议奖项方面，Nemotron-Cascade 因「按领域分阶段做强化学习」获最佳论文奖；Sejnowski–Hinton 奖授予 2017 年的弹性权重巩固（EWC）论文。</p>
+<p><small>依据订阅源摘录，另核对 Latent Space 原文 · <a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 13:13:16 北京时间</small></p>
+<p>Latent Space 的 NeurIPS 2026 现场报道称，本届会议在悉尼举行，主线投稿 30,709 篇，同比增长 42%。作者观察研究讨论重心转回「模型怎么造、怎么训」：扩散架构、预训练与中训练、可解释性，以及持续学习、循环 Transformer、递归智能体等方向反复出现。</p>
+<p><strong>四篇推荐论文</strong>：Finetuning with Sampling（把专家示例调整得更像模型自己会生成的内容，再做监督微调）、LeJEPA（在嵌入空间预测同一输入的不同视图，并施加高斯目标分布）、Recursive Language Models（给模型一个 REPL，让它写代码切分长输入并递归调用自己，获两位推荐人同时选中）、小米 MiMo-V2.6（可查看大规模强化学习训练的完整曲线）。</p>
+<p>会议奖项方面，Nemotron-Cascade 因「按领域分阶段做强化学习」获最佳论文奖；Sejnowski–Hinton 奖授予 2017 年的弹性权重巩固（EWC）论文。</p>
+<p><small>依据订阅源摘录，另核对 Latent Space 原文 · <a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Anthropic 试验：社科研究者用 Claude Code 后新项目多 14%，论文产出没有明显增加</title><link>https://www.anthropic.com/research/social-science-rct</link><guid isPermaLink="false">71540659fabec269ab6ea9f971a819581a48edca76849d389bc38414d5abc4a4</guid><pubDate>Tue, 08 Dec 2026 05:07:44 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-08 13:07:44 北京时间</small></p>
+<p>Anthropic 12 月 7 日公布一项随机对照试验：2026 年 3 月起，向 960 名尚未使用编程智能体的量化社科研究者中的 400 人免费提供两个月 Claude Max（含 Claude Code），其余 560 人作为对照组，随后跟踪六个月。</p>
+<p><strong>结果</strong>：受试者新启动的实证研究项目比对照组多 14%，但提交或公开发表的论文没有显著增加，自动评分对其论文质量的评价与对照组持平；免费期结束后 31% 的受试者付费订阅 Claude Max，对照组为 14%。受试者在数据清洗（34% 对 25%）、分析（42% 对 35%）和稳健性检验（39% 对 28%）中使用 AI 的比例更高。</p>
+<p>研究者认为，数据可得性和写作才是产出更多论文的主要瓶颈；六个月窗口也可能不足以让被加速的项目完成发表。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 研究页 · <a href="https://www.anthropic.com/research/social-science-rct">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-08 13:07:44 北京时间</small></p>
+<p>Anthropic 12 月 7 日公布一项随机对照试验：2026 年 3 月起，向 960 名尚未使用编程智能体的量化社科研究者中的 400 人免费提供两个月 Claude Max（含 Claude Code），其余 560 人作为对照组，随后跟踪六个月。</p>
+<p><strong>结果</strong>：受试者新启动的实证研究项目比对照组多 14%，但提交或公开发表的论文没有显著增加，自动评分对其论文质量的评价与对照组持平；免费期结束后 31% 的受试者付费订阅 Claude Max，对照组为 14%。受试者在数据清洗（34% 对 25%）、分析（42% 对 35%）和稳健性检验（39% 对 28%）中使用 AI 的比例更高。</p>
+<p>研究者认为，数据可得性和写作才是产出更多论文的主要瓶颈；六个月窗口也可能不足以让被加速的项目完成发表。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 研究页 · <a href="https://www.anthropic.com/research/social-science-rct">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】笑死。。。。。</title><link>https://t.me/lover_links/10014</link><guid isPermaLink="false">ba9c48acc482bad32c64d42fbb04d42630d4275124527d2797a0bf3c8873ff4e</guid><pubDate>Tue, 08 Dec 2026 04:12:21 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 12:12:21 北京时间</small></p>
+<p>作者发布一张图片，配文「笑死。。。。。」，未提供更多上下文。按作者跟读逐篇保留条目与原文入口。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/lover_links/10014">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 12:12:21 北京时间</small></p>
+<p>作者发布一张图片，配文「笑死。。。。。」，未提供更多上下文。按作者跟读逐篇保留条目与原文入口。</p>
+<p><small>依据订阅源帖子 · <a href="https://t.me/lover_links/10014">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Agili 的 Hacker Podcast 2026-12-07：硬件设计 21 条规则、450 万行 Lean 证明与 AI 逆向 Wi-Fi 固件</title><link>https://hacker-podcast.agi.li/episode/2026-12-07</link><guid isPermaLink="false">35dc07e2e8d6b14edad081372aea9f61d847ebe489ad35dbd8ab640ba63f0f6e</guid><pubDate>Tue, 08 Dec 2026 00:25:40 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-08 08:25:40 北京时间</small></p>
+<p>本期播客整理 HN 近期讨论。除已单独覆盖的 TeamViewer CVSS 10.0 漏洞与 NSA 限制 AI 密码学研究外，新增内容主要有：</p>
+<p><strong>硬件设计 21 条规则</strong>：John Teel 的清单覆盖原理图、PCB、电源、固件与外壳，评论区逐条反驳。讨论中的具体数据包括：廉价 AMS1117 线性稳压器静态电流约 5mA，1000mAh 电池撑不过八天；10µF/6.3V X5R 陶瓷电容在 5V 下有效容量可能只剩约 3µF；直接做 AC-DC 电源的 UL/IEC 62368-1 认证费用轻松超过一万美元。</p>
+<p><strong>450 万行 Lean 证明</strong>：Bhargav Bhatt 与 János Kollár 在 IAS 页面公布约 450 万行 Lean 代码，声称证明了正特征与混合特征下的奇点消解。</p>
+<p><strong>AI 逆向的 Wi-Fi 固件</strong>：开发者发布 MediaTek MT7601U USB 无线网卡的 RAM 固件源码，目标是与 Linux 树内驱动配合；作者称大部分工作由 GPT 6.1 Sol、GPT 6.2 Sol 与 Claude Sonnet 5.5 完成，开启 LTO 的镜像为 32,808 字节。</p>
+<p>其余话题包括阿尔卑斯山离网 LoRa 链路、浏览器里的 Android 17、FF7 风格 React 组件库，以及单文件 47.4KB 的 ASCII 鹈鹕动画。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-07">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-08 08:25:40 北京时间</small></p>
+<p>本期播客整理 HN 近期讨论。除已单独覆盖的 TeamViewer CVSS 10.0 漏洞与 NSA 限制 AI 密码学研究外，新增内容主要有：</p>
+<p><strong>硬件设计 21 条规则</strong>：John Teel 的清单覆盖原理图、PCB、电源、固件与外壳，评论区逐条反驳。讨论中的具体数据包括：廉价 AMS1117 线性稳压器静态电流约 5mA，1000mAh 电池撑不过八天；10µF/6.3V X5R 陶瓷电容在 5V 下有效容量可能只剩约 3µF；直接做 AC-DC 电源的 UL/IEC 62368-1 认证费用轻松超过一万美元。</p>
+<p><strong>450 万行 Lean 证明</strong>：Bhargav Bhatt 与 János Kollár 在 IAS 页面公布约 450 万行 Lean 代码，声称证明了正特征与混合特征下的奇点消解。</p>
+<p><strong>AI 逆向的 Wi-Fi 固件</strong>：开发者发布 MediaTek MT7601U USB 无线网卡的 RAM 固件源码，目标是与 Linux 树内驱动配合；作者称大部分工作由 GPT 6.1 Sol、GPT 6.2 Sol 与 Claude Sonnet 5.5 完成，开启 LTO 的镜像为 32,808 字节。</p>
+<p>其余话题包括阿尔卑斯山离网 LoRa 链路、浏览器里的 Android 17、FF7 风格 React 组件库，以及单文件 47.4KB 的 ASCII 鹈鹕动画。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-07">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【豌豆花下猫】我分享过 2,034 个开源项目，这 10 个涨星最猛，值得收藏！</title><link>https://pythoncat.top/posts/2026-12-08-top10-open-source-projects/</link><guid isPermaLink="false">1f4e085ed7e231e3ca4a96b724fd97779c099ac9b6ed607be43d269788dc68bb</guid><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>豌豆花下猫 · 2026-12-08 08:00:00 北京时间</small></p>
+<p>作者重写 Python 潮流周刊官网时整理出「精选项目」榜：周刊已更新至第 178 期、累计分享 2,034 个开源项目，其中 10 个项目从收录至今星标增长最快。</p>
+<p><strong>榜单与倍数</strong>：Open Notebook（119→42,551，×357.6，自部署 NotebookLM 替代品）、Pathway（388→61,908，×159.6，Python 实时数据管道）、MinerU（753→84,813，×112.6，PDF 解析）、AI Hedge Fund（693→65,025，×93.8，多角色 AI 投资分析）、Xberg（119→9,663，×81.2，统一文档解析接口）、Graphiti（462→33,358，×72.2，带时间标签的 AI 记忆知识图谱）、SurfSense（243→17,416，×71.7，资料转文档、幻灯片与播客）、RealtimeSTT（145→10,269，×70.8，实时语音转写）、Ghost Downloader 3（455→24,992，×54.9，跨平台下载器）、marimo（467→23,950，×51.3，可复现 Python 笔记本）。</p>
+<p>作者也提醒：星标涨得快只说明踩中共性需求，是否适合具体场景仍要自己验证；SurfSense 背后的商业公司已于 11 月 25 日关停，项目转为个人维护。</p>
+<p><small>依据订阅源正文 · <a href="https://pythoncat.top/posts/2026-12-08-top10-open-source-projects/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>豌豆花下猫 · 2026-12-08 08:00:00 北京时间</small></p>
+<p>作者重写 Python 潮流周刊官网时整理出「精选项目」榜：周刊已更新至第 178 期、累计分享 2,034 个开源项目，其中 10 个项目从收录至今星标增长最快。</p>
+<p><strong>榜单与倍数</strong>：Open Notebook（119→42,551，×357.6，自部署 NotebookLM 替代品）、Pathway（388→61,908，×159.6，Python 实时数据管道）、MinerU（753→84,813，×112.6，PDF 解析）、AI Hedge Fund（693→65,025，×93.8，多角色 AI 投资分析）、Xberg（119→9,663，×81.2，统一文档解析接口）、Graphiti（462→33,358，×72.2，带时间标签的 AI 记忆知识图谱）、SurfSense（243→17,416，×71.7，资料转文档、幻灯片与播客）、RealtimeSTT（145→10,269，×70.8，实时语音转写）、Ghost Downloader 3（455→24,992，×54.9，跨平台下载器）、marimo（467→23,950，×51.3，可复现 Python 笔记本）。</p>
+<p>作者也提醒：星标涨得快只说明踩中共性需求，是否适合具体场景仍要自己验证；SurfSense 背后的商业公司已于 11 月 25 日关停，项目转为个人维护。</p>
+<p><small>依据订阅源正文 · <a href="https://pythoncat.top/posts/2026-12-08-top10-open-source-projects/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（13 条）</title><guid isPermaLink="false">unselected-dcad442cff34a9418d5df879bcb211d2067d4c9966d684057f83a7d6bef4de9c</guid><pubDate>Tue, 08 Dec 2026 04:17:44 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】传 MiniMax 推迟公开最新模型参数，DeepSeek 也在考虑不公开</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 12:17:44 北京时间 · <a href="https://t.me/zaihuapd/45631">原文</a></small></p>
+<p><strong>【软件工程】安全研究者用 60 小时挖出 Zoom 未修补的零日 RCE</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 12:12:13 北京时间 · <a href="https://monk.party/news/?id=8727ab5949e2">原文</a></small></p>
+<p><strong>【人工智能】开源 MDSS：让 AI 写前端时对齐现有设计系统</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-08 11:48:58 北京时间 · <a href="https://www.oschina.net/news/504129">原文</a></small></p>
+<p><strong>【人工智能】George Hotz：GPT Astra 6.2 是首个在小规模代码上超过我的模型</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-08 11:21:06 北京时间 · <a href="https://www.oschina.net/news/504125/ai-is-smarter-than-me">原文</a></small></p>
+<p><strong>【人工智能】NeDO：11 万参数的学习式布料求解器，残差低两到四个数量级</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 11:12:27 北京时间 · <a href="https://monk.party/news/?id=36b582f52c6c">原文</a></small></p>
+<p><strong>【人工智能】Qwen 4 加循环层：作者复测后撤回 +18 分结论</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 11:12:27 北京时间 · <a href="https://monk.party/news/?id=dc1107251473">原文</a></small></p>
+<p><strong>【人工智能】STEPX Neo 支持微信 A2A：个人智能体可代发消息、打电话</strong><br />
+<small>雷锋网 · 2026-12-08 11:11:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html">原文</a></small></p>
+<p><strong>【思想与认知】论文投稿前核查与返修指南：用 Word、Zotero 与 ChatGPT 做预审</strong><br />
+<small>少数派 · 2026-12-08 11:09:47 北京时间 · <a href="https://sspai.com/post/120065">原文</a></small></p>
+<p><strong>【产业与科技发展】雷鸟创新完成数亿元 C 轮融资，智能眼镜出货量破 100 万台</strong><br />
+<small>雷锋网 · 2026-12-08 11:06:00 北京时间 · <a href="https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html">原文</a></small></p>
+<p><strong>【软件工程】Wireshark 5.0.0 发布：配置档可嵌套继承</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-08 10:37:13 北京时间 · <a href="https://www.oschina.net/news/504122/wireshark-5-0-0">原文</a></small></p>
+<p><strong>【软件工程】现代密码学够快，不必再用 C 和汇编手写</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 10:12:45 北京时间 · <a href="https://monk.party/news/?id=44a46df966f5">原文</a></small></p>
+<p><strong>【产业与科技发展】Allstate 系统停摆一周，CEO 称是主动关停</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 10:12:45 北京时间 · <a href="https://monk.party/news/?id=81b7bc2ff08e">原文</a></small></p>
+<p><strong>【产业与科技发展】雷峰早报：特斯拉上海工厂第 500 万辆下线；19 名质询黄仁勋的参议员收过 Anthropic 相关捐款</strong><br />
+<small>雷锋网 · 2026-12-08 09:23:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】传 MiniMax 推迟公开最新模型参数，DeepSeek 也在考虑不公开</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 12:17:44 北京时间 · <a href="https://t.me/zaihuapd/45631">原文</a></small></p>
+<p><strong>【软件工程】安全研究者用 60 小时挖出 Zoom 未修补的零日 RCE</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 12:12:13 北京时间 · <a href="https://monk.party/news/?id=8727ab5949e2">原文</a></small></p>
+<p><strong>【人工智能】开源 MDSS：让 AI 写前端时对齐现有设计系统</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-08 11:48:58 北京时间 · <a href="https://www.oschina.net/news/504129">原文</a></small></p>
+<p><strong>【人工智能】George Hotz：GPT Astra 6.2 是首个在小规模代码上超过我的模型</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-08 11:21:06 北京时间 · <a href="https://www.oschina.net/news/504125/ai-is-smarter-than-me">原文</a></small></p>
+<p><strong>【人工智能】NeDO：11 万参数的学习式布料求解器，残差低两到四个数量级</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 11:12:27 北京时间 · <a href="https://monk.party/news/?id=36b582f52c6c">原文</a></small></p>
+<p><strong>【人工智能】Qwen 4 加循环层：作者复测后撤回 +18 分结论</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 11:12:27 北京时间 · <a href="https://monk.party/news/?id=dc1107251473">原文</a></small></p>
+<p><strong>【人工智能】STEPX Neo 支持微信 A2A：个人智能体可代发消息、打电话</strong><br />
+<small>雷锋网 · 2026-12-08 11:11:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html">原文</a></small></p>
+<p><strong>【思想与认知】论文投稿前核查与返修指南：用 Word、Zotero 与 ChatGPT 做预审</strong><br />
+<small>少数派 · 2026-12-08 11:09:47 北京时间 · <a href="https://sspai.com/post/120065">原文</a></small></p>
+<p><strong>【产业与科技发展】雷鸟创新完成数亿元 C 轮融资，智能眼镜出货量破 100 万台</strong><br />
+<small>雷锋网 · 2026-12-08 11:06:00 北京时间 · <a href="https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html">原文</a></small></p>
+<p><strong>【软件工程】Wireshark 5.0.0 发布：配置档可嵌套继承</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-08 10:37:13 北京时间 · <a href="https://www.oschina.net/news/504122/wireshark-5-0-0">原文</a></small></p>
+<p><strong>【软件工程】现代密码学够快，不必再用 C 和汇编手写</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 10:12:45 北京时间 · <a href="https://monk.party/news/?id=44a46df966f5">原文</a></small></p>
+<p><strong>【产业与科技发展】Allstate 系统停摆一周，CEO 称是主动关停</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 10:12:45 北京时间 · <a href="https://monk.party/news/?id=81b7bc2ff08e">原文</a></small></p>
+<p><strong>【产业与科技发展】雷峰早报：特斯拉上海工厂第 500 万辆下线；19 名质询黄仁勋的参议员收过 Anthropic 相关捐款</strong><br />
+<small>雷锋网 · 2026-12-08 09:23:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
