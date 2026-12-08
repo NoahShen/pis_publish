@@ -6974,5 +6974,115 @@
 <small>雷锋网 · 2026-12-08 14:37:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html">原文</a></small></p>
 <p><strong>【人工智能】nanolize：用 Agent 跨语言重写代码库，保留功能、削减结构性冗余</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-08 14:12:26 北京时间 · <a href="https://monk.party/news/?id=1a5d355e23f3">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】HashiCorp CI 系统被入侵，暂停新版本发布</title><link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</link><guid isPermaLink="false">431ffce413da0af233eceb3948b80d0df29e99bb4e8e9ba637521975178159bb</guid><pubDate>Tue, 08 Dec 2026 13:13:53 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 21:13:53 北京时间</small></p>
+<p>HashiCorp 12 月 7 日发布安全公告 <strong>HCSEC-2026-64</strong>：12 月 5 日发现 CI 系统出现可疑活动，已启动调查并采取隔离措施，正在核查软件构建、签名与分发环节的凭证是否被未授权访问。</p>
+<p>公告称，<strong>目前没有证据表明已发布的社区版或企业版产品被篡改</strong>，但作为预防措施暂停新版本发布，并列出若干 IP 与域名作为 IOC。建议用户用依赖锁文件固定 Terraform provider 版本、只从官方 Registry 获取 provider，并在调查完成前暂停自动升级。</p>
+<p><small>依据订阅源摘录，另核对 HashiCorp 安全公告 HCSEC-2026-64 · <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 21:13:53 北京时间</small></p>
+<p>HashiCorp 12 月 7 日发布安全公告 <strong>HCSEC-2026-64</strong>：12 月 5 日发现 CI 系统出现可疑活动，已启动调查并采取隔离措施，正在核查软件构建、签名与分发环节的凭证是否被未授权访问。</p>
+<p>公告称，<strong>目前没有证据表明已发布的社区版或企业版产品被篡改</strong>，但作为预防措施暂停新版本发布，并列出若干 IP 与域名作为 IOC。建议用户用依赖锁文件固定 Terraform provider 版本、只从官方 Registry 获取 provider，并在调查完成前暂停自动升级。</p>
+<p><small>依据订阅源摘录，另核对 HashiCorp 安全公告 HCSEC-2026-64 · <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】NSA 建议停用 P-256 与 Ed25519，尽快转向后量子算法</title><link>https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_TOWARD_PQC.PDF</link><guid isPermaLink="false">e1fa2ef9e01b219c0ef04c78aa4bec99955e45042a6dedb3300b957d2c57854d</guid><pubDate>Tue, 08 Dec 2026 12:13:54 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 20:13:54 北京时间</small></p>
+<p>NSA 12 月发布网络安全咨询 <strong>PP-26-4956《Immediate Actions to Push Toward Post-Quantum》</strong>，要求国家安全系统（NSS）立即加速向后量子密码迁移，先清点密钥交换、签名与证书所用算法。</p>
+<p>咨询把 <strong>DSA、P-384/P-521 之外的椭圆曲线、EdDSA、弃用的 DH 组</strong>列为 CNSA 1.0/2.0 未批准算法——按此排除法，广泛用于 TLS、SSH 的 <strong>P-256、X25519 与 Ed25519</strong> 都在清单内。过渡期可用 P-384、RSA 3072+ 或 DH 3072+，目标算法为 ML-KEM-1024 与 ML-DSA-87。要求针对 NSS，民用系统不受直接约束，但被普遍视为迁移方向的明确信号。</p>
+<p><small>依据订阅源摘录，另核对 NSA 咨询 PP-26-4956 原文 · <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_TOWARD_PQC.PDF">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 20:13:54 北京时间</small></p>
+<p>NSA 12 月发布网络安全咨询 <strong>PP-26-4956《Immediate Actions to Push Toward Post-Quantum》</strong>，要求国家安全系统（NSS）立即加速向后量子密码迁移，先清点密钥交换、签名与证书所用算法。</p>
+<p>咨询把 <strong>DSA、P-384/P-521 之外的椭圆曲线、EdDSA、弃用的 DH 组</strong>列为 CNSA 1.0/2.0 未批准算法——按此排除法，广泛用于 TLS、SSH 的 <strong>P-256、X25519 与 Ed25519</strong> 都在清单内。过渡期可用 P-384、RSA 3072+ 或 DH 3072+，目标算法为 ML-KEM-1024 与 ML-DSA-87。要求针对 NSS，民用系统不受直接约束，但被普遍视为迁移方向的明确信号。</p>
+<p><small>依据订阅源摘录，另核对 NSA 咨询 PP-26-4956 原文 · <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_TOWARD_PQC.PDF">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】纽约时报起诉 SpaceX：指 Grok 未经授权使用其文章训练并复制内容</title><link>https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</link><guid isPermaLink="false">259329fd515bc6928be12f2fa53309d4602d190526ae146e02d5c843b6b123f4</guid><pubDate>Tue, 08 Dec 2026 11:35:34 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-08 19:35:34 北京时间</small></p>
+<p>《纽约时报》周一向旧金山联邦法院起诉 SpaceX，指控其未经授权使用时报文章训练并运行 AI 聊天机器人 Grok。</p>
+<p>诉状称，SpaceX 把 Grok 宣传为新闻来源，机器人会复述或「紧密改写」时报内容；起诉书附有 Grok 逐字输出时报文章段落的例子，认为这分流了网站流量、削弱订阅需求。时报认为，如果用户不付费、不访问网站就能获取内容，许多人会这样做。</p>
+<p><small>依据 The Verge 报道 · <a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-08 19:35:34 北京时间</small></p>
+<p>《纽约时报》周一向旧金山联邦法院起诉 SpaceX，指控其未经授权使用时报文章训练并运行 AI 聊天机器人 Grok。</p>
+<p>诉状称，SpaceX 把 Grok 宣传为新闻来源，机器人会复述或「紧密改写」时报内容；起诉书附有 Grok 逐字输出时报文章段落的例子，认为这分流了网站流量、削弱订阅需求。时报认为，如果用户不付费、不访问网站就能获取内容，许多人会这样做。</p>
+<p><small>依据 The Verge 报道 · <a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】给 Coding Agent 搭「马具」：9 个让 AI 编程更可靠的模式</title><link>https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development</link><guid isPermaLink="false">3edab7149fa51d5c592a9546685e96df2a531ba5ae9a993f2972a51c9427a0bb</guid><pubDate>Tue, 08 Dec 2026 11:13:58 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 19:13:58 北京时间</small></p>
+<p>deepsense.ai 的文章把 Coding Agent 的可靠性归因于模型周围的一整套系统，而不是提示词本身：<strong>代码很便宜，人的时间与模型上下文不是</strong>。文章总结 9 个 harness 模式：把仓库整理成 Agent 可读的知识库、按需加载上下文、用验证回路兜错、为 UI 任务提供视觉反馈等。</p>
+<p>其中可操作的一例是 UI 验证：优先用 Playwright 做元素级截图对比，而不是整页截图；只问一个具体的视觉问题、限制截图驱动的重试次数，并把反复出现的视觉 bug 固化成测试或 harness 规则。</p>
+<p><small>依据订阅源摘录，另核对 deepsense.ai 原文 · <a href="https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-08 19:13:58 北京时间</small></p>
+<p>deepsense.ai 的文章把 Coding Agent 的可靠性归因于模型周围的一整套系统，而不是提示词本身：<strong>代码很便宜，人的时间与模型上下文不是</strong>。文章总结 9 个 harness 模式：把仓库整理成 Agent 可读的知识库、按需加载上下文、用验证回路兜错、为 UI 任务提供视觉反馈等。</p>
+<p>其中可操作的一例是 UI 验证：优先用 Playwright 做元素级截图对比，而不是整页截图；只问一个具体的视觉问题、限制截图驱动的重试次数，并把反复出现的视觉 bug 固化成测试或 harness 规则。</p>
+<p><small>依据订阅源摘录，另核对 deepsense.ai 原文 · <a href="https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】📄 Logo.png - 15.3 KB | 电信单线程.png - 1.5 MB | 广东电信多线程.png - 1.5 MB | 联通单线程.png - 1.5 MB | 流媒体.png - 2.4 MB | 面板.jpg - 141.8 KB ...</title><link>https://t.me/gebaopiCloud/3793</link><guid isPermaLink="false">93d65367ae9fe075c800c174f35c8283708a6d703cbf6984672013d604c162c2</guid><pubDate>Tue, 08 Dec 2026 10:35:18 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-08 18:35:18 北京时间</small></p>
+<p>作者发布 Taffy（塔菲云）机场的测评：四档月付套餐——微光 26 元/350G（限速 300M）、萤火 40 元/550G（限速 500M）、烛光 58 元/800G（限速 1000M）、辉耀 88 元/1300G（不限速），另有 266 元/1000G 的长期流量套餐。</p>
+<p>作者称该机场入口含 AWS、GCP 等公有云与 Gomami、DMIT、xTom 等中转，并提到机场已按反馈精简线路复用；同时提醒特殊时期线路多变、建议月付。本帖含推广属性，按订阅意愿保留。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3793">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-08 18:35:18 北京时间</small></p>
+<p>作者发布 Taffy（塔菲云）机场的测评：四档月付套餐——微光 26 元/350G（限速 300M）、萤火 40 元/550G（限速 500M）、烛光 58 元/800G（限速 1000M）、辉耀 88 元/1300G（不限速），另有 266 元/1000G 的长期流量套餐。</p>
+<p>作者称该机场入口含 AWS、GCP 等公有云与 Gomami、DMIT、xTom 等中转，并提到机场已按反馈精简线路复用；同时提醒特殊时期线路多变、建议月付。本帖含推广属性，按订阅意愿保留。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3793">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【云风的 BLOG】利用本地模型校对错别字</title><link>https://blog.codingnow.com/2026/12/post.html</link><guid isPermaLink="false">950d74c0c88836fd771902e6e0f5daeb1c94db02481f07f5b16e4397c123aef6</guid><pubDate>Tue, 08 Dec 2026 10:11:22 GMT</pubDate><description><![CDATA[<p><small>云风的 BLOG · 2026-12-08 18:11:22 北京时间</small></p>
+<p>作者写博客常出错别字，这次花半天用 ollama 的本地模型做了一个校对工具，做成 EditPlus 插件：用 Structured Outputs（Constrained Decoding）约束输出格式，方便脚本继续处理。</p>
+<p>实践中的两个教训：一次送整篇文本时 qwen3 容易失控，改为分段送；让模型直接给错别字位置容易出错，改为输出文本、再由脚本查找匹配推算位置。用它校对上一篇博客，找到两处笔误——「即/极」那处定位到了但没改对，另一处是多打了一个「的」。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.codingnow.com/2026/12/post.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>云风的 BLOG · 2026-12-08 18:11:22 北京时间</small></p>
+<p>作者写博客常出错别字，这次花半天用 ollama 的本地模型做了一个校对工具，做成 EditPlus 插件：用 Structured Outputs（Constrained Decoding）约束输出格式，方便脚本继续处理。</p>
+<p>实践中的两个教训：一次送整篇文本时 qwen3 容易失控，改为分段送；让模型直接给错别字位置容易出错，改为输出文本、再由脚本查找匹配推算位置。用它校对上一篇博客，找到两处笔误——「即/极」那处定位到了但没改对，另一处是多打了一个「的」。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.codingnow.com/2026/12/post.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Monk Skill：按分类浏览与搜索可复用 Agent 技能</title><link>https://t.me/lover_links/10016</link><guid isPermaLink="false">abd3ef30ba53e58ddfbace234a92f833c5c6413952de1390ebba3608d15b308f</guid><pubDate>Tue, 08 Dec 2026 10:10:43 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 18:10:43 北京时间</small></p>
+<p>作者分享 Monk Skill 的 design 分类页：一个按分类浏览与搜索 Agent 技能的站点，声称可用一条命令装进 WorkBuddy、Claude Code、ZCode 等工具。原帖只有链接，没有附加评论。</p>
+<p><small>依据订阅源帖子与站点简介 · <a href="https://t.me/lover_links/10016">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-08 18:10:43 北京时间</small></p>
+<p>作者分享 Monk Skill 的 design 分类页：一个按分类浏览与搜索 Agent 技能的站点，声称可用一条命令装进 WorkBuddy、Claude Code、ZCode 等工具。原帖只有链接，没有附加评论。</p>
+<p><small>依据订阅源帖子与站点简介 · <a href="https://t.me/lover_links/10016">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（16 条）</title><guid isPermaLink="false">unselected-ed0c99ec25d89810a5e10a4c535c306d7a38c52d40020fe76c4c1737b6792ade</guid><pubDate>Tue, 08 Dec 2026 13:42:44 GMT</pubDate><description><![CDATA[<p><strong>【宏观与社会】中国批准 2023 年以来首批对美镓出口，数量不足 1 吨</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 21:42:44 北京时间 · <a href="https://t.me/zaihuapd/45644">原文</a></small></p>
+<p><strong>【人工智能】DejaVuBench：智能体超长任务记忆不可靠，成功率随随机种子大幅波动</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 21:13:53 北京时间 · <a href="https://monk.party/news/?id=0c68acc74328">原文</a></small></p>
+<p><strong>【宏观与社会】2026 年科技反弹进入市议会：数据中心与监控摄像头引发居民抗议</strong><br />
+<small>The Verge · 2026-12-08 21:00:00 北京时间 · <a href="https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council">原文</a></small></p>
+<p><strong>【产业与科技发展】国内首个智驾险在北京试点：覆盖 L2–L4，15 家险企与 8 家车企 372 款车型</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 20:22:10 北京时间 · <a href="https://t.me/zaihuapd/45642">原文</a></small></p>
+<p><strong>【软件工程】512 字节的 JavaScript 诺基亚 RTTTL 铃声播放器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 20:13:54 北京时间 · <a href="https://monk.party/news/?id=e17d39862729">原文</a></small></p>
+<p><strong>【AI 产业】Inco 用 AI agent 实时调优推理服务，种子轮融资 4500 万美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 20:13:54 北京时间 · <a href="https://monk.party/news/?id=0d0d957bf34b">原文</a></small></p>
+<p><strong>【家庭与生活】Instagram 将在青少年与疑似性勒索账号互动时通知家长</strong><br />
+<small>The Verge · 2026-12-08 20:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts">原文</a></small></p>
+<p><strong>【产业与科技发展】2026 年笔记本市场 K 型分化：800 美元以下与 2000 美元以上两头增长</strong><br />
+<small>The Verge · 2026-12-08 20:00:00 北京时间 · <a href="https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia">原文</a></small></p>
+<p><strong>【人工智能】VSurf：单次前向从无位姿多视图重建连贯 3D 表面</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 19:13:58 北京时间 · <a href="https://monk.party/news/?id=3182632128f6">原文</a></small></p>
+<p><strong>【人工智能】雷锋网深拆 Amazon Ergo：55B 激活撬动 1.1T 参数，DSpark 解码提速近 3 倍</strong><br />
+<small>雷锋网 · 2026-12-08 18:52:00 北京时间 · <a href="https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html">原文</a></small></p>
+<p><strong>【人工智能】WorldGround3D：一句话在单张图里定位 3D 物体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 18:13:55 北京时间 · <a href="https://monk.party/news/?id=c7aeeb9ef647">原文</a></small></p>
+<p><strong>【人工智能】GigaEvo-Robotics：把失败轨迹蒸馏成可复用技能库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 18:13:55 北京时间 · <a href="https://monk.party/news/?id=9e32ff95a6a8">原文</a></small></p>
+<p><strong>【人工智能】LynnReal-Omni 2.0：导演 LLM 加扩散模型，端到端生成 1080p 长片</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 18:13:55 北京时间 · <a href="https://monk.party/news/?id=c7495a0e3df4">原文</a></small></p>
+<p><strong>【人工智能】知识编辑新解：要改的是回路，而非记忆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 18:13:55 北京时间 · <a href="https://monk.party/news/?id=e3bb89076d3e">原文</a></small></p>
+<p><strong>【产业与科技发展】极智嘉人形机器人 Gino 1 批量交付仓储场景，称 5 个月从亮相到出货</strong><br />
+<small>雷锋网 · 2026-12-08 16:13:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html">原文</a></small></p>
+<p><strong>【AI 产业】Millennium 扩大使用 OpenAI 模型：签多年协议，OpenAI 工程师与投资团队协作</strong><br />
+<small>OpenAI News · 2026-12-08 13:00:00 北京时间 · <a href="https://openai.com/index/millennium-expands-openai-access">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【宏观与社会】中国批准 2023 年以来首批对美镓出口，数量不足 1 吨</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 21:42:44 北京时间 · <a href="https://t.me/zaihuapd/45644">原文</a></small></p>
+<p><strong>【人工智能】DejaVuBench：智能体超长任务记忆不可靠，成功率随随机种子大幅波动</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 21:13:53 北京时间 · <a href="https://monk.party/news/?id=0c68acc74328">原文</a></small></p>
+<p><strong>【宏观与社会】2026 年科技反弹进入市议会：数据中心与监控摄像头引发居民抗议</strong><br />
+<small>The Verge · 2026-12-08 21:00:00 北京时间 · <a href="https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council">原文</a></small></p>
+<p><strong>【产业与科技发展】国内首个智驾险在北京试点：覆盖 L2–L4，15 家险企与 8 家车企 372 款车型</strong><br />
+<small>在花🎗️科技圈 · 2026-12-08 20:22:10 北京时间 · <a href="https://t.me/zaihuapd/45642">原文</a></small></p>
+<p><strong>【软件工程】512 字节的 JavaScript 诺基亚 RTTTL 铃声播放器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 20:13:54 北京时间 · <a href="https://monk.party/news/?id=e17d39862729">原文</a></small></p>
+<p><strong>【AI 产业】Inco 用 AI agent 实时调优推理服务，种子轮融资 4500 万美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 20:13:54 北京时间 · <a href="https://monk.party/news/?id=0d0d957bf34b">原文</a></small></p>
+<p><strong>【家庭与生活】Instagram 将在青少年与疑似性勒索账号互动时通知家长</strong><br />
+<small>The Verge · 2026-12-08 20:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts">原文</a></small></p>
+<p><strong>【产业与科技发展】2026 年笔记本市场 K 型分化：800 美元以下与 2000 美元以上两头增长</strong><br />
+<small>The Verge · 2026-12-08 20:00:00 北京时间 · <a href="https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia">原文</a></small></p>
+<p><strong>【人工智能】VSurf：单次前向从无位姿多视图重建连贯 3D 表面</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 19:13:58 北京时间 · <a href="https://monk.party/news/?id=3182632128f6">原文</a></small></p>
+<p><strong>【人工智能】雷锋网深拆 Amazon Ergo：55B 激活撬动 1.1T 参数，DSpark 解码提速近 3 倍</strong><br />
+<small>雷锋网 · 2026-12-08 18:52:00 北京时间 · <a href="https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html">原文</a></small></p>
+<p><strong>【人工智能】WorldGround3D：一句话在单张图里定位 3D 物体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 18:13:55 北京时间 · <a href="https://monk.party/news/?id=c7aeeb9ef647">原文</a></small></p>
+<p><strong>【人工智能】GigaEvo-Robotics：把失败轨迹蒸馏成可复用技能库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 18:13:55 北京时间 · <a href="https://monk.party/news/?id=9e32ff95a6a8">原文</a></small></p>
+<p><strong>【人工智能】LynnReal-Omni 2.0：导演 LLM 加扩散模型，端到端生成 1080p 长片</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 18:13:55 北京时间 · <a href="https://monk.party/news/?id=c7495a0e3df4">原文</a></small></p>
+<p><strong>【人工智能】知识编辑新解：要改的是回路，而非记忆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-08 18:13:55 北京时间 · <a href="https://monk.party/news/?id=e3bb89076d3e">原文</a></small></p>
+<p><strong>【产业与科技发展】极智嘉人形机器人 Gino 1 批量交付仓储场景，称 5 个月从亮相到出货</strong><br />
+<small>雷锋网 · 2026-12-08 16:13:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html">原文</a></small></p>
+<p><strong>【AI 产业】Millennium 扩大使用 OpenAI 模型：签多年协议，OpenAI 工程师与投资团队协作</strong><br />
+<small>OpenAI News · 2026-12-08 13:00:00 北京时间 · <a href="https://openai.com/index/millennium-expands-openai-access">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
