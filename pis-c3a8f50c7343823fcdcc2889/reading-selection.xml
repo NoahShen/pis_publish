@@ -7290,5 +7290,79 @@
 <small>小众软件 · 2026-12-08 22:08:39 北京时间 · <a href="https://www.appinn.com/strata-0-2-29/">原文</a></small></p>
 <p><strong>【人工智能】Perplexity 用 Codex 构建并加固 AI 搜索</strong><br />
 <small>OpenAI News · 2026-12-08 16:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 为 ChatGPT Dots 推出 Dotmail 独立邮箱</title><link>https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email</link><guid isPermaLink="false">c88c33a0390b578cca397a24d0069d28c17a678794c27bc9056a9dd06879b8ea</guid><pubDate>Wed, 09 Dec 2026 01:53:03 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-09 09:53:03 北京时间</small></p>
+<p>OpenAI 12 月 8 日宣布，ChatGPT 的 Dots 现在可以拥有自己的邮箱地址（个人为 @dotmail.com，工作区为 acme.dotmail.com）。用户可以给 dot 发邮件派任务、转发邮件或抄送进邮件线程，dot 从自己的邮箱回复；无需连接 Gmail 或 Outlook，也不影响用户收件箱的其他内容。</p>
+<p>邮箱目前在 ChatGPT Pro 与 Business 可用，Plus 即将推出；Enterprise 处于管理员预览期、默认关闭。每个 dot 只有一个地址且不可更改；只有账号所有者能通过邮件下指令，dot 不能主动向他人发起新邮件。</p>
+<p><small>依据在花频道转述，另核对 OpenAI 帮助中心与 MacRumors 报道 · <a href="https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-09 09:53:03 北京时间</small></p>
+<p>OpenAI 12 月 8 日宣布，ChatGPT 的 Dots 现在可以拥有自己的邮箱地址（个人为 @dotmail.com，工作区为 acme.dotmail.com）。用户可以给 dot 发邮件派任务、转发邮件或抄送进邮件线程，dot 从自己的邮箱回复；无需连接 Gmail 或 Outlook，也不影响用户收件箱的其他内容。</p>
+<p>邮箱目前在 ChatGPT Pro 与 Business 可用，Plus 即将推出；Enterprise 处于管理员预览期、默认关闭。每个 dot 只有一个地址且不可更改；只有账号所有者能通过邮件下指令，dot 不能主动向他人发起新邮件。</p>
+<p><small>依据在花频道转述，另核对 OpenAI 帮助中心与 MacRumors 报道 · <a href="https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Nano Banana 3 更新：支持透明背景，多轮精细调节不产生额外细节漂移</title><link>https://t.me/lover_links/10018</link><guid isPermaLink="false">1f1178eaf33db3c7536e24e2846ffc9622786ee250716844b23fe1b88a65d0b6</guid><pubDate>Wed, 09 Dec 2026 01:51:07 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 09:51:07 北京时间</small></p>
+<p>作者转发 #Update #Gemini 消息：Nano Banana 3 现已发布，支持透明背景，并宣称多轮对图片的精细调节不产生额外的细节漂移；现已开始在 Gemini App 和 Antigravity 灰度推送。</p>
+<p><small>依据订阅源摘录（转发内容，保留来源边界） · <a href="https://t.me/lover_links/10018">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 09:51:07 北京时间</small></p>
+<p>作者转发 #Update #Gemini 消息：Nano Banana 3 现已发布，支持透明背景，并宣称多轮对图片的精细调节不产生额外的细节漂移；现已开始在 Gemini App 和 Antigravity 灰度推送。</p>
+<p><small>依据订阅源摘录（转发内容，保留来源边界） · <a href="https://t.me/lover_links/10018">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Meta 发布 Muse Ember 1.1：每任务成本约减半，取消长上下文溢价</title><link>https://research.meta.ai/blog/muse-ember-1-1</link><guid isPermaLink="false">47b463c6ba12dd2de54cd0114b26d21cb40143e25225e614ee460ee2f8f2b651</guid><pubDate>Wed, 09 Dec 2026 00:00:18 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-09 08:00:18 北京时间</small></p>
+<p>Meta 12 月 8 日发布 Muse Ember 1.1，定位其最小、最省成本的多模态模型，面向高频 agent 工作流：官方称其在多步工具调用、编程子任务与长文档／图像细节理解上更强，适合作子代理——由更大的 Muse Wonder 规划，Muse Ember 承担高频执行。</p>
+<p>据 Meta 公布的 Artificial Analysis 数据，Muse Ember 1.1 每任务成本 0.077 美元、综合分 40.8，Muse Ember 1.0 为 0.116 美元、34.2 分；官方称整体每任务成本约为上一代一半。效率上，256K 上下文每生成 token 成本约等于 1.0 的 48K；缓存输入读取降价 50%，新输入与输出 token 降价 30%，并取消长上下文溢价。</p>
+<p>发布当日起在 Muse Code 与 Meta Model API 免费至 12 月 15 日，之后按输入每百万 token 0.07 美元、输出每百万 token 0.35 美元计费；也可通过 Google Cloud、Cloudflare、Oracle、OpenCode、OpenRouter、Vercel 与 Box 使用。</p>
+<p><small>依据 AIHOT 日报线索，另核对 Meta 研究博客 · <a href="https://research.meta.ai/blog/muse-ember-1-1">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-09 08:00:18 北京时间</small></p>
+<p>Meta 12 月 8 日发布 Muse Ember 1.1，定位其最小、最省成本的多模态模型，面向高频 agent 工作流：官方称其在多步工具调用、编程子任务与长文档／图像细节理解上更强，适合作子代理——由更大的 Muse Wonder 规划，Muse Ember 承担高频执行。</p>
+<p>据 Meta 公布的 Artificial Analysis 数据，Muse Ember 1.1 每任务成本 0.077 美元、综合分 40.8，Muse Ember 1.0 为 0.116 美元、34.2 分；官方称整体每任务成本约为上一代一半。效率上，256K 上下文每生成 token 成本约等于 1.0 的 48K；缓存输入读取降价 50%，新输入与输出 token 降价 30%，并取消长上下文溢价。</p>
+<p>发布当日起在 Muse Code 与 Meta Model API 免费至 12 月 15 日，之后按输入每百万 token 0.07 美元、输出每百万 token 0.35 美元计费；也可通过 Google Cloud、Cloudflare、Oracle、OpenCode、OpenRouter、Vercel 与 Box 使用。</p>
+<p><small>依据 AIHOT 日报线索，另核对 Meta 研究博客 · <a href="https://research.meta.ai/blog/muse-ember-1-1">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Datasette JSON API（Datasette 降临节日历第 8 天）</title><link>https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</link><guid isPermaLink="false">12cab3eea209abc53cd80fadbbfedb4deb767c57cd0223d8b5af3e125e314329</guid><pubDate>Tue, 08 Dec 2026 23:58:28 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-09 07:58:28 北京时间</small></p>
+<p>Simon 发布视频介绍 Datasette 1.0 alpha 的 JSON API：既能读取也能修改数据，修改数据必须先有 API key。他演示了新的 API key 创建界面，可按账号的全部或部分权限生成密钥，让 key 代表用户执行有限操作。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-09 07:58:28 北京时间</small></p>
+<p>Simon 发布视频介绍 Datasette 1.0 alpha 的 JSON API：既能读取也能修改数据，修改数据必须先有 API key。他演示了新的 API key 创建界面，可按账号的全部或部分权限生成密钥，让 key 代表用户执行有限操作。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Earshot：留在设备上的语音转写</title><link>https://simonwillison.net/2026/Dec/8/earshot/</link><guid isPermaLink="false">ceaa4f8f4af442a9c87232dd89c7d67225e37fc9c518825c0ff68965d20d43da</guid><pubDate>Tue, 08 Dec 2026 22:38:00 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-09 06:38:00 北京时间</small></p>
+<p>Simon 此前写过 Cohere Transcript 2 Nano（933MB）在 Mac 上做实时转写；Robert Wittams 用 Opus 5.5 协助把模型移植到 ONNX 并量化为 4 位，体积压到约 290MB，并让它在浏览器里跑起来。Simon 在 iPhone 的 Mobile Safari 上打开 Hugging Face Spaces 演示，成功完成了实时转写。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/8/earshot/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-09 06:38:00 北京时间</small></p>
+<p>Simon 此前写过 Cohere Transcript 2 Nano（933MB）在 Mac 上做实时转写；Robert Wittams 用 Opus 5.5 协助把模型移植到 ONNX 并量化为 4 位，体积压到约 290MB，并让它在浏览器里跑起来。Simon 在 iPhone 的 Mobile Safari 上打开 Hugging Face Spaces 演示，成功完成了实时转写。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/8/earshot/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（11 条）</title><guid isPermaLink="false">unselected-f85b0ab36b8b41315289b0b9450552336b4db6db0772424c2ec8ff1a8eab3044</guid><pubDate>Wed, 09 Dec 2026 01:12:46 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】PaperAvocado：用 SVG 生成论文方法图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 09:12:46 北京时间 · <a href="https://monk.party/news/?id=6e005bd7494d">原文</a></small></p>
+<p><strong>【软件工程】rustc 接入 TPDE 后端，debug 编译快 10-20 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 09:12:46 北京时间 · <a href="https://monk.party/news/?id=a2897c0d55fc">原文</a></small></p>
+<p><strong>【产业与科技发展】亚马逊、微软、谷歌的 IPv4 地址数量超过美国军方</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 09:12:46 北京时间 · <a href="https://monk.party/news/?id=5f62545c4534">原文</a></small></p>
+<p><strong>【人工智能】视觉生成测试时扩展：深度、广度怎么选？</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 09:12:46 北京时间 · <a href="https://monk.party/news/?id=ba09a96dda7d">原文</a></small></p>
+<p><strong>【软件工程】Cloudflare CLI（cf）1.0 发布，统一 2900+ 命令</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 08:12:26 北京时间 · <a href="https://monk.party/news/?id=5398bfdf337a">原文</a></small></p>
+<p><strong>【人工智能】LoopViM：用循环视觉记忆做迭代推理的 Transformer</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 08:12:26 北京时间 · <a href="https://monk.party/news/?id=516aa2456ed7">原文</a></small></p>
+<p><strong>【产业与科技发展】字节调整组织架构：CEO 梁汝波兼任大模型负责人</strong><br />
+<small>极客公园-GeekPark · 2026-12-09 07:48:38 北京时间 · <a href="http://www.geekpark.net/news/375087">原文</a></small></p>
+<p><strong>【产业与科技发展】Skydance 联席 CEO 称观众规模可与 YouTube 竞争</strong><br />
+<small>The Verge · 2026-12-09 06:37:20 北京时间 · <a href="https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube">原文</a></small></p>
+<p><strong>【软件工程】Intel 8087 的对数算法：CORDIC 加有理多项式逼近</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 06:13:51 北京时间 · <a href="https://monk.party/news/?id=c82f8c3eaadf">原文</a></small></p>
+<p><strong>【软件工程】OCaml 编译器自举如何验证：防范「信任信任」后门</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 06:13:51 北京时间 · <a href="https://monk.party/news/?id=5b853e8b8852">原文</a></small></p>
+<p><strong>【软件工程】Termexo v0.21.8 发布，新增终端双视图与 Codex 主会话恢复</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 01:46:55 北京时间 · <a href="https://www.oschina.net/news/504147">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】PaperAvocado：用 SVG 生成论文方法图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 09:12:46 北京时间 · <a href="https://monk.party/news/?id=6e005bd7494d">原文</a></small></p>
+<p><strong>【软件工程】rustc 接入 TPDE 后端，debug 编译快 10-20 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 09:12:46 北京时间 · <a href="https://monk.party/news/?id=a2897c0d55fc">原文</a></small></p>
+<p><strong>【产业与科技发展】亚马逊、微软、谷歌的 IPv4 地址数量超过美国军方</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 09:12:46 北京时间 · <a href="https://monk.party/news/?id=5f62545c4534">原文</a></small></p>
+<p><strong>【人工智能】视觉生成测试时扩展：深度、广度怎么选？</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 09:12:46 北京时间 · <a href="https://monk.party/news/?id=ba09a96dda7d">原文</a></small></p>
+<p><strong>【软件工程】Cloudflare CLI（cf）1.0 发布，统一 2900+ 命令</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 08:12:26 北京时间 · <a href="https://monk.party/news/?id=5398bfdf337a">原文</a></small></p>
+<p><strong>【人工智能】LoopViM：用循环视觉记忆做迭代推理的 Transformer</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 08:12:26 北京时间 · <a href="https://monk.party/news/?id=516aa2456ed7">原文</a></small></p>
+<p><strong>【产业与科技发展】字节调整组织架构：CEO 梁汝波兼任大模型负责人</strong><br />
+<small>极客公园-GeekPark · 2026-12-09 07:48:38 北京时间 · <a href="http://www.geekpark.net/news/375087">原文</a></small></p>
+<p><strong>【产业与科技发展】Skydance 联席 CEO 称观众规模可与 YouTube 竞争</strong><br />
+<small>The Verge · 2026-12-09 06:37:20 北京时间 · <a href="https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube">原文</a></small></p>
+<p><strong>【软件工程】Intel 8087 的对数算法：CORDIC 加有理多项式逼近</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 06:13:51 北京时间 · <a href="https://monk.party/news/?id=c82f8c3eaadf">原文</a></small></p>
+<p><strong>【软件工程】OCaml 编译器自举如何验证：防范「信任信任」后门</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 06:13:51 北京时间 · <a href="https://monk.party/news/?id=5b853e8b8852">原文</a></small></p>
+<p><strong>【软件工程】Termexo v0.21.8 发布，新增终端双视图与 Codex 主会话恢复</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 01:46:55 北京时间 · <a href="https://www.oschina.net/news/504147">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
