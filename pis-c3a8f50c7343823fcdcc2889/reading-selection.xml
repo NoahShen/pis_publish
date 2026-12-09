@@ -7505,5 +7505,169 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-09 10:12:59 北京时间 · <a href="https://monk.party/news/?id=507ab6d99ccb">原文</a></small></p>
 <p><strong>【思想与认知】Agili 的 Hacker Podcast 2026-12-08：一场关于「AI 使用算不算技能」的讨论</strong><br />
 <small>Hacker News 每日播报 · 2026-12-09 07:57:47 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-08">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】谷歌邮箱养了一批，一段时间了，开放出来。</title><link>https://t.me/lover_links/10022</link><guid isPermaLink="false">cbe9951770726e44c3e578dadd4e7c23665cdbabc7e139276949d8f99057cde8</guid><pubDate>Wed, 09 Dec 2026 08:18:57 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 16:18:57 北京时间</small></p>
+<p>作者称自己养了一批谷歌邮箱、已有一段时间，现开放出来；帖中链接指向 Monk 账号商店，页面说明提供 Apple ID 与 Gmail 账号，支付宝付款后自动交付，并附使用说明与订单售后入口。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10022">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 16:18:57 北京时间</small></p>
+<p>作者称自己养了一批谷歌邮箱、已有一段时间，现开放出来；帖中链接指向 Monk 账号商店，页面说明提供 Apple ID 与 Gmail 账号，支付宝付款后自动交付，并附使用说明与订单售后入口。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10022">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】蚂蚁发布 LingDT-Decision-Fast-1.0，决策与信息抽取模型</title><link>https://www.oschina.net/news/504162</link><guid isPermaLink="false">2d71f780ce8f4954f1dfbf175fc155066b6c205e7155d9c8d45b32cbc8ae0177</guid><pubDate>Wed, 09 Dec 2026 08:13:32 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-09 16:13:32 北京时间</small></p>
+<p>蚂蚁数科 12 月发布 LingDT-Decision-Fast-1.0，针对 Agent 任务中高频判断与信息抽取的延迟问题：模型基于百灵 Ling-3.0-tiny（7.9B 总参数、每 token 激活 1.3B，3:1 交替堆叠 KDA 与 Gated MLA 的混合线性注意力加稀疏 MoE）后训练，用非自回归任务头直接预测候选结果或原文片段，不再逐 token 生成自然语言，也省掉后续解析步骤。</p>
+<p>它处理四类任务：二元判断、单选、评分与原生信息抽取。官方评测称：十项信息抽取评测宏平均 66.11%，九个参评模型中第一，比第二名 Scaledown-Extract 高 19.40 个百分点；十五项基准的单选准确率 85.56%，高于 Jev 1.13.0；相比上一代 LingDT-Decision-1.0-4B，单选请求吞吐最高提升 183%，单次判断从 100ms 降到 40ms。</p>
+<p>模型已开源，上线 OpenRouter 和蚂蚁数科 DTMaaS，可限时免费体验；Decisions API 提供 Noul、Choice、Score 三类能力，Extractions API 提供 Extraction。</p>
+<p><small>依据开源中国报道 · <a href="https://www.oschina.net/news/504162">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-09 16:13:32 北京时间</small></p>
+<p>蚂蚁数科 12 月发布 LingDT-Decision-Fast-1.0，针对 Agent 任务中高频判断与信息抽取的延迟问题：模型基于百灵 Ling-3.0-tiny（7.9B 总参数、每 token 激活 1.3B，3:1 交替堆叠 KDA 与 Gated MLA 的混合线性注意力加稀疏 MoE）后训练，用非自回归任务头直接预测候选结果或原文片段，不再逐 token 生成自然语言，也省掉后续解析步骤。</p>
+<p>它处理四类任务：二元判断、单选、评分与原生信息抽取。官方评测称：十项信息抽取评测宏平均 66.11%，九个参评模型中第一，比第二名 Scaledown-Extract 高 19.40 个百分点；十五项基准的单选准确率 85.56%，高于 Jev 1.13.0；相比上一代 LingDT-Decision-1.0-4B，单选请求吞吐最高提升 183%，单次判断从 100ms 降到 40ms。</p>
+<p>模型已开源，上线 OpenRouter 和蚂蚁数科 DTMaaS，可限时免费体验；Decisions API 提供 Noul、Choice、Score 三类能力，Extractions API 提供 Extraction。</p>
+<p><small>依据开源中国报道 · <a href="https://www.oschina.net/news/504162">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开源软件】撑起互联网的人</title><link>https://www.appinn.com/holding-up-the-internet/</link><guid isPermaLink="false">0b08e2ba4c29daffe87ffa338faebf1460a82051fa530c9852a59853b11ea4af</guid><pubDate>Wed, 09 Dec 2026 07:37:24 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-09 15:37:24 北京时间</small></p>
+<p>小众软件翻译 Data Drop 的可视化报道：40 亿部手机读取时区依赖同一份数据库，而支撑互联网的一批基础组件往往只有一两个人持续维护。统计的 23 个项目里，有 11 个在一年内提交超过 10 次的人只有一到两个。</p>
+<p>文中列举的具体案例：tzdb 由 Paul Eggert 与 Tim Parenti 两人维护，各地时区与夏令时规则靠志愿者在邮件列表核对后写入；zlib 由 Mark Adler 等两人维护，压缩与解压分别出自两人之手；libjpeg-turbo 98% 的提交来自 D. R. Commander，2023 年时项目通用经费每月只够支付 8 到 10 小时工作；SQLite 有 3 人达到持续提交门槛；bash 长期由 Chet Ramey 一人维护，Shellshock 漏洞的相关代码在引入 25 年后才曝光；sudo 从 2008 到 2018 年的 5,409 次更改有 5,408 次出自 Todd C. Miller，2026 年 Jump Trading 开始按月捐款，12 月为 4,167 美元。</p>
+<p>其余案例包括 XZ（Lasse Collin，2025 年 97% 提交；Jia Tan 后门事件后维护又落回一人）、libxml2（Nick Wellnhofer 2025 年底卸任，由 Daniel Garcia Moreno 接手大部分提交）、core-js（约 95% 提交来自 Denis Pushkarev）、curl（Daniel Stenberg 全职维护，11 人达到持续提交门槛，其他贡献者新增代码行数已超过他）。</p>
+<p>文章结尾提出的问题是：这些已是全世界共用的基础设施，维护者总有一天会退休，之后该怎么办。</p>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/holding-up-the-internet/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-09 15:37:24 北京时间</small></p>
+<p>小众软件翻译 Data Drop 的可视化报道：40 亿部手机读取时区依赖同一份数据库，而支撑互联网的一批基础组件往往只有一两个人持续维护。统计的 23 个项目里，有 11 个在一年内提交超过 10 次的人只有一到两个。</p>
+<p>文中列举的具体案例：tzdb 由 Paul Eggert 与 Tim Parenti 两人维护，各地时区与夏令时规则靠志愿者在邮件列表核对后写入；zlib 由 Mark Adler 等两人维护，压缩与解压分别出自两人之手；libjpeg-turbo 98% 的提交来自 D. R. Commander，2023 年时项目通用经费每月只够支付 8 到 10 小时工作；SQLite 有 3 人达到持续提交门槛；bash 长期由 Chet Ramey 一人维护，Shellshock 漏洞的相关代码在引入 25 年后才曝光；sudo 从 2008 到 2018 年的 5,409 次更改有 5,408 次出自 Todd C. Miller，2026 年 Jump Trading 开始按月捐款，12 月为 4,167 美元。</p>
+<p>其余案例包括 XZ（Lasse Collin，2025 年 97% 提交；Jia Tan 后门事件后维护又落回一人）、libxml2（Nick Wellnhofer 2025 年底卸任，由 Daniel Garcia Moreno 接手大部分提交）、core-js（约 95% 提交来自 Denis Pushkarev）、curl（Daniel Stenberg 全职维护，11 人达到持续提交门槛，其他贡献者新增代码行数已超过他）。</p>
+<p>文章结尾提出的问题是：这些已是全世界共用的基础设施，维护者总有一天会退休，之后该怎么办。</p>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/holding-up-the-internet/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette 1.0a48</title><link>https://simonwillison.net/2026/Dec/9/datasette/</link><guid isPermaLink="false">b14d6c72443ff2f69c48b55fc3e5a11504da78be3ae24bb69a5e963dee14e0a0</guid><pubDate>Wed, 09 Dec 2026 05:52:48 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-09 13:52:48 北京时间</small></p>
+<p>datasette 1.0a48 是 alpha 系列的一次较大功能更新，主要变化：</p>
+<ul><li>新的表筛选表单，支持对外键和常见值做自动补全搜索；</li><li>受限 API token 的创建界面重做；</li><li>拥有 trust-query 权限的用户可直接在网页界面创建可信存储查询（此前只能在静态配置文件中创建）；</li><li>可把一个或多个 CSV/TSV/JSON 文件拖到数据库页面直接导入，或拖到表上追加数据；</li><li>可配置允许特定域名列表发起 CORS 请求。</li></ul>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/datasette/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-09 13:52:48 北京时间</small></p>
+<p>datasette 1.0a48 是 alpha 系列的一次较大功能更新，主要变化：</p>
+<ul><li>新的表筛选表单，支持对外键和常见值做自动补全搜索；</li><li>受限 API token 的创建界面重做；</li><li>拥有 trust-query 权限的用户可直接在网页界面创建可信存储查询（此前只能在静态配置文件中创建）；</li><li>可把一个或多个 CSV/TSV/JSON 文件拖到数据库页面直接导入，或拖到表上追加数据；</li><li>可配置允许特定域名列表发起 CORS 请求。</li></ul>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/datasette/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】阿里巴巴成立企业AI事业部 陈宇森领衔</title><link>https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html</link><guid isPermaLink="false">b5ab4c307adad1151dba6a683a14f308b0d74e6bdbb08d58a144afcad6492146</guid><pubDate>Wed, 09 Dec 2026 04:14:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-09 12:14:00 北京时间</small></p>
+<p>12 月 9 日，阿里巴巴宣布在 ATH 成立企业 AI 事业部（Enterprise AI），整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品，面向企业客户的 AI 业务升级提供统一解决方案。企业 AI 事业部由陈宇森整体统筹业务，丁宇、朋新宇向陈宇森汇报。</p>
+<p>组织安排上，丁宇负责千问办公和 Qoder 的产研工作，同时在技术线上向集团 CTO 吴泽明汇报；朋新宇在原有职责基础上，负责组建企业 AI 事业部新的技术服务团队。</p>
+<p>阿里方面给出的理由是：随着大模型在 Coding 和 Agent 能力上的突破，传统独立软件形态正迎来根本性变革，软件之间的边界加速消融，企业级工作流正被多智能体协同全面重构，因此需要整合业务、革新产品和服务模式。</p>
+<p><small>依据雷锋网报道 · <a href="https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-09 12:14:00 北京时间</small></p>
+<p>12 月 9 日，阿里巴巴宣布在 ATH 成立企业 AI 事业部（Enterprise AI），整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品，面向企业客户的 AI 业务升级提供统一解决方案。企业 AI 事业部由陈宇森整体统筹业务，丁宇、朋新宇向陈宇森汇报。</p>
+<p>组织安排上，丁宇负责千问办公和 Qoder 的产研工作，同时在技术线上向集团 CTO 吴泽明汇报；朋新宇在原有职责基础上，负责组建企业 AI 事业部新的技术服务团队。</p>
+<p>阿里方面给出的理由是：随着大模型在 Coding 和 Agent 能力上的突破，传统独立软件形态正迎来根本性变革，软件之间的边界加速消融，企业级工作流正被多智能体协同全面重构，因此需要整合业务、革新产品和服务模式。</p>
+<p><small>依据雷锋网报道 · <a href="https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【构建我的被动收入】用 AI Agent 造一台 4 位红石计算机</title><link>https://www.bmpi.dev/dev/redstone-computer-museum/</link><guid isPermaLink="false">279de6ef7bea137ca0b3b150362fc42001587ddca5a3eeb25218c39364d64b58</guid><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>构建我的被动收入 · 2026-12-09 08:00:00 北京时间</small></p>
+<p>作者在 MinePilot 里做了一个没有容错余地的实验：不用任何 Mod、命令方块或数据包逻辑，只用原版红石火把、中继器和红石粉，让不同 Agent 分工造出一台能存储程序、支持循环和条件跳转的 4 位红石计算机，并封装成普通玩家下载存档就能走进去操作的博物馆，最终体量约 28.6 万格。</p>
+<p>做法是五个自底向上的阶段，每级验证通过后冻结成只读模块：先定 12 位指令集规格与 Python 参考模型作为唯一判据；再在无状态 4 位 ALU 上穷举 2,048 种输入组合；接着做单层存储程序 CPU、空间折叠与外设桥接、步入式博物馆封装。Codex、Gemini Carbon/Hydrogen 与独立审阅 Agent 按特长分工。</p>
+<p>几个具体数字：ALU 约 4.7 万格；CPU 平铺时约 19.2 万格、横跨 500 个区块，四层折叠后约 7.5 万格、90 个区块（缩减 82%），单条指令周期从 39.4 秒降到 32.1 秒；双位十进制七段数码管显示 00–15。</p>
+<p>作者把三维红石最常见的四类物理错误与基于 Tarjan SCC 的非时钟环路检测写成静态检查脚本，0.2 秒内查出 9 处断路与 1 处串扰，不必每次启动 Java 服务端。文章的核心判断是：规模一旦到几十万个有状态组件，靠一段长提示词一次生成行不通，只能分阶段用可执行参考模型验证、再把慢测试固化成毫秒级静态检查。</p>
+<p><small>依据博客全文 · <a href="https://www.bmpi.dev/dev/redstone-computer-museum/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>构建我的被动收入 · 2026-12-09 08:00:00 北京时间</small></p>
+<p>作者在 MinePilot 里做了一个没有容错余地的实验：不用任何 Mod、命令方块或数据包逻辑，只用原版红石火把、中继器和红石粉，让不同 Agent 分工造出一台能存储程序、支持循环和条件跳转的 4 位红石计算机，并封装成普通玩家下载存档就能走进去操作的博物馆，最终体量约 28.6 万格。</p>
+<p>做法是五个自底向上的阶段，每级验证通过后冻结成只读模块：先定 12 位指令集规格与 Python 参考模型作为唯一判据；再在无状态 4 位 ALU 上穷举 2,048 种输入组合；接着做单层存储程序 CPU、空间折叠与外设桥接、步入式博物馆封装。Codex、Gemini Carbon/Hydrogen 与独立审阅 Agent 按特长分工。</p>
+<p>几个具体数字：ALU 约 4.7 万格；CPU 平铺时约 19.2 万格、横跨 500 个区块，四层折叠后约 7.5 万格、90 个区块（缩减 82%），单条指令周期从 39.4 秒降到 32.1 秒；双位十进制七段数码管显示 00–15。</p>
+<p>作者把三维红石最常见的四类物理错误与基于 Tarjan SCC 的非时钟环路检测写成静态检查脚本，0.2 秒内查出 9 处断路与 1 处串扰，不必每次启动 Java 服务端。文章的核心判断是：规模一旦到几十万个有状态组件，靠一段长提示词一次生成行不通，只能分阶段用可执行参考模型验证、再把慢测试固化成毫秒级静态检查。</p>
+<p><small>依据博客全文 · <a href="https://www.bmpi.dev/dev/redstone-computer-museum/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette 0.65.7</title><link>https://simonwillison.net/2026/Dec/8/datasette/</link><guid isPermaLink="false">6ad367680ade36da642731c8e81633147924f99f876cde08a5d64c507d41a666</guid><pubDate>Tue, 08 Dec 2026 03:34:43 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-08 11:34:43 北京时间</small></p>
+<p>datasette 0.65.7 是一个小版本修复：修掉了向非写入型 canned query 发 POST 请求时触发的异常（#3172）。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/8/datasette/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-08 11:34:43 北京时间</small></p>
+<p>datasette 0.65.7 是一个小版本修复：修掉了向非写入型 canned query 发 POST 请求时触发的异常（#3172）。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/8/datasette/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（27 条）</title><guid isPermaLink="false">unselected-389784f81d923db318c2800c5f44d8e1fc23b27ff393607c50487a5fdb732c81</guid><pubDate>Wed, 09 Dec 2026 09:50:10 GMT</pubDate><description><![CDATA[<p><strong>【开源软件】OpenWrt 缩短安全支持期，下个大版本发布即停止支持旧版</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 17:50:10 北京时间 · <a href="https://t.me/zaihuapd/45664">原文</a></small></p>
+<p><strong>【软件工程】据传安卓虚拟定位工具 Fake Location 暗藏远程执行命令</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 17:03:20 北京时间 · <a href="https://t.me/zaihuapd/45663">原文</a></small></p>
+<p><strong>【产业与科技发展】Spotify 裁员约 400 人，占全球员工 5%</strong><br />
+<small>The Verge · 2026-12-09 17:03:19 北京时间 · <a href="https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce">原文</a></small></p>
+<p><strong>【人工智能】Anthropic 今年至少九次就针对高管和员工的威胁报警，五起出自与 Claude 的对话</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 16:20:01 北京时间 · <a href="https://t.me/zaihuapd/45662">原文</a></small></p>
+<p><strong>【开发工具】Termi：给编程 Agent 用的 macOS 终端</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=c580559a7bc6">原文</a></small></p>
+<p><strong>【人工智能】FireAnt：让手机智能体走 API 而非截图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=642413a7ad8f">原文</a></small></p>
+<p><strong>【AI 应用】Trove 上线职业可见度报告：AI 眼中的你</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=05cb5c057b93">原文</a></small></p>
+<p><strong>【人工智能】FORGE-Bench：工业视频生成的功能保真度基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=b34e9e781b27">原文</a></small></p>
+<p><strong>【开发工具】Doan：让 Agent 先画设计稿再写代码</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=ea3d6037c106">原文</a></small></p>
+<p><strong>【大模型】MiniMax 自研新一代稀疏注意力架构 MSA2：16 个测试点吞吐均高于 MSA</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 15:32:34 北京时间 · <a href="https://www.oschina.net/news/504160/minimax-msa2">原文</a></small></p>
+<p><strong>【人工智能】MetroMesh：稀疏航拍图生成城市级三维网格</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=f59d2a2a2a59">原文</a></small></p>
+<p><strong>【软件工程】Ed448：曲线安全强度下调后的新选择</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=ca1b533bc20c">原文</a></small></p>
+<p><strong>【人工智能】DreamLite2：手机端 1.93 秒生成 1024 图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=1ece27b2ab10">原文</a></small></p>
+<p><strong>【人工智能】JanusWorld：让世界生成器自己当记忆库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=38d020296d41">原文</a></small></p>
+<p><strong>【人工智能】Q-Filtered Decoding：只改坏答案，保留模型强项</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=2679f3d7764f">原文</a></small></p>
+<p><strong>【开源软件】一个人 4 天从零设计出开源网络交换芯片</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=15941f8b5516">原文</a></small></p>
+<p><strong>【软件工程】免费电子书网站「古腾堡」恢复访问，曾被“Claude kiddies”攻击导致下线</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 15:07:54 北京时间 · <a href="https://www.oschina.net/news/504158/project-gutenberg-stuck-offline-by-claude-kiddies">原文</a></small></p>
+<p><strong>【制度与治理】工信部征求意见：电车碰撞后 60 分钟内电池不应爆炸起火</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 14:35:52 北京时间 · <a href="https://t.me/zaihuapd/45659">原文</a></small></p>
+<p><strong>【开源软件】开源 MOM/MES 底座 SmartMOM 发布 1.2.0：覆盖 ISA-95 四大运营</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 14:24:17 北京时间 · <a href="https://www.oschina.net/news/504155">原文</a></small></p>
+<p><strong>【开源软件】Linux 基金会成立「太空级 Linux」基金会</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 14:14:58 北京时间 · <a href="https://www.oschina.net/news/504154/linux-foundation-launches-space-grade-linux-foundation">原文</a></small></p>
+<p><strong>【人工智能】OSCP：用有序状态变化预测提升 Agent 强化学习效率</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=528abcb63e61">原文</a></small></p>
+<p><strong>【人工智能】世界模型需要什么记忆？压缩与选历史各有短板</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=7a8defba728e">原文</a></small></p>
+<p><strong>【人工智能】RiboLoop：循环复用层、参数少还可解释的 RNA 基础模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=8b560a012b10">原文</a></small></p>
+<p><strong>【开源软件】Daemonless：165 个原生 FreeBSD OCI 容器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=d33281248edf">原文</a></small></p>
+<p><strong>【人工智能】VHA：让自回归视频生成省一半显存、快两倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=a952c932a802">原文</a></small></p>
+<p><strong>【思想与认知】不是「用 AI 改造一切」，而是「为 AI 改造一切」</strong><br />
+<small>极客公园-GeekPark · 2026-12-09 14:02:00 北京时间 · <a href="http://www.geekpark.net/news/375115">原文</a></small></p>
+<p><strong>【产业与科技发展】雷锋网早报：奥迪拟再裁 1.25 万人；台积电、三星暂停部分中国客户车规芯片项目</strong><br />
+<small>雷锋网 · 2026-12-09 13:59:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【开源软件】OpenWrt 缩短安全支持期，下个大版本发布即停止支持旧版</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 17:50:10 北京时间 · <a href="https://t.me/zaihuapd/45664">原文</a></small></p>
+<p><strong>【软件工程】据传安卓虚拟定位工具 Fake Location 暗藏远程执行命令</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 17:03:20 北京时间 · <a href="https://t.me/zaihuapd/45663">原文</a></small></p>
+<p><strong>【产业与科技发展】Spotify 裁员约 400 人，占全球员工 5%</strong><br />
+<small>The Verge · 2026-12-09 17:03:19 北京时间 · <a href="https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce">原文</a></small></p>
+<p><strong>【人工智能】Anthropic 今年至少九次就针对高管和员工的威胁报警，五起出自与 Claude 的对话</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 16:20:01 北京时间 · <a href="https://t.me/zaihuapd/45662">原文</a></small></p>
+<p><strong>【开发工具】Termi：给编程 Agent 用的 macOS 终端</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=c580559a7bc6">原文</a></small></p>
+<p><strong>【人工智能】FireAnt：让手机智能体走 API 而非截图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=642413a7ad8f">原文</a></small></p>
+<p><strong>【AI 应用】Trove 上线职业可见度报告：AI 眼中的你</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=05cb5c057b93">原文</a></small></p>
+<p><strong>【人工智能】FORGE-Bench：工业视频生成的功能保真度基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=b34e9e781b27">原文</a></small></p>
+<p><strong>【开发工具】Doan：让 Agent 先画设计稿再写代码</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 16:13:04 北京时间 · <a href="https://monk.party/news/?id=ea3d6037c106">原文</a></small></p>
+<p><strong>【大模型】MiniMax 自研新一代稀疏注意力架构 MSA2：16 个测试点吞吐均高于 MSA</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 15:32:34 北京时间 · <a href="https://www.oschina.net/news/504160/minimax-msa2">原文</a></small></p>
+<p><strong>【人工智能】MetroMesh：稀疏航拍图生成城市级三维网格</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=f59d2a2a2a59">原文</a></small></p>
+<p><strong>【软件工程】Ed448：曲线安全强度下调后的新选择</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=ca1b533bc20c">原文</a></small></p>
+<p><strong>【人工智能】DreamLite2：手机端 1.93 秒生成 1024 图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=1ece27b2ab10">原文</a></small></p>
+<p><strong>【人工智能】JanusWorld：让世界生成器自己当记忆库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=38d020296d41">原文</a></small></p>
+<p><strong>【人工智能】Q-Filtered Decoding：只改坏答案，保留模型强项</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=2679f3d7764f">原文</a></small></p>
+<p><strong>【开源软件】一个人 4 天从零设计出开源网络交换芯片</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 15:13:39 北京时间 · <a href="https://monk.party/news/?id=15941f8b5516">原文</a></small></p>
+<p><strong>【软件工程】免费电子书网站「古腾堡」恢复访问，曾被“Claude kiddies”攻击导致下线</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 15:07:54 北京时间 · <a href="https://www.oschina.net/news/504158/project-gutenberg-stuck-offline-by-claude-kiddies">原文</a></small></p>
+<p><strong>【制度与治理】工信部征求意见：电车碰撞后 60 分钟内电池不应爆炸起火</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 14:35:52 北京时间 · <a href="https://t.me/zaihuapd/45659">原文</a></small></p>
+<p><strong>【开源软件】开源 MOM/MES 底座 SmartMOM 发布 1.2.0：覆盖 ISA-95 四大运营</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 14:24:17 北京时间 · <a href="https://www.oschina.net/news/504155">原文</a></small></p>
+<p><strong>【开源软件】Linux 基金会成立「太空级 Linux」基金会</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 14:14:58 北京时间 · <a href="https://www.oschina.net/news/504154/linux-foundation-launches-space-grade-linux-foundation">原文</a></small></p>
+<p><strong>【人工智能】OSCP：用有序状态变化预测提升 Agent 强化学习效率</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=528abcb63e61">原文</a></small></p>
+<p><strong>【人工智能】世界模型需要什么记忆？压缩与选历史各有短板</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=7a8defba728e">原文</a></small></p>
+<p><strong>【人工智能】RiboLoop：循环复用层、参数少还可解释的 RNA 基础模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=8b560a012b10">原文</a></small></p>
+<p><strong>【开源软件】Daemonless：165 个原生 FreeBSD OCI 容器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=d33281248edf">原文</a></small></p>
+<p><strong>【人工智能】VHA：让自回归视频生成省一半显存、快两倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 14:12:54 北京时间 · <a href="https://monk.party/news/?id=a952c932a802">原文</a></small></p>
+<p><strong>【思想与认知】不是「用 AI 改造一切」，而是「为 AI 改造一切」</strong><br />
+<small>极客公园-GeekPark · 2026-12-09 14:02:00 北京时间 · <a href="http://www.geekpark.net/news/375115">原文</a></small></p>
+<p><strong>【产业与科技发展】雷锋网早报：奥迪拟再裁 1.25 万人；台积电、三星暂停部分中国客户车规芯片项目</strong><br />
+<small>雷锋网 · 2026-12-09 13:59:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
