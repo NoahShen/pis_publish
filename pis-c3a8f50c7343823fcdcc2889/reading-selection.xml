@@ -7774,5 +7774,182 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-09 18:13:28 北京时间 · <a href="https://monk.party/news/?id=b41cca569a66">原文</a></small></p>
 <p><strong>【AI 应用】大公司怎么用 Mac：三顿半、哈啰、小鹏把 AI 跑在本机</strong><br />
 <small>少数派 · 2026-12-09 17:30:00 北京时间 · <a href="https://sspai.com/post/120244">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Claude 上线 Explore 页，可在公司内发现并复用同事的 artifact</title><link>https://monk.party/news/?id=0e8074df34c8</link><guid isPermaLink="false">5460e9578d8e434467316ca0b170ebd9f658991da9e28ace1a3f32e328038537</guid><pubDate>Wed, 09 Dec 2026 20:12:59 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-10 04:12:59 北京时间</small></p>
+<p>Anthropic 推出 Claude Explore：可在公司内部发现并复用同事已创建的 artifact，另设一个面向所有人的公开页。相比把成品丢到公开市场的同质化做法，它把复用做在「公司内部货架」上——找到同事做好的 artifact，改一改即可使用。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=0e8074df34c8">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-10 04:12:59 北京时间</small></p>
+<p>Anthropic 推出 Claude Explore：可在公司内部发现并复用同事已创建的 artifact，另设一个面向所有人的公开页。相比把成品丢到公开市场的同质化做法，它把复用做在「公司内部货架」上——找到同事做好的 artifact，改一改即可使用。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=0e8074df34c8">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】开源模型追平闭源：Kimi K3.1 Pro 在网络攻防测试中比肩 Claude Mythos 5</title><link>https://monk.party/news/?id=ea44eb69e4ac</link><guid isPermaLink="false">880153cffbbc247446244bac772e2ee9c270c774f834be2a67c925173dba4876</guid><pubDate>Wed, 09 Dec 2026 20:12:59 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-10 04:12:59 北京时间</small></p>
+<p>英国 AI 安全研究所（AISI）测试显示，开源模型 Kimi K3.1 Pro 在三项新网络靶场中的表现与 2026 年 6 月的 Claude Mythos 5 相当，两者均未攻破最难靶场。</p>
+<p>含义在于：开源模型能力正被拉近，但发布后撤不回、护栏可被拆除，部署方需自补安全评估与护栏；做安全的可把这类靶场当预警指标。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=ea44eb69e4ac">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-10 04:12:59 北京时间</small></p>
+<p>英国 AI 安全研究所（AISI）测试显示，开源模型 Kimi K3.1 Pro 在三项新网络靶场中的表现与 2026 年 6 月的 Claude Mythos 5 相当，两者均未攻破最难靶场。</p>
+<p>含义在于：开源模型能力正被拉近，但发布后撤不回、护栏可被拆除，部署方需自补安全评估与护栏；做安全的可把这类靶场当预警指标。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=ea44eb69e4ac">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Neovim 0.13 发布：多光标、Remote-SSH 与协程库 vim.async</title><link>https://monk.party/news/?id=25d088c26294</link><guid isPermaLink="false">c1a8fbffac066524d48287dcd642cf32b30d28ac36f4bb027041b141a4ee71e6</guid><pubDate>Wed, 09 Dec 2026 19:12:36 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-10 03:12:36 北京时间</small></p>
+<p>Neovim 0.13 正式发布，主要变化：多光标、Remote-SSH，以及基于协程的并发库 vim.async，并让 :connect 更好用。</p>
+<p>vim.async 的价值在于少写回调嵌套——同时启动几个 CLI、并行下载、互相等待，几行协程即可完成；编辑器向「常驻、多端可连接」演进，与长期运行的 AI 工具思路一致。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=25d088c26294">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-10 03:12:36 北京时间</small></p>
+<p>Neovim 0.13 正式发布，主要变化：多光标、Remote-SSH，以及基于协程的并发库 vim.async，并让 :connect 更好用。</p>
+<p>vim.async 的价值在于少写回调嵌套——同时启动几个 CLI、并行下载、互相等待，几行协程即可完成；编辑器向「常驻、多端可连接」演进，与长期运行的 AI 工具思路一致。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=25d088c26294">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 与 Moonshot 合作，ChatGPT 引入更早的暴力风险干预</title><link>https://openai.com/index/violence-interventions-in-chatgpt</link><guid isPermaLink="false">d250f488f91f3865c5836676aeadc4b1314347b1c255e4b5fd6f0d47c5af4420</guid><pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-10 02:00:00 北京时间</small></p>
+<p>OpenAI 与暴力预防非营利机构 Moonshot 合作，为 ChatGPT 加入更早的干预机制：聊内警告、主动终止对话，风险持续时暂停账号 24 小时。注意此 Moonshot 是暴力预防组织，并非开发 Kimi 的那家公司。</p>
+<p>其分层设计值得借鉴——先提示、再中断、最后限时封禁，而不是只有「拒绝」和「永久封号」两档，中间那档对内容与社区产品最有用。</p>
+<p><small>依据 OpenAI 官方发布（另见 Monk 摘要） · <a href="https://openai.com/index/violence-interventions-in-chatgpt">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-10 02:00:00 北京时间</small></p>
+<p>OpenAI 与暴力预防非营利机构 Moonshot 合作，为 ChatGPT 加入更早的干预机制：聊内警告、主动终止对话，风险持续时暂停账号 24 小时。注意此 Moonshot 是暴力预防组织，并非开发 Kimi 的那家公司。</p>
+<p>其分层设计值得借鉴——先提示、再中断、最后限时封禁，而不是只有「拒绝」和「永久封号」两档，中间那档对内容与社区产品最有用。</p>
+<p><small>依据 OpenAI 官方发布（另见 Monk 摘要） · <a href="https://openai.com/index/violence-interventions-in-chatgpt">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【極客死亡計劃】历史整洁之道：Clean (Git) History</title><link>https://www.geedea.pro/article/clean-history/</link><guid isPermaLink="false">a110ec13de57a41e71ef8ac39f1fe1c81bdc3f0967c92f1742263499763217e9</guid><pubDate>Wed, 09 Dec 2026 17:08:43 GMT</pubDate><description><![CDATA[<p><small>極客死亡計劃 · 2026-12-10 01:08:43 北京时间</small></p>
+<p>作者借「Clean」系列之名，谈如何在单人开发与团队协作中保持 Git 历史的可读性，并从底层视角讲解分支及相关概念——那些实用但学校里少有人系统讲的东西。</p>
+<p>核心类比：commit 是反向链表的一个结点（指向上一个父结点）；tag 是 commit 的不可变指针，branch 是可变指针/游标；HEAD 指向当前 commit。作者用切换 detached HEAD、提交后「丢失」commit、再建分支找回的过程，演示 tag 与 branch 本质都只是指向 commit 的指针，进而说明多分支管理（协作、并行功能、预览版、LTS 维护）为何不可或缺。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/article/clean-history/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>極客死亡計劃 · 2026-12-10 01:08:43 北京时间</small></p>
+<p>作者借「Clean」系列之名，谈如何在单人开发与团队协作中保持 Git 历史的可读性，并从底层视角讲解分支及相关概念——那些实用但学校里少有人系统讲的东西。</p>
+<p>核心类比：commit 是反向链表的一个结点（指向上一个父结点）；tag 是 commit 的不可变指针，branch 是可变指针/游标；HEAD 指向当前 commit。作者用切换 detached HEAD、提交后「丢失」commit、再建分支找回的过程，演示 tag 与 branch 本质都只是指向 commit 的指针，进而说明多分支管理（协作、并行功能、预览版、LTS 维护）为何不可或缺。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/article/clean-history/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】我在用 OpenKodo 跑编程 agent：一个 key 就能用 DeepSeek、GLM、MiniMax 与顶级 Claude、GPT</title><link>https://t.me/lover_links/10025</link><guid isPermaLink="false">ec8758ba35790b276afa3ddb8f6b39a78a914362045c50137a37d5855931623e</guid><pubDate>Wed, 09 Dec 2026 16:43:19 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-10 00:43:19 北京时间</small></p>
+<p>频道发布 OpenKodo 推广帖（含作者邀请链接）：一个 key 即可使用 DeepSeek、GLM、MiniMax 与顶级 Claude、GPT 模型跑编程 agent，每个请求按厂商官方价格计费，套餐每月 $4.99 起；OpenKodo 称提供厂商标准 API、OpenAI Responses/Chat 与 Anthropic 兼容接口。</p>
+<p><small>依据订阅源摘录（推广帖） · <a href="https://t.me/lover_links/10025">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-10 00:43:19 北京时间</small></p>
+<p>频道发布 OpenKodo 推广帖（含作者邀请链接）：一个 key 即可使用 DeepSeek、GLM、MiniMax 与顶级 Claude、GPT 模型跑编程 agent，每个请求按厂商官方价格计费，套餐每月 $4.99 起；OpenKodo 称提供厂商标准 API、OpenAI Responses/Chat 与 Anthropic 兼容接口。</p>
+<p><small>依据订阅源摘录（推广帖） · <a href="https://t.me/lover_links/10025">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Swift Export 进入 Beta：为共享 Kotlin 代码提供 Swift API</title><link>https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/</link><guid isPermaLink="false">af775ac93190a311c814207e4616609461b83d286bc74d596eb8b1e389415031</guid><pubDate>Wed, 09 Dec 2026 16:00:03 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-10 00:00:03 北京时间</small></p>
+<p>JetBrains 宣布 Swift Export 进入 Beta（自 Kotlin 2.5.0 起）：把 Kotlin Multiplatform 的共享 Kotlin 代码直接导出为 Swift API，中间不再有 Objective-C 层。iOS 侧可用 try await 调挂起函数、for try await 读 flow、对 sealed 类做穷尽 switch（新增状态会触发编译告警），取消 Swift 任务会同步取消 Kotlin 协程。</p>
+<p>对 AI 编码代理也友好：每个 Gradle 工程导出为独立、紧凑的 Swift 模块，声明名可预测，代理读得更少、更快找对调用。官方称 Beta 已可用于生产，主要限制是 Kotlin 泛型会被擦除，需用非泛型类型或类型化包装绕过；Kotlin 2.5.0 同时把 SwiftPM 导入带到 Beta 并支持 Xcode 27。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-10 00:00:03 北京时间</small></p>
+<p>JetBrains 宣布 Swift Export 进入 Beta（自 Kotlin 2.5.0 起）：把 Kotlin Multiplatform 的共享 Kotlin 代码直接导出为 Swift API，中间不再有 Objective-C 层。iOS 侧可用 try await 调挂起函数、for try await 读 flow、对 sealed 类做穷尽 switch（新增状态会触发编译告警），取消 Swift 任务会同步取消 Kotlin 协程。</p>
+<p>对 AI 编码代理也友好：每个 Gradle 工程导出为独立、紧凑的 Swift 模块，声明名可预测，代理读得更少、更快找对调用。官方称 Beta 已可用于生产，主要限制是 Kotlin 泛型会被擦除，需用非泛型类型或类型化包装绕过；Kotlin 2.5.0 同时把 SwiftPM 导入带到 Beta 并支持 Xcode 27。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】beacon.png 等测速截图（图片帖，仅取得标题）</title><link>https://t.me/gebaopiCloud/3810</link><guid isPermaLink="false">0da7a37904afc45a7ae7f74f1b0e88e8189bc0bd8e6f24a7343dd31f34a828ad</guid><pubDate>Wed, 09 Dec 2026 15:29:47 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-09 23:29:47 北京时间</small></p>
+<p>频道发布一组机场测速截图与推广信息：beacon.png、电信/联通/移动的单线程与多线程测速、流媒体测试、拓扑图等图片文件，并附机场官网（dengta12.com）与套餐介绍（入门年付 120 元、轻量月付 30 元至 SVIP 月付 138 元不等），提示特殊时期线路多变、建议月付。</p>
+<p><small>依据订阅源摘录（图片帖，仅取得标题与文件清单） · <a href="https://t.me/gebaopiCloud/3810">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-09 23:29:47 北京时间</small></p>
+<p>频道发布一组机场测速截图与推广信息：beacon.png、电信/联通/移动的单线程与多线程测速、流媒体测试、拓扑图等图片文件，并附机场官网（dengta12.com）与套餐介绍（入门年付 120 元、轻量月付 30 元至 SVIP 月付 138 元不等），提示特殊时期线路多变、建议月付。</p>
+<p><small>依据订阅源摘录（图片帖，仅取得标题与文件清单） · <a href="https://t.me/gebaopiCloud/3810">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Google 全球上线 Gemini 工作 agent，并推出可自建 Minis 子 agent</title><link>https://monk.party/news/?id=eed9115bfa1f</link><guid isPermaLink="false">79c70416c605f6cbf610025e80cf2785895fe2e0ab61ecf18c5518957d6128a9</guid><pubDate>Wed, 09 Dec 2026 15:12:58 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-09 23:12:58 北京时间</small></p>
+<p>Google 面向工作场景全球分阶段推送 Gemini agent，可在 Workspace 与 Slack 里干活，并推出可定制的 Minis 子 agent，团队版 Minis 带独立的 Workspace 账号。</p>
+<p>以前是人到各 App 之间搬数据，现在 agent 直接读邮件、文档、日历自己动手；可先拿一件每周重复的活（周报汇总、会前资料）交给它跑，观察其读取数据的边界。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=eed9115bfa1f">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-09 23:12:58 北京时间</small></p>
+<p>Google 面向工作场景全球分阶段推送 Gemini agent，可在 Workspace 与 Slack 里干活，并推出可定制的 Minis 子 agent，团队版 Minis 带独立的 Workspace 账号。</p>
+<p>以前是人到各 App 之间搬数据，现在 agent 直接读邮件、文档、日历自己动手；可先拿一件每周重复的活（周报汇总、会前资料）交给它跑，观察其读取数据的边界。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=eed9115bfa1f">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 公布 ChatGPT 与 Codex 单次查询的耗水耗电估算</title><link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link><guid isPermaLink="false">106b3e0937511a4d3ba9f53da2bc7d6d01a20fbc3e76a2f7c71eb56a94231601</guid><pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-09 17:00:00 北京时间</small></p>
+<p>OpenAI 发布研究，用 2026 年 7 月的真实请求估算回答 ChatGPT 与 Codex 查询所耗的能源、水与排放：典型查询耗电 0.33 瓦时，平均 2.9 瓦时。</p>
+<p>关于 AI 耗水耗电的数字差异很大，关键在于是否计入发电用水、取什么样本；做容量规划宜看均值，评估典型成本宜看中位数。官方同时说明了方法与局限。</p>
+<p><small>依据 OpenAI 官方发布（另见 Monk 摘要） · <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-09 17:00:00 北京时间</small></p>
+<p>OpenAI 发布研究，用 2026 年 7 月的真实请求估算回答 ChatGPT 与 Codex 查询所耗的能源、水与排放：典型查询耗电 0.33 瓦时，平均 2.9 瓦时。</p>
+<p>关于 AI 耗水耗电的数字差异很大，关键在于是否计入发电用水、取什么样本；做容量规划宜看均值，评估典型成本宜看中位数。官方同时说明了方法与局限。</p>
+<p><small>依据 OpenAI 官方发布（另见 Monk 摘要） · <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【龙爪槐守望者】体验碎周报第300期(2026.12.7)</title><link>https://www.ftium4.com/ux-weekly-300.html</link><guid isPermaLink="false">3fc44f89e0ebf1225d29399059d49b22474fded7f905b1ffc24633a11487d224</guid><pubDate>Mon, 07 Dec 2026 13:09:04 GMT</pubDate><description><![CDATA[<p><small>龙爪槐守望者 · 2026-12-07 21:09:04 北京时间</small></p>
+<p>作者发布「体验碎周报」第 300 期（2026.12.7）。本期订阅源只提供编者按：作者称系统的知识来源于对碎片的整理与思考，记录本周发现的体验设计与思考，为构建系统知识做准备；正文内容未取得。</p>
+<p><small>依据订阅源摘录（仅编者按，正文未取得） · <a href="https://www.ftium4.com/ux-weekly-300.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>龙爪槐守望者 · 2026-12-07 21:09:04 北京时间</small></p>
+<p>作者发布「体验碎周报」第 300 期（2026.12.7）。本期订阅源只提供编者按：作者称系统的知识来源于对碎片的整理与思考，记录本周发现的体验设计与思考，为构建系统知识做准备；正文内容未取得。</p>
+<p><small>依据订阅源摘录（仅编者按，正文未取得） · <a href="https://www.ftium4.com/ux-weekly-300.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】用 Datasette 把发布说明转成 Markdown</title><link>https://simonwillison.net/2026/Dec/7/datasette-release-notes/</link><guid isPermaLink="false">fe836756560bd5257541f1bd29b85e41afe18364a40f225b398b376509a6c73d</guid><pubDate>Mon, 07 Dec 2026 02:22:36 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-07 10:22:36 北京时间</small></p>
+<p>Simon Willison 介绍一个小工具：把 Datasette 的发布说明（维护在 changelog.rst）转成 Markdown 并发布到 GitHub releases。此前他用「Rich text to Markdown」工具手动转换并每次清理；现在做一个页面，用 Pyodide 在浏览器里对从 GitHub 直接取到的最新 rST 运行 Sphinx，自动得到 Markdown。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/7/datasette-release-notes/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-07 10:22:36 北京时间</small></p>
+<p>Simon Willison 介绍一个小工具：把 Datasette 的发布说明（维护在 changelog.rst）转成 Markdown 并发布到 GitHub releases。此前他用「Rich text to Markdown」工具手动转换并每次清理；现在做一个页面，用 Pyodide 在浏览器里对从 GitHub 直接取到的最新 rST 运行 Sphinx，自动得到 Markdown。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/7/datasette-release-notes/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（26 条）</title><guid isPermaLink="false">unselected-f134be3de2fad99cc8db14a3fa5840f2ae1a830a56e810c255e16c0d4b1cadea</guid><pubDate>Wed, 09 Dec 2026 21:14:13 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】Anthropic CEO 承认批准用 BT 下载 LibGen 盗版书库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 05:14:13 北京时间 · <a href="https://monk.party/news/?id=5f4091683812">原文</a></small></p>
+<p><strong>【软件工程】微软本月修复 1300+ 漏洞，警告 Exchange OWA 零日正被利用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 05:14:13 北京时间 · <a href="https://monk.party/news/?id=7007220c7cf3">原文</a></small></p>
+<p><strong>【软件工程】一人借编码 agent 做出浏览器端建筑几何内核，Apache 2.0 开源</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 05:14:13 北京时间 · <a href="https://monk.party/news/?id=3c94d3fc2447">原文</a></small></p>
+<p><strong>【宏观与社会】美参议员 Hawley 提出 AI 数据中心一年暂停建设法案</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 05:14:13 北京时间 · <a href="https://monk.party/news/?id=1eb0fd16f6a8">原文</a></small></p>
+<p><strong>【软件工程】Backblaze 承认把用户文件名经 LinkedIn 追踪像素外泄</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 04:12:59 北京时间 · <a href="https://monk.party/news/?id=d702308f2c8c">原文</a></small></p>
+<p><strong>【人工智能】AI 的杰文斯悖论开始失灵：token 用量涨 89%，支出却持平</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 04:12:59 北京时间 · <a href="https://monk.party/news/?id=bbd0e49b6ee3">原文</a></small></p>
+<p><strong>【人工智能】7 万行 Lean 黎曼猜想证明被压缩成人能读的数学</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 03:12:36 北京时间 · <a href="https://monk.party/news/?id=4fbb3828dec3">原文</a></small></p>
+<p><strong>【软件工程】HashiCorp 确认 HCP Terraform 遭未授权访问，已暂停服务</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 03:12:36 北京时间 · <a href="https://monk.party/news/?id=0c723064f3e2">原文</a></small></p>
+<p><strong>【产业与科技发展】柯达重推微缩胶片，作为对抗数字数据丢失的备份</strong><br />
+<small>The Verge · 2026-12-10 02:19:40 北京时间 · <a href="https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss">原文</a></small></p>
+<p><strong>【人工智能】Rivian 将 Claude 与 OpenAI Voice 引入车载，并接入路线定时星巴克点单</strong><br />
+<small>The Verge · 2026-12-10 02:15:00 北京时间 · <a href="https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production">原文</a></small></p>
+<p><strong>【人工智能】ChatGPT 连续两年登顶美区 iPhone 免费榜，Gemini 升至第二</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 02:13:42 北京时间 · <a href="https://monk.party/news/?id=4b1864f487e5">原文</a></small></p>
+<p><strong>【软件工程】IETF 发布 RFC 9958：面向工程师的后量子迁移指南</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 01:13:40 北京时间 · <a href="https://monk.party/news/?id=efc7dafccd2b">原文</a></small></p>
+<p><strong>【人工智能】Hercules 完成 4100 万美元 A 轮，把 vibe coding 卖向企业</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 01:13:40 北京时间 · <a href="https://monk.party/news/?id=3539a2a00d2b">原文</a></small></p>
+<p><strong>【产业与科技发展】Chamath 押注亚利桑那成为下一个 AI 数据中心热土</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 01:13:40 北京时间 · <a href="https://monk.party/news/?id=839ab3447bb1">原文</a></small></p>
+<p><strong>【人工智能】Theta：首个直接训练在神经网络权重上的基础模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=ca703b2957d0">原文</a></small></p>
+<p><strong>【人工智能】MIT 科技评论核查《AI 2027》：数字大体兑现，社会影响偏差大</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=541f845477ae">原文</a></small></p>
+<p><strong>【思想与认知】音乐如何重塑大脑，甚至帮助其修复</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=38ee170a9d7c">原文</a></small></p>
+<p><strong>【人工智能】Google 与南非政府共建 AI 政策助手 Policy Compass</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=756019390af2">原文</a></small></p>
+<p><strong>【人工智能】AgentPhone 融资 450 万美元，让 AI 代理拥有自己的手机号</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=12ad480e3b51">原文</a></small></p>
+<p><strong>【人工智能】Mazda 与 OpenAI 用 Astra 在仿真工具中重塑汽车设计</strong><br />
+<small>OpenAI News · 2026-12-10 00:00:00 北京时间 · <a href="https://openai.com/index/mazda-openai-automotive-design-astra">原文</a></small></p>
+<p><strong>【宏观与社会】苹果在欧盟第二高等法院就 18.4 亿欧元反垄断罚款提出上诉</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 23:21:27 北京时间 · <a href="https://t.me/zaihuapd/45671">原文</a></small></p>
+<p><strong>【宏观与社会】路透社民调：美国人对黄仁勋转冷、对 AI 存疑</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 23:12:58 北京时间 · <a href="https://monk.party/news/?id=0a885c896214">原文</a></small></p>
+<p><strong>【软件工程】新论文：量子攻击可在出块时间内破解主流币种 ECC 私钥</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=dc20b4ae2d33">原文</a></small></p>
+<p><strong>【软件工程】程序员丐版家庭组网：N150 小主机兼任网关与服务器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=25ef55410cb1">原文</a></small></p>
+<p><strong>【人工智能】亚马逊 Bee Eclipse 实测：四天全程录下私人对话</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=a238565ab542">原文</a></small></p>
+<p><strong>【人工智能】Niantic 发布 Vega 模型，可周末重建旧金山 3D 地图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=1bba624f0812">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】Anthropic CEO 承认批准用 BT 下载 LibGen 盗版书库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 05:14:13 北京时间 · <a href="https://monk.party/news/?id=5f4091683812">原文</a></small></p>
+<p><strong>【软件工程】微软本月修复 1300+ 漏洞，警告 Exchange OWA 零日正被利用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 05:14:13 北京时间 · <a href="https://monk.party/news/?id=7007220c7cf3">原文</a></small></p>
+<p><strong>【软件工程】一人借编码 agent 做出浏览器端建筑几何内核，Apache 2.0 开源</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 05:14:13 北京时间 · <a href="https://monk.party/news/?id=3c94d3fc2447">原文</a></small></p>
+<p><strong>【宏观与社会】美参议员 Hawley 提出 AI 数据中心一年暂停建设法案</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 05:14:13 北京时间 · <a href="https://monk.party/news/?id=1eb0fd16f6a8">原文</a></small></p>
+<p><strong>【软件工程】Backblaze 承认把用户文件名经 LinkedIn 追踪像素外泄</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 04:12:59 北京时间 · <a href="https://monk.party/news/?id=d702308f2c8c">原文</a></small></p>
+<p><strong>【人工智能】AI 的杰文斯悖论开始失灵：token 用量涨 89%，支出却持平</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 04:12:59 北京时间 · <a href="https://monk.party/news/?id=bbd0e49b6ee3">原文</a></small></p>
+<p><strong>【人工智能】7 万行 Lean 黎曼猜想证明被压缩成人能读的数学</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 03:12:36 北京时间 · <a href="https://monk.party/news/?id=4fbb3828dec3">原文</a></small></p>
+<p><strong>【软件工程】HashiCorp 确认 HCP Terraform 遭未授权访问，已暂停服务</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 03:12:36 北京时间 · <a href="https://monk.party/news/?id=0c723064f3e2">原文</a></small></p>
+<p><strong>【产业与科技发展】柯达重推微缩胶片，作为对抗数字数据丢失的备份</strong><br />
+<small>The Verge · 2026-12-10 02:19:40 北京时间 · <a href="https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss">原文</a></small></p>
+<p><strong>【人工智能】Rivian 将 Claude 与 OpenAI Voice 引入车载，并接入路线定时星巴克点单</strong><br />
+<small>The Verge · 2026-12-10 02:15:00 北京时间 · <a href="https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production">原文</a></small></p>
+<p><strong>【人工智能】ChatGPT 连续两年登顶美区 iPhone 免费榜，Gemini 升至第二</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 02:13:42 北京时间 · <a href="https://monk.party/news/?id=4b1864f487e5">原文</a></small></p>
+<p><strong>【软件工程】IETF 发布 RFC 9958：面向工程师的后量子迁移指南</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 01:13:40 北京时间 · <a href="https://monk.party/news/?id=efc7dafccd2b">原文</a></small></p>
+<p><strong>【人工智能】Hercules 完成 4100 万美元 A 轮，把 vibe coding 卖向企业</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 01:13:40 北京时间 · <a href="https://monk.party/news/?id=3539a2a00d2b">原文</a></small></p>
+<p><strong>【产业与科技发展】Chamath 押注亚利桑那成为下一个 AI 数据中心热土</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 01:13:40 北京时间 · <a href="https://monk.party/news/?id=839ab3447bb1">原文</a></small></p>
+<p><strong>【人工智能】Theta：首个直接训练在神经网络权重上的基础模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=ca703b2957d0">原文</a></small></p>
+<p><strong>【人工智能】MIT 科技评论核查《AI 2027》：数字大体兑现，社会影响偏差大</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=541f845477ae">原文</a></small></p>
+<p><strong>【思想与认知】音乐如何重塑大脑，甚至帮助其修复</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=38ee170a9d7c">原文</a></small></p>
+<p><strong>【人工智能】Google 与南非政府共建 AI 政策助手 Policy Compass</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=756019390af2">原文</a></small></p>
+<p><strong>【人工智能】AgentPhone 融资 450 万美元，让 AI 代理拥有自己的手机号</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 00:12:21 北京时间 · <a href="https://monk.party/news/?id=12ad480e3b51">原文</a></small></p>
+<p><strong>【人工智能】Mazda 与 OpenAI 用 Astra 在仿真工具中重塑汽车设计</strong><br />
+<small>OpenAI News · 2026-12-10 00:00:00 北京时间 · <a href="https://openai.com/index/mazda-openai-automotive-design-astra">原文</a></small></p>
+<p><strong>【宏观与社会】苹果在欧盟第二高等法院就 18.4 亿欧元反垄断罚款提出上诉</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 23:21:27 北京时间 · <a href="https://t.me/zaihuapd/45671">原文</a></small></p>
+<p><strong>【宏观与社会】路透社民调：美国人对黄仁勋转冷、对 AI 存疑</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 23:12:58 北京时间 · <a href="https://monk.party/news/?id=0a885c896214">原文</a></small></p>
+<p><strong>【软件工程】新论文：量子攻击可在出块时间内破解主流币种 ECC 私钥</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=dc20b4ae2d33">原文</a></small></p>
+<p><strong>【软件工程】程序员丐版家庭组网：N150 小主机兼任网关与服务器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=25ef55410cb1">原文</a></small></p>
+<p><strong>【人工智能】亚马逊 Bee Eclipse 实测：四天全程录下私人对话</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=a238565ab542">原文</a></small></p>
+<p><strong>【人工智能】Niantic 发布 Vega 模型，可周末重建旧金山 3D 地图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=1bba624f0812">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
