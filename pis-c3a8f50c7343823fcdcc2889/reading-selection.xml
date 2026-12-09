@@ -7669,5 +7669,110 @@
 <small>极客公园-GeekPark · 2026-12-09 14:02:00 北京时间 · <a href="http://www.geekpark.net/news/375115">原文</a></small></p>
 <p><strong>【产业与科技发展】雷锋网早报：奥迪拟再裁 1.25 万人；台积电、三星暂停部分中国客户车规芯片项目</strong><br />
 <small>雷锋网 · 2026-12-09 13:59:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【投资与金融】彭博社：手机存储芯片合约价近两年首跌，AI 内存超级周期现裂痕</title><link>https://t.me/zaihuapd/45670</link><guid isPermaLink="false">65e3ad250c60e33cd1062e7d0965427ffe44e56a157b23b35363f20cfa8610a1</guid><pubDate>Wed, 09 Dec 2026 13:37:15 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-09 21:37:15 北京时间</small></p>
+<p>彭博社报道，11 月智能手机用的通用存储芯片（NAND 闪存）合约价近两年来首次下跌，服务器内存价格也趋于平稳，AI 推动的内存「超级周期」开始出现裂痕。</p>
+<p>此前市场普遍认为，AI 能让内存行业摆脱数十年来的涨跌循环，这一预期支撑了亚洲数万亿美元的股市涨幅和硬件投资。自 10 月以来，三星、SK 海力士和美光市值合计蒸发近 9600 亿美元。伯恩斯坦分析师预计，内存价格可能在一年内见顶，NAND 闪存价格半年内就会开始下跌。</p>
+<p><small>依据在花频道转述彭博社报道 · <a href="https://t.me/zaihuapd/45670">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-09 21:37:15 北京时间</small></p>
+<p>彭博社报道，11 月智能手机用的通用存储芯片（NAND 闪存）合约价近两年来首次下跌，服务器内存价格也趋于平稳，AI 推动的内存「超级周期」开始出现裂痕。</p>
+<p>此前市场普遍认为，AI 能让内存行业摆脱数十年来的涨跌循环，这一预期支撑了亚洲数万亿美元的股市涨幅和硬件投资。自 10 月以来，三星、SK 海力士和美光市值合计蒸发近 9600 亿美元。伯恩斯坦分析师预计，内存价格可能在一年内见顶，NAND 闪存价格半年内就会开始下跌。</p>
+<p><small>依据在花频道转述彭博社报道 · <a href="https://t.me/zaihuapd/45670">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Lenny's Product Pass 权益清单与整理（PDF）</title><link>https://t.me/lover_links/10024</link><guid isPermaLink="false">00994b897cb6437cc7fd273c49698a12777f468db534a16fdfb32bacc269b412</guid><pubDate>Wed, 09 Dec 2026 12:59:57 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 20:59:57 北京时间</small></p>
+<p>作者分享一份 PDF 附件《Lenny's Product Pass 权益清单与整理》，大小 256.4 KB；帖子本身未附文字说明，具体内容需打开附件查看。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10024">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 20:59:57 北京时间</small></p>
+<p>作者分享一份 PDF 附件《Lenny's Product Pass 权益清单与整理》，大小 256.4 KB；帖子本身未附文字说明，具体内容需打开附件查看。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10024">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法</title><link>https://www.appinn.com/chrome-post-quantum-signature-update/</link><guid isPermaLink="false">696e650efca4ccee987889e0f1fcc768e8bb14c0251f49f98a9fb6be29e6b3ec</guid><pubDate>Wed, 09 Dec 2026 12:52:40 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-09 20:52:40 北京时间</small></p>
+<p>2026 年 12 月 2 日，OpenAI、Anthropic、Google、微软、苹果等八家科技公司联合发表声明，呼吁加速向后量子密码学迁移。开发者随后发现：早在声明发布 11 天前，Google 就已紧急修改 Chrome 远程配置系统 Variations（Finch）的签名机制。</p>
+<p>Chrome 依靠 Variations 远程开关功能、做灰度测试，因此浏览器必须确认配置确实来自 Google。此前用的是 ECDSA P-256 单签名；11 月 21 日改为 ECDSA P-256 与 ML-DSA-44 的混合签名，两种签名必须同时通过验证才会接受配置。Google 还加入 kVariationsLegacySeedKeyDistrusted 标记：一旦 Chrome 成功验证并保存新密钥签名的配置，就永久拒绝仅用旧密钥签名的配置；同时一次性内置三组新的混合签名公钥，供未来轮换。</p>
+<p>提交节奏异常紧急：11 月 20 日周五晚提交代码审查，11 月 21 日周六早晨合并主分支，当天陆续合入稳定版、扩展稳定版、测试版、开发版与 ChromeOS 长期支持分支；11 月 23 日桌面稳定版发布，11 月 27 日 ChromeOS LTS 发布。据 XDA 统计，同类修改从主分支进入 LTS 通常约需 13 天，这次只用了 3 小时 14 分钟。</p>
+<p>Google 尚未公开解释原因，也无法证明 P-256 已被破解；但 12 月 3 日 Google 已宣布计划从 2027 年 3 月 15 日起不再信任使用 ECDSA P-256 密钥的证书颁发机构。普通用户保持 Chrome 更新即可。</p>
+<p><small>依据小众软件全文 · <a href="https://www.appinn.com/chrome-post-quantum-signature-update/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-09 20:52:40 北京时间</small></p>
+<p>2026 年 12 月 2 日，OpenAI、Anthropic、Google、微软、苹果等八家科技公司联合发表声明，呼吁加速向后量子密码学迁移。开发者随后发现：早在声明发布 11 天前，Google 就已紧急修改 Chrome 远程配置系统 Variations（Finch）的签名机制。</p>
+<p>Chrome 依靠 Variations 远程开关功能、做灰度测试，因此浏览器必须确认配置确实来自 Google。此前用的是 ECDSA P-256 单签名；11 月 21 日改为 ECDSA P-256 与 ML-DSA-44 的混合签名，两种签名必须同时通过验证才会接受配置。Google 还加入 kVariationsLegacySeedKeyDistrusted 标记：一旦 Chrome 成功验证并保存新密钥签名的配置，就永久拒绝仅用旧密钥签名的配置；同时一次性内置三组新的混合签名公钥，供未来轮换。</p>
+<p>提交节奏异常紧急：11 月 20 日周五晚提交代码审查，11 月 21 日周六早晨合并主分支，当天陆续合入稳定版、扩展稳定版、测试版、开发版与 ChromeOS 长期支持分支；11 月 23 日桌面稳定版发布，11 月 27 日 ChromeOS LTS 发布。据 XDA 统计，同类修改从主分支进入 LTS 通常约需 13 天，这次只用了 3 小时 14 分钟。</p>
+<p>Google 尚未公开解释原因，也无法证明 P-256 已被破解；但 12 月 3 日 Google 已宣布计划从 2027 年 3 月 15 日起不再信任使用 ECDSA P-256 密钥的证书颁发机构。普通用户保持 Chrome 更新即可。</p>
+<p><small>依据小众软件全文 · <a href="https://www.appinn.com/chrome-post-quantum-signature-update/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】作者发布一张图片（仅取得标题）</title><link>https://t.me/lover_links/10023</link><guid isPermaLink="false">2c749f2dc775905b009381d2de027bc2a8c7df3ae48dc78d0c854167aa160d34</guid><pubDate>Wed, 09 Dec 2026 12:52:27 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 20:52:27 北京时间</small></p>
+<p>订阅源本轮只返回标题「🖼」与图片入口，未提供正文与图片说明，按「仅取得标题」照常列出，供回查。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10023">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 20:52:27 北京时间</small></p>
+<p>订阅源本轮只返回标题「🖼」与图片入口，未提供正文与图片说明，按「仅取得标题」照常列出，供回查。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10023">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】Bettbox v1.20.4：新增壁纸中心，代理组变更改为事件驱动</title><link>https://t.me/gebaopiCloud/3802</link><guid isPermaLink="false">2c54e1c55dd1d429ff5c3e14f259757259e101476263329ccc8b7e6d47f20f43</guid><pubDate>Wed, 09 Dec 2026 12:17:23 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-09 20:17:23 北京时间</small></p>
+<p>频道转发 #Bettbox v1.20.4 正式版更新，完整日志见 GitHub Release。主要新功能：新增壁纸中心，支持历史记录与独立精细化设置；以更好的方式恢复覆写 DNS，同时支持私有 DNS；组网节点新增启动后连接开关；托管模式下落地节点可选节点库内常规节点作为前置代理；更精准地禁用 QUIC，可选自动放行直连 DIRECT 流量；新增圆形、分组、胶囊按钮样式；代理组高级设置新增测速间隔与延迟容差；自定义分流支持本地规则集文件；在线面板可选 Zashboard、MetaCubeXD、Yacd。</p>
+<p>优化项包括：代理组变更改为纯事件驱动、清理残留轮询逻辑；节点分享链接导入解析兼容更多格式；桌面端开机自启并自动连接时等网络就绪再启动代理；WebDAV 客户端兼容性增强等。</p>
+<p><small>依据转发内容 · <a href="https://t.me/gebaopiCloud/3802">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-09 20:17:23 北京时间</small></p>
+<p>频道转发 #Bettbox v1.20.4 正式版更新，完整日志见 GitHub Release。主要新功能：新增壁纸中心，支持历史记录与独立精细化设置；以更好的方式恢复覆写 DNS，同时支持私有 DNS；组网节点新增启动后连接开关；托管模式下落地节点可选节点库内常规节点作为前置代理；更精准地禁用 QUIC，可选自动放行直连 DIRECT 流量；新增圆形、分组、胶囊按钮样式；代理组高级设置新增测速间隔与延迟容差；自定义分流支持本地规则集文件；在线面板可选 Zashboard、MetaCubeXD、Yacd。</p>
+<p>优化项包括：代理组变更改为纯事件驱动、清理残留轮询逻辑；节点分享链接导入解析兼容更多格式；桌面端开机自启并自动连接时等网络就绪再启动代理；WebDAV 客户端兼容性增强等。</p>
+<p><small>依据转发内容 · <a href="https://t.me/gebaopiCloud/3802">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】千寻智能开源 Spirit v1.8：500 小时数据达到前代 5000 小时的效果</title><link>https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html</link><guid isPermaLink="false">04d174d4a6a270b4109d60b4290752be88d8d097b3af23062b4367021a3c55b2</guid><pubDate>Wed, 09 Dec 2026 09:34:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-09 17:34:00 北京时间</small></p>
+<p>多家海外机器人与科技媒体同时报道具身基础模型 Spirit v1.8——即千寻智能的新一代模型，这次选择把全部权重直接推上 GitHub 开源。技术报告的核心不是榜单，而是一张「数据效率」曲线。</p>
+<p>三个具体数字：Scaling 拟合指数的绝对值从 v1.5 的 0.0278 提高到 0.0347，提升约 25%；同样想让误差下降一截，v1.8 把数据扩大 10 倍就能做到，v1.5 需要约 18 倍；可比模型规模下，v1.8 只用 500 小时数据，动作预测误差已低于 v1.5 用 5000 小时的水平，数据投入少 10 倍。技术报告按幂律外推：v1.5 要达到 v1.8 用 1 万小时取得的精度，需约 220 万小时数据（约 220 倍）。</p>
+<p>真机评测：在自研 Moz1（26 自由度、全身力控）上，66 个未见任务情境、194 条指令的零样本测试成功率 40.4%，Xiaomi-Robotics-1 为 16.0%、π0.5 为 12.0%；每类任务补 20 条示范后，31 个情境、94 个用例的成功率 62.2%，另两个模型为 39.2% 与 27.5%。在真实家庭中每任务仅采 100 条示范，即可连续完成做沙拉、清理台面、给笔记本充电、从冰箱取可乐等长程操作；换到构型完全不同的 Franka 机械臂，Franka 数据在预训练中占比不足 1%，能力仍保持。</p>
+<p>技术报告称数据规模扩到 10 万小时后误差仍未明显饱和；作者也提醒 loss 曲线只是模型侧证据，220 万小时是外推结果。</p>
+<p><small>依据雷锋网报道 · <a href="https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-09 17:34:00 北京时间</small></p>
+<p>多家海外机器人与科技媒体同时报道具身基础模型 Spirit v1.8——即千寻智能的新一代模型，这次选择把全部权重直接推上 GitHub 开源。技术报告的核心不是榜单，而是一张「数据效率」曲线。</p>
+<p>三个具体数字：Scaling 拟合指数的绝对值从 v1.5 的 0.0278 提高到 0.0347，提升约 25%；同样想让误差下降一截，v1.8 把数据扩大 10 倍就能做到，v1.5 需要约 18 倍；可比模型规模下，v1.8 只用 500 小时数据，动作预测误差已低于 v1.5 用 5000 小时的水平，数据投入少 10 倍。技术报告按幂律外推：v1.5 要达到 v1.8 用 1 万小时取得的精度，需约 220 万小时数据（约 220 倍）。</p>
+<p>真机评测：在自研 Moz1（26 自由度、全身力控）上，66 个未见任务情境、194 条指令的零样本测试成功率 40.4%，Xiaomi-Robotics-1 为 16.0%、π0.5 为 12.0%；每类任务补 20 条示范后，31 个情境、94 个用例的成功率 62.2%，另两个模型为 39.2% 与 27.5%。在真实家庭中每任务仅采 100 条示范，即可连续完成做沙拉、清理台面、给笔记本充电、从冰箱取可乐等长程操作；换到构型完全不同的 Franka 机械臂，Franka 数据在预训练中占比不足 1%，能力仍保持。</p>
+<p>技术报告称数据规模扩到 10 万小时后误差仍未明显饱和；作者也提醒 loss 曲线只是模型侧证据，220 万小时是外推结果。</p>
+<p><small>依据雷锋网报道 · <a href="https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（15 条）</title><guid isPermaLink="false">unselected-d650fc3dd12c39fa482888841ab757888acb2a9d1b2c38944de5293445745d27</guid><pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】Rivian 发布 D2 机器人出租车，计划未来数十年在 Uber 部署 5 万辆</strong><br />
+<small>The Verge · 2026-12-09 22:00:00 北京时间 · <a href="https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv">原文</a></small></p>
+<p><strong>【人工智能】VLX-Decide：一次前向推理做多模态决策</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 21:12:16 北京时间 · <a href="https://monk.party/news/?id=2aa4ccf462b4">原文</a></small></p>
+<p><strong>【人工智能】字节告别「App 工厂」：事业部制改职能制，CEO 亲自挂帅大模型</strong><br />
+<small>极客公园-GeekPark · 2026-12-09 21:05:15 北京时间 · <a href="http://www.geekpark.net/news/375150">原文</a></small></p>
+<p><strong>【人工智能】Reflection 发布 RM-1：机械臂看一次演示就能上手</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 20:13:03 北京时间 · <a href="https://monk.party/news/?id=97ab3d137e14">原文</a></small></p>
+<p><strong>【思想与认知】AI 写的文章太多，HN 读者发帖求真正可学的写作范例</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 20:13:03 北京时间 · <a href="https://monk.party/news/?id=34d2663a43ca">原文</a></small></p>
+<p><strong>【产业与科技发展】The Verge 年度复盘：内存与存储危机推高 2026 年科技产品价格</strong><br />
+<small>The Verge · 2026-12-09 20:00:00 北京时间 · <a href="https://www.theverge.com/tech/1049200/tech-expensive-price-hikes">原文</a></small></p>
+<p><strong>【制度与治理】纽约州长称借助 AI 推进 516 项监管改革</strong><br />
+<small>The Verge · 2026-12-09 20:00:00 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms">原文</a></small></p>
+<p><strong>【产业与科技发展】美团 CEO 王兴：2027 年加大线下零售，外卖大战让闪电仓倒向对手</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 19:24:36 北京时间 · <a href="https://t.me/zaihuapd/45668">原文</a></small></p>
+<p><strong>【人工智能】Revelio：只改该改的 token，局部编辑不重画整张图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 19:13:08 北京时间 · <a href="https://monk.party/news/?id=f3784793b102">原文</a></small></p>
+<p><strong>【投资与金融】香港联交所 12 月 14 日起取消恒大汽车上市地位</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 18:51:43 北京时间 · <a href="https://t.me/zaihuapd/45667">原文</a></small></p>
+<p><strong>【软件工程】Greg Kroah-Hartman：2026 年 Linux 内核安全修复增长 500%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 18:35:59 北京时间 · <a href="https://t.me/zaihuapd/45665">原文</a></small></p>
+<p><strong>【产业与科技发展】决战 384 天：阿里与荣耀联合打造 AI 手机始末</strong><br />
+<small>极客公园-GeekPark · 2026-12-09 18:22:40 北京时间 · <a href="http://www.geekpark.net/news/375142">原文</a></small></p>
+<p><strong>【软件工程】你还没按回车，Chrome 就已经提前渲染页面了</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 18:14:31 北京时间 · <a href="https://www.oschina.net/news/504167/chrome-prerendering-is-weird">原文</a></small></p>
+<p><strong>【人工智能】on-policy 蒸馏：为何有的教师学不会</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 18:13:28 北京时间 · <a href="https://monk.party/news/?id=b41cca569a66">原文</a></small></p>
+<p><strong>【AI 应用】大公司怎么用 Mac：三顿半、哈啰、小鹏把 AI 跑在本机</strong><br />
+<small>少数派 · 2026-12-09 17:30:00 北京时间 · <a href="https://sspai.com/post/120244">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】Rivian 发布 D2 机器人出租车，计划未来数十年在 Uber 部署 5 万辆</strong><br />
+<small>The Verge · 2026-12-09 22:00:00 北京时间 · <a href="https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv">原文</a></small></p>
+<p><strong>【人工智能】VLX-Decide：一次前向推理做多模态决策</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 21:12:16 北京时间 · <a href="https://monk.party/news/?id=2aa4ccf462b4">原文</a></small></p>
+<p><strong>【人工智能】字节告别「App 工厂」：事业部制改职能制，CEO 亲自挂帅大模型</strong><br />
+<small>极客公园-GeekPark · 2026-12-09 21:05:15 北京时间 · <a href="http://www.geekpark.net/news/375150">原文</a></small></p>
+<p><strong>【人工智能】Reflection 发布 RM-1：机械臂看一次演示就能上手</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 20:13:03 北京时间 · <a href="https://monk.party/news/?id=97ab3d137e14">原文</a></small></p>
+<p><strong>【思想与认知】AI 写的文章太多，HN 读者发帖求真正可学的写作范例</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 20:13:03 北京时间 · <a href="https://monk.party/news/?id=34d2663a43ca">原文</a></small></p>
+<p><strong>【产业与科技发展】The Verge 年度复盘：内存与存储危机推高 2026 年科技产品价格</strong><br />
+<small>The Verge · 2026-12-09 20:00:00 北京时间 · <a href="https://www.theverge.com/tech/1049200/tech-expensive-price-hikes">原文</a></small></p>
+<p><strong>【制度与治理】纽约州长称借助 AI 推进 516 项监管改革</strong><br />
+<small>The Verge · 2026-12-09 20:00:00 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms">原文</a></small></p>
+<p><strong>【产业与科技发展】美团 CEO 王兴：2027 年加大线下零售，外卖大战让闪电仓倒向对手</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 19:24:36 北京时间 · <a href="https://t.me/zaihuapd/45668">原文</a></small></p>
+<p><strong>【人工智能】Revelio：只改该改的 token，局部编辑不重画整张图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 19:13:08 北京时间 · <a href="https://monk.party/news/?id=f3784793b102">原文</a></small></p>
+<p><strong>【投资与金融】香港联交所 12 月 14 日起取消恒大汽车上市地位</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 18:51:43 北京时间 · <a href="https://t.me/zaihuapd/45667">原文</a></small></p>
+<p><strong>【软件工程】Greg Kroah-Hartman：2026 年 Linux 内核安全修复增长 500%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 18:35:59 北京时间 · <a href="https://t.me/zaihuapd/45665">原文</a></small></p>
+<p><strong>【产业与科技发展】决战 384 天：阿里与荣耀联合打造 AI 手机始末</strong><br />
+<small>极客公园-GeekPark · 2026-12-09 18:22:40 北京时间 · <a href="http://www.geekpark.net/news/375142">原文</a></small></p>
+<p><strong>【软件工程】你还没按回车，Chrome 就已经提前渲染页面了</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 18:14:31 北京时间 · <a href="https://www.oschina.net/news/504167/chrome-prerendering-is-weird">原文</a></small></p>
+<p><strong>【人工智能】on-policy 蒸馏：为何有的教师学不会</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 18:13:28 北京时间 · <a href="https://monk.party/news/?id=b41cca569a66">原文</a></small></p>
+<p><strong>【AI 应用】大公司怎么用 Mac：三顿半、哈啰、小鹏把 AI 跑在本机</strong><br />
+<small>少数派 · 2026-12-09 17:30:00 北京时间 · <a href="https://sspai.com/post/120244">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
