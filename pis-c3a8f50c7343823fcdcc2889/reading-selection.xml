@@ -7364,5 +7364,146 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-09 06:13:51 北京时间 · <a href="https://monk.party/news/?id=5b853e8b8852">原文</a></small></p>
 <p><strong>【软件工程】Termexo v0.21.8 发布，新增终端双视图与 Codex 主会话恢复</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-09 01:46:55 北京时间 · <a href="https://www.oschina.net/news/504147">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】分享 V2EX 帖：32 岁第一次收到女生送花</title><link>https://t.me/lover_links/10021</link><guid isPermaLink="false">0987401427567d0b7f7a8569edaecd981653c1d6696c3f554363a11a16bf6691</guid><pubDate>Wed, 09 Dec 2026 05:21:56 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 13:21:56 北京时间</small></p>
+<p>作者分享一条 V2EX 生活版帖子链接，帖题为「32 岁，作为男人第一次收到女生送花，感觉很奇妙」，帖子附一张图片。</p>
+<p><small>依据订阅源摘录（仅取得链接与页面标题） · <a href="https://t.me/lover_links/10021">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 13:21:56 北京时间</small></p>
+<p>作者分享一条 V2EX 生活版帖子链接，帖题为「32 岁，作为男人第一次收到女生送花，感觉很奇妙」，帖子附一张图片。</p>
+<p><small>依据订阅源摘录（仅取得链接与页面标题） · <a href="https://t.me/lover_links/10021">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】dbshare.town 通过 AT Protocol 与 Bluesky 发布 SQLite 数据库</title><link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link><guid isPermaLink="false">b208593593a08f63977351d1e168b7e12fdb70ad47c0f0a378f0ffcd969a2dda</guid><pubDate>Wed, 09 Dec 2026 04:01:29 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-09 12:01:29 北京时间</small></p>
+<p>Alex Garcia 的新平台 dbshare.town 把公开 SQLite 数据库文件直接存进用户自己的 AT Protocol PDS，再用 Datasette Lite 在浏览器里打开；新的 Spaces 机制（12 月 1 日进入公开测试）也支持私有数据库。</p>
+<p>Simon 分享了一份 NYC squirrel census 的 SQLite 副本。他特别提到两个机制：PDS 返回开放的 CORS 头，所以纯前端应用可以直接读文件；把文件托管在用户自己的服务商那里，也把内容审核与 DMCA 下架的责任外包给了用户的 PDS 提供方。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-09 12:01:29 北京时间</small></p>
+<p>Alex Garcia 的新平台 dbshare.town 把公开 SQLite 数据库文件直接存进用户自己的 AT Protocol PDS，再用 Datasette Lite 在浏览器里打开；新的 Spaces 机制（12 月 1 日进入公开测试）也支持私有数据库。</p>
+<p>Simon 分享了一份 NYC squirrel census 的 SQLite 副本。他特别提到两个机制：PDS 返回开放的 CORS 头，所以纯前端应用可以直接读文件；把文件托管在用户自己的服务商那里，也把内容审核与 DMCA 下架的责任外包给了用户的 PDS 提供方。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Perplexity 智能体扩展到英伟达本地设备，内部试点超 200 万次会话</title><link>https://t.me/zaihuapd/45654</link><guid isPermaLink="false">c0e9729ecad68d9af12e296261fa5330114dd04527ac413a6ebeb20ecb6fd229</guid><pubDate>Wed, 09 Dec 2026 03:41:03 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-09 11:41:03 北京时间</small></p>
+<p>英伟达 12 月 8 日称，Perplexity 正把智能体从云端扩展到本地设备：Portable Computer 可在 DGX Spark、RTX Spark PC 和 RTX GPU 上运行，由 Nemotron 开放模型负责多模型编排和端侧智能体。</p>
+<p>英伟达表示，内部试点运行超过 200 万次会话，平均每次 15 个智能体操作；全球内部开放后的启动活动 4 天内带来数千次注册。</p>
+<p><small>依据在花频道转述 NVIDIA Blog · <a href="https://t.me/zaihuapd/45654">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-09 11:41:03 北京时间</small></p>
+<p>英伟达 12 月 8 日称，Perplexity 正把智能体从云端扩展到本地设备：Portable Computer 可在 DGX Spark、RTX Spark PC 和 RTX GPU 上运行，由 Nemotron 开放模型负责多模型编排和端侧智能体。</p>
+<p>英伟达表示，内部试点运行超过 200 万次会话，平均每次 15 个智能体操作；全球内部开放后的启动活动 4 天内带来数千次注册。</p>
+<p><small>依据在花频道转述 NVIDIA Blog · <a href="https://t.me/zaihuapd/45654">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】作者发布一段视频（仅取得标题）</title><link>https://t.me/lover_links/10020</link><guid isPermaLink="false">953f3b582e4719dc075def504fe7980ec56d48ccc42af35e1ab7445282c672c4</guid><pubDate>Wed, 09 Dec 2026 03:38:02 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 11:38:02 北京时间</small></p>
+<p>订阅源只显示「Video is too big」，未取得视频内容与进一步说明。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10020">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 11:38:02 北京时间</small></p>
+<p>订阅源只显示「Video is too big」，未取得视频内容与进一步说明。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10020">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】复旦研究：AI 健康工具让老年人健康判断正确率提升超 22 个百分点</title><link>https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html</link><guid isPermaLink="false">605fc0ed157b00fa0f1fe84abb9fbf82a537c2e62fafa9cfaa0d3f61c95fe32a</guid><pubDate>Wed, 09 Dec 2026 03:35:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-09 11:35:00 北京时间</small></p>
+<p>复旦大学老龄研究院 12 月 9 日发布研究报告：课题组今年 5 月起面向全国 6 个省（直辖市）、12 个区（县）的 632 位老人，以蚂蚁阿福为主要载体做了 6 个月追踪调研，发现健康 AI 让老年人长期被「隐匿」的健康需求有了表达渠道。</p>
+<p>平台数据显示，蚂蚁阿福 1.5 亿用户、单日近 2000 万次咨询中约四分之一来自老年人；高频咨询集中在饮食、用药、症状判断、睡眠与就医等场景。</p>
+<p>课题组还对 552 位老人做了随机对照实验，用 24 道健康判断题比较四组条件：初始正确率均在 56%—60% 之间，获得 AI 辅助后升至约 72%，AI 辅助加反思提示后接近 79%，较初始水平提高超过 22 个百分点。</p>
+<p>报告同时提示风险：部分老人获得 AI 辅助后信心增强，却未必能辨别 AI 提供的错误信息；课题组认为医疗健康领域需要更专业的 AI，明确哪些问题不能轻易回答、何时应建议就医。</p>
+<p><small>依据雷锋网报道 · <a href="https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-09 11:35:00 北京时间</small></p>
+<p>复旦大学老龄研究院 12 月 9 日发布研究报告：课题组今年 5 月起面向全国 6 个省（直辖市）、12 个区（县）的 632 位老人，以蚂蚁阿福为主要载体做了 6 个月追踪调研，发现健康 AI 让老年人长期被「隐匿」的健康需求有了表达渠道。</p>
+<p>平台数据显示，蚂蚁阿福 1.5 亿用户、单日近 2000 万次咨询中约四分之一来自老年人；高频咨询集中在饮食、用药、症状判断、睡眠与就医等场景。</p>
+<p>课题组还对 552 位老人做了随机对照实验，用 24 道健康判断题比较四组条件：初始正确率均在 56%—60% 之间，获得 AI 辅助后升至约 72%，AI 辅助加反思提示后接近 79%，较初始水平提高超过 22 个百分点。</p>
+<p>报告同时提示风险：部分老人获得 AI 辅助后信心增强，却未必能辨别 AI 提供的错误信息；课题组认为医疗健康领域需要更专业的 AI，明确哪些问题不能轻易回答、何时应建议就医。</p>
+<p><small>依据雷锋网报道 · <a href="https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】作者发图「我是小丑 🤡」（仅取得标题）</title><link>https://t.me/lover_links/10019</link><guid isPermaLink="false">870527359a96c8d5119ce7266cc5d447330c92e7708f3a71475f6fe48b56d072</guid><pubDate>Wed, 09 Dec 2026 03:17:38 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 11:17:38 北京时间</small></p>
+<p>订阅源只有一张图片与配文「我是小丑 🤡」，未提供进一步说明。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10019">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-09 11:17:38 北京时间</small></p>
+<p>订阅源只有一张图片与配文「我是小丑 🤡」，未提供进一步说明。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10019">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】欧盟将 AWS 与 Azure 列为「守门人」，限六个月合规</title><link>https://t.me/zaihuapd/45653</link><guid isPermaLink="false">1982ceade422cac19c48cfec0f4d6aeb82bfa85a4a7d8563915636448e203938</guid><pubDate>Wed, 09 Dec 2026 02:53:03 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-09 10:53:03 北京时间</small></p>
+<p><b>前情提要：</b>欧盟《数字市场法》（DMA）实施以来，已有 Alphabet、苹果、亚马逊、微软、Meta、字节跳动与 Booking 等 7 家企业被指定为「守门人」；今年 6 月的初步认定认为 AWS 与 Azure 也应受该法约束。</p>
+<p><b>本次进展：</b>欧盟委员会 12 月 8 日正式将亚马逊 AWS 和微软 Azure 指定为 DMA 下的「守门人」，要求两家在六个月内完成合规。亚马逊称这一认定在事实和法律上都是错误的，将向欧盟法院上诉；微软称监管机构忽视了谷歌云和 Gemini 日益增强的实力。欧盟表示，两家是欧洲最大的云服务商，企业依赖度高、难以转向其他供应商。</p>
+<p><b>接下来看什么：</b>两家在六个月期限内提交的合规方案，以及亚马逊上诉的受理进展。</p>
+<p><small>依据在花频道转述 CNBC 报道 · <a href="https://t.me/zaihuapd/45653">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-09 10:53:03 北京时间</small></p>
+<p><b>前情提要：</b>欧盟《数字市场法》（DMA）实施以来，已有 Alphabet、苹果、亚马逊、微软、Meta、字节跳动与 Booking 等 7 家企业被指定为「守门人」；今年 6 月的初步认定认为 AWS 与 Azure 也应受该法约束。</p>
+<p><b>本次进展：</b>欧盟委员会 12 月 8 日正式将亚马逊 AWS 和微软 Azure 指定为 DMA 下的「守门人」，要求两家在六个月内完成合规。亚马逊称这一认定在事实和法律上都是错误的，将向欧盟法院上诉；微软称监管机构忽视了谷歌云和 Gemini 日益增强的实力。欧盟表示，两家是欧洲最大的云服务商，企业依赖度高、难以转向其他供应商。</p>
+<p><b>接下来看什么：</b>两家在六个月期限内提交的合规方案，以及亚马逊上诉的受理进展。</p>
+<p><small>依据在花频道转述 CNBC 报道 · <a href="https://t.me/zaihuapd/45653">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】昆仑万维发布 SkyAudio：全音频理解、生成、编辑一体化模型</title><link>https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html</link><guid isPermaLink="false">8a445d58f46085459b4606e716a581563ef4916dc544c84583e614fa34ec1447</guid><pubDate>Wed, 09 Dec 2026 02:49:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-09 10:49:00 北京时间</small></p>
+<p>昆仑万维 Skywork AI 12 月 9 日发布 SkyAudio，把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、400 多种语言和 26 种中文方言。</p>
+<p>评测方面，团队按 Hugging Face Open TTS Leaderboard 协议在 Seed-TTS 中英双语数据集上测得英文词错误率 0.66%、中文字符错误率 0.46%、双语平均 0.56%；CV3-Eval 九种语言平均转写错误率 2.32%。在 MMAE 指令式音频编辑基准的 2,000 个样例上，指令遵循 IFR 50.61%、内容一致性 CR 84.56%、严格全项达标 EMR 10.40%。</p>
+<p>团队同时开源音频编辑评测基准 SkyAudio-EditBench（74 项任务、2,220 个样例），称 SkyAudio 通过率 90.32%。语音单次生成最长支持 5 分钟；视频翻译配音链路目前支持中、韩、日、西、德、俄六个目标语种，单集时长 3 分钟以内；音频分轨输出 48 kHz 双声道。</p>
+<p>模型与基准已在 <a href="https://github.com/SkyworkAI/SkyAudio-V1">GitHub</a> 开源，技术报告见 <a href="https://arxiv.org/abs/2612.11830">arXiv</a>；API 处于内测阶段，需在 platform.mureka.cn 申请权限。</p>
+<p><small>依据雷锋网报道 · <a href="https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-09 10:49:00 北京时间</small></p>
+<p>昆仑万维 Skywork AI 12 月 9 日发布 SkyAudio，把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、400 多种语言和 26 种中文方言。</p>
+<p>评测方面，团队按 Hugging Face Open TTS Leaderboard 协议在 Seed-TTS 中英双语数据集上测得英文词错误率 0.66%、中文字符错误率 0.46%、双语平均 0.56%；CV3-Eval 九种语言平均转写错误率 2.32%。在 MMAE 指令式音频编辑基准的 2,000 个样例上，指令遵循 IFR 50.61%、内容一致性 CR 84.56%、严格全项达标 EMR 10.40%。</p>
+<p>团队同时开源音频编辑评测基准 SkyAudio-EditBench（74 项任务、2,220 个样例），称 SkyAudio 通过率 90.32%。语音单次生成最长支持 5 分钟；视频翻译配音链路目前支持中、韩、日、西、德、俄六个目标语种，单集时长 3 分钟以内；音频分轨输出 48 kHz 双声道。</p>
+<p>模型与基准已在 <a href="https://github.com/SkyworkAI/SkyAudio-V1">GitHub</a> 开源，技术报告见 <a href="https://arxiv.org/abs/2612.11830">arXiv</a>；API 处于内测阶段，需在 platform.mureka.cn 申请权限。</p>
+<p><small>依据雷锋网报道 · <a href="https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】对话即梦 AI：500 天后，视频能像文字一样被编辑吗？</title><link>http://www.geekpark.net/news/375098</link><guid isPermaLink="false">bc6f195e18b08552fd7cd5b659e51e48c2cd0b11eff317ef9208b97d0f680eed</guid><pubDate>Wed, 09 Dec 2026 02:36:51 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-12-09 10:36:51 北京时间</small></p>
+<p>12 月 5 日极客公园创新大会 IF 2027 上，即梦 AI Web 产品负责人梁凇瑀、运营和市场负责人陈欣然与潘乱对谈，复盘即梦从图片生成走向视频与完整作品交付的一年。</p>
+<p>梁凇瑀称，2026 年即梦接入 Seedance 2.0 与 2.5，并推出 3D 导演台、短剧工作室、营销工作室；产品形态从单一输入框变成围绕画布、Agent 与场景的工具集合（内部称 GUI Harness）。短剧用户要跨集角色一致性，营销用户要同一商品快速生成多平台、多尺寸、多语言的变体，通用能力难以同时满足。</p>
+<p>具体案例：轻剧集可做到 8 到 12 集，不到 5 人的团队一两个月完成；4K 能力用于线下大屏与演唱会 VJ；动画创作周期可缩短到传统的二分之一甚至三分之一。白模视频工作流则是用户先用 3D 软件预演、再交给 Seedance 参考，团队在 2.5 训练时专门补了白模数据并做了 3D 导演台。</p>
+<p>谈到「视频何时能像文本一样编辑」，梁凇瑀认为局部编辑与可控生成是当前最大痛点与成本来源，乐观判断未来一年内有望在产业里落地。</p>
+<p><small>依据极客公园对谈实录 · <a href="http://www.geekpark.net/news/375098">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-12-09 10:36:51 北京时间</small></p>
+<p>12 月 5 日极客公园创新大会 IF 2027 上，即梦 AI Web 产品负责人梁凇瑀、运营和市场负责人陈欣然与潘乱对谈，复盘即梦从图片生成走向视频与完整作品交付的一年。</p>
+<p>梁凇瑀称，2026 年即梦接入 Seedance 2.0 与 2.5，并推出 3D 导演台、短剧工作室、营销工作室；产品形态从单一输入框变成围绕画布、Agent 与场景的工具集合（内部称 GUI Harness）。短剧用户要跨集角色一致性，营销用户要同一商品快速生成多平台、多尺寸、多语言的变体，通用能力难以同时满足。</p>
+<p>具体案例：轻剧集可做到 8 到 12 集，不到 5 人的团队一两个月完成；4K 能力用于线下大屏与演唱会 VJ；动画创作周期可缩短到传统的二分之一甚至三分之一。白模视频工作流则是用户先用 3D 软件预演、再交给 Seedance 参考，团队在 2.5 训练时专门补了白模数据并做了 3D 导演台。</p>
+<p>谈到「视频何时能像文本一样编辑」，梁凇瑀认为局部编辑与可控生成是当前最大痛点与成本来源，乐观判断未来一年内有望在产业里落地。</p>
+<p><small>依据极客公园对谈实录 · <a href="http://www.geekpark.net/news/375098">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】OPPO 姜昱辰：跳出手机做 9.8 克 AI 硬件，Personal Agent 的壁垒是共同成长</title><link>http://www.geekpark.net/news/375094</link><guid isPermaLink="false">292514d3a29b5a99d84f1dc4433d51687bdb298f6b857e97243ab8be12c2ff60</guid><pubDate>Wed, 09 Dec 2026 02:26:51 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-12-09 10:26:51 北京时间</small></p>
+<p>12 月 5 日极客公园创新大会 IF 2027 上，OPPO AI 新硬件实验室负责人姜昱辰分享了对 Personal Agent（PA）的十个判断，并介绍 9.8 克、最长 24 小时连续记录的心力球。</p>
+<p>他的核心观点：PA 是以人为中心、持续理解人的目标和上下文的 AI 产品，与任务导向的传统 Agent 不同；通用 PA 与垂直 PA 会长期分工。商业模式上，垂直 PA 适合按结果付费，通用 PA 更接近 OTA 抽佣。北极星指标也从「持续有效托管事务数」改成「持续有效托管事务价值」，避免把定闹钟这类低价值任务算成成绩。</p>
+<p>关于壁垒，他认为上下文本身不构成壁垒，「真正构成壁垒的是让用户和 Agent 持续变好」——PA 应是持续增强系统，而不是上下文收集器。</p>
+<p>心力球 10 月启动先行者计划、尚未正式上市，已观察到产品经理、管理者、销售与教师四类典型用户；产品采用 PCC 私密计算云、不留存原始录音，可接入千问办公、豆包工作、WorkBuddy 等工具。</p>
+<p><small>依据极客公园演讲实录 · <a href="http://www.geekpark.net/news/375094">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-12-09 10:26:51 北京时间</small></p>
+<p>12 月 5 日极客公园创新大会 IF 2027 上，OPPO AI 新硬件实验室负责人姜昱辰分享了对 Personal Agent（PA）的十个判断，并介绍 9.8 克、最长 24 小时连续记录的心力球。</p>
+<p>他的核心观点：PA 是以人为中心、持续理解人的目标和上下文的 AI 产品，与任务导向的传统 Agent 不同；通用 PA 与垂直 PA 会长期分工。商业模式上，垂直 PA 适合按结果付费，通用 PA 更接近 OTA 抽佣。北极星指标也从「持续有效托管事务数」改成「持续有效托管事务价值」，避免把定闹钟这类低价值任务算成成绩。</p>
+<p>关于壁垒，他认为上下文本身不构成壁垒，「真正构成壁垒的是让用户和 Agent 持续变好」——PA 应是持续增强系统，而不是上下文收集器。</p>
+<p>心力球 10 月启动先行者计划、尚未正式上市，已观察到产品经理、管理者、销售与教师四类典型用户；产品采用 PCC 私密计算云、不留存原始录音，可接入千问办公、豆包工作、WorkBuddy 等工具。</p>
+<p><small>依据极客公园演讲实录 · <a href="http://www.geekpark.net/news/375094">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（15 条）</title><guid isPermaLink="false">unselected-3d2c0d7b8deff28b7330ed16c707d98a6cd6e5e57fb03a7a29133d26bcb62b3c</guid><pubDate>Wed, 09 Dec 2026 05:13:34 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】RSI-Exam 1.0：用可执行研究衡量智能体的自我改进</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 13:13:34 北京时间 · <a href="https://monk.party/news/?id=0a9233d939a5">原文</a></small></p>
+<p><strong>【人工智能】AmphionLive：开源全双工语音智能体，数据、模型与 harness 一并放出</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 13:13:34 北京时间 · <a href="https://monk.party/news/?id=ffb92e7f224a">原文</a></small></p>
+<p><strong>【人工智能】Armil：DeepSeek V4.1 Flash 自改推理栈，有效吞吐提升 10.17 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 13:13:34 北京时间 · <a href="https://monk.party/news/?id=cbbf4da31c0e">原文</a></small></p>
+<p><strong>【人工智能】WearAct：流式视频虚拟试穿框架，支持开衫、掀帽等交互</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 13:13:34 北京时间 · <a href="https://monk.party/news/?id=92ab4a24329e">原文</a></small></p>
+<p><strong>【产业与科技发展】传余承东不再直接负责华为 AI 大模型，盘古重回 2012 实验室（华为未回应）</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 13:08:27 北京时间 · <a href="https://t.me/zaihuapd/45656">原文</a></small></p>
+<p><strong>【人工智能】Nano Banana 3 上手实测：分层修图可用，出图质感仍逊 ChatGPT Images 2.6</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 12:29:40 北京时间 · <a href="https://www.oschina.net/news/504153">原文</a></small></p>
+<p><strong>【人工智能】EdenLive：从任意参考视频实时生成风格化画面</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 12:12:35 北京时间 · <a href="https://monk.party/news/?id=dd32cc42d15a">原文</a></small></p>
+<p><strong>【人工智能】Cloak：声学越狱绕过音频大模型的测试时防御</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 12:12:35 北京时间 · <a href="https://monk.party/news/?id=a17cd256e337">原文</a></small></p>
+<p><strong>【人工智能】PointSplatV2：用查询实现前馈式 4D 高斯重建</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 12:12:35 北京时间 · <a href="https://monk.party/news/?id=e92b1c34c878">原文</a></small></p>
+<p><strong>【人工智能】Sophon-Realtime v2：27B 全双工语音模型拆出「主播」与「制片」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 12:12:35 北京时间 · <a href="https://monk.party/news/?id=866537f71701">原文</a></small></p>
+<p><strong>【开发工具】Windows 11 2026 年最后一次月度更新 KB5135566：9 项新功能</strong><br />
+<small>小众软件 · 2026-12-09 12:02:53 北京时间 · <a href="https://www.appinn.com/windows-11-update-kb5135566/">原文</a></small></p>
+<p><strong>【人工智能】StreamAPD：让离线视频模型学会判断何时开口</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 11:12:29 北京时间 · <a href="https://monk.party/news/?id=c5dda128373e">原文</a></small></p>
+<p><strong>【人工智能】单张图片直接生成可编辑的 3D 程序</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 11:12:29 北京时间 · <a href="https://monk.party/news/?id=11905cffa980">原文</a></small></p>
+<p><strong>【人工智能】SAGE：把视觉推理拆给上下文隔离的子智能体（AAAI 2027）</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 10:12:59 北京时间 · <a href="https://monk.party/news/?id=507ab6d99ccb">原文</a></small></p>
+<p><strong>【思想与认知】Agili 的 Hacker Podcast 2026-12-08：一场关于「AI 使用算不算技能」的讨论</strong><br />
+<small>Hacker News 每日播报 · 2026-12-09 07:57:47 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-08">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】RSI-Exam 1.0：用可执行研究衡量智能体的自我改进</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 13:13:34 北京时间 · <a href="https://monk.party/news/?id=0a9233d939a5">原文</a></small></p>
+<p><strong>【人工智能】AmphionLive：开源全双工语音智能体，数据、模型与 harness 一并放出</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 13:13:34 北京时间 · <a href="https://monk.party/news/?id=ffb92e7f224a">原文</a></small></p>
+<p><strong>【人工智能】Armil：DeepSeek V4.1 Flash 自改推理栈，有效吞吐提升 10.17 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 13:13:34 北京时间 · <a href="https://monk.party/news/?id=cbbf4da31c0e">原文</a></small></p>
+<p><strong>【人工智能】WearAct：流式视频虚拟试穿框架，支持开衫、掀帽等交互</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 13:13:34 北京时间 · <a href="https://monk.party/news/?id=92ab4a24329e">原文</a></small></p>
+<p><strong>【产业与科技发展】传余承东不再直接负责华为 AI 大模型，盘古重回 2012 实验室（华为未回应）</strong><br />
+<small>在花🎗️科技圈 · 2026-12-09 13:08:27 北京时间 · <a href="https://t.me/zaihuapd/45656">原文</a></small></p>
+<p><strong>【人工智能】Nano Banana 3 上手实测：分层修图可用，出图质感仍逊 ChatGPT Images 2.6</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 12:29:40 北京时间 · <a href="https://www.oschina.net/news/504153">原文</a></small></p>
+<p><strong>【人工智能】EdenLive：从任意参考视频实时生成风格化画面</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 12:12:35 北京时间 · <a href="https://monk.party/news/?id=dd32cc42d15a">原文</a></small></p>
+<p><strong>【人工智能】Cloak：声学越狱绕过音频大模型的测试时防御</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 12:12:35 北京时间 · <a href="https://monk.party/news/?id=a17cd256e337">原文</a></small></p>
+<p><strong>【人工智能】PointSplatV2：用查询实现前馈式 4D 高斯重建</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 12:12:35 北京时间 · <a href="https://monk.party/news/?id=e92b1c34c878">原文</a></small></p>
+<p><strong>【人工智能】Sophon-Realtime v2：27B 全双工语音模型拆出「主播」与「制片」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 12:12:35 北京时间 · <a href="https://monk.party/news/?id=866537f71701">原文</a></small></p>
+<p><strong>【开发工具】Windows 11 2026 年最后一次月度更新 KB5135566：9 项新功能</strong><br />
+<small>小众软件 · 2026-12-09 12:02:53 北京时间 · <a href="https://www.appinn.com/windows-11-update-kb5135566/">原文</a></small></p>
+<p><strong>【人工智能】StreamAPD：让离线视频模型学会判断何时开口</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 11:12:29 北京时间 · <a href="https://monk.party/news/?id=c5dda128373e">原文</a></small></p>
+<p><strong>【人工智能】单张图片直接生成可编辑的 3D 程序</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 11:12:29 北京时间 · <a href="https://monk.party/news/?id=11905cffa980">原文</a></small></p>
+<p><strong>【人工智能】SAGE：把视觉推理拆给上下文隔离的子智能体（AAAI 2027）</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-09 10:12:59 北京时间 · <a href="https://monk.party/news/?id=507ab6d99ccb">原文</a></small></p>
+<p><strong>【思想与认知】Agili 的 Hacker Podcast 2026-12-08：一场关于「AI 使用算不算技能」的讨论</strong><br />
+<small>Hacker News 每日播报 · 2026-12-09 07:57:47 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-08">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
