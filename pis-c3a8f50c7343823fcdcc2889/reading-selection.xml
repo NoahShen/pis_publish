@@ -8399,5 +8399,121 @@
 <small>小众软件 · 2026-12-10 17:31:33 北京时间 · <a href="https://www.appinn.com/reims-vgpu/">原文</a></small></p>
 <p><strong>【AI 产业】蚂蚁数科发布 Agentar 零售版 OS：连接 ERP/POS/CRM，让多智能体协同做门店经营决策</strong><br />
 <small>雷锋网 · 2026-12-10 16:49:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Google 新版 Gemini 转录模型直接内置进 App（Transcribe Live 1 / Transcribe 1）</title><link>https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</link><guid isPermaLink="false">1f59eb6ae1ce76266fa62b7570855d01c6acbd4180757ab9619cabf7c4bf4517</guid><pubDate>Thu, 10 Dec 2026 19:29:32 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-11 03:29:32 北京时间</small></p>
+<p>Google 发布两款用于音频转录的 AI 模型，将直接内置进 Gemini App 使用。Google 称两款模型「准确率更高」，并允许用户最多添加 1000 个自定义词条。</p>
+<p>Gemini Transcribe Live 1 面向实时流式语音 Agent 与实时电话（8kHz 电话音频），对短促、嘈杂的语音回复与字母数字有更强的识别能力；Gemini Transcribe 1 面向批量转录，可处理最长 8 小时的音频，支持词级时间戳。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-11 03:29:32 北京时间</small></p>
+<p>Google 发布两款用于音频转录的 AI 模型，将直接内置进 Gemini App 使用。Google 称两款模型「准确率更高」，并允许用户最多添加 1000 个自定义词条。</p>
+<p>Gemini Transcribe Live 1 面向实时流式语音 Agent 与实时电话（8kHz 电话音频），对短促、嘈杂的语音回复与字母数字有更强的识别能力；Gemini Transcribe 1 面向批量转录，可处理最长 8 小时的音频，支持词级时间戳。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Anthropic 结束 Claude Duet 研究预览，向逾 150 个国家开放</title><link>https://t.me/zaihuapd/45702</link><guid isPermaLink="false">a79c4ea33e3f525181abece605de84621cc0430e3723dd0fd3c2e77137aefe2c</guid><pubDate>Thu, 10 Dec 2026 18:51:40 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-11 02:51:40 北京时间</small></p>
+<p>Anthropic 宣布，办公智能体 Claude Duet 结束研究预览，向逾 150 个国家的 Pro、Max、Ultra 和 Team 订阅用户开放，无需排队。此前研究预览先只面向美国 Pro 与 Max 用户、需加入等候名单；该独立应用上线 iOS、Android 与 claude.ai。</p>
+<p>Claude Duet 基于 Claude Opus 5.5，能查看已连接的邮箱、日历等工具，无需用户逐条下达指令即可主动着手处理任务，并每日推送简报。在发送消息、付款、签署文件或删除前，它会先展示即将执行的操作并等待批准；证券交易、账户间转账即便获得授权也不允许。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45702">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-11 02:51:40 北京时间</small></p>
+<p>Anthropic 宣布，办公智能体 Claude Duet 结束研究预览，向逾 150 个国家的 Pro、Max、Ultra 和 Team 订阅用户开放，无需排队。此前研究预览先只面向美国 Pro 与 Max 用户、需加入等候名单；该独立应用上线 iOS、Android 与 claude.ai。</p>
+<p>Claude Duet 基于 Claude Opus 5.5，能查看已连接的邮箱、日历等工具，无需用户逐条下达指令即可主动着手处理任务，并每日推送简报。在发送消息、付款、签署文件或删除前，它会先展示即将执行的操作并等待批准；证券交易、账户间转账即便获得授权也不允许。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45702">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】感觉每个 agent 工具都在做更多功能，怎么做减法呢？</title><link>https://t.me/lover_links/10028</link><guid isPermaLink="false">a605fbc532f5c0caba335f34e32f974f89528de151ea95a454849c5cad6c91da</guid><pubDate>Thu, 10 Dec 2026 16:17:37 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-11 00:17:37 北京时间</small></p>
+<p>作者抛出一个问题：感觉现在每个 Agent 工具都在不断叠加更多功能，那到底应该怎么做减法？原帖只有这一句提问、未展开更多文字，按订阅意愿保留条目与原文入口，供跟进讨论。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10028">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-11 00:17:37 北京时间</small></p>
+<p>作者抛出一个问题：感觉现在每个 Agent 工具都在不断叠加更多功能，那到底应该怎么做减法？原帖只有这一句提问、未展开更多文字，按订阅意愿保留条目与原文入口，供跟进讨论。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10028">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】最好的工作，是把自己活成一个创造者</title><link>https://t.me/weekly_books/2657</link><guid isPermaLink="false">a52cc0a1953e1f8d854d20e17363ccce3b1e5efed2cb530b47dd8085cb91f33e</guid><pubDate>Thu, 10 Dec 2026 15:57:09 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-12-10 23:57:09 北京时间</small></p>
+<p>作者提出「世界上最好的工作，是终身学习者在自由市场中的创造性表达」：学习是输入、创造是输出、市场是反馈、自由是前提。把每天研究兴趣（读书、技术、观察社会）变成文章、产品与服务，由市场为创造买单，赚到的钱再支撑继续探索，构成一个正向循环。</p>
+<p>作者结合自己自由职业一年多的经历，说享受没有岗位职责、没有既定职业路线的状态——今天研究 AI、明天研究跨境金融、后天或许去做动画；也畅想 AI 时代带着一群足够聪明的 Agent 把兴趣做成生意，并以「Claude 崩了换 GPT，手底下员工从博士变小学生」的调侃说明硅基员工的「学历」也要紧。落点是：自由不是什么都不做，而是能自由决定把有限的生命投入到什么地方。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2657">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-12-10 23:57:09 北京时间</small></p>
+<p>作者提出「世界上最好的工作，是终身学习者在自由市场中的创造性表达」：学习是输入、创造是输出、市场是反馈、自由是前提。把每天研究兴趣（读书、技术、观察社会）变成文章、产品与服务，由市场为创造买单，赚到的钱再支撑继续探索，构成一个正向循环。</p>
+<p>作者结合自己自由职业一年多的经历，说享受没有岗位职责、没有既定职业路线的状态——今天研究 AI、明天研究跨境金融、后天或许去做动画；也畅想 AI 时代带着一群足够聪明的 Agent 把兴趣做成生意，并以「Claude 崩了换 GPT，手底下员工从博士变小学生」的调侃说明硅基员工的「学历」也要紧。落点是：自由不是什么都不做，而是能自由决定把有限的生命投入到什么地方。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2657">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】NVIDIA Jetson 与懒猫微服 AI Pod：赋能 AI 在边缘端落地，构建 NAS AI 个人数据中心</title><link>https://blogs.nvidia.cn/blog/twowin-lazycat-jetson/</link><guid isPermaLink="false">11bd0d9e077ebb71aa7cb6647a84950dc3ea0e5f21489dab295cd5c4c3a83466</guid><pubDate>Thu, 10 Dec 2026 15:49:27 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-10 23:49:27 北京时间</small></p>
+<p>作者分享 NVIDIA 英伟达博客一篇：NVIDIA 与懒猫微服围绕 Jetson Thor 和 Jetson Orin 探索边缘 AI 落地方案，整合算力硬件、NAS 私有存储、模型部署与远程访问能力，让个人和小型团队能在本地运行 AI 模型，做到数据与算力留在家里、AI 能力随身带走。</p>
+<p>订阅源仅有此链接与一句简介，正文依据为所链一手博客的标题与摘要。</p>
+<p><small>依据订阅源摘录，另核对所链博客标题 · <a href="https://blogs.nvidia.cn/blog/twowin-lazycat-jetson/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-10 23:49:27 北京时间</small></p>
+<p>作者分享 NVIDIA 英伟达博客一篇：NVIDIA 与懒猫微服围绕 Jetson Thor 和 Jetson Orin 探索边缘 AI 落地方案，整合算力硬件、NAS 私有存储、模型部署与远程访问能力，让个人和小型团队能在本地运行 AI 模型，做到数据与算力留在家里、AI 能力随身带走。</p>
+<p>订阅源仅有此链接与一句简介，正文依据为所链一手博客的标题与摘要。</p>
+<p><small>依据订阅源摘录，另核对所链博客标题 · <a href="https://blogs.nvidia.cn/blog/twowin-lazycat-jetson/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（21 条）</title><guid isPermaLink="false">unselected-7ef5f611ff7c6f90b06cbcfb0a0872b35a7d7ca0b2a62d5a3ff5550c863b0851</guid><pubDate>Thu, 10 Dec 2026 21:59:56 GMT</pubDate><description><![CDATA[<p><strong>【AI 应用】Apple HomeView 首个大版本更新：可直接与 ChatGPT、Claude 等第三方 AI 助手对话</strong><br />
+<small>The Verge · 2026-12-11 05:59:56 北京时间 · <a href="https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants">原文</a></small></p>
+<p><strong>【AI 产业】黄仁勋：英伟达将「保留对 AI 云系统的所有权」以应对芯片走私</strong><br />
+<small>The Verge · 2026-12-11 05:28:16 北京时间 · <a href="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing">原文</a></small></p>
+<p><strong>【AI 应用】Google SynthID Detector 新增 C2PA 凭证检测，Verify AI API 正式可用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 04:14:54 北京时间 · <a href="https://monk.party/news/?id=a89af57cf2dd">原文</a></small></p>
+<p><strong>【人工智能】MVCAP：把验证码藏进运动过程，对抗只看静态画面的 GUI Agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 03:13:27 北京时间 · <a href="https://monk.party/news/?id=210bbb00db5a">原文</a></small></p>
+<p><strong>【软件工程】post-graph-rag：在单个 PostgreSQL 中为 Agent 长期记忆做三层生命周期治理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 03:13:27 北京时间 · <a href="https://monk.party/news/?id=5e9ce91e5a14">原文</a></small></p>
+<p><strong>【AI 应用】Gemini 4 Live 让 Search Live 语音对话同步显示实时视觉回应</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=bc75fa071059">原文</a></small></p>
+<p><strong>【AI 应用】Sunflower 获 420 万美元种子轮，推出主打 AI 个性化收件箱的邮箱应用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=8474899cf0fe">原文</a></small></p>
+<p><strong>【制度与治理】哈佛法学教授 Noah Feldman 讲述他为 Anthropic 设计的 LTBT 等治理结构</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=6038a12fae67">原文</a></small></p>
+<p><strong>【AI 应用】Google Playground 扩展到 30 多个国家、40 多种语言，免代码生成并分享浏览器游戏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=42d3eac7fee0">原文</a></small></p>
+<p><strong>【AI 产业】Nscale 因融资困难暂停西弗吉尼亚 8GW 数据中心，该项目原为 Anthropic 提供算力</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=77e51cc4a09c">原文</a></small></p>
+<p><strong>【AI 应用】Instinct 通过 RCS 将 AI 助手接入 Google Messages，无需下载新应用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=6ea6e0d3bff1">原文</a></small></p>
+<p><strong>【制度与治理】FCC 主席 Brendan Carr 称将有更多中国科技产品被列入禁令清单</strong><br />
+<small>The Verge · 2026-12-11 01:01:08 北京时间 · <a href="https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans">原文</a></small></p>
+<p><strong>【AI 应用】实测一周 Google 与三星 Android XR 智能眼镜：好看但导航不靠谱</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 00:14:08 北京时间 · <a href="https://monk.party/news/?id=97e3b186177b">原文</a></small></p>
+<p><strong>【人工智能】实测三款决策模型拦截被劫持的工具调用：Gemini 最稳，Jev 漏放近半攻击</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 00:14:08 北京时间 · <a href="https://monk.party/news/?id=6426c15cebff">原文</a></small></p>
+<p><strong>【产业与科技发展】长江存储计划在武汉新建四座工厂，最多增至第 7 工厂</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 23:53:59 北京时间 · <a href="https://t.me/zaihuapd/45701">原文</a></small></p>
+<p><strong>【宏观与社会】中央经济工作会议提出适当提高城乡居民基础养老金和退休人员基本养老金</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 22:37:00 北京时间 · <a href="https://t.me/zaihuapd/45699">原文</a></small></p>
+<p><strong>【人工智能】Qwen-SVG：用纯代码共享表示统一生成图像、文字与声音</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 22:14:05 北京时间 · <a href="https://monk.party/news/?id=c75683e9a058">原文</a></small></p>
+<p><strong>【AI 产业】前 Palantir 高管创办的 Conduct 融资 1 亿美元，估值达 13.5 亿美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 22:14:05 北京时间 · <a href="https://monk.party/news/?id=558181963823">原文</a></small></p>
+<p><strong>【产业与科技发展】雷峰网：今年前 11 月车市投放超 1100 款新车，1800 万辆大盘或成新常态</strong><br />
+<small>雷锋网 · 2026-12-10 21:54:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html">原文</a></small></p>
+<p><strong>【AI 产业】独家：理想 AI 眼镜 Livis 或将独立融资，范皓宇担任负责人</strong><br />
+<small>雷锋网 · 2026-12-10 21:51:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 与 Ligo Biosciences 构建 CryoAnalysisBench，GPT-6.2 Astra 在部分分子结构上比肩专家</strong><br />
+<small>OpenAI News · 2026-12-10 16:00:00 北京时间 · <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 应用】Apple HomeView 首个大版本更新：可直接与 ChatGPT、Claude 等第三方 AI 助手对话</strong><br />
+<small>The Verge · 2026-12-11 05:59:56 北京时间 · <a href="https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants">原文</a></small></p>
+<p><strong>【AI 产业】黄仁勋：英伟达将「保留对 AI 云系统的所有权」以应对芯片走私</strong><br />
+<small>The Verge · 2026-12-11 05:28:16 北京时间 · <a href="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing">原文</a></small></p>
+<p><strong>【AI 应用】Google SynthID Detector 新增 C2PA 凭证检测，Verify AI API 正式可用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 04:14:54 北京时间 · <a href="https://monk.party/news/?id=a89af57cf2dd">原文</a></small></p>
+<p><strong>【人工智能】MVCAP：把验证码藏进运动过程，对抗只看静态画面的 GUI Agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 03:13:27 北京时间 · <a href="https://monk.party/news/?id=210bbb00db5a">原文</a></small></p>
+<p><strong>【软件工程】post-graph-rag：在单个 PostgreSQL 中为 Agent 长期记忆做三层生命周期治理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 03:13:27 北京时间 · <a href="https://monk.party/news/?id=5e9ce91e5a14">原文</a></small></p>
+<p><strong>【AI 应用】Gemini 4 Live 让 Search Live 语音对话同步显示实时视觉回应</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=bc75fa071059">原文</a></small></p>
+<p><strong>【AI 应用】Sunflower 获 420 万美元种子轮，推出主打 AI 个性化收件箱的邮箱应用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=8474899cf0fe">原文</a></small></p>
+<p><strong>【制度与治理】哈佛法学教授 Noah Feldman 讲述他为 Anthropic 设计的 LTBT 等治理结构</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=6038a12fae67">原文</a></small></p>
+<p><strong>【AI 应用】Google Playground 扩展到 30 多个国家、40 多种语言，免代码生成并分享浏览器游戏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=42d3eac7fee0">原文</a></small></p>
+<p><strong>【AI 产业】Nscale 因融资困难暂停西弗吉尼亚 8GW 数据中心，该项目原为 Anthropic 提供算力</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=77e51cc4a09c">原文</a></small></p>
+<p><strong>【AI 应用】Instinct 通过 RCS 将 AI 助手接入 Google Messages，无需下载新应用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 01:14:07 北京时间 · <a href="https://monk.party/news/?id=6ea6e0d3bff1">原文</a></small></p>
+<p><strong>【制度与治理】FCC 主席 Brendan Carr 称将有更多中国科技产品被列入禁令清单</strong><br />
+<small>The Verge · 2026-12-11 01:01:08 北京时间 · <a href="https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans">原文</a></small></p>
+<p><strong>【AI 应用】实测一周 Google 与三星 Android XR 智能眼镜：好看但导航不靠谱</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 00:14:08 北京时间 · <a href="https://monk.party/news/?id=97e3b186177b">原文</a></small></p>
+<p><strong>【人工智能】实测三款决策模型拦截被劫持的工具调用：Gemini 最稳，Jev 漏放近半攻击</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 00:14:08 北京时间 · <a href="https://monk.party/news/?id=6426c15cebff">原文</a></small></p>
+<p><strong>【产业与科技发展】长江存储计划在武汉新建四座工厂，最多增至第 7 工厂</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 23:53:59 北京时间 · <a href="https://t.me/zaihuapd/45701">原文</a></small></p>
+<p><strong>【宏观与社会】中央经济工作会议提出适当提高城乡居民基础养老金和退休人员基本养老金</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 22:37:00 北京时间 · <a href="https://t.me/zaihuapd/45699">原文</a></small></p>
+<p><strong>【人工智能】Qwen-SVG：用纯代码共享表示统一生成图像、文字与声音</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 22:14:05 北京时间 · <a href="https://monk.party/news/?id=c75683e9a058">原文</a></small></p>
+<p><strong>【AI 产业】前 Palantir 高管创办的 Conduct 融资 1 亿美元，估值达 13.5 亿美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 22:14:05 北京时间 · <a href="https://monk.party/news/?id=558181963823">原文</a></small></p>
+<p><strong>【产业与科技发展】雷峰网：今年前 11 月车市投放超 1100 款新车，1800 万辆大盘或成新常态</strong><br />
+<small>雷锋网 · 2026-12-10 21:54:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html">原文</a></small></p>
+<p><strong>【AI 产业】独家：理想 AI 眼镜 Livis 或将独立融资，范皓宇担任负责人</strong><br />
+<small>雷锋网 · 2026-12-10 21:51:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 与 Ligo Biosciences 构建 CryoAnalysisBench，GPT-6.2 Astra 在部分分子结构上比肩专家</strong><br />
+<small>OpenAI News · 2026-12-10 16:00:00 北京时间 · <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
