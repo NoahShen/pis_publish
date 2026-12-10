@@ -8279,5 +8279,125 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-10 14:14:11 北京时间 · <a href="https://monk.party/news/?id=03d88a86c9e7">原文</a></small></p>
 <p><strong>【软件工程】借 Cloudflare Worker + ESP8266 实现 NAS 远程开机，无需公网 IP</strong><br />
 <small>少数派 · 2026-12-10 14:10:09 北京时间 · <a href="https://sspai.com/post/117393">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】字节、阿里、Sand.ai：AI 视频进入算账阶段的新一轮商业化战争</title><link>http://www.geekpark.net/news/375235</link><guid isPermaLink="false">3b345edec4c493d1e6334b19bae8ed6cdd3a12d8971c65671a5f315c6c5831b1</guid><pubDate>Thu, 10 Dec 2026 13:03:03 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-12-10 21:03:03 北京时间</small></p>
+<p>国产 AI 视频在 2026 年底形成类似「御三家」的竞争格局：字节的 Seedance、Sand.ai 的 MAGI-2，以及阿里 12 月 8 日发布的 HappyWan，三款模型一度占据 Higgsfield Arena 视频盲测榜前三。12 月 7 日，Sand.ai 正式开放 MAGI-2 的国内标准 API 与 Batch API，后者单批最多可提交 5 万条生成任务。</p>
+<p>技术门槛在抬高：Seedance 2.5 与 MAGI-2 已能单次生成 30 秒视频，HappyWan 达 45 秒；三者都支持图片、视频、声音等多模态参考。MAGI-2 总参数从 8 月 Preview 的 1140 亿扩到 4800 亿，预训练数据扩大到约 4 万亿 Token（约三倍）；采用 MoE，处理每个 Token 实际激活约 280 亿参数，并以 Multi-Head Latent MoE 架构在达到相同验证损失时节省约 23% 训练算力。</p>
+<p>商业化进入算账阶段：厂商比拼的不再只是画质，而是成片率、生成速度与价格。MAGI-2 标准 API 生成 1080P 有声视频每秒 0.5 元，面向企业的 Batch API 降到每秒 0.3 元（企业接受排队即可便宜 40%）；按此口径，1 万款商品各生成一条 15 秒 1080P 视频，标准 API 需 7.5 万元、Batch API 为 4.5 万元。</p>
+<p>文章认为三家生意模式不同：字节有即梦、剪映、豆包、抖音与 TikTok 的内容与广告生态；阿里靠云计算与电商商家需求，并通过阿里云百炼服务外部企业；Sand.ai 作为独立模型公司需在第三方应用与企业里找客户，参考 DeepSeek-R1 被腾讯、百度接入的路径。需求侧数据：据中国网络视听协会，2026 年第二季度国内主流平台上线 23.9 万部微短剧，其中 AI 剧 15.3 万部、占比约 64%。</p>
+<p><small>依据订阅源正文 · <a href="http://www.geekpark.net/news/375235">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-12-10 21:03:03 北京时间</small></p>
+<p>国产 AI 视频在 2026 年底形成类似「御三家」的竞争格局：字节的 Seedance、Sand.ai 的 MAGI-2，以及阿里 12 月 8 日发布的 HappyWan，三款模型一度占据 Higgsfield Arena 视频盲测榜前三。12 月 7 日，Sand.ai 正式开放 MAGI-2 的国内标准 API 与 Batch API，后者单批最多可提交 5 万条生成任务。</p>
+<p>技术门槛在抬高：Seedance 2.5 与 MAGI-2 已能单次生成 30 秒视频，HappyWan 达 45 秒；三者都支持图片、视频、声音等多模态参考。MAGI-2 总参数从 8 月 Preview 的 1140 亿扩到 4800 亿，预训练数据扩大到约 4 万亿 Token（约三倍）；采用 MoE，处理每个 Token 实际激活约 280 亿参数，并以 Multi-Head Latent MoE 架构在达到相同验证损失时节省约 23% 训练算力。</p>
+<p>商业化进入算账阶段：厂商比拼的不再只是画质，而是成片率、生成速度与价格。MAGI-2 标准 API 生成 1080P 有声视频每秒 0.5 元，面向企业的 Batch API 降到每秒 0.3 元（企业接受排队即可便宜 40%）；按此口径，1 万款商品各生成一条 15 秒 1080P 视频，标准 API 需 7.5 万元、Batch API 为 4.5 万元。</p>
+<p>文章认为三家生意模式不同：字节有即梦、剪映、豆包、抖音与 TikTok 的内容与广告生态；阿里靠云计算与电商商家需求，并通过阿里云百炼服务外部企业；Sand.ai 作为独立模型公司需在第三方应用与企业里找客户，参考 DeepSeek-R1 被腾讯、百度接入的路径。需求侧数据：据中国网络视听协会，2026 年第二季度国内主流平台上线 23.9 万部微短剧，其中 AI 剧 15.3 万部、占比约 64%。</p>
+<p><small>依据订阅源正文 · <a href="http://www.geekpark.net/news/375235">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】Exa 完成 5 亿美元 D 轮、估值 70 亿美元，为 Agent 重做搜索引擎</title><link>http://www.geekpark.net/news/375233</link><guid isPermaLink="false">970f94eb1f1f7f14001ae623406d3d8a76c042a4e32d4bfacca2e0cf83e75b9e</guid><pubDate>Thu, 10 Dec 2026 12:18:31 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-12-10 20:18:31 北京时间</small></p>
+<p>专为 AI Agent 做检索的基础设施公司 Exa 于 12 月 9 日宣布完成 5 亿美元 D 轮融资，投后估值 70 亿美元。文章梳理其估值曲线：2024 年 7 月 A 轮 1700 万美元、2025 年 9 月 B 轮估值 7 亿美元、2026 年 5 月 C 轮 2.5 亿美元、估值 22 亿美元——7 个月翻三倍多、15 个月翻约 10 倍；本轮由 Menlo Ventures 领投。</p>
+<p>作者实测其 API：标准定价每千次调用 7 美元（另有 Lite 档 4 美元），单次固定 0.007 美元；对同一查询，开启动态高亮摘要（Dynamic Highlights）后返回文本体积减少约 83%，而两次调用账单相同（官方称极限场景最高可省约 95% Token）。Exa 自建爬虫、PB 级存储、自研神经嵌入模型与 Rust 向量数据库，主打避开 SEO 水文、直接返回高可信信息。</p>
+<p>商业化数据：ARR 已超 1 亿美元、过去三年保持超 10 倍同比增长，覆盖超 100 万开发者与 8000 家企业客户，约半数《财富》100 强在用（Cursor、Cognition、AWS、Vercel、Firefox 等）。官方基准称其 Websets 在复杂实体检索中找到 320 个正确结果，而 OpenAI Deep Research 为 25、Google 为 16。</p>
+<p>文章也点出风险：1 亿美元 ARR 对应 70 亿美元估值即约 70 倍市销率，而同类 Tavily 今年 2 月被 Nebius 全资收购仅 2.75 亿美元；Google（Gemini Grounding）、OpenAI、Anthropic 与 Perplexity 的垂直整合和价格战，可能挤压独立检索层的空间与毛利。Exa 的「超越网页」战略则要靠重金采购航班、金融、图书馆等专有数据。</p>
+<p><small>依据订阅源正文 · <a href="http://www.geekpark.net/news/375233">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-12-10 20:18:31 北京时间</small></p>
+<p>专为 AI Agent 做检索的基础设施公司 Exa 于 12 月 9 日宣布完成 5 亿美元 D 轮融资，投后估值 70 亿美元。文章梳理其估值曲线：2024 年 7 月 A 轮 1700 万美元、2025 年 9 月 B 轮估值 7 亿美元、2026 年 5 月 C 轮 2.5 亿美元、估值 22 亿美元——7 个月翻三倍多、15 个月翻约 10 倍；本轮由 Menlo Ventures 领投。</p>
+<p>作者实测其 API：标准定价每千次调用 7 美元（另有 Lite 档 4 美元），单次固定 0.007 美元；对同一查询，开启动态高亮摘要（Dynamic Highlights）后返回文本体积减少约 83%，而两次调用账单相同（官方称极限场景最高可省约 95% Token）。Exa 自建爬虫、PB 级存储、自研神经嵌入模型与 Rust 向量数据库，主打避开 SEO 水文、直接返回高可信信息。</p>
+<p>商业化数据：ARR 已超 1 亿美元、过去三年保持超 10 倍同比增长，覆盖超 100 万开发者与 8000 家企业客户，约半数《财富》100 强在用（Cursor、Cognition、AWS、Vercel、Firefox 等）。官方基准称其 Websets 在复杂实体检索中找到 320 个正确结果，而 OpenAI Deep Research 为 25、Google 为 16。</p>
+<p>文章也点出风险：1 亿美元 ARR 对应 70 亿美元估值即约 70 倍市销率，而同类 Tavily 今年 2 月被 Nebius 全资收购仅 2.75 亿美元；Google（Gemini Grounding）、OpenAI、Anthropic 与 Perplexity 的垂直整合和价格战，可能挤压独立检索层的空间与毛利。Exa 的「超越网页」战略则要靠重金采购航班、金融、图书馆等专有数据。</p>
+<p><small>依据订阅源正文 · <a href="http://www.geekpark.net/news/375233">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】微服务中的消息传递：Apache Kafka 入门指南（Kotlin + Spring Boot 事件驱动改造）</title><link>https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/</link><guid isPermaLink="false">7c795dc3535a4f86bf3778fcaefedd8908494ef7226c9c7978e1a3e93bcc7d3a</guid><pubDate>Thu, 10 Dec 2026 11:25:05 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-10 19:25:05 北京时间</small></p>
+<p>JetBrains Kotlin 博客刊出一篇由外部作者 Kumar Harsh 撰写的教程，用一个 Kotlin + Spring Boot 电商后端演示如何把同步 REST 调用改成基于 Apache Kafka 的事件驱动设计：下单请求不再同步等待库存与通知服务，改为 Order Service 发布 OrderCreated 事件，库存与通知服务各自独立消费。</p>
+<p>教程分三步走（对应 starter、simple-solution、improved-solution 三个分支）：先实现一个 producer 与两个 consumer，再逐步加入强类型事件、基于协程的发布确认、显式 topic 配置、重试处理、死信 topic 以及分区级并发；配套代码在 GitHub 仓库，本地用 Kafka 4.3.1 的 KRaft 单节点 broker（仅限开发，非生产高可用），环境需 JDK 25 与 Docker。</p>
+<p>核心取舍：REST 仍保留为对外创建与查询订单的 API，改造目标是拆掉三个服务之间的同步调用链，让某个下游变慢或不可用不再拖垮下单。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-10 19:25:05 北京时间</small></p>
+<p>JetBrains Kotlin 博客刊出一篇由外部作者 Kumar Harsh 撰写的教程，用一个 Kotlin + Spring Boot 电商后端演示如何把同步 REST 调用改成基于 Apache Kafka 的事件驱动设计：下单请求不再同步等待库存与通知服务，改为 Order Service 发布 OrderCreated 事件，库存与通知服务各自独立消费。</p>
+<p>教程分三步走（对应 starter、simple-solution、improved-solution 三个分支）：先实现一个 producer 与两个 consumer，再逐步加入强类型事件、基于协程的发布确认、显式 topic 配置、重试处理、死信 topic 以及分区级并发；配套代码在 GitHub 仓库，本地用 Kafka 4.3.1 的 KRaft 单节点 broker（仅限开发，非生产高可用），环境需 JDK 25 与 Docker。</p>
+<p>核心取舍：REST 仍保留为对外创建与查询订单的 API，改造目标是拆掉三个服务之间的同步调用链，让某个下游变慢或不可用不再拖垮下单。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】当 Agent 开始自己查数据，亚马逊押注了 DuckDB</title><link>http://www.geekpark.net/news/375231</link><guid isPermaLink="false">7595fdfd6257cbe653c39554b7e26bae9a9baf06c53c9a07f2e024b6d64a6a17</guid><pubDate>Thu, 10 Dec 2026 11:24:24 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-12-10 19:24:24 北京时间</small></p>
+<p>在今年 AWS re:Invent 上，被亚马逊收购约三个月的开源分析型数据库 DuckDB 成了主角，DuckDB 联合创始人 Hannes Mühleisen 连续两天登上主舞台。AWS CEO Matt Garman 表示，希望开发者和 AI Agent 用同一套 DuckDB 查询语言调动亚马逊旗下各类数据分析服务；据 AWS 披露，DuckDB 月下载量已超 1 亿次。</p>
+<p>DuckDB 面向「分析型」问题：把数据切成能塞进 CPU 缓存的小批次高速流水处理（化整为零），按列存储只读需要的列（按需读取），因此在单机上就能处理通常要数据仓库才能扛的查询。Mühleisen 给出的口径是：现实中至少 95% 的查询处理数据量不到 300 GB。他现场用一台 MacBook 对约 300 GB、30 亿行的美国水域船舶定位记录做港口匹配统计，全程约 13 秒；针对剩下 5% 的超大查询，新发布的 DuckDB Scales 可把任务拆到多台机器并行。</p>
+<p>落地路径上，由 DuckDB 驱动的 Athena 已开放预览：开发者可在笔记本上用一小份数据写好查询，再把同一条查询交给 Athena 直接分析 S3 上的全量数据；AWS 还计划让 Redshift、EMR 也支持 DuckDB SQL。AWS 披露，换上 DuckDB 引擎后查询速度最高翻倍，处理 100 GB 以上数据的查询成本最多省一半。</p>
+<p>文章重点讲 Agent 改变了查数方式：过去看板由开发团队预先定好取数口径，Agent 则能根据上一轮结果自行决定下一条查什么、加什么筛选、沿哪个猜想深挖，DuckDB 的报错提示还能帮 Agent 自己改写 SQL 继续跑。代价是底层系统要更高效——Agent 为一个问题可能来回探索十几轮，每轮卡顿都直接变成用户的等待。</p>
+<p><small>依据订阅源正文 · <a href="http://www.geekpark.net/news/375231">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-12-10 19:24:24 北京时间</small></p>
+<p>在今年 AWS re:Invent 上，被亚马逊收购约三个月的开源分析型数据库 DuckDB 成了主角，DuckDB 联合创始人 Hannes Mühleisen 连续两天登上主舞台。AWS CEO Matt Garman 表示，希望开发者和 AI Agent 用同一套 DuckDB 查询语言调动亚马逊旗下各类数据分析服务；据 AWS 披露，DuckDB 月下载量已超 1 亿次。</p>
+<p>DuckDB 面向「分析型」问题：把数据切成能塞进 CPU 缓存的小批次高速流水处理（化整为零），按列存储只读需要的列（按需读取），因此在单机上就能处理通常要数据仓库才能扛的查询。Mühleisen 给出的口径是：现实中至少 95% 的查询处理数据量不到 300 GB。他现场用一台 MacBook 对约 300 GB、30 亿行的美国水域船舶定位记录做港口匹配统计，全程约 13 秒；针对剩下 5% 的超大查询，新发布的 DuckDB Scales 可把任务拆到多台机器并行。</p>
+<p>落地路径上，由 DuckDB 驱动的 Athena 已开放预览：开发者可在笔记本上用一小份数据写好查询，再把同一条查询交给 Athena 直接分析 S3 上的全量数据；AWS 还计划让 Redshift、EMR 也支持 DuckDB SQL。AWS 披露，换上 DuckDB 引擎后查询速度最高翻倍，处理 100 GB 以上数据的查询成本最多省一半。</p>
+<p>文章重点讲 Agent 改变了查数方式：过去看板由开发团队预先定好取数口径，Agent 则能根据上一轮结果自行决定下一条查什么、加什么筛选、沿哪个猜想深挖，DuckDB 的报错提示还能帮 Agent 自己改写 SQL 继续跑。代价是底层系统要更高效——Agent 为一个问题可能来回探索十几轮，每轮卡顿都直接变成用户的等待。</p>
+<p><small>依据订阅源正文 · <a href="http://www.geekpark.net/news/375231">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】银河通用 2026 生态大会：首发全尺寸双足人形机器人，补齐本体</title><link>https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html</link><guid isPermaLink="false">e5589520ecbb756478a4c4a28ed47de98572296b0f06b33a33f2840653a419f2</guid><pubDate>Thu, 10 Dec 2026 09:23:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-10 17:23:00 北京时间</small></p>
+<p>12 月 9 日，银河通用在北京举行 2026 全球生态大会。过去三年这家公司主打「大脑优先」，本体 G1、S1 用轮式底盘、硬件直接采购宇树等成熟方案（据公开报道 2025 年为宇树贡献超 1800 万元销售额）；这次大会它首次拿出全尺寸双足人形机器人，集成了 AstraBrain 大脑、ET1 的小脑与 Agent 系统。</p>
+<p>技术层面，创始人兼 CTO 王鹤介绍「银河星脑」把大脑—小脑—神经控制集成到同一端到端架构，核心是世界动作模型 WAM，训练中同时使用人类视频数据与机器人动作数据。小脑侧发布 AstraBrain URA，把真机一次尝试的数据自动回流，把调试周期从数周压到 10 分钟以内；灵巧操作 RoboPSer 实现五指手连续 25 至 30 分钟无失败。面向开发者发布 AstraBrain Agent 与开发平台「银河七巧 Kitt」，并称将为二次开发生态投入 10 亿元、培养一万名开发者。王鹤预测 2028 年实现具身智能的「ChatGPT 时刻」。</p>
+<p>落地数据：首台「银河太空舱」2025 年 8 月落地北京中关村，15 个月累计接待超 3000 万人次、售出商品 350 万件，覆盖 60 城、230 个点位；工业侧 Galbot S1 称是行业首个 50 公斤级负载具身机器人，累计全自主作业近 100 万小时、完成率超 99%，已在宁德时代、西门子落地。大会还围绕渠道、场景、全球合作签下宁德时代、中国联通北京公司、北燃实业、波司登、正大集团等战略联盟。</p>
+<p>文章提醒关注点：银河通用估值 200 亿元、据传已递表港交所，全栈自研本体是上市故事绕不开的一环；但从「买宇树」到联合研发 ET1 再到自研全尺寸，型号、参数、demo 均未公开，离量产仍有距离，从大客户变成竞争对手也会影响与宇树的关系。</p>
+<p><small>依据订阅源正文 · <a href="https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-10 17:23:00 北京时间</small></p>
+<p>12 月 9 日，银河通用在北京举行 2026 全球生态大会。过去三年这家公司主打「大脑优先」，本体 G1、S1 用轮式底盘、硬件直接采购宇树等成熟方案（据公开报道 2025 年为宇树贡献超 1800 万元销售额）；这次大会它首次拿出全尺寸双足人形机器人，集成了 AstraBrain 大脑、ET1 的小脑与 Agent 系统。</p>
+<p>技术层面，创始人兼 CTO 王鹤介绍「银河星脑」把大脑—小脑—神经控制集成到同一端到端架构，核心是世界动作模型 WAM，训练中同时使用人类视频数据与机器人动作数据。小脑侧发布 AstraBrain URA，把真机一次尝试的数据自动回流，把调试周期从数周压到 10 分钟以内；灵巧操作 RoboPSer 实现五指手连续 25 至 30 分钟无失败。面向开发者发布 AstraBrain Agent 与开发平台「银河七巧 Kitt」，并称将为二次开发生态投入 10 亿元、培养一万名开发者。王鹤预测 2028 年实现具身智能的「ChatGPT 时刻」。</p>
+<p>落地数据：首台「银河太空舱」2025 年 8 月落地北京中关村，15 个月累计接待超 3000 万人次、售出商品 350 万件，覆盖 60 城、230 个点位；工业侧 Galbot S1 称是行业首个 50 公斤级负载具身机器人，累计全自主作业近 100 万小时、完成率超 99%，已在宁德时代、西门子落地。大会还围绕渠道、场景、全球合作签下宁德时代、中国联通北京公司、北燃实业、波司登、正大集团等战略联盟。</p>
+<p>文章提醒关注点：银河通用估值 200 亿元、据传已递表港交所，全栈自研本体是上市故事绕不开的一环；但从「买宇树」到联合研发 ET1 再到自研全尺寸，型号、参数、demo 均未公开，离量产仍有距离，从大客户变成竞争对手也会影响与宇树的关系。</p>
+<p><small>依据订阅源正文 · <a href="https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（17 条）</title><guid isPermaLink="false">unselected-9e2ae80fa466bc50a214e2865a7c1e4291de8520635ceccdca2574967584119e</guid><pubDate>Thu, 10 Dec 2026 13:22:06 GMT</pubDate><description><![CDATA[<p><strong>【制度与治理】美两党议员提出《TRACE 法案》：拟对 GitHub、Hugging Face 等平台的特定 AI 模型上传下载做 KYC 身份核验</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 21:22:06 北京时间 · <a href="https://t.me/zaihuapd/45697">原文</a></small></p>
+<p><strong>【软件工程】GitHub Sponsors 把捐款与手续费对调，OpenFreeMap 的 1000 美元捐款只到账 60 美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 21:12:42 北京时间 · <a href="https://monk.party/news/?id=9f60b26a6115">原文</a></small></p>
+<p><strong>【AI 产业】路透：DeepSeek 拟于 2027 年 2 月前提交科创板上市申请，目标估值约 2500 亿美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 20:15:00 北京时间 · <a href="https://t.me/zaihuapd/45695">原文</a></small></p>
+<p><strong>【开源软件】开发者自筹 30 万美元做单二进制开源 CMS Hatamoto，明确不拿 VC</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 20:12:51 北京时间 · <a href="https://monk.party/news/?id=88696557ccbe">原文</a></small></p>
+<p><strong>【软件工程】ClickHouse 托管 Postgres 公测一主一备：用 WalListener 组件替代第二台备用机</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=5c9c9c9551d0">原文</a></small></p>
+<p><strong>【人工智能】Hy-Embodied-Apexio-1.0：分层具身 X-agent，常开感知 + 按需唤醒思考</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=d20b87897c4b">原文</a></small></p>
+<p><strong>【人工智能】新基准用 213 人、16.7 万张照片与 1.7 万条问答考 AI「翻相册」能力</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=c57207995565">原文</a></small></p>
+<p><strong>【AI 应用】MiniMax：同一 M4 模型换 8 个编码 harness，每任务 token 成本相差近三倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=f68de77d8926">原文</a></small></p>
+<p><strong>【人工智能】MixLoop：循环语言模型按算力预算选择循环深度，吞吐最高提升 2.36 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=18d11ee64078">原文</a></small></p>
+<p><strong>【软件工程】Cloudflare 因比利时法院屏蔽令将于 2027-01-02 停止在该国应答 1.1.1.1</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=b853306c1109">原文</a></small></p>
+<p><strong>【产业与科技发展】地瓜机器人 DDC 黑客松：硬件与机器人的边界正在消融，开发门槛被 Agentic Making 拉低</strong><br />
+<small>极客公园-GeekPark · 2026-12-10 19:07:24 北京时间 · <a href="http://www.geekpark.net/news/375230">原文</a></small></p>
+<p><strong>【人工智能】晚点：Kimi 将发首款轻量 Flash 模型，已完成平头哥等国产芯片推理适配</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 18:49:52 北京时间 · <a href="https://t.me/zaihuapd/45693">原文</a></small></p>
+<p><strong>【产业与科技发展】鸿蒙终端破亿：注册开发者超 1200 万，独立开发者与大厂在生态中寻新机会</strong><br />
+<small>雷锋网 · 2026-12-10 18:45:00 北京时间 · <a href="https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html">原文</a></small></p>
+<p><strong>【人工智能】RobotDLSS：一步扩散渲染器把仿真画面变真，缩小机器人学习的视觉 sim-to-real 差距</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 18:19:44 北京时间 · <a href="https://monk.party/news/?id=752ff61995db">原文</a></small></p>
+<p><strong>【人工智能】英国 AISI：Kimi K3.1 Pro 网络攻击能力比肩 Claude Mythos 5，为首个达此水平的开放权重模型</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 18:00:05 北京时间 · <a href="https://t.me/zaihuapd/45691">原文</a></small></p>
+<p><strong>【开源软件】Reims vGPU 开源：让普通 PC 经显卡加速运行 macOS 虚拟机，无需显卡直通</strong><br />
+<small>小众软件 · 2026-12-10 17:31:33 北京时间 · <a href="https://www.appinn.com/reims-vgpu/">原文</a></small></p>
+<p><strong>【AI 产业】蚂蚁数科发布 Agentar 零售版 OS：连接 ERP/POS/CRM，让多智能体协同做门店经营决策</strong><br />
+<small>雷锋网 · 2026-12-10 16:49:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【制度与治理】美两党议员提出《TRACE 法案》：拟对 GitHub、Hugging Face 等平台的特定 AI 模型上传下载做 KYC 身份核验</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 21:22:06 北京时间 · <a href="https://t.me/zaihuapd/45697">原文</a></small></p>
+<p><strong>【软件工程】GitHub Sponsors 把捐款与手续费对调，OpenFreeMap 的 1000 美元捐款只到账 60 美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 21:12:42 北京时间 · <a href="https://monk.party/news/?id=9f60b26a6115">原文</a></small></p>
+<p><strong>【AI 产业】路透：DeepSeek 拟于 2027 年 2 月前提交科创板上市申请，目标估值约 2500 亿美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 20:15:00 北京时间 · <a href="https://t.me/zaihuapd/45695">原文</a></small></p>
+<p><strong>【开源软件】开发者自筹 30 万美元做单二进制开源 CMS Hatamoto，明确不拿 VC</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 20:12:51 北京时间 · <a href="https://monk.party/news/?id=88696557ccbe">原文</a></small></p>
+<p><strong>【软件工程】ClickHouse 托管 Postgres 公测一主一备：用 WalListener 组件替代第二台备用机</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=5c9c9c9551d0">原文</a></small></p>
+<p><strong>【人工智能】Hy-Embodied-Apexio-1.0：分层具身 X-agent，常开感知 + 按需唤醒思考</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=d20b87897c4b">原文</a></small></p>
+<p><strong>【人工智能】新基准用 213 人、16.7 万张照片与 1.7 万条问答考 AI「翻相册」能力</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=c57207995565">原文</a></small></p>
+<p><strong>【AI 应用】MiniMax：同一 M4 模型换 8 个编码 harness，每任务 token 成本相差近三倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=f68de77d8926">原文</a></small></p>
+<p><strong>【人工智能】MixLoop：循环语言模型按算力预算选择循环深度，吞吐最高提升 2.36 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=18d11ee64078">原文</a></small></p>
+<p><strong>【软件工程】Cloudflare 因比利时法院屏蔽令将于 2027-01-02 停止在该国应答 1.1.1.1</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 19:13:57 北京时间 · <a href="https://monk.party/news/?id=b853306c1109">原文</a></small></p>
+<p><strong>【产业与科技发展】地瓜机器人 DDC 黑客松：硬件与机器人的边界正在消融，开发门槛被 Agentic Making 拉低</strong><br />
+<small>极客公园-GeekPark · 2026-12-10 19:07:24 北京时间 · <a href="http://www.geekpark.net/news/375230">原文</a></small></p>
+<p><strong>【人工智能】晚点：Kimi 将发首款轻量 Flash 模型，已完成平头哥等国产芯片推理适配</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 18:49:52 北京时间 · <a href="https://t.me/zaihuapd/45693">原文</a></small></p>
+<p><strong>【产业与科技发展】鸿蒙终端破亿：注册开发者超 1200 万，独立开发者与大厂在生态中寻新机会</strong><br />
+<small>雷锋网 · 2026-12-10 18:45:00 北京时间 · <a href="https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html">原文</a></small></p>
+<p><strong>【人工智能】RobotDLSS：一步扩散渲染器把仿真画面变真，缩小机器人学习的视觉 sim-to-real 差距</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 18:19:44 北京时间 · <a href="https://monk.party/news/?id=752ff61995db">原文</a></small></p>
+<p><strong>【人工智能】英国 AISI：Kimi K3.1 Pro 网络攻击能力比肩 Claude Mythos 5，为首个达此水平的开放权重模型</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 18:00:05 北京时间 · <a href="https://t.me/zaihuapd/45691">原文</a></small></p>
+<p><strong>【开源软件】Reims vGPU 开源：让普通 PC 经显卡加速运行 macOS 虚拟机，无需显卡直通</strong><br />
+<small>小众软件 · 2026-12-10 17:31:33 北京时间 · <a href="https://www.appinn.com/reims-vgpu/">原文</a></small></p>
+<p><strong>【AI 产业】蚂蚁数科发布 Agentar 零售版 OS：连接 ERP/POS/CRM，让多智能体协同做门店经营决策</strong><br />
+<small>雷锋网 · 2026-12-10 16:49:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
