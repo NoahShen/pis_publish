@@ -7951,5 +7951,84 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=a238565ab542">原文</a></small></p>
 <p><strong>【人工智能】Niantic 发布 Vega 模型，可周末重建旧金山 3D 地图</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-09 22:14:16 北京时间 · <a href="https://monk.party/news/?id=1bba624f0812">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】英伟达补交 10-Q 季报，并将黄仁勋基本年薪降至 1 美元</title><link>https://t.me/zaihuapd/45674</link><guid isPermaLink="false">a6b3bee1b7c9ae50793422e58b410c7a61c44c3df0f49cbce527e8516526a31c</guid><pubDate>Thu, 10 Dec 2026 01:05:08 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-10 09:05:08 北京时间</small></p>
+<p>12 月 9 日，英伟达向美国证券交易委员会补交此前延期的季度报告（Form 10-Q），披露内部调查发现财务报告内控存在重大缺陷，但未导致过往财报错报。同日提交的另一份监管文件显示，首席执行官黄仁勋的年度基本薪资将由 150 万美元降至 1 美元，期限至 2028 财年结束，期间不再获得任何额外的现金或股权激励。</p>
+<p>该薪酬方案由董事会薪酬委员会制定并获黄仁勋同意；此前其在 11 月 11 日辞职时放弃了约 1.89 亿美元的未归属股权奖励，后于 11 月 23 日复任总裁兼首席执行官。补交季报同期披露，公司风险提示由上一季度的 3 条增至 11 条。</p>
+<p><small>依据订阅源摘录（另见极客公园极客早知道、Monk 摘要） · <a href="https://t.me/zaihuapd/45674">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-10 09:05:08 北京时间</small></p>
+<p>12 月 9 日，英伟达向美国证券交易委员会补交此前延期的季度报告（Form 10-Q），披露内部调查发现财务报告内控存在重大缺陷，但未导致过往财报错报。同日提交的另一份监管文件显示，首席执行官黄仁勋的年度基本薪资将由 150 万美元降至 1 美元，期限至 2028 财年结束，期间不再获得任何额外的现金或股权激励。</p>
+<p>该薪酬方案由董事会薪酬委员会制定并获黄仁勋同意；此前其在 11 月 11 日辞职时放弃了约 1.89 亿美元的未归属股权奖励，后于 11 月 23 日复任总裁兼首席执行官。补交季报同期披露，公司风险提示由上一季度的 3 条增至 11 条。</p>
+<p><small>依据订阅源摘录（另见极客公园极客早知道、Monk 摘要） · <a href="https://t.me/zaihuapd/45674">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】在 Datasette 里运行 Qwen 等本地模型，分析数据并构建自定义应用（降临节日历第 9 天）</title><link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link><guid isPermaLink="false">901776e705e03b2fe59519d189828227e7a5f48dc462a905f51123d5f41bbd3a</guid><pubDate>Wed, 09 Dec 2026 23:56:27 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-10 07:56:27 北京时间</small></p>
+<p>Simon 介绍新插件 datasette-llama-server：用 llama.cpp 的 llama-server 子进程在 Datasette 内提供本地模型，再经 Datasette Agent 提问。视频用 Qwen 3.5 4B（2.7 GB）与 Qwen 4 35B-A3B（58.8 GB）演示在 Datasette 里探索数据、回答问题，甚至用 Datasette Apps 搭一个自定义仪表盘。</p>
+<p>由于是本地模型，装好权重后可完全离线运行，敏感数据不必出机器；作者给出的 Mac 启动命令用 uvx 一行带起 datasette-apps、datasette-llama-server-mac 与 datasette-agent。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-10 07:56:27 北京时间</small></p>
+<p>Simon 介绍新插件 datasette-llama-server：用 llama.cpp 的 llama-server 子进程在 Datasette 内提供本地模型，再经 Datasette Agent 提问。视频用 Qwen 3.5 4B（2.7 GB）与 Qwen 4 35B-A3B（58.8 GB）演示在 Datasette 里探索数据、回答问题，甚至用 Datasette Apps 搭一个自定义仪表盘。</p>
+<p>由于是本地模型，装好权重后可完全离线运行，敏感数据不必出机器；作者给出的 Mac 启动命令用 uvx 一行带起 datasette-apps、datasette-llama-server-mac 与 datasette-agent。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-llama-server-mac 1.1.1a0</title><link>https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</link><guid isPermaLink="false">1a9c3d73052ab208a57bb4fc1488ca4a829d4bedfcf19f32e9ac937d28366cc6</guid><pubDate>Wed, 09 Dec 2026 22:58:54 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-10 06:58:54 北京时间</small></p>
+<p>datasette-llama-server-mac 1.1.1a0 发布：把 llama.cpp 最新编译的 macOS 版 llama-server 二进制打包进来，便于用一条 uvx 命令同时带起 Datasette + Datasette Agent + llama-server，直接在 Mac 上启动运行本地模型的可视化界面。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-10 06:58:54 北京时间</small></p>
+<p>datasette-llama-server-mac 1.1.1a0 发布：把 llama.cpp 最新编译的 macOS 版 llama-server 二进制打包进来，便于用一条 uvx 命令同时带起 Datasette + Datasette Agent + llama-server，直接在 Mac 上启动运行本地模型的可视化界面。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-llama-server 0.1a0</title><link>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</link><guid isPermaLink="false">2e0908c9be0d72d00252e2148f1f9d05c18f150d6cb5636fce9c24e90464f665</guid><pubDate>Wed, 09 Dec 2026 22:49:53 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-10 06:49:53 北京时间</small></p>
+<p>datasette-llama-server 0.1a0 发布：基于 llama.cpp 的 llama-server，可服务 Hugging Face 上任意 GGUF 模型，提供 OpenAI 兼容 API（chat completion 与 responses）和一个 JavaScript 界面。安装后 Datasette 新增页面，可管理 llama-server 子进程、选择加载哪些模型，甚至从 Hugging Face 安装新模型。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-10 06:49:53 北京时间</small></p>
+<p>datasette-llama-server 0.1a0 发布：基于 llama.cpp 的 llama-server，可服务 Hugging Face 上任意 GGUF 模型，提供 OpenAI 兼容 API（chat completion 与 responses）和一个 JavaScript 界面。安装后 Datasette 新增页面，可管理 llama-server 子进程、选择加载哪些模型，甚至从 Hugging Face 安装新模型。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（14 条）</title><guid isPermaLink="false">unselected-8d76031b2ca714d45435bd23ca5f7c17c53b09d47da9d69db78b7a52f689deaa</guid><pubDate>Thu, 10 Dec 2026 01:13:14 GMT</pubDate><description><![CDATA[<p><strong>【软件工程】Cisco 邮件网关爆未授权 root RCE，正在被利用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 09:13:14 北京时间 · <a href="https://monk.party/news/?id=0fd77dbf1b86">原文</a></small></p>
+<p><strong>【软件工程】ant-design-vue 两年未发版，还维护吗</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 09:13:14 北京时间 · <a href="https://monk.party/news/?id=c24910326c4a">原文</a></small></p>
+<p><strong>【宏观与社会】美联储一致加息 25 个基点，利率区间升至 4%–4.25%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 08:21:54 北京时间 · <a href="https://t.me/zaihuapd/45673">原文</a></small></p>
+<p><strong>【人工智能】极客早知道：阿里成立企业 AI 事业部；李飞飞出任 AMD 首席科学家；中国 AI 模型编程支出份额一年升至 34%</strong><br />
+<small>极客公园-GeekPark · 2026-12-10 08:16:35 北京时间 · <a href="http://www.geekpark.net/news/375151">原文</a></small></p>
+<p><strong>【人工智能】派早报：扣子将更名 TRAE 轻量版；昆仑万维发布 SkyAudio 全音频一体化模型（仅取得导语）</strong><br />
+<small>少数派 · 2026-12-10 08:15:46 北京时间 · <a href="https://sspai.com/post/120288">原文</a></small></p>
+<p><strong>【软件工程】UUID 不是权限：IDOR 越权漏洞的真实教训</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 08:13:10 北京时间 · <a href="https://monk.party/news/?id=a804896fd721">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-10：Midjourney V9 图像模型、FLUX 3.1 Video 发布；Cloudflare 开源 security-audit-skill</strong><br />
+<small>AIHOT AI 日报 · 2026-12-10 08:00:22 北京时间 · <a href="https://aihot.news/daily/2026-12-10">原文</a></small></p>
+<p><strong>【人工智能】AI 制药公司 Valkai 估值达 15 亿美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 07:13:12 北京时间 · <a href="https://monk.party/news/?id=386249681c5e">原文</a></small></p>
+<p><strong>【人工智能】Google AI Ultra 订阅可在 7 款第三方编码工具中使用 Gemini 4</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 07:13:12 北京时间 · <a href="https://monk.party/news/?id=14fd495f21ac">原文</a></small></p>
+<p><strong>【人工智能】World Mechanics 获 3000 万美元，用可解释性看透机器人 AI</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 06:13:17 北京时间 · <a href="https://monk.party/news/?id=6c9de9b35b72">原文</a></small></p>
+<p><strong>【人工智能】Ergotamine-Coder：3.4B 激活参数，可在 Mac 本地跑编程模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 06:13:17 北京时间 · <a href="https://monk.party/news/?id=251d719ee11a">原文</a></small></p>
+<p><strong>【家庭与生活】奥克兰教室加装空气净化器后，学生病假变少</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 06:13:17 北京时间 · <a href="https://monk.party/news/?id=1717187d1159">原文</a></small></p>
+<p><strong>【投资与金融】Hikyuu 3.0.3 发布：超高速开源量化交易框架</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-10 02:07:07 北京时间 · <a href="https://www.oschina.net/news/504173">原文</a></small></p>
+<p><strong>【软件工程】Casdoor v4.35.0 支持抗量子签名：ML-DSA、混合签名与密码资产清单</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 22:47:07 北京时间 · <a href="https://www.oschina.net/news/504172">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【软件工程】Cisco 邮件网关爆未授权 root RCE，正在被利用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 09:13:14 北京时间 · <a href="https://monk.party/news/?id=0fd77dbf1b86">原文</a></small></p>
+<p><strong>【软件工程】ant-design-vue 两年未发版，还维护吗</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 09:13:14 北京时间 · <a href="https://monk.party/news/?id=c24910326c4a">原文</a></small></p>
+<p><strong>【宏观与社会】美联储一致加息 25 个基点，利率区间升至 4%–4.25%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-10 08:21:54 北京时间 · <a href="https://t.me/zaihuapd/45673">原文</a></small></p>
+<p><strong>【人工智能】极客早知道：阿里成立企业 AI 事业部；李飞飞出任 AMD 首席科学家；中国 AI 模型编程支出份额一年升至 34%</strong><br />
+<small>极客公园-GeekPark · 2026-12-10 08:16:35 北京时间 · <a href="http://www.geekpark.net/news/375151">原文</a></small></p>
+<p><strong>【人工智能】派早报：扣子将更名 TRAE 轻量版；昆仑万维发布 SkyAudio 全音频一体化模型（仅取得导语）</strong><br />
+<small>少数派 · 2026-12-10 08:15:46 北京时间 · <a href="https://sspai.com/post/120288">原文</a></small></p>
+<p><strong>【软件工程】UUID 不是权限：IDOR 越权漏洞的真实教训</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 08:13:10 北京时间 · <a href="https://monk.party/news/?id=a804896fd721">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报 12-10：Midjourney V9 图像模型、FLUX 3.1 Video 发布；Cloudflare 开源 security-audit-skill</strong><br />
+<small>AIHOT AI 日报 · 2026-12-10 08:00:22 北京时间 · <a href="https://aihot.news/daily/2026-12-10">原文</a></small></p>
+<p><strong>【人工智能】AI 制药公司 Valkai 估值达 15 亿美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 07:13:12 北京时间 · <a href="https://monk.party/news/?id=386249681c5e">原文</a></small></p>
+<p><strong>【人工智能】Google AI Ultra 订阅可在 7 款第三方编码工具中使用 Gemini 4</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 07:13:12 北京时间 · <a href="https://monk.party/news/?id=14fd495f21ac">原文</a></small></p>
+<p><strong>【人工智能】World Mechanics 获 3000 万美元，用可解释性看透机器人 AI</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 06:13:17 北京时间 · <a href="https://monk.party/news/?id=6c9de9b35b72">原文</a></small></p>
+<p><strong>【人工智能】Ergotamine-Coder：3.4B 激活参数，可在 Mac 本地跑编程模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 06:13:17 北京时间 · <a href="https://monk.party/news/?id=251d719ee11a">原文</a></small></p>
+<p><strong>【家庭与生活】奥克兰教室加装空气净化器后，学生病假变少</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-10 06:13:17 北京时间 · <a href="https://monk.party/news/?id=1717187d1159">原文</a></small></p>
+<p><strong>【投资与金融】Hikyuu 3.0.3 发布：超高速开源量化交易框架</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-10 02:07:07 北京时间 · <a href="https://www.oschina.net/news/504173">原文</a></small></p>
+<p><strong>【软件工程】Casdoor v4.35.0 支持抗量子签名：ML-DSA、混合签名与密码资产清单</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-09 22:47:07 北京时间 · <a href="https://www.oschina.net/news/504172">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
