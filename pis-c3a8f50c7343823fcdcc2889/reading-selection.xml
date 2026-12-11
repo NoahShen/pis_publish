@@ -8795,5 +8795,68 @@
 <small>小众软件 · 2026-12-11 14:13:53 北京时间 · <a href="https://www.appinn.com/romacs-rust-emacs/">原文</a></small></p>
 <p><strong>【人工智能】扩散智能孔令鹏：以扩散语言模型为底座，Dream-VLA 长程任务成功率较同规模自回归高 25 个百分点</strong><br />
 <small>雷锋网 · 2026-12-11 13:48:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【清霜之辰-博客】Hindsight 系列（六）：12 个页面刷不动，每小时烧掉 7.5M token</title><link>https://h89.cn/archives/913.html</link><guid isPermaLink="false">c8279661740352ef4e687a483747d130904f1020ae132718bdb4c55a3ed0a5d1</guid><pubDate>Fri, 11 Dec 2026 12:48:06 GMT</pubDate><description><![CDATA[<p><small>清霜之辰-博客 · 2026-12-11 20:48:06 北京时间</small></p>
+<p>作者复盘一次本地知识库（Hindsight）的「token 空转」故障：12 个每日刷新的知识页从 12 月 11 日凌晨起成批失败，new-api 用量页显示其中一小时已跑到约 7.4M tokens，任务一直在跑、页面一个没动。24 小时操作表显示 refresh_mental_model/reflect_tool_call 一项占 1.406 亿总 token 的 97.9%，失败 676 次、成功仅 29 次——不是「慢」，是每次都死在同一个地方。</p>
+<p>根因是两个超时被混为一谈：单次 LLM 请求超时 120 秒（HINDSIGHT_API_LLM_TIMEOUT）与一次 refresh 任务的墙钟上限 300 秒（REFLECT_WALL_TIMEOUT）。作者先把墙钟从 300 拉到 1800 无效，因为单次请求 120 秒一到就先断。真正的卡点在于最后那次合成：一次完整刷新典型是 79 次工具调用加 1 次合成，合成输出中位 1641 tokens，上游 Mac Studio 上 qwen4-35b-a3b 在并发下 decode 中位仅 14.6 t/s，1641/14.6 约 112 秒，再加约 3.9 万 token 预填充，正好压在 120 秒边界上、写到一半被掐断。</p>
+<p>失败为何会自己回来：页面内容没变、last_refreshed_at 停在 12-09，于是一直算「到期」；刷新在退避阶段被取消时源码明确不暂停自动刷新；调度 tick 为 1200 秒，12 个页每小时被排约 36 次，每次中位约 20.8 万 tokens，正好对上约 7.5M/小时的读数。改法落到三个值：单请求 HINDSIGHT_API_MENTAL_MODEL_REFRESH_LLM_TIMEOUT=300、任务墙钟 REFLECT_WALL_TIMEOUT=1800、后台刷新 LLM 并发从 3 压到 2。改完重启后排队列排空：24 个页面补写成功、新增 wall-clock 失败 0 次，13 点这一小时回落到 0.34M tokens。</p>
+<p>可迁移的判据：看报错类型与最短耗时（TimeoutError 最短 119,999ms 正是 120 秒切断的形状、CancelledError 是任务墙钟连带取消），对比失败与成功的输出 tokens（396 对 1641 说明不是生成慢、是没写完就被掐）；任务预算按「典型一轮耗时×重试余量」算而不是按上限硬乘。作者也说明这些值只在自己这台机器（Mac Studio MLX）验证过，换更快模型或更小页面可能不适用。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/913.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>清霜之辰-博客 · 2026-12-11 20:48:06 北京时间</small></p>
+<p>作者复盘一次本地知识库（Hindsight）的「token 空转」故障：12 个每日刷新的知识页从 12 月 11 日凌晨起成批失败，new-api 用量页显示其中一小时已跑到约 7.4M tokens，任务一直在跑、页面一个没动。24 小时操作表显示 refresh_mental_model/reflect_tool_call 一项占 1.406 亿总 token 的 97.9%，失败 676 次、成功仅 29 次——不是「慢」，是每次都死在同一个地方。</p>
+<p>根因是两个超时被混为一谈：单次 LLM 请求超时 120 秒（HINDSIGHT_API_LLM_TIMEOUT）与一次 refresh 任务的墙钟上限 300 秒（REFLECT_WALL_TIMEOUT）。作者先把墙钟从 300 拉到 1800 无效，因为单次请求 120 秒一到就先断。真正的卡点在于最后那次合成：一次完整刷新典型是 79 次工具调用加 1 次合成，合成输出中位 1641 tokens，上游 Mac Studio 上 qwen4-35b-a3b 在并发下 decode 中位仅 14.6 t/s，1641/14.6 约 112 秒，再加约 3.9 万 token 预填充，正好压在 120 秒边界上、写到一半被掐断。</p>
+<p>失败为何会自己回来：页面内容没变、last_refreshed_at 停在 12-09，于是一直算「到期」；刷新在退避阶段被取消时源码明确不暂停自动刷新；调度 tick 为 1200 秒，12 个页每小时被排约 36 次，每次中位约 20.8 万 tokens，正好对上约 7.5M/小时的读数。改法落到三个值：单请求 HINDSIGHT_API_MENTAL_MODEL_REFRESH_LLM_TIMEOUT=300、任务墙钟 REFLECT_WALL_TIMEOUT=1800、后台刷新 LLM 并发从 3 压到 2。改完重启后排队列排空：24 个页面补写成功、新增 wall-clock 失败 0 次，13 点这一小时回落到 0.34M tokens。</p>
+<p>可迁移的判据：看报错类型与最短耗时（TimeoutError 最短 119,999ms 正是 120 秒切断的形状、CancelledError 是任务墙钟连带取消），对比失败与成功的输出 tokens（396 对 1641 说明不是生成慢、是没写完就被掐）；任务预算按「典型一轮耗时×重试余量」算而不是按上限硬乘。作者也说明这些值只在自己这台机器（Mac Studio MLX）验证过，换更快模型或更小页面可能不适用。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/913.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区</title><link>https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html</link><guid isPermaLink="false">978a1d171c1a4710ed4e7d59477177a3d6dbf028a43d930b7aff98e0e1781352</guid><pubDate>Fri, 11 Dec 2026 11:29:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-11 19:29:00 北京时间</small></p>
+<p>12 月 10 日小米发布 AI 眼镜 Pro，搭载与蚂蚁集团共建的虹膜支付与「城市伴游」服务。虹膜支付：用户在主动开通并授权后，商家发起收款时，用户通过眼镜查看收款码与付款信息、按键确认，系统完成虹膜核验即完成付款；蚂蚁提供面向 AI 眼镜场景的泛终端虹膜 AI 核身方案，强调虹膜的唯一性、稳定性与防伪性。</p>
+<p>城市伴游：小米联合蚂蚁「灵影」与支付宝打造，支持全国 5A 景区及重点博物馆的智能讲解。依托眼镜的眼动追踪，用户注视目标几秒即可自动识别讲解对象并触发语音讲解，还能连续追问（灵影 AOS 结合上下文回答），不必每次重新描述问题。背景是 2026 年 9 月蚂蚁在外滩大会把智能终端可信连接框架 GPASS 升级为「灵影」，并推出面向 AI 眼镜等新终端的灵影 AOS（Agent 原生操作系统与开放平台）。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-11 19:29:00 北京时间</small></p>
+<p>12 月 10 日小米发布 AI 眼镜 Pro，搭载与蚂蚁集团共建的虹膜支付与「城市伴游」服务。虹膜支付：用户在主动开通并授权后，商家发起收款时，用户通过眼镜查看收款码与付款信息、按键确认，系统完成虹膜核验即完成付款；蚂蚁提供面向 AI 眼镜场景的泛终端虹膜 AI 核身方案，强调虹膜的唯一性、稳定性与防伪性。</p>
+<p>城市伴游：小米联合蚂蚁「灵影」与支付宝打造，支持全国 5A 景区及重点博物馆的智能讲解。依托眼镜的眼动追踪，用户注视目标几秒即可自动识别讲解对象并触发语音讲解，还能连续追问（灵影 AOS 结合上下文回答），不必每次重新描述问题。背景是 2026 年 9 月蚂蚁在外滩大会把智能终端可信连接框架 GPASS 升级为「灵影」，并推出面向 AI 眼镜等新终端的灵影 AOS（Agent 原生操作系统与开放平台）。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM</title><link>https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html</link><guid isPermaLink="false">c955de26335cc668a9ed165a8400216fd3eb3d2622d82cd95c85e7554f598ee6</guid><pubDate>Fri, 11 Dec 2026 10:42:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-11 18:42:00 北京时间</small></p>
+<p>颜水成团队联合新加坡科技研究局（A*STAR）与商汤提出递归自我改进框架 CoEvo-RSI，针对「模型与 Harness 各自迭代却彼此不匹配」的内耗：旧方案只能从上一代顺延、一旦某代 Harness 走偏就无法回退，且缺乏量化「不匹配度」的指标。CoEvo-RSI 建立一个「进化档案库」，保存所有历史版本的 Harness 与模型检查点，由元智能体（DeepSeek-V4.1-Flash）调度，做「双向历史继承」——每轮 8 个编辑器并行从档案库挑不同历史版本当基底生成候选 Harness，再为每个 Harness 匹配最优模型（直接选历史检查点或用 TIES-Merging 融合），验证集海选后锁定 Harness、用拒绝采样精选成功轨迹做全参数 SFT。</p>
+<p>方案还给出零成本诊断工具 TIMR（轮次级接口不匹配率），直接看运行日志里调用不存在工具、输出格式报错等「低级错误」占比，数值越低说明接口适配越好，可先筛掉不兼容组合。</p>
+<p>结果：仅 9B 的 Qwen3.5-9B 在多智能体故障归因（TraceElephant 揪出错误 Agent 准确率 70.78%，比 DeepSeek-V4-Pro 高 14.16pp）、数据库权限查询（RBAC Spider 安全执行 80.85%；在陌生库 BIRD 上正确拒绝率 91.26%、违规率 5.65%）、智能家居指令（正常指令 75.51% 反超 DeepSeek-V4-Pro、无效指令 84.54%）三个差异极大的领域全面超过千亿/万亿级大模型。对照实验里，只进化 Harness、只训模型、或传统协同进化都在中途退化；CoEvo-RSI 全程把 TIMR 压在 0.22% 以内，用不到一半的数据量拿到更好效果。一个反直觉细节是，最终胜出的最优配对选用的是第 3 轮模型版本——版本越新并不一定越好。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-11 18:42:00 北京时间</small></p>
+<p>颜水成团队联合新加坡科技研究局（A*STAR）与商汤提出递归自我改进框架 CoEvo-RSI，针对「模型与 Harness 各自迭代却彼此不匹配」的内耗：旧方案只能从上一代顺延、一旦某代 Harness 走偏就无法回退，且缺乏量化「不匹配度」的指标。CoEvo-RSI 建立一个「进化档案库」，保存所有历史版本的 Harness 与模型检查点，由元智能体（DeepSeek-V4.1-Flash）调度，做「双向历史继承」——每轮 8 个编辑器并行从档案库挑不同历史版本当基底生成候选 Harness，再为每个 Harness 匹配最优模型（直接选历史检查点或用 TIES-Merging 融合），验证集海选后锁定 Harness、用拒绝采样精选成功轨迹做全参数 SFT。</p>
+<p>方案还给出零成本诊断工具 TIMR（轮次级接口不匹配率），直接看运行日志里调用不存在工具、输出格式报错等「低级错误」占比，数值越低说明接口适配越好，可先筛掉不兼容组合。</p>
+<p>结果：仅 9B 的 Qwen3.5-9B 在多智能体故障归因（TraceElephant 揪出错误 Agent 准确率 70.78%，比 DeepSeek-V4-Pro 高 14.16pp）、数据库权限查询（RBAC Spider 安全执行 80.85%；在陌生库 BIRD 上正确拒绝率 91.26%、违规率 5.65%）、智能家居指令（正常指令 75.51% 反超 DeepSeek-V4-Pro、无效指令 84.54%）三个差异极大的领域全面超过千亿/万亿级大模型。对照实验里，只进化 Harness、只训模型、或传统协同进化都在中途退化；CoEvo-RSI 全程把 TIMR 压在 0.22% 以内，用不到一半的数据量拿到更好效果。一个反直觉细节是，最终胜出的最优配对选用的是第 3 轮模型版本——版本越新并不一定越好。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【苏格兰威士忌找不到了】价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则</title><link>https://blog.forecho.com/price-action-rose-buy-sell-zones.html</link><guid isPermaLink="false">274d7028d7521487661b31c335fea08c6baba2614aa83a4f6d3f82a249cc5597</guid><pubDate>Fri, 11 Dec 2026 10:15:00 GMT</pubDate><description><![CDATA[<p><small>苏格兰威士忌找不到了 · 2026-12-11 18:15:00 北京时间</small></p>
+<p>作者系统整理了价格行为交易者 Rose 的 Buy Zone（买区 / Demand Zone）与 Sell Zone（卖区 / Supply Zone）画法：Buy Zone 是「至少连续 3 根阳线爆发前最后一根阴线」的高低点范围，Sell Zone 是「至少连续 3 根阴线下跌前最后一根阳线」的高低点范围——机械、无例外，不足 3 根绝不算数（Rose 原话 Rules are rules, everybody. There’s no exception）。区域强弱按是否大实体、有无实体跳空分强/中/弱三级。</p>
+<p>为什么框「最后一根反向 K 线」：Rose 用「案发现场」讲订单流心理——3 连阳拉起前一刻空头还在那根阴线上追空、随后被套来不及止损，价格下次回到这个位置时被套盘最急于保本平仓（空头平仓＝买入），叠加新多头接货形成支撑；同时给散户一个紧凑的入场带与止损距离。</p>
+<p>实盘四步：盘前先在大周期画好区域；价格第一次进入不闭眼抄底，等走完 3 段回调后做「二次入场（Second Entry）」；止损放区域外侧几个点；止盈依次看 20 EMA、上方下一个反向区或跳空中点。区域生命周期为 Fresh（未测试）→ 被有效突破后变为 Broken 并角色互换（旧卖区转新支撑）；最后一条红线是 Context 永远高于静态区域——动能极强时不逆势挂限价单挡车，等出现停顿或反向信号 K 线再动手。</p>
+<p><small>依据订阅源摘录 · <a href="https://blog.forecho.com/price-action-rose-buy-sell-zones.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>苏格兰威士忌找不到了 · 2026-12-11 18:15:00 北京时间</small></p>
+<p>作者系统整理了价格行为交易者 Rose 的 Buy Zone（买区 / Demand Zone）与 Sell Zone（卖区 / Supply Zone）画法：Buy Zone 是「至少连续 3 根阳线爆发前最后一根阴线」的高低点范围，Sell Zone 是「至少连续 3 根阴线下跌前最后一根阳线」的高低点范围——机械、无例外，不足 3 根绝不算数（Rose 原话 Rules are rules, everybody. There’s no exception）。区域强弱按是否大实体、有无实体跳空分强/中/弱三级。</p>
+<p>为什么框「最后一根反向 K 线」：Rose 用「案发现场」讲订单流心理——3 连阳拉起前一刻空头还在那根阴线上追空、随后被套来不及止损，价格下次回到这个位置时被套盘最急于保本平仓（空头平仓＝买入），叠加新多头接货形成支撑；同时给散户一个紧凑的入场带与止损距离。</p>
+<p>实盘四步：盘前先在大周期画好区域；价格第一次进入不闭眼抄底，等走完 3 段回调后做「二次入场（Second Entry）」；止损放区域外侧几个点；止盈依次看 20 EMA、上方下一个反向区或跳空中点。区域生命周期为 Fresh（未测试）→ 被有效突破后变为 Broken 并角色互换（旧卖区转新支撑）；最后一条红线是 Context 永远高于静态区域——动能极强时不逆势挂限价单挡车，等出现停顿或反向信号 K 线再动手。</p>
+<p><small>依据订阅源摘录 · <a href="https://blog.forecho.com/price-action-rose-buy-sell-zones.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（7 条）</title><guid isPermaLink="false">unselected-3a6b0ec4425409c21780ae26d5854760ad49e237778cae638ef09baa302eac10</guid><pubDate>Fri, 11 Dec 2026 13:48:33 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】闲鱼规范 AI 相关商品及服务，明确重点治理范围</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 21:48:33 北京时间 · <a href="https://t.me/zaihuapd/45719">原文</a></small></p>
+<p><strong>【人工智能】伊丽莎白·沃伦磨刀霍霍，瞄准 AI 行业</strong><br />
+<small>The Verge · 2026-12-11 21:00:00 北京时间 · <a href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang">原文</a></small></p>
+<p><strong>【人工智能】杨慧：AI 的下一次提速，可能来自量子计算</strong><br />
+<small>极客公园-GeekPark · 2026-12-11 19:44:46 北京时间 · <a href="http://www.geekpark.net/news/375287">原文</a></small></p>
+<p><strong>【软件工程】Home Assistant 发布紧急安全更新，旧版云端远程访问将被强制关闭</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 19:27:48 北京时间 · <a href="https://t.me/zaihuapd/45718">原文</a></small></p>
+<p><strong>【产业与科技发展】上海市通信管理局就涉诈问题约谈哔哩哔哩，责令限期整改</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 18:07:19 北京时间 · <a href="https://t.me/zaihuapd/45717">原文</a></small></p>
+<p><strong>【人工智能】27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一</strong><br />
+<small>雷锋网 · 2026-12-11 16:56:00 北京时间 · <a href="https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html">原文</a></small></p>
+<p><strong>【产业与科技发展】不动液冷系统，只换一块冷板，GPU就能再降10℃？</strong><br />
+<small>雷锋网 · 2026-12-11 16:44:00 北京时间 · <a href="https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】闲鱼规范 AI 相关商品及服务，明确重点治理范围</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 21:48:33 北京时间 · <a href="https://t.me/zaihuapd/45719">原文</a></small></p>
+<p><strong>【人工智能】伊丽莎白·沃伦磨刀霍霍，瞄准 AI 行业</strong><br />
+<small>The Verge · 2026-12-11 21:00:00 北京时间 · <a href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang">原文</a></small></p>
+<p><strong>【人工智能】杨慧：AI 的下一次提速，可能来自量子计算</strong><br />
+<small>极客公园-GeekPark · 2026-12-11 19:44:46 北京时间 · <a href="http://www.geekpark.net/news/375287">原文</a></small></p>
+<p><strong>【软件工程】Home Assistant 发布紧急安全更新，旧版云端远程访问将被强制关闭</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 19:27:48 北京时间 · <a href="https://t.me/zaihuapd/45718">原文</a></small></p>
+<p><strong>【产业与科技发展】上海市通信管理局就涉诈问题约谈哔哩哔哩，责令限期整改</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 18:07:19 北京时间 · <a href="https://t.me/zaihuapd/45717">原文</a></small></p>
+<p><strong>【人工智能】27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一</strong><br />
+<small>雷锋网 · 2026-12-11 16:56:00 北京时间 · <a href="https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html">原文</a></small></p>
+<p><strong>【产业与科技发展】不动液冷系统，只换一块冷板，GPU就能再降10℃？</strong><br />
+<small>雷锋网 · 2026-12-11 16:44:00 北京时间 · <a href="https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
