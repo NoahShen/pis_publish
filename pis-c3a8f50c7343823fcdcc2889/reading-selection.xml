@@ -8858,5 +8858,117 @@
 <small>雷锋网 · 2026-12-11 16:56:00 北京时间 · <a href="https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html">原文</a></small></p>
 <p><strong>【产业与科技发展】不动液冷系统，只换一块冷板，GPU就能再降10℃？</strong><br />
 <small>雷锋网 · 2026-12-11 16:44:00 北京时间 · <a href="https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 推出旗舰模型 GPT-6.3 Astra</title><link>https://openai.com/index/introducing-gpt-6-3-astra</link><guid isPermaLink="false">d88ff125d893a0d20fb4184b4d56090309b9bec63f58d6348a41f2b396eff501</guid><pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-12 03:00:00 北京时间</small></p>
+<p>OpenAI 发布旗舰模型 GPT-6.3 Astra，主打「最难的工作」。当天起向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户及 API 开放，API 价格保持不变：每百万 token 输入 8 美元、输出 40 美元。</p>
+<p>最大变化是首次可原生理解音频与视频：不再需要先用工具把画面拆成静帧、把声音转成文字再处理，模型可直接感知——可检测说话人语气的变化、理解声音与动作如何对应（OpenAI 演示中用其观看球员与球的移动、还原一段网球对拉）。公司称这对创意类任务带来明显提升。</p>
+<p>用量与性能：Plus、Pro、Business 用户可用量提升到上一代的 3 倍，API 速度提升 25%。新增「持久模式（Persistent mode）」——模型可在单个请求上独立工作数小时甚至一天以上，不断质疑假设、从失败中学习。24 小时限时评测中，数学研究难题得分从 67.3% 提升到 78.5%，编写高性能 AI 硬件内核的 KernelGen 从 60.8% 提升到 76.5%。</p>
+<p>前情：此前已有 GPT-6.3 系列灰度测试与 Codex 内测的爆料，本条为正式发布。</p>
+<p><small>依据订阅源摘录，另核对 The Verge 报道与在花🎗️科技圈摘要 · <a href="https://openai.com/index/introducing-gpt-6-3-astra">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-12 03:00:00 北京时间</small></p>
+<p>OpenAI 发布旗舰模型 GPT-6.3 Astra，主打「最难的工作」。当天起向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户及 API 开放，API 价格保持不变：每百万 token 输入 8 美元、输出 40 美元。</p>
+<p>最大变化是首次可原生理解音频与视频：不再需要先用工具把画面拆成静帧、把声音转成文字再处理，模型可直接感知——可检测说话人语气的变化、理解声音与动作如何对应（OpenAI 演示中用其观看球员与球的移动、还原一段网球对拉）。公司称这对创意类任务带来明显提升。</p>
+<p>用量与性能：Plus、Pro、Business 用户可用量提升到上一代的 3 倍，API 速度提升 25%。新增「持久模式（Persistent mode）」——模型可在单个请求上独立工作数小时甚至一天以上，不断质疑假设、从失败中学习。24 小时限时评测中，数学研究难题得分从 67.3% 提升到 78.5%，编写高性能 AI 硬件内核的 KernelGen 从 60.8% 提升到 76.5%。</p>
+<p>前情：此前已有 GPT-6.3 系列灰度测试与 Codex 内测的爆料，本条为正式发布。</p>
+<p><small>依据订阅源摘录，另核对 The Verge 报道与在花🎗️科技圈摘要 · <a href="https://openai.com/index/introducing-gpt-6-3-astra">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】这两个月是 iOS 客户端协议支持补缺补漏期：Surge 支持 Vless，QuanX 支持 Hysteria2、Mieru，Loon 支持 Mieru 及 Snell</title><link>https://t.me/gebaopiCloud/3819</link><guid isPermaLink="false">b477ddc021030289a2b2ceb643f8c58ed4aa411d2e7ceeda163b4cd6c03544e7</guid><pubDate>Fri, 11 Dec 2026 16:26:19 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-12 00:26:19 北京时间</small></p>
+<p>作者记录近两个月 iOS 代理客户端在协议支持上的补缺补漏：Surge 支持 Vless，Quantumult X（QuanX）支持 Hysteria2、Mieru，Loon 支持 Mieru 及 Snell；同期也是峰值速度内卷、兼容海量节点与规则的阶段。作者提到近期出现了 Mieru 和 Snell 协议的机场，坐等 Surge 支持 Mieru、QuanX 支持 Snell，并感谢「海豚测评」整理的协议支持表。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3819">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-12 00:26:19 北京时间</small></p>
+<p>作者记录近两个月 iOS 代理客户端在协议支持上的补缺补漏：Surge 支持 Vless，Quantumult X（QuanX）支持 Hysteria2、Mieru，Loon 支持 Mieru 及 Snell；同期也是峰值速度内卷、兼容海量节点与规则的阶段。作者提到近期出现了 Mieru 和 Snell 协议的机场，坐等 Surge 支持 Mieru、QuanX 支持 Snell，并感谢「海豚测评」整理的协议支持表。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3819">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【投资与金融】央行与澳门金管局将推出跨境支付通（内地 - 澳门），12 月 14 日上线</title><link>https://t.me/zaihuapd/45720</link><guid isPermaLink="false">89abfa99cc0efc08651efbb9b453ad40db8494285e0768f5cdd1bda7398afac4</guid><pubDate>Fri, 11 Dec 2026 14:32:14 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-11 22:32:14 北京时间</small></p>
+<p>中国人民银行与澳门金融管理局 12 月 11 日联合发布公告，跨境支付通（内地-澳门）将于 2026 年 12 月 14 日上线，为两地居民提供实时跨境支付服务。该服务通过内地网上支付跨行清算系统与澳门快速支付系统连接，支持经常项下人民币、澳门元便利化汇款，后续将支持澳门地区使用港币。</p>
+<p>首批内地参与机构包括工商银行、农业银行、中国银行、建设银行、交通银行等；澳门首批包括中国银行澳门分行、大西洋银行、大丰银行等。</p>
+<p>同一来源另提到：香港「转数快（FPS）× 银联二维码支付」也将于 12 月 14 日推出，覆盖 40 多个地区逾 1 亿商户，初期 9 家机构参与，内地银联商户将逐步开通。</p>
+<p><small>依据订阅源摘录（澳门特区政府公告，经在花🎗️科技圈转发） · <a href="https://t.me/zaihuapd/45720">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-11 22:32:14 北京时间</small></p>
+<p>中国人民银行与澳门金融管理局 12 月 11 日联合发布公告，跨境支付通（内地-澳门）将于 2026 年 12 月 14 日上线，为两地居民提供实时跨境支付服务。该服务通过内地网上支付跨行清算系统与澳门快速支付系统连接，支持经常项下人民币、澳门元便利化汇款，后续将支持澳门地区使用港币。</p>
+<p>首批内地参与机构包括工商银行、农业银行、中国银行、建设银行、交通银行等；澳门首批包括中国银行澳门分行、大西洋银行、大丰银行等。</p>
+<p>同一来源另提到：香港「转数快（FPS）× 银联二维码支付」也将于 12 月 14 日推出，覆盖 40 多个地区逾 1 亿商户，初期 9 家机构参与，内地银联商户将逐步开通。</p>
+<p><small>依据订阅源摘录（澳门特区政府公告，经在花🎗️科技圈转发） · <a href="https://t.me/zaihuapd/45720">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【小道消息】微博的「超话」功能，真是「傻逼共振」的加速器</title><link>https://t.me/WebNoteslah/647</link><guid isPermaLink="false">1e9d250976a5ec80c799cd50b8b4f67c1a2b5f291e133227f8965a0222a59603</guid><pubDate>Fri, 11 Dec 2026 14:05:38 GMT</pubDate><description><![CDATA[<p><small>小道消息 · 2026-12-11 22:05:38 北京时间</small></p>
+<p>作者一句短评：微博的「超话」功能，是「傻逼共振」的加速器。订阅源仅为一句个人随感，无进一步展开。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/WebNoteslah/647">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小道消息 · 2026-12-11 22:05:38 北京时间</small></p>
+<p>作者一句短评：微博的「超话」功能，是「傻逼共振」的加速器。订阅源仅为一句个人随感，无进一步展开。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/WebNoteslah/647">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统</title><link>https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html</link><guid isPermaLink="false">f96c9790f2d30bbfae95f0844b851307ef724c5f9ab7272bf2eda06f08c27ee2</guid><pubDate>Fri, 11 Dec 2026 12:22:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-11 20:22:00 北京时间</small></p>
+<p>12 月 11 日，雷鸟创新在「雷鸟 iO 系列技术发布会」上发布第四代彩色光学系统，称在核心器件微型化、光学工艺与量产制造上实现系统性升级，首发搭载该系统的雷鸟 iO+ 同步亮相。</p>
+<p>萤火光引擎 2.0：采用 3 片定制的 MicroLED 微显示屏，自研超小型 X-Cube 棱镜、特殊贴合工艺与 L 型转折光路，将光机体积压缩至 0.15 cm³（较上一代缩小近 60%），同等性能下整体能耗降低 36%，称全球最小量产全彩 MicroLED 光引擎；支持 1670 万色显示、色彩均匀度超过 90%、60Hz 动态刷新，峰值出光亮度可达 700 万尼特。</p>
+<p>蓝湖光波导 DUV：把半导体制造中的深紫外（DUV）光刻与干法刻蚀引入光波导生产，配合二氧化钛光栅、原子层沉积（ALD）与减反膜系；显示区透过率 94%、非显示区 99%，光栅区与非光栅区色差 ΔE 约 2，峰值入眼亮度 2200 尼特。</p>
+<p>量产方面，自研合色设备「光环 2 号」单台每天可完成超过 200 副眼镜的合色，已在嘉兴工厂投入使用，计划 2027 年至少投入 35 台。此外 iO 系列同步迎来冬季软件大更新，涵盖专用 AI 大模型、导航、AI 办公与开放应用生态。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-11 20:22:00 北京时间</small></p>
+<p>12 月 11 日，雷鸟创新在「雷鸟 iO 系列技术发布会」上发布第四代彩色光学系统，称在核心器件微型化、光学工艺与量产制造上实现系统性升级，首发搭载该系统的雷鸟 iO+ 同步亮相。</p>
+<p>萤火光引擎 2.0：采用 3 片定制的 MicroLED 微显示屏，自研超小型 X-Cube 棱镜、特殊贴合工艺与 L 型转折光路，将光机体积压缩至 0.15 cm³（较上一代缩小近 60%），同等性能下整体能耗降低 36%，称全球最小量产全彩 MicroLED 光引擎；支持 1670 万色显示、色彩均匀度超过 90%、60Hz 动态刷新，峰值出光亮度可达 700 万尼特。</p>
+<p>蓝湖光波导 DUV：把半导体制造中的深紫外（DUV）光刻与干法刻蚀引入光波导生产，配合二氧化钛光栅、原子层沉积（ALD）与减反膜系；显示区透过率 94%、非显示区 99%，光栅区与非光栅区色差 ΔE 约 2，峰值入眼亮度 2200 尼特。</p>
+<p>量产方面，自研合色设备「光环 2 号」单台每天可完成超过 200 副眼镜的合色，已在嘉兴工厂投入使用，计划 2027 年至少投入 35 台。此外 iO 系列同步迎来冬季软件大更新，涵盖专用 AI 大模型、导航、AI 办公与开放应用生态。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（18 条）</title><guid isPermaLink="false">unselected-f292c35029fa591052392f800292a40046eac299f22796fcd9f923a23cb17f08</guid><pubDate>Fri, 11 Dec 2026 19:55:45 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】哈雷戴维森分拆的电动摩托车公司 LiveWire 申请第 11 章破产</strong><br />
+<small>The Verge · 2026-12-12 03:55:45 北京时间 · <a href="https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy">原文</a></small></p>
+<p><strong>【产业与科技发展】Netflix 据报将以最高 40 亿美元拿下未来两届男足世界杯美国流媒体版权</strong><br />
+<small>The Verge · 2026-12-12 01:49:08 北京时间 · <a href="https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal">原文</a></small></p>
+<p><strong>【制度与治理】FISA 第 702 条无令监控续期搭 NDAA 未果，众议院规则委员会下周再议</strong><br />
+<small>The Verge · 2026-12-12 01:23:51 北京时间 · <a href="https://www.theverge.com/policy/1053262/fisa-section-702-ndaa">原文</a></small></p>
+<p><strong>【家庭与生活】Vibe Kids：面向 5–12 岁儿童、用 vibe coding 做游戏学 AI</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 01:15:17 北京时间 · <a href="https://monk.party/news/?id=23e0a60ef3fc">原文</a></small></p>
+<p><strong>【开发工具】Exa 3.1 升级：更快的 Agent 搜索与扩大的结构化索引</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 01:15:17 北京时间 · <a href="https://monk.party/news/?id=bd3d458e6b3e">原文</a></small></p>
+<p><strong>【软件工程】frugl：可在 MacBook Air 上全量微调 1B 大模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 01:15:17 北京时间 · <a href="https://monk.party/news/?id=c17082bdebff">原文</a></small></p>
+<p><strong>【AI 应用】爆款沉淀一年半后，小米眼镜想帮 AI 看清你</strong><br />
+<small>极客公园-GeekPark · 2026-12-12 00:37:53 北京时间 · <a href="http://www.geekpark.net/news/375290">原文</a></small></p>
+<p><strong>【人工智能】Anthropic 联合创始人汤姆·布朗宣布向全美近 2000 万儿童捐赠个人股份</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 00:30:47 北京时间 · <a href="https://t.me/zaihuapd/45723">原文</a></small></p>
+<p><strong>【开发工具】Underlay：在 Mac 上全屏运行 Arch Linux，快捷键切回 macOS</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 23:14:39 北京时间 · <a href="https://monk.party/news/?id=c312e5234908">原文</a></small></p>
+<p><strong>【软件工程】libexpat 维护者警告：漏洞勿经 Sorona.xyz 提交，应直接报上游</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 23:14:39 北京时间 · <a href="https://monk.party/news/?id=df6d8bf44270">原文</a></small></p>
+<p><strong>【工程实践】没有源码也能加功能：靠逆向工程实现</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 23:14:39 北京时间 · <a href="https://monk.party/news/?id=b8e2a053de95">原文</a></small></p>
+<p><strong>【产业与科技发展】哔哩哔哩治理 AI 账号：已封禁超两万个 AI 账号，处置 400 万条评论</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 23:00:23 北京时间 · <a href="https://t.me/zaihuapd/45721">原文</a></small></p>
+<p><strong>【人工智能】OpenFace：用 P2P 网络永久归档开源 AI 模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=9a4edaca56c9">原文</a></small></p>
+<p><strong>【人工智能】Object Anchor：为生成视频中的物体加持久空间锚点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=791be3e0a350">原文</a></small></p>
+<p><strong>【人工智能】Cekura 发布语音 AI 情感智能基准 CK-EQ</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=1d5347e76d90">原文</a></small></p>
+<p><strong>【工程实践】x86-64 等级划分与实际硬件能力并不完全对应</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=1e19fa1fa479">原文</a></small></p>
+<p><strong>【人工智能】论文梳理大模型潜在知识：会但不一定用得上</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=23d9176a6c43">原文</a></small></p>
+<p><strong>【人工智能】Mozilla 用 GPT-6 Cyber 三周找出 146 个 Firefox 漏洞</strong><br />
+<small>OpenAI News · 2026-12-11 08:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/mozilla-firefox-security">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】哈雷戴维森分拆的电动摩托车公司 LiveWire 申请第 11 章破产</strong><br />
+<small>The Verge · 2026-12-12 03:55:45 北京时间 · <a href="https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy">原文</a></small></p>
+<p><strong>【产业与科技发展】Netflix 据报将以最高 40 亿美元拿下未来两届男足世界杯美国流媒体版权</strong><br />
+<small>The Verge · 2026-12-12 01:49:08 北京时间 · <a href="https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal">原文</a></small></p>
+<p><strong>【制度与治理】FISA 第 702 条无令监控续期搭 NDAA 未果，众议院规则委员会下周再议</strong><br />
+<small>The Verge · 2026-12-12 01:23:51 北京时间 · <a href="https://www.theverge.com/policy/1053262/fisa-section-702-ndaa">原文</a></small></p>
+<p><strong>【家庭与生活】Vibe Kids：面向 5–12 岁儿童、用 vibe coding 做游戏学 AI</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 01:15:17 北京时间 · <a href="https://monk.party/news/?id=23e0a60ef3fc">原文</a></small></p>
+<p><strong>【开发工具】Exa 3.1 升级：更快的 Agent 搜索与扩大的结构化索引</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 01:15:17 北京时间 · <a href="https://monk.party/news/?id=bd3d458e6b3e">原文</a></small></p>
+<p><strong>【软件工程】frugl：可在 MacBook Air 上全量微调 1B 大模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 01:15:17 北京时间 · <a href="https://monk.party/news/?id=c17082bdebff">原文</a></small></p>
+<p><strong>【AI 应用】爆款沉淀一年半后，小米眼镜想帮 AI 看清你</strong><br />
+<small>极客公园-GeekPark · 2026-12-12 00:37:53 北京时间 · <a href="http://www.geekpark.net/news/375290">原文</a></small></p>
+<p><strong>【人工智能】Anthropic 联合创始人汤姆·布朗宣布向全美近 2000 万儿童捐赠个人股份</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 00:30:47 北京时间 · <a href="https://t.me/zaihuapd/45723">原文</a></small></p>
+<p><strong>【开发工具】Underlay：在 Mac 上全屏运行 Arch Linux，快捷键切回 macOS</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 23:14:39 北京时间 · <a href="https://monk.party/news/?id=c312e5234908">原文</a></small></p>
+<p><strong>【软件工程】libexpat 维护者警告：漏洞勿经 Sorona.xyz 提交，应直接报上游</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 23:14:39 北京时间 · <a href="https://monk.party/news/?id=df6d8bf44270">原文</a></small></p>
+<p><strong>【工程实践】没有源码也能加功能：靠逆向工程实现</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 23:14:39 北京时间 · <a href="https://monk.party/news/?id=b8e2a053de95">原文</a></small></p>
+<p><strong>【产业与科技发展】哔哩哔哩治理 AI 账号：已封禁超两万个 AI 账号，处置 400 万条评论</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 23:00:23 北京时间 · <a href="https://t.me/zaihuapd/45721">原文</a></small></p>
+<p><strong>【人工智能】OpenFace：用 P2P 网络永久归档开源 AI 模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=9a4edaca56c9">原文</a></small></p>
+<p><strong>【人工智能】Object Anchor：为生成视频中的物体加持久空间锚点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=791be3e0a350">原文</a></small></p>
+<p><strong>【人工智能】Cekura 发布语音 AI 情感智能基准 CK-EQ</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=1d5347e76d90">原文</a></small></p>
+<p><strong>【工程实践】x86-64 等级划分与实际硬件能力并不完全对应</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=1e19fa1fa479">原文</a></small></p>
+<p><strong>【人工智能】论文梳理大模型潜在知识：会但不一定用得上</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=23d9176a6c43">原文</a></small></p>
+<p><strong>【人工智能】Mozilla 用 GPT-6 Cyber 三周找出 146 个 Firefox 漏洞</strong><br />
+<small>OpenAI News · 2026-12-11 08:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/mozilla-firefox-security">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
