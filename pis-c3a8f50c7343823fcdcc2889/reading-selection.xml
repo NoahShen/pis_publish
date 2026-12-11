@@ -8727,5 +8727,73 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-11 10:15:12 北京时间 · <a href="https://monk.party/news/?id=ae923a1cae3e">原文</a></small></p>
 <p><strong>【制度与治理】丹麦合作社运营的非营利社交网络 Theta 两天注册 9.8 万，超 2028 年目标近一倍</strong><br />
 <small>Hacker News 每日播报 · 2026-12-11 07:53:33 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-10">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼 已经为 AGI 降临做好准备了，进退自如。</title><link>https://t.me/lover_links/10031</link><guid isPermaLink="false">c9200900404646b7a4bc77cf9b4916731c1414f71819421abe9ff38122f9978c</guid><pubDate>Fri, 11 Dec 2026 09:40:46 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-11 17:40:46 北京时间</small></p>
+<p>本条为图片帖，频道只提供一张配图与「已经为 AGI 降临做好准备了，进退自如。」这句说明，没有更多文字内容。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10031">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-11 17:40:46 北京时间</small></p>
+<p>本条为图片帖，频道只提供一张配图与「已经为 AGI 降临做好准备了，进退自如。」这句说明，没有更多文字内容。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10031">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Louiscard' blog】2026 CW#50 ｜14% 更多项目、AI Skill 图书馆、可互操作上下文、CSS 迁移、Partite Mesh、FolioWiki</title><link>https://www.louiscard.com/2065.html</link><guid isPermaLink="false">9dd84d68f7f7a8c58bb3ea9a26b4a67ae6ddc97ab0b362ab4abf897c5ad3127b</guid><pubDate>Fri, 11 Dec 2026 09:01:06 GMT</pubDate><description><![CDATA[<p><small>Louiscard' blog · 2026-12-11 17:01:06 北京时间</small></p>
+<p>本期周报的主线是：AI 能明显加快局部任务，但局部任务变快不等于组织产出变多，新的瓶颈转向选题、分发、验证、交接与资产复用。</p>
+<p>观点：一项 Claude Code 随机对照实验显示，AI 让六个月后启动的实证项目多了 14%，但论文数量与质量没有显著变化——先扩大在制品，再暴露下游瓶颈。OpenAI、Notion、Microsoft、NVIDIA 提出让知识库、指令、Skills 与 Agent 产物通过公共格式复用，并把 MCP、AGENTS.md、Agent Skills 视为现有基础（目前仍是原则性公开信，不是已落地的迁移标准）。</p>
+<p>案例：Every 的做法是从多人都讨厌的任务入手、把怀疑者与 AI 先行者配对、为「足够好」建立共同标准，再把验证过的工作流放进可检索的 Skill 库，其中一个流程把 15 人每月 160 小时压到几分钟；另一篇讲让 Agent 把 React 微站从 CSS Modules 迁移到 StyleX 时，先用 Spec 暴露歧义、再补视觉回归与目录级 diff 等验证，把 26 个串行 PR 改成 4 个波次。</p>
+<p>产品：Partite Mesh 把 Agent 的持久会话、重试、超时、工具失败、追踪、评测、流量路由与版本回滚收进独立运行时，让 Agent 配置与产品代码分开发布；FolioWiki 把页面、表格、白板都存成 Git 文件，让人用协作界面、Agent 用 Markdown 与 MCP 共用同一份知识库。</p>
+<p><small>依据订阅源正文 · <a href="https://www.louiscard.com/2065.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Louiscard' blog · 2026-12-11 17:01:06 北京时间</small></p>
+<p>本期周报的主线是：AI 能明显加快局部任务，但局部任务变快不等于组织产出变多，新的瓶颈转向选题、分发、验证、交接与资产复用。</p>
+<p>观点：一项 Claude Code 随机对照实验显示，AI 让六个月后启动的实证项目多了 14%，但论文数量与质量没有显著变化——先扩大在制品，再暴露下游瓶颈。OpenAI、Notion、Microsoft、NVIDIA 提出让知识库、指令、Skills 与 Agent 产物通过公共格式复用，并把 MCP、AGENTS.md、Agent Skills 视为现有基础（目前仍是原则性公开信，不是已落地的迁移标准）。</p>
+<p>案例：Every 的做法是从多人都讨厌的任务入手、把怀疑者与 AI 先行者配对、为「足够好」建立共同标准，再把验证过的工作流放进可检索的 Skill 库，其中一个流程把 15 人每月 160 小时压到几分钟；另一篇讲让 Agent 把 React 微站从 CSS Modules 迁移到 StyleX 时，先用 Spec 暴露歧义、再补视觉回归与目录级 diff 等验证，把 26 个串行 PR 改成 4 个波次。</p>
+<p>产品：Partite Mesh 把 Agent 的持久会话、重试、超时、工具失败、追踪、评测、流量路由与版本回滚收进独立运行时，让 Agent 配置与产品代码分开发布；FolioWiki 把页面、表格、白板都存成 Git 文件，让人用协作界面、Agent 用 Markdown 与 MCP 共用同一份知识库。</p>
+<p><small>依据订阅源正文 · <a href="https://www.louiscard.com/2065.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Unpatched critical vulnerabilities in orjson</title><link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link><guid isPermaLink="false">8f01539422e7532b52c4808a745a9643f65303a5e4d6f2689b904b684a5ad02e</guid><pubDate>Fri, 11 Dec 2026 08:30:19 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-11 16:30:19 北京时间</small></p>
+<p>Trail of Bits（与 OpenAI 合作）在 Python/C 的 JSON 解析库 orjson 中发现可被利用执行任意代码的严重漏洞，且未能让维护者发布修复版本。Simon Willison 建议：凡是用 orjson 处理来自不受信任来源的 JSON（该库的常见用法），现在就该处理——直接移除、或改用新的 meteorjson 分支；也可先用标准库 json 顶着，性能不够再评估。</p>
+<p>orjson 是 PyPI 上第 155 热门的包，月下载约 2.27 亿次，依赖它的项目包括 vLLM、AutoGPT、Streamlit、DSPy 等，也应检查自己的依赖链里是否间接引入。</p>
+<p><small>依据订阅源摘录，另参考 Monk 摘要 · <a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-11 16:30:19 北京时间</small></p>
+<p>Trail of Bits（与 OpenAI 合作）在 Python/C 的 JSON 解析库 orjson 中发现可被利用执行任意代码的严重漏洞，且未能让维护者发布修复版本。Simon Willison 建议：凡是用 orjson 处理来自不受信任来源的 JSON（该库的常见用法），现在就该处理——直接移除、或改用新的 meteorjson 分支；也可先用标准库 json 顶着，性能不够再评估。</p>
+<p>orjson 是 PyPI 上第 155 热门的包，月下载约 2.27 亿次，依赖它的项目包括 vLLM、AutoGPT、Streamlit、DSPy 等，也应检查自己的依赖链里是否间接引入。</p>
+<p><small>依据订阅源摘录，另参考 Monk 摘要 · <a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型</title><link>https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html</link><guid isPermaLink="false">72592807aa906b5bc57dbf7230a4334f56f2c79b46037fe5b52177ff01260678</guid><pubDate>Fri, 11 Dec 2026 07:24:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-11 15:24:00 北京时间</small></p>
+<p>北京智源人工智能研究院联合北京大学发布 StreamDLM（4B/8B），称其为业内首个基于扩散语言的流式视频理解模型。它跳出主流流式模型的自回归逐字解码，把可单步并行生成的块扩散语言模型用于持续视频流，在统一骨干网络内解耦「观测历史」与「回答历史」，并用预回答门控、块级上下文管理、共享上下文打包三项机制打通主动响应、实时打断与长程记忆。</p>
+<p>效率（未量化的原生 BF16 单卡）：StreamDLM-4B 首字延迟 97.5 ms、吞吐 194.4 tokens/s、峰值显存 19.0 GB；8B 首字 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。8B 相比同量级自回归流式模型 AURA，首字延迟从 141.9 ms 降至 100.9 ms、吞吐为其 1.61 倍。</p>
+<p>榜单：在 StreamingBench-PO 上 8B 达 65.60%，比此前最强的 11B 流式模型 MOSS-VL-Realtime（49.20%）高 16.4 个百分点；另在 OVO-Bench、OVBench、StreamingBench-RT 等多项流式基准居前。经 FlagOS 完成 9 款芯片适配，昇腾 910B/910C 等国产芯单卡首块响应均优于 A800 原生版。</p>
+<p><small>依据订阅源摘录，另核对项目页与 arXiv · <a href="https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-11 15:24:00 北京时间</small></p>
+<p>北京智源人工智能研究院联合北京大学发布 StreamDLM（4B/8B），称其为业内首个基于扩散语言的流式视频理解模型。它跳出主流流式模型的自回归逐字解码，把可单步并行生成的块扩散语言模型用于持续视频流，在统一骨干网络内解耦「观测历史」与「回答历史」，并用预回答门控、块级上下文管理、共享上下文打包三项机制打通主动响应、实时打断与长程记忆。</p>
+<p>效率（未量化的原生 BF16 单卡）：StreamDLM-4B 首字延迟 97.5 ms、吞吐 194.4 tokens/s、峰值显存 19.0 GB；8B 首字 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。8B 相比同量级自回归流式模型 AURA，首字延迟从 141.9 ms 降至 100.9 ms、吞吐为其 1.61 倍。</p>
+<p>榜单：在 StreamingBench-PO 上 8B 达 65.60%，比此前最强的 11B 流式模型 MOSS-VL-Realtime（49.20%）高 16.4 个百分点；另在 OVO-Bench、OVBench、StreamingBench-RT 等多项流式基准居前。经 FlagOS 完成 9 款芯片适配，昇腾 910B/910C 等国产芯单卡首块响应均优于 A800 原生版。</p>
+<p><small>依据订阅源摘录，另核对项目页与 arXiv · <a href="https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【清霜之辰-博客】Qwen4-35B-A3B M5 Studio 部署实录：MTP、KV 量化、前缀缓存与并发的真相</title><link>https://h89.cn/archives/910.html</link><guid isPermaLink="false">33bf05c1beb468963caea0df7a7373386312951f460746c802bce90fa47f80dc</guid><pubDate>Fri, 11 Dec 2026 06:06:00 GMT</pubDate><description><![CDATA[<p><small>清霜之辰-博客 · 2026-12-11 14:06:00 北京时间</small></p>
+<p>作者在 Mac Studio（M5 Ultra、80 核 GPU、256 GB 统一内存）上用 mlx-serve 部署 Qwen4-35B-A3B 的 8bit 量化包，记录 MTP、KV 量化、前缀缓存与并发的实测。单流、60k 上下文、99% 前缀命中时首字多在 0.1–0.2 s、decode 中位数约 180 t/s；1M 上下文可用，一次 104.8 万 token 请求 210.7 s 跑完且首尾埋针全中。</p>
+<p>收益最直接的是 KV 8bit：KV 占用从约 39.8 GB 降到 2.1 GB（空闲）/5–12 GB（承载会话），可用内存从 65.5 GB 回到 150 GB 以上；但 KV 量化是有损的，需要无损时用请求级 "kv_quant":"off"。MTP 在代码、agent 等可预测内容上接受率高、值得开，接受率低时控制器会自动降深度。</p>
+<p>三个反直觉结论：并发不是线性的（JSON schema/grammar 请求走串行槽、不参与批解码，后台 hindsight refresh 会把单条 decode 摊薄到 10–15 t/s）；--prefill-chunk 16384 只是上限，运行时自适应多数停在 2048，设大无额外收益；前缀缓存的条数上限比字节预算更早触发。作者据此给出交互用单流、后台批处理走云端或限并发的落地建议。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/910.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>清霜之辰-博客 · 2026-12-11 14:06:00 北京时间</small></p>
+<p>作者在 Mac Studio（M5 Ultra、80 核 GPU、256 GB 统一内存）上用 mlx-serve 部署 Qwen4-35B-A3B 的 8bit 量化包，记录 MTP、KV 量化、前缀缓存与并发的实测。单流、60k 上下文、99% 前缀命中时首字多在 0.1–0.2 s、decode 中位数约 180 t/s；1M 上下文可用，一次 104.8 万 token 请求 210.7 s 跑完且首尾埋针全中。</p>
+<p>收益最直接的是 KV 8bit：KV 占用从约 39.8 GB 降到 2.1 GB（空闲）/5–12 GB（承载会话），可用内存从 65.5 GB 回到 150 GB 以上；但 KV 量化是有损的，需要无损时用请求级 "kv_quant":"off"。MTP 在代码、agent 等可预测内容上接受率高、值得开，接受率低时控制器会自动降深度。</p>
+<p>三个反直觉结论：并发不是线性的（JSON schema/grammar 请求走串行槽、不参与批解码，后台 hindsight refresh 会把单条 decode 摊薄到 10–15 t/s）；--prefill-chunk 16384 只是上限，运行时自适应多数停在 2048，设大无额外收益；前缀缓存的条数上限比字节预算更早触发。作者据此给出交互用单流、后台批处理走云端或限并发的落地建议。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/910.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（7 条）</title><guid isPermaLink="false">unselected-12e63d6c978a20228a6f3053043b8361e28511a44a3dffbe5fd9fd63a06a9113</guid><pubDate>Fri, 11 Dec 2026 09:07:13 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】遭反弹后 Chamberlain 改口：不再主张拥有用户数据，MyQ 训练 AI 改为选择加入</strong><br />
+<small>The Verge · 2026-12-11 17:07:13 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property">原文</a></small></p>
+<p><strong>【产业与科技发展】OpenAI 在华首家实体公司落地上海：奥链（上海）供应链管理有限公司由美国主体全资持股</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 15:15:52 北京时间 · <a href="https://t.me/zaihuapd/45714">原文</a></small></p>
+<p><strong>【人工智能】FORM-HOI：无标记大规模人-物交互 4D 数据集</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 15:14:54 北京时间 · <a href="https://monk.party/news/?id=8bb0ed783e21">原文</a></small></p>
+<p><strong>【人工智能】首篇 3D Coding 综述：21 家机构 115 页，梳理把 3D 世界写成可执行程序的方法与基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 15:14:54 北京时间 · <a href="https://monk.party/news/?id=7b9c5c8b7e80">原文</a></small></p>
+<p><strong>【AI 应用】Kimi Work 接入 30 多款办公插件，上线「技能录制」功能</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 15:03:23 北京时间 · <a href="https://t.me/zaihuapd/45713">原文</a></small></p>
+<p><strong>【软件工程】Romacs：用 Rust 重写 Emacs，称最高提速 181 倍，并内置浏览器与 AI Agent</strong><br />
+<small>小众软件 · 2026-12-11 14:13:53 北京时间 · <a href="https://www.appinn.com/romacs-rust-emacs/">原文</a></small></p>
+<p><strong>【人工智能】扩散智能孔令鹏：以扩散语言模型为底座，Dream-VLA 长程任务成功率较同规模自回归高 25 个百分点</strong><br />
+<small>雷锋网 · 2026-12-11 13:48:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】遭反弹后 Chamberlain 改口：不再主张拥有用户数据，MyQ 训练 AI 改为选择加入</strong><br />
+<small>The Verge · 2026-12-11 17:07:13 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property">原文</a></small></p>
+<p><strong>【产业与科技发展】OpenAI 在华首家实体公司落地上海：奥链（上海）供应链管理有限公司由美国主体全资持股</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 15:15:52 北京时间 · <a href="https://t.me/zaihuapd/45714">原文</a></small></p>
+<p><strong>【人工智能】FORM-HOI：无标记大规模人-物交互 4D 数据集</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 15:14:54 北京时间 · <a href="https://monk.party/news/?id=8bb0ed783e21">原文</a></small></p>
+<p><strong>【人工智能】首篇 3D Coding 综述：21 家机构 115 页，梳理把 3D 世界写成可执行程序的方法与基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 15:14:54 北京时间 · <a href="https://monk.party/news/?id=7b9c5c8b7e80">原文</a></small></p>
+<p><strong>【AI 应用】Kimi Work 接入 30 多款办公插件，上线「技能录制」功能</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 15:03:23 北京时间 · <a href="https://t.me/zaihuapd/45713">原文</a></small></p>
+<p><strong>【软件工程】Romacs：用 Rust 重写 Emacs，称最高提速 181 倍，并内置浏览器与 AI Agent</strong><br />
+<small>小众软件 · 2026-12-11 14:13:53 北京时间 · <a href="https://www.appinn.com/romacs-rust-emacs/">原文</a></small></p>
+<p><strong>【人工智能】扩散智能孔令鹏：以扩散语言模型为底座，Dream-VLA 长程任务成功率较同规模自回归高 25 个百分点</strong><br />
+<small>雷锋网 · 2026-12-11 13:48:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
