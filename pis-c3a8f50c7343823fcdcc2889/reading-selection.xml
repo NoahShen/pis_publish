@@ -8515,5 +8515,90 @@
 <small>雷锋网 · 2026-12-10 21:51:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html">原文</a></small></p>
 <p><strong>【人工智能】OpenAI 与 Ligo Biosciences 构建 CryoAnalysisBench，GPT-6.2 Astra 在部分分子结构上比肩专家</strong><br />
 <small>OpenAI News · 2026-12-10 16:00:00 北京时间 · <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Anthropic 结束 Claude Duet 研究预览，向逾 150 个国家开放</title><link>https://t.me/lover_links/10029</link><guid isPermaLink="false">bdbd353b306448473097c9b9eac4d69c67fdf94aa73bf941f8bf75ccdec479b7</guid><pubDate>Fri, 11 Dec 2026 00:45:16 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-11 08:45:16 北京时间</small></p>
+<p>频道转发自在花🎗️科技圈的消息：Anthropic 宣布办公智能体 Claude Duet 结束研究预览，向逾 150 个国家的 Pro、Max、Ultra 和 Team 订阅用户开放，无需排队。Claude Duet 能查看已连接的邮箱、日历等工具，无需用户逐条下达指令即可着手处理任务。</p>
+<p>同一公告今晨已由在花🎗️科技圈发布；本条为该频道的转发帖，按作者跟读收录，原文入口指向该转发帖。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10029">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-11 08:45:16 北京时间</small></p>
+<p>频道转发自在花🎗️科技圈的消息：Anthropic 宣布办公智能体 Claude Duet 结束研究预览，向逾 150 个国家的 Pro、Max、Ultra 和 Team 订阅用户开放，无需排队。Claude Duet 能查看已连接的邮箱、日历等工具，无需用户逐条下达指令即可着手处理任务。</p>
+<p>同一公告今晨已由在花🎗️科技圈发布；本条为该频道的转发帖，按作者跟读收录，原文入口指向该转发帖。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10029">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】Monk 日报 2026-12-11 — 美国众议院 SAFE AI Act 讨论稿为开放权重发布设五道闸门</title><link>https://monk.party/news/?d=2026-12-11</link><guid isPermaLink="false">500f260b4a095474470805716b5d3cf0c35ba7d25fcc51752c4393d0e114a1c0</guid><pubDate>Fri, 11 Dec 2026 00:00:22 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-11 08:00:22 北京时间</small></p>
+<p><strong>前情提要</strong>　12 月 2 日，美国众议员 Sara Jacobs（民主党，加州）、Celeste Maloy（共和党，犹他）与 Don Beyer（民主党，弗吉尼亚）在众议院网站发布 108 页讨论稿《Safe and Accountable Federal Evaluations on Artificial Intelligence Act》（SAFE AI Act），尚未正式提交国会。12 月 10 日，该草案因 Hacker News 上的讨论被大量转述，不少标题把它概括成「禁止开放权重」；同日参议员 Tom Cotton 提出《Open-Source AI Leadership Act》，方向相反——要求商务部支持美国人开发的开放模型，并写明不得据此禁止或限制开放模型。</p>
+<p><strong>本次进展</strong>　逐条读草案，它并未直接禁止开放权重，而是围绕前沿模型的权重发布设五道闸门：① 覆盖范围（Sec. 4）——训练算力达 10^26 次运算、且近 12 个月训练支出达 1 亿美元的开发者；② 安全框架（Sec. 205）——须公开写明在何种能力水平之上不再发布权重，并在可预见的改动（含移除护栏、在风险数据上微调）之后重测；③ 等待期（Sec. 301）——发布前须通知商务部新设的 AI 标准与创新中心（CAISI），默认 30 天，可两次各延长 15 天，不可撤回的发布最长 60 天；④ 权重冻结（Sec. 703）——CAISI 发出违规认定函后，不可撤回的权重发布须暂停，直至整改计划被书面接受；⑤ 严格责任（Title VIII）——对非使用者因模型非预期行为受到的、可预见的伤害，不论是否尽到注意义务都要负责。草案把「可下载的权重」视为仍然处于部署状态，因为下载后无法召回、护栏也可被剥离。</p>
+<p><strong>接下来看什么</strong>　草案尚未正式提出，距离立法尚远；可跟踪它是否被正式提交、门槛与等待期是否调整，以及参院的开放模型法案与这类「闸门」式监管如何相互拉扯。</p>
+<p><small>依据订阅源摘录，另核对草案逐条解读与参院法案文本 · <a href="https://monk.party/news/?d=2026-12-11">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-11 08:00:22 北京时间</small></p>
+<p><strong>前情提要</strong>　12 月 2 日，美国众议员 Sara Jacobs（民主党，加州）、Celeste Maloy（共和党，犹他）与 Don Beyer（民主党，弗吉尼亚）在众议院网站发布 108 页讨论稿《Safe and Accountable Federal Evaluations on Artificial Intelligence Act》（SAFE AI Act），尚未正式提交国会。12 月 10 日，该草案因 Hacker News 上的讨论被大量转述，不少标题把它概括成「禁止开放权重」；同日参议员 Tom Cotton 提出《Open-Source AI Leadership Act》，方向相反——要求商务部支持美国人开发的开放模型，并写明不得据此禁止或限制开放模型。</p>
+<p><strong>本次进展</strong>　逐条读草案，它并未直接禁止开放权重，而是围绕前沿模型的权重发布设五道闸门：① 覆盖范围（Sec. 4）——训练算力达 10^26 次运算、且近 12 个月训练支出达 1 亿美元的开发者；② 安全框架（Sec. 205）——须公开写明在何种能力水平之上不再发布权重，并在可预见的改动（含移除护栏、在风险数据上微调）之后重测；③ 等待期（Sec. 301）——发布前须通知商务部新设的 AI 标准与创新中心（CAISI），默认 30 天，可两次各延长 15 天，不可撤回的发布最长 60 天；④ 权重冻结（Sec. 703）——CAISI 发出违规认定函后，不可撤回的权重发布须暂停，直至整改计划被书面接受；⑤ 严格责任（Title VIII）——对非使用者因模型非预期行为受到的、可预见的伤害，不论是否尽到注意义务都要负责。草案把「可下载的权重」视为仍然处于部署状态，因为下载后无法召回、护栏也可被剥离。</p>
+<p><strong>接下来看什么</strong>　草案尚未正式提出，距离立法尚远；可跟踪它是否被正式提交、门槛与等待期是否调整，以及参院的开放模型法案与这类「闸门」式监管如何相互拉扯。</p>
+<p><small>依据订阅源摘录，另核对草案逐条解读与参院法案文本 · <a href="https://monk.party/news/?d=2026-12-11">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】AIHOT 日报 · 2026-12-11 — 英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重不构成侵权复制品</title><link>https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599</link><guid isPermaLink="false">e2c126cc268b7dcccb2bd863500362f1ed0ffdc171677714ad11193c60443b87</guid><pubDate>Fri, 11 Dec 2026 00:00:03 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-11 08:00:03 北京时间</small></p>
+<p><strong>前情提要</strong>　2025 年 11 月，英国高等法院（Joanna Smith 法官）一审驳回 Getty 关于 Stable Diffusion 模型权重构成「侵权复制品」的核心主张，只认定有限的商标侵权；Getty 获上诉许可，上诉法院 2026 年 11 月 11–12 日开庭后保留判决。据 Stability 声明，Getty 在庭审结束时主动撤回大部分版权请求，只剩二次侵权等少量主张。</p>
+<p><strong>本次进展</strong>　12 月 10 日，上诉法院（Lord Justice Arnold 主笔，Meade、Moylan 两位大法官意见一致）驳回 Getty 上诉，判决书为 [2026] EWCA Civ 1599。理由有两点：其一，《版权、设计与专利法 1988》（CDPA）第 22–23 条规范侵权复制品的进口与经销，其中的「article」应指有形物，而下载到英国的模型权重不是有形物，故二次侵权不成立——这一点与一审的认定不同；其二，「侵权复制品」必须是包含作品全部或实质部分的复制，Getty 也承认 Stable Diffusion 的权重并不包含这类复制。法院同时认为，一审关于 Stability 在英国「发行」模型权重的认定有误。Getty 回应称将呼吁英国政府要求 AI 开发者披露训练所用的版权作品。</p>
+<p><strong>接下来看什么</strong>　这份判决只处理「权重本身是否构成侵权复制品」，不解决训练阶段是否侵权，英国还有 GEMA 诉 OpenAI 等案件在推进。值得关注英国政府是否会就训练数据披露立规，以及「article 须为有形物」这一解释会如何影响其它电子分发形态的版权争讼。</p>
+<p><small>依据订阅源摘录，另核对上诉法院判决原文 · <a href="https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-11 08:00:03 北京时间</small></p>
+<p><strong>前情提要</strong>　2025 年 11 月，英国高等法院（Joanna Smith 法官）一审驳回 Getty 关于 Stable Diffusion 模型权重构成「侵权复制品」的核心主张，只认定有限的商标侵权；Getty 获上诉许可，上诉法院 2026 年 11 月 11–12 日开庭后保留判决。据 Stability 声明，Getty 在庭审结束时主动撤回大部分版权请求，只剩二次侵权等少量主张。</p>
+<p><strong>本次进展</strong>　12 月 10 日，上诉法院（Lord Justice Arnold 主笔，Meade、Moylan 两位大法官意见一致）驳回 Getty 上诉，判决书为 [2026] EWCA Civ 1599。理由有两点：其一，《版权、设计与专利法 1988》（CDPA）第 22–23 条规范侵权复制品的进口与经销，其中的「article」应指有形物，而下载到英国的模型权重不是有形物，故二次侵权不成立——这一点与一审的认定不同；其二，「侵权复制品」必须是包含作品全部或实质部分的复制，Getty 也承认 Stable Diffusion 的权重并不包含这类复制。法院同时认为，一审关于 Stability 在英国「发行」模型权重的认定有误。Getty 回应称将呼吁英国政府要求 AI 开发者披露训练所用的版权作品。</p>
+<p><strong>接下来看什么</strong>　这份判决只处理「权重本身是否构成侵权复制品」，不解决训练阶段是否侵权，英国还有 GEMA 诉 OpenAI 等案件在推进。值得关注英国政府是否会就训练数据披露立规，以及「article 须为有形物」这一解释会如何影响其它电子分发形态的版权争讼。</p>
+<p><small>依据订阅源摘录，另核对上诉法院判决原文 · <a href="https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【阮一峰的网络日志】科技爱好者周刊（第 423 期）：密码学发生了什么事</title><link>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html</link><guid isPermaLink="false">34af2b8db547d3aa986b1848d82c75c01cbbb071d2f27ec60c56cac2b4e7fe82</guid><pubDate>Thu, 10 Dec 2026 23:55:00 GMT</pubDate><description><![CDATA[<p><small>阮一峰的网络日志 · 2026-12-11 07:55:00 北京时间</small></p>
+<p>本期头条是「AI 模型破解了加密算法」。作者指出，破解细节各方语焉不详，目前唯一公开的确定文件是 NSA 要求互联网行业立即加快向后量子密码过渡的公告；公告发布当天，以比特币为首的加密货币大跌。</p>
+<p>按美国数学家约翰·D·库克的分析：事件只涉及椭圆曲线加密的一个漏洞，不涉及 RSA。该漏洞把 N 位椭圆曲线密钥的有效安全性从 N/2 位降到 N/3 位，常用的 P-256 因此从实际的 128 位降到约 85 位。位数每少一位、暴力破解所需算力减半，所以破解 P-256 的能量成本从「煮沸地球上所有的水」降到「煮沸一个湖泊」；库克估计均值约 1 亿美元、区间在 1000 万美元到 10 亿美元。信息价值不足千万美元的不必担心，重要系统则不能再依赖 P-256。</p>
+<p>应对方向：NSA 建议把椭圆曲线公钥从 P-256 升级到 P-384（384/3 恰好是 128 位，回到原有安全级别），Chrome 与 Firefox 已宣布在浏览器中淘汰 P-256，长期目标是后量子密码。作者认为真正可怕的是不确定性——AI 可能继续找出新的破解，量子计算又在一旁加速，密钥体系将进入动荡期。</p>
+<p>同期刊出的其它内容：英伟达下一代水冷系统的进水温度将提升到 45°C，多数地区的气温不到 45 度，可直接用空气给水降温，屋顶冷却塔可减少一半以上甚至取消；SQLite 作者 D·理查德·希普称 3.54.1 将是最后一个完全由人类编写的版本，之后让 AI 参与开发；ESLint 作者解释为何不用 Rust 重写 ESLint；OpenRouter 2026 年报告称 token 单价比去年便宜 84%（主因不是降价，而是提示词缓存命中率提高与开源模型用量上升），Agent 占 token 消耗量的 79%，开源模型占消耗量 73%、却只拿到总收入的四分之一。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>阮一峰的网络日志 · 2026-12-11 07:55:00 北京时间</small></p>
+<p>本期头条是「AI 模型破解了加密算法」。作者指出，破解细节各方语焉不详，目前唯一公开的确定文件是 NSA 要求互联网行业立即加快向后量子密码过渡的公告；公告发布当天，以比特币为首的加密货币大跌。</p>
+<p>按美国数学家约翰·D·库克的分析：事件只涉及椭圆曲线加密的一个漏洞，不涉及 RSA。该漏洞把 N 位椭圆曲线密钥的有效安全性从 N/2 位降到 N/3 位，常用的 P-256 因此从实际的 128 位降到约 85 位。位数每少一位、暴力破解所需算力减半，所以破解 P-256 的能量成本从「煮沸地球上所有的水」降到「煮沸一个湖泊」；库克估计均值约 1 亿美元、区间在 1000 万美元到 10 亿美元。信息价值不足千万美元的不必担心，重要系统则不能再依赖 P-256。</p>
+<p>应对方向：NSA 建议把椭圆曲线公钥从 P-256 升级到 P-384（384/3 恰好是 128 位，回到原有安全级别），Chrome 与 Firefox 已宣布在浏览器中淘汰 P-256，长期目标是后量子密码。作者认为真正可怕的是不确定性——AI 可能继续找出新的破解，量子计算又在一旁加速，密钥体系将进入动荡期。</p>
+<p>同期刊出的其它内容：英伟达下一代水冷系统的进水温度将提升到 45°C，多数地区的气温不到 45 度，可直接用空气给水降温，屋顶冷却塔可减少一半以上甚至取消；SQLite 作者 D·理查德·希普称 3.54.1 将是最后一个完全由人类编写的版本，之后让 AI 参与开发；ESLint 作者解释为何不用 Rust 重写 ESLint；OpenRouter 2026 年报告称 token 单价比去年便宜 84%（主因不是降价，而是提示词缓存命中率提高与开源模型用量上升），Agent 占 token 消耗量的 79%，开源模型占消耗量 73%、却只拿到总收入的四分之一。</p>
+<p><small>依据订阅源摘录 · <a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】sqlite-utils 的迁移功能：可重复地对 SQLite 数据库应用表结构变更（降临节日历第 10 天）</title><link>https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/</link><guid isPermaLink="false">32e743ec8e9f1564e703dba50bf4df46ef2284951bc87735593f49d6ae50a8dc</guid><pubDate>Thu, 10 Dec 2026 23:29:13 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-11 07:29:13 北京时间</small></p>
+<p>这是「降临节日历」第 10 天的文章与配套视频：用命令行创建、修改表时把变更记录下来，生成 <code>migrations.py</code>，再把它应用到同一数据库的其它副本，让表结构变更有可重复、可回放的记录。</p>
+<p>作者说明，数据库迁移是 7 月的 4.0 版加入的，今天发布的 4.3 版才把「生成迁移文件」变成 CLI 命令；文中给出文档入口，视频演示建表与改列的完整流程。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-11 07:29:13 北京时间</small></p>
+<p>这是「降临节日历」第 10 天的文章与配套视频：用命令行创建、修改表时把变更记录下来，生成 <code>migrations.py</code>，再把它应用到同一数据库的其它副本，让表结构变更有可重复、可回放的记录。</p>
+<p>作者说明，数据库迁移是 7 月的 4.0 版加入的，今天发布的 4.3 版才把「生成迁移文件」变成 CLI 命令；文中给出文档入口，视频演示建表与改列的完整流程。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】sqlite-utils 4.3</title><link>https://simonwillison.net/2026/Dec/10/sqlite-utils/</link><guid isPermaLink="false">9cd123c7911e4b6939741d6b3bb066e25c4def620d5617bb7683de9b0728f286</guid><pubDate>Thu, 10 Dec 2026 23:17:18 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-11 07:17:18 北京时间</small></p>
+<p>作者发布 sqlite-utils 4.3。起因是他在录「降临节日历」中关于数据库迁移的视频时，顺手把「用命令行生成迁移文件」做成正式功能。</p>
+<p>用法是给建表、加列等命令加 <code>-R</code>（即 <code>--record</code>）：本来会直接改库的操作改为把变更写进 <code>migrations.py</code>；之后执行 <code>sqlite-utils migrate creatures.db</code>，就能把这份迁移应用到同一数据库的其它副本。数据库迁移本身是 7 月的 4.0 版加入的，4.3 补齐了 CLI 入口。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-11 07:17:18 北京时间</small></p>
+<p>作者发布 sqlite-utils 4.3。起因是他在录「降临节日历」中关于数据库迁移的视频时，顺手把「用命令行生成迁移文件」做成正式功能。</p>
+<p>用法是给建表、加列等命令加 <code>-R</code>（即 <code>--record</code>）：本来会直接改库的操作改为把变更写进 <code>migrations.py</code>；之后执行 <code>sqlite-utils migrate creatures.db</code>，就能把这份迁移应用到同一数据库的其它副本。数据库迁移本身是 7 月的 4.0 版加入的，4.3 补齐了 CLI 入口。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（9 条）</title><guid isPermaLink="false">unselected-29047ade1e542dc513651bba0374187d773f0be0a2cac3caa370fe12b134dae4</guid><pubDate>Fri, 11 Dec 2026 01:34:26 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】Anthropic 调查显示全球受访者最希望 AI 更安全，低收入国家最希望更容易用上 AI</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 09:34:26 北京时间 · <a href="https://t.me/zaihuapd/45704">原文</a></small></p>
+<p><strong>【软件工程】Tokio 与 Std Mutex 何时用哪个</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 09:13:22 北京时间 · <a href="https://monk.party/news/?id=f2161fc27692">原文</a></small></p>
+<p><strong>【AI 应用】Chrome 的 Gemini 可自动套用已存技能</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 09:13:22 北京时间 · <a href="https://monk.party/news/?id=462c3e4ce92d">原文</a></small></p>
+<p><strong>【人工智能】MintZero：多 LoRA 训练无需跨 GPU 同步</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 09:13:22 北京时间 · <a href="https://monk.party/news/?id=5198cd1e9460">原文</a></small></p>
+<p><strong>【制度与治理】在 Google 14 年的工程师辞职抗议 AI 武器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 07:15:52 北京时间 · <a href="https://monk.party/news/?id=63ac3dcd4812">原文</a></small></p>
+<p><strong>【人工智能】AuthorityKV 防 KV 压缩颠倒指令层级</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 06:13:57 北京时间 · <a href="https://monk.party/news/?id=903c930a6d0e">原文</a></small></p>
+<p><strong>【人工智能】ProofKV 把完整证据链编译成可复用 KV 记忆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 06:13:57 北京时间 · <a href="https://monk.party/news/?id=c854316cba12">原文</a></small></p>
+<p><strong>【软件工程】星极规则引擎 XJ-Rule 发布：确定性规则流与 LLM Agent 双核合体</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-11 00:21:56 北京时间 · <a href="https://www.oschina.net/news/504200">原文</a></small></p>
+<p><strong>【软件工程】Go Agent 框架 covonaut v1.1.8 发布，ACP、A2A 协议补齐，工具运行时加固</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-10 22:44:39 北京时间 · <a href="https://www.oschina.net/news/504199">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】Anthropic 调查显示全球受访者最希望 AI 更安全，低收入国家最希望更容易用上 AI</strong><br />
+<small>在花🎗️科技圈 · 2026-12-11 09:34:26 北京时间 · <a href="https://t.me/zaihuapd/45704">原文</a></small></p>
+<p><strong>【软件工程】Tokio 与 Std Mutex 何时用哪个</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 09:13:22 北京时间 · <a href="https://monk.party/news/?id=f2161fc27692">原文</a></small></p>
+<p><strong>【AI 应用】Chrome 的 Gemini 可自动套用已存技能</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 09:13:22 北京时间 · <a href="https://monk.party/news/?id=462c3e4ce92d">原文</a></small></p>
+<p><strong>【人工智能】MintZero：多 LoRA 训练无需跨 GPU 同步</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 09:13:22 北京时间 · <a href="https://monk.party/news/?id=5198cd1e9460">原文</a></small></p>
+<p><strong>【制度与治理】在 Google 14 年的工程师辞职抗议 AI 武器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 07:15:52 北京时间 · <a href="https://monk.party/news/?id=63ac3dcd4812">原文</a></small></p>
+<p><strong>【人工智能】AuthorityKV 防 KV 压缩颠倒指令层级</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 06:13:57 北京时间 · <a href="https://monk.party/news/?id=903c930a6d0e">原文</a></small></p>
+<p><strong>【人工智能】ProofKV 把完整证据链编译成可复用 KV 记忆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-11 06:13:57 北京时间 · <a href="https://monk.party/news/?id=c854316cba12">原文</a></small></p>
+<p><strong>【软件工程】星极规则引擎 XJ-Rule 发布：确定性规则流与 LLM Agent 双核合体</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-11 00:21:56 北京时间 · <a href="https://www.oschina.net/news/504200">原文</a></small></p>
+<p><strong>【软件工程】Go Agent 框架 covonaut v1.1.8 发布，ACP、A2A 协议补齐，工具运行时加固</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-10 22:44:39 北京时间 · <a href="https://www.oschina.net/news/504199">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
