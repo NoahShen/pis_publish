@@ -9117,5 +9117,50 @@
 <ul><li><b>HN 对 STOP CSAM Act 的质疑</b>：密码学家 Matthew Green 称该法案被整体并入 2027 财年国防授权法案，可能迫使服务商扫描加密云媒体。HN 用户贴出条文反驳：法案保留「实际知情」才担责的要求，端到端加密通信、不掌握解密信息、不损害加密能力三类情形不能单独构成责任。另有用户算出：测试准确率 99.999% 时，5 万张照片的个人图库约有 40% 概率至少一张被误标。</li><li><b>Evangelion UI</b>：42 个 React 组件的界面库，MIT 许可，复刻《新世纪福音战士》NERV 操作台风格。讨论集中在安装命令背后没有许可证文件和源码仓库，以及它能装进哪些自托管面板。</li><li><b>把上网本带回来</b>：一位作者想要能塞进手提包、带正经键盘的小笔记本，考虑用树莓派自制。评论区的现实替代品是 GPD Pocket 4（1830 美元）、Chuwi Minibook X 与 MNT Pocket Reform（1599 欧元），争议在于今天的小屏软件是否还留得出内容区。</li><li><b>《你的儿子是开源 AI 黑客吗？》</b>：一篇套用 2001 年讽刺文章格式的戏仿，把当年的「电脑黑客恐慌」平移到本地运行开源模型。</li></ul>
 <p>TRACE Act、GPT-6.3 Astra、DeepSeek 上市计划、Claude 自造语言、OpenFace 与 AMD MOAT 另有条目覆盖，不再重复。</p>
 <p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-11">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Kimi 与华为昇腾完成 K3.1 Pro 大模型超节点训练和推理适配</title><link>https://t.me/zaihuapd/45732</link><guid isPermaLink="false">1dae065c60be2389ca902456bc16716a1307c59b6368ee739f85165e3ed48bdf</guid><pubDate>Sat, 12 Dec 2026 09:07:19 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 17:07:19 北京时间</small></p>
+<p>据《科创板日报》12 月 12 日从 2026 昇腾开源软件大会获悉，Kimi 与华为昇腾已完成 <b>Kimi K3.1 Pro</b> 大模型在昇腾超节点上的训练和推理适配及协同优化。</p>
+<ul>
+<li><b>已完成</b>：模型首日推理适配；在 128 卡昇腾 Atlas 950 SuperPOD 上完成 LoRA 微调验证。</li>
+<li><b>报道未给出</b>：是否做过全参数训练，以及训练吞吐、成本等数据。</li>
+</ul>
+<p>同一帖子转发的 DeepSeek 开源昇腾推理代码 DeepInfer 已在 12 月 2 日简讯列出，此处不重复。</p>
+<p><small>依据订阅源摘录，另核对多家媒体对同一发布会的报道 · <a href="https://t.me/zaihuapd/45732">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 17:07:19 北京时间</small></p>
+<p>据《科创板日报》12 月 12 日从 2026 昇腾开源软件大会获悉，Kimi 与华为昇腾已完成 <b>Kimi K3.1 Pro</b> 大模型在昇腾超节点上的训练和推理适配及协同优化。</p>
+<ul>
+<li><b>已完成</b>：模型首日推理适配；在 128 卡昇腾 Atlas 950 SuperPOD 上完成 LoRA 微调验证。</li>
+<li><b>报道未给出</b>：是否做过全参数训练，以及训练吞吐、成本等数据。</li>
+</ul>
+<p>同一帖子转发的 DeepSeek 开源昇腾推理代码 DeepInfer 已在 12 月 2 日简讯列出，此处不重复。</p>
+<p><small>依据订阅源摘录，另核对多家媒体对同一发布会的报道 · <a href="https://t.me/zaihuapd/45732">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】徐直军称华为 2026 年营收有望首次突破 1 万亿元，昇腾发货量已超百万</title><link>https://finance.eastmoney.com/a/202612123954175722.html</link><guid isPermaLink="false">2e5441ada09be9c1c0813e38ad791e0532fd754e152263afb6c57a54635bdc1a</guid><pubDate>Sat, 12 Dec 2026 06:17:41 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 14:17:41 北京时间</small></p>
+<p>华为轮值董事长徐直军 12 月 12 日在「2026 全球核心供应伙伴大会」上表示，公司 2026 年经营稳健，营收规模<b>有望首次突破 1 万亿元人民币</b>，整体好于预期。</p>
+<ul>
+<li><b>昇腾</b>：2026 年发货量突破百万，超出年初预期；他预计未来 5 年昇腾有望实现 10 倍增长，昇腾芯片将接近每年更新一代、每代算力翻倍。</li>
+<li><b>约束</b>：他认为未来几年制约发展的主要短板仍是供应不足，「有供应才有格局」；并称受高端工艺、关键设备及原材料管制等因素影响，中国半导体制造工艺将在相当长时间处于落后状态。</li>
+</ul>
+<p>以上为公司管理层在伙伴大会上的表述和预测，不是经审计的财务数据。</p>
+<p><small>依据订阅源摘录，另核对财联社报道 · <a href="https://finance.eastmoney.com/a/202612123954175722.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 14:17:41 北京时间</small></p>
+<p>华为轮值董事长徐直军 12 月 12 日在「2026 全球核心供应伙伴大会」上表示，公司 2026 年经营稳健，营收规模<b>有望首次突破 1 万亿元人民币</b>，整体好于预期。</p>
+<ul>
+<li><b>昇腾</b>：2026 年发货量突破百万，超出年初预期；他预计未来 5 年昇腾有望实现 10 倍增长，昇腾芯片将接近每年更新一代、每代算力翻倍。</li>
+<li><b>约束</b>：他认为未来几年制约发展的主要短板仍是供应不足，「有供应才有格局」；并称受高端工艺、关键设备及原材料管制等因素影响，中国半导体制造工艺将在相当长时间处于落后状态。</li>
+</ul>
+<p>以上为公司管理层在伙伴大会上的表述和预测，不是经审计的财务数据。</p>
+<p><small>依据订阅源摘录，另核对财联社报道 · <a href="https://finance.eastmoney.com/a/202612123954175722.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（4 条）</title><guid isPermaLink="false">unselected-2f14a674b886544d7492564cce8bb707903207f0d0a74b2333853111358bff41</guid><pubDate>Sat, 12 Dec 2026 07:53:54 GMT</pubDate><description><![CDATA[<p><strong>【家庭与生活】如何看待可穿戴设备给出的健康建议？（会员文章，仅取得摘要）</strong><br />
+<small>少数派 · 2026-12-12 15:53:54 北京时间 · <a href="https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices">原文</a></small></p>
+<p><strong>【人工智能】Tibo 称 GPT-6.3 Astra 能较好响应带时间限制的指令</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 15:37:59 北京时间 · <a href="https://t.me/zaihuapd/45731">原文</a></small></p>
+<p><strong>【人工智能】2026 全球主流 AI 大模型实测盘点（会员文章，仅取得摘要）</strong><br />
+<small>少数派 · 2026-12-12 14:40:34 北京时间 · <a href="https://sspai.com/post/120297">原文</a></small></p>
+<p><strong>【人工智能】打造具身智能的「图灵测试」，蚂蚁 ATEC2026 让机器人上山「越野」</strong><br />
+<small>雷锋网 · 2026-12-12 14:02:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【家庭与生活】如何看待可穿戴设备给出的健康建议？（会员文章，仅取得摘要）</strong><br />
+<small>少数派 · 2026-12-12 15:53:54 北京时间 · <a href="https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices">原文</a></small></p>
+<p><strong>【人工智能】Tibo 称 GPT-6.3 Astra 能较好响应带时间限制的指令</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 15:37:59 北京时间 · <a href="https://t.me/zaihuapd/45731">原文</a></small></p>
+<p><strong>【人工智能】2026 全球主流 AI 大模型实测盘点（会员文章，仅取得摘要）</strong><br />
+<small>少数派 · 2026-12-12 14:40:34 北京时间 · <a href="https://sspai.com/post/120297">原文</a></small></p>
+<p><strong>【人工智能】打造具身智能的「图灵测试」，蚂蚁 ATEC2026 让机器人上山「越野」</strong><br />
+<small>雷锋网 · 2026-12-12 14:02:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
