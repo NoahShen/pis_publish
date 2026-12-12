@@ -9162,5 +9162,89 @@
 <small>少数派 · 2026-12-12 14:40:34 北京时间 · <a href="https://sspai.com/post/120297">原文</a></small></p>
 <p><strong>【人工智能】打造具身智能的「图灵测试」，蚂蚁 ATEC2026 让机器人上山「越野」</strong><br />
 <small>雷锋网 · 2026-12-12 14:02:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】SECOM 就序列号可预测的证书决定补吊销，计划 12 月 19 日前完成</title><link>https://bugzilla.mozilla.org/show_bug.cgi?id=2104473</link><guid isPermaLink="false">e9342b96b45d3499db40f0b809a43e40463e10eb61f4c2247909c91f4d2d753f</guid><pubDate>Sat, 12 Dec 2026 13:39:45 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 21:39:45 北京时间</small></p>
+<p>日本 CA 运营商 SECOM Trust Systems 于 12 月 11 日内部会议上确认，此前序列号可预测的 TLS 证书在签发时即不符合 Baseline Requirements，并决定吊销，计划在 <b>12 月 19 日</b>前完成。</p>
+<p><strong>事件经过</strong></p>
+<ul>
+<li><b>问题</b>：部分签发环境用 Java SHA1PRNG 生成证书序列号，并以系统启动时间作种子，序列号流可被复现。第三方研究者发现后，Mozilla 于 10 月 30 日通报 SECOM。</li>
+<li><b>范围</b>：15 个签发 CA 共 1,009,949 张证书受影响；截至 11 月 30 日仍有 143,179 张 TLS 证书有效，另有 1,961 张 S/MIME 证书。</li>
+<li><b>修复</b>：SECOM 于 11 月 5 日更换随机数生成器并移除时间种子，此后签发的证书不受影响。</li>
+</ul>
+<p><strong>本次进展</strong>：SECOM 原先认为受影响证书符合规则原文、未予吊销；Mozilla 根证书计划指出其不合规、依 TLS BR 4.9.1.1(12) 必须吊销，按其知晓不合规的时间（11 月 2 日）计算，吊销期限为 11 月 7 日，受影响 TLS 证书均已超过该期限。在全部吊销完成前，SECOM 将至少每 7 天发布一次进展。</p>
+<p><small>依据订阅源摘录，另核对 Mozilla Bugzilla 2096366 与 2104473 两份事件报告 · <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2104473">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 21:39:45 北京时间</small></p>
+<p>日本 CA 运营商 SECOM Trust Systems 于 12 月 11 日内部会议上确认，此前序列号可预测的 TLS 证书在签发时即不符合 Baseline Requirements，并决定吊销，计划在 <b>12 月 19 日</b>前完成。</p>
+<p><strong>事件经过</strong></p>
+<ul>
+<li><b>问题</b>：部分签发环境用 Java SHA1PRNG 生成证书序列号，并以系统启动时间作种子，序列号流可被复现。第三方研究者发现后，Mozilla 于 10 月 30 日通报 SECOM。</li>
+<li><b>范围</b>：15 个签发 CA 共 1,009,949 张证书受影响；截至 11 月 30 日仍有 143,179 张 TLS 证书有效，另有 1,961 张 S/MIME 证书。</li>
+<li><b>修复</b>：SECOM 于 11 月 5 日更换随机数生成器并移除时间种子，此后签发的证书不受影响。</li>
+</ul>
+<p><strong>本次进展</strong>：SECOM 原先认为受影响证书符合规则原文、未予吊销；Mozilla 根证书计划指出其不合规、依 TLS BR 4.9.1.1(12) 必须吊销，按其知晓不合规的时间（11 月 2 日）计算，吊销期限为 11 月 7 日，受影响 TLS 证书均已超过该期限。在全部吊销完成前，SECOM 将至少每 7 天发布一次进展。</p>
+<p><small>依据订阅源摘录，另核对 Mozilla Bugzilla 2096366 与 2104473 两份事件报告 · <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2104473">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Baeldung】Java Weekly 第 675 期：Spring AI Agent 类型安全抽象、JEP 546 让 ZGC 自行定堆大小与 Netflix广告测量</title><link>https://feeds.feedblitz.com/~/976632608/0/baeldung</link><guid isPermaLink="false">5940328049ec7bdc25b38c1cbe631460a37bcc7ebb9455431e1a887322a9b126</guid><pubDate>Sat, 12 Dec 2026 10:14:30 GMT</pubDate><description><![CDATA[<p><small>Baeldung · 2026-12-12 18:14:30 北京时间</small></p>
+<p>本期头条是 Spring 团队推出 <b>Spring AI Agent</b>：为 Java 与 Kotlin 提供类型安全的 <code>Agent&lt;I, O&gt;</code> 抽象，用图（graph）组合模型调用，内置护栏与人工审批，并支持持久化和 A2A；流式输出是在虚拟线程上运行的普通阻塞循环，不需要 Reactor。编者认为这是一个可以依赖的基线。</p>
+<p><strong>值得翻看</strong></p>
+<ul>
+<li><b>JDK 与性能</b>：JEP 546 让 ZGC 在 JDK 28 中自行确定堆大小（需显式开启）；Vector API 第 13 轮孵化；一篇用三种写法对比 io_uring 读取的文章，回应「Java 慢」的印象。</li>
+<li><b>工程实践</b>：Spring Boot 4 内置 HTTP 客户端，可以不再使用 Feign；Netflix 用「幽灵展示」实验衡量广告对会员留存的影响；Christian Posta 介绍不给 Agent 密钥的 AWS IAM 凭证代理方案。</li>
+<li><b>版本</b>：Spring Tools 5.5.0、Quarkus 4、Jetty 12.1.16 与 12.0.42、Elasticsearch 9.6.0、Micronaut 5.3.0 等。</li>
+</ul>
+<p><strong>本周精选</strong>：Seth Godin 的《Quality and effort》。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/976632608/0/baeldung">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Baeldung · 2026-12-12 18:14:30 北京时间</small></p>
+<p>本期头条是 Spring 团队推出 <b>Spring AI Agent</b>：为 Java 与 Kotlin 提供类型安全的 <code>Agent&lt;I, O&gt;</code> 抽象，用图（graph）组合模型调用，内置护栏与人工审批，并支持持久化和 A2A；流式输出是在虚拟线程上运行的普通阻塞循环，不需要 Reactor。编者认为这是一个可以依赖的基线。</p>
+<p><strong>值得翻看</strong></p>
+<ul>
+<li><b>JDK 与性能</b>：JEP 546 让 ZGC 在 JDK 28 中自行确定堆大小（需显式开启）；Vector API 第 13 轮孵化；一篇用三种写法对比 io_uring 读取的文章，回应「Java 慢」的印象。</li>
+<li><b>工程实践</b>：Spring Boot 4 内置 HTTP 客户端，可以不再使用 Feign；Netflix 用「幽灵展示」实验衡量广告对会员留存的影响；Christian Posta 介绍不给 Agent 密钥的 AWS IAM 凭证代理方案。</li>
+<li><b>版本</b>：Spring Tools 5.5.0、Quarkus 4、Jetty 12.1.16 与 12.0.42、Elasticsearch 9.6.0、Micronaut 5.3.0 等。</li>
+</ul>
+<p><strong>本周精选</strong>：Seth Godin 的《Quality and effort》。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/976632608/0/baeldung">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【極客死亡計劃】人类会在人工智能毁灭人类之前毁灭自己</title><link>https://www.geedea.pro/article/human-eats-itself/</link><guid isPermaLink="false">93540c1903cf73325e81f1283c0df238b77c41c2fa49b16b2657e6e67f58923b</guid><pubDate>Sat, 12 Dec 2026 10:05:41 GMT</pubDate><description><![CDATA[<p><small>極客死亡計劃 · 2026-12-12 18:05:41 北京时间</small></p>
+<p>作者的 VPS 被训练数据爬虫打爆到文件系统损坏、重启后无法启动，修复后访问日志里 2,580,980 行全部是打向其 Git 服务的请求。他由此认为，<b>对个人维护的站点而言，开放互联网在技术可行性意义上已经死亡</b>。</p>
+<p><strong>作者的论点</strong></p>
+<ul>
+<li><b>反爬的代价</b>：家庭宽带代理、TLS 指纹模拟等手段使爬虫难以与真人区分，严格反爬会误伤使用纯文本浏览器、禁用 JavaScript 的真实访客，也挡住了开源项目的正常协作；Farside 这类公共服务因此关停。</li>
+<li><b>许可被绕过</b>：作者指出多数开源协议要求署名，而模型产出无法保留来源，兼容性不同的协议代码可能混在一起；他举 Asahi Linux 因作品被 LLM 工具剽窃而改用 GPLv2、连带影响 OpenBSD 的 Apple Silicon 支持为例。</li>
+<li><b>数据来源</b>：模型生成内容充斥互联网后，训练数据中真人内容的比例会下降；作者引阿伦特《人的境况》，认为人并非因造物高深而无法理解，而是主动放弃了理解。</li>
+</ul>
+<p><strong>作者的选择</b>：他没有加反爬或投毒工具，但在协议层做了隔离——拦截了到 Git 服务网页端口的全部请求，今后可能只开放 SSH 克隆，并考虑提供 Gopher、Gemini 协议入口。文末提醒读者：订阅费与对开源项目的捐赠，可能经开发者的工具订阅流向模型公司。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/article/human-eats-itself/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>極客死亡計劃 · 2026-12-12 18:05:41 北京时间</small></p>
+<p>作者的 VPS 被训练数据爬虫打爆到文件系统损坏、重启后无法启动，修复后访问日志里 2,580,980 行全部是打向其 Git 服务的请求。他由此认为，<b>对个人维护的站点而言，开放互联网在技术可行性意义上已经死亡</b>。</p>
+<p><strong>作者的论点</strong></p>
+<ul>
+<li><b>反爬的代价</b>：家庭宽带代理、TLS 指纹模拟等手段使爬虫难以与真人区分，严格反爬会误伤使用纯文本浏览器、禁用 JavaScript 的真实访客，也挡住了开源项目的正常协作；Farside 这类公共服务因此关停。</li>
+<li><b>许可被绕过</b>：作者指出多数开源协议要求署名，而模型产出无法保留来源，兼容性不同的协议代码可能混在一起；他举 Asahi Linux 因作品被 LLM 工具剽窃而改用 GPLv2、连带影响 OpenBSD 的 Apple Silicon 支持为例。</li>
+<li><b>数据来源</b>：模型生成内容充斥互联网后，训练数据中真人内容的比例会下降；作者引阿伦特《人的境况》，认为人并非因造物高深而无法理解，而是主动放弃了理解。</li>
+</ul>
+<p><strong>作者的选择</b>：他没有加反爬或投毒工具，但在协议层做了隔离——拦截了到 Git 服务网页端口的全部请求，今后可能只开放 SSH 克隆，并考虑提供 Gopher、Gemini 协议入口。文末提醒读者：订阅费与对开源项目的捐赠，可能经开发者的工具订阅流向模型公司。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/article/human-eats-itself/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（7 条）</title><guid isPermaLink="false">unselected-09c8b40eb8dd3a544c3fc182e9554bbef806bc7d31431e1f3cf33712d607d08d</guid><pubDate>Sat, 12 Dec 2026 14:00:00 GMT</pubDate><description><![CDATA[<p><strong>【技术产品】Teenage Engineering KO-Amp 35 评测：差一点就击倒对手</strong><br />
+<small>The Verge · 2026-12-12 22:00:00 北京时间 · <a href="https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review">原文</a></small></p>
+<p><strong>【技术产品】The Verge Installer 第 155 期：Raindrop 7 测试版、Solitaire(ish) 与家庭音响新应用</strong><br />
+<small>The Verge · 2026-12-12 21:00:00 北京时间 · <a href="https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer">原文</a></small></p>
+<p><strong>【人工智能】2026 昇腾开源软件大会在北京举行，CANN 社区一年开源 3500 多万行代码</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-12 20:19:37 北京时间 · <a href="https://www.oschina.net/news/504237">原文</a></small></p>
+<p><strong>【思想与认知】AI 影迷短片失去了低成本同人作品的人情味</strong><br />
+<small>The Verge · 2026-12-12 20:00:00 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman">原文</a></small></p>
+<p><strong>【人工智能】在花科技圈征集 GPT-6.3 Astra 的真实使用案例</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 19:16:38 北京时间 · <a href="https://t.me/zaihuapd/45734">原文</a></small></p>
+<p><strong>【制度与治理】纳德拉前顾问指责微软借 AI 安全计划打压开放权重模型</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 18:29:50 北京时间 · <a href="https://t.me/zaihuapd/45733">原文</a></small></p>
+<p><strong>【产业与科技发展】lululemon 确认退出鞋类市场，新管理层推进品牌调整</strong><br />
+<small>理想生活实验室 · 2026-12-12 17:48:07 北京时间 · <a href="http://www.toodaylab.com/84324">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【技术产品】Teenage Engineering KO-Amp 35 评测：差一点就击倒对手</strong><br />
+<small>The Verge · 2026-12-12 22:00:00 北京时间 · <a href="https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review">原文</a></small></p>
+<p><strong>【技术产品】The Verge Installer 第 155 期：Raindrop 7 测试版、Solitaire(ish) 与家庭音响新应用</strong><br />
+<small>The Verge · 2026-12-12 21:00:00 北京时间 · <a href="https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer">原文</a></small></p>
+<p><strong>【人工智能】2026 昇腾开源软件大会在北京举行，CANN 社区一年开源 3500 多万行代码</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-12 20:19:37 北京时间 · <a href="https://www.oschina.net/news/504237">原文</a></small></p>
+<p><strong>【思想与认知】AI 影迷短片失去了低成本同人作品的人情味</strong><br />
+<small>The Verge · 2026-12-12 20:00:00 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman">原文</a></small></p>
+<p><strong>【人工智能】在花科技圈征集 GPT-6.3 Astra 的真实使用案例</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 19:16:38 北京时间 · <a href="https://t.me/zaihuapd/45734">原文</a></small></p>
+<p><strong>【制度与治理】纳德拉前顾问指责微软借 AI 安全计划打压开放权重模型</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 18:29:50 北京时间 · <a href="https://t.me/zaihuapd/45733">原文</a></small></p>
+<p><strong>【产业与科技发展】lululemon 确认退出鞋类市场，新管理层推进品牌调整</strong><br />
+<small>理想生活实验室 · 2026-12-12 17:48:07 北京时间 · <a href="http://www.toodaylab.com/84324">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
