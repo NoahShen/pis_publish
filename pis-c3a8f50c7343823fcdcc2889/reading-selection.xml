@@ -9039,5 +9039,83 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=43e471353575">原文</a></small></p>
 <p><strong>【人工智能】WM4VLA：用世界模型预测观测，缓解机器人动作延迟错位</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=10f21b99b561">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】密码学研究者联名呼吁 Anthropic 与 OpenAI 开放模型用于漏洞研究</title><link>https://cryptography-letter.ai/</link><guid isPermaLink="false">eee6bd4dd92d9792c4b87a253937cd48ad99a8f4d5554ba54d0f77a333b3c97a</guid><pubDate>Sat, 12 Dec 2026 05:23:30 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 13:23:30 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 5 日，Anthropic 与 OpenAI 联合声明称，两家在测试未发布模型时分别发现部分现行互联网密码学存在数学弱点；已向美国政府报告，不公开方法与时间表，并把自身系统迁移到后量子密码的时间提前到 2027 年上半年。随后两家宣布限制用其模型调查常用密码学的安全性。</p>
+<p><strong>本次进展</strong>：12 月 11 日，一批密码学研究者发表联名声明，呼吁两家公司改变做法，在防范滥用的前提下向密码学界提供最先进模型的使用权限。理由是：寻找漏洞既是设计安全密码的前提，也是保护依赖它的系统所必需；对手可以用其他模型寻找同样的弱点，限制防御方反而可能让攻击者占优。声明同时要求两家公司与该社区合作。声明页按「高校教师与研究人员」「产业研究人员」「学生与博士后」三类列出署名。</p>
+<p><strong>接下来看什么</strong>：两家公司是否调整访问政策，以及是否面向密码学研究设立受监控的访问通道。</p>
+<p><small>依据订阅源摘录，另核对联名声明原文 · <a href="https://cryptography-letter.ai/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 13:23:30 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 5 日，Anthropic 与 OpenAI 联合声明称，两家在测试未发布模型时分别发现部分现行互联网密码学存在数学弱点；已向美国政府报告，不公开方法与时间表，并把自身系统迁移到后量子密码的时间提前到 2027 年上半年。随后两家宣布限制用其模型调查常用密码学的安全性。</p>
+<p><strong>本次进展</strong>：12 月 11 日，一批密码学研究者发表联名声明，呼吁两家公司改变做法，在防范滥用的前提下向密码学界提供最先进模型的使用权限。理由是：寻找漏洞既是设计安全密码的前提，也是保护依赖它的系统所必需；对手可以用其他模型寻找同样的弱点，限制防御方反而可能让攻击者占优。声明同时要求两家公司与该社区合作。声明页按「高校教师与研究人员」「产业研究人员」「学生与博士后」三类列出署名。</p>
+<p><strong>接下来看什么</strong>：两家公司是否调整访问政策，以及是否面向密码学研究设立受监控的访问通道。</p>
+<p><small>依据订阅源摘录，另核对联名声明原文 · <a href="https://cryptography-letter.ai/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】好想去攀岩</title><link>https://t.me/lover_links/10035</link><guid isPermaLink="false">4a43acdce4b867263bb61e58426dad8d5f3f7174c9bab4a8f9dca87c0e1b0df8</guid><pubDate>Sat, 12 Dec 2026 04:49:48 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-12 12:49:48 北京时间</small></p>
+<p>原帖只有「好想去攀岩」一句，没有正文或图片说明。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10035">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-12 12:49:48 北京时间</small></p>
+<p>原帖只有「好想去攀岩」一句，没有正文或图片说明。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10035">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】PostHog 遭链式攻击，329 个第三方 AI 密钥被盗</title><link>https://posthog.com/blog/posthog-attack-dec-2026</link><guid isPermaLink="false">1c53433f6dd140d5d3c3860c049ffa5bfc96ff507cf3d626abb109ac77606eaf</guid><pubDate>Sat, 12 Dec 2026 04:15:12 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-12 12:15:12 北京时间</small></p>
+<p>PostHog 安全团队 12 月 11 日披露：12 月 6 日至 8 日，攻击者把多个漏洞串联起来进入其内部系统，主要目标是 AI 推理密钥，共取走 <b>329 个第三方 AI 提供商密钥</b>。这些密钥以明文形式发给了 PostHog，例如 LLM 链路追踪、AI 对话和 SQL 查询；来源包括客户在安装向导或 SQL 查询里粘贴的密钥、客户产品发来的链路追踪，以及 PostHog 自家 AI 功能留下的副本。</p>
+<ul><li><b>影响范围</b>：攻击者以提权账户查看了 321 位客户的姓名和邮箱；PostHog 称没有证据表明客户的分析事件、会话录制等产品数据被下载。受影响组织少于其客户总数的 0.5%。</li><li><b>处置</b>：PostHog 已与各提供商合作吊销密钥（Google 250、OpenAI 26、Anthropic 25、Groq 13、OpenRouter 12、xAI 3），并邮件通知了 760 位项目曾发送暴露密钥的用户。</li><li><b>值得借鉴</b>：不要把 API 密钥直接粘进 prompt、SQL 或追踪日志；观测平台会原样留存。</li></ul>
+<p><small>依据订阅源摘录，另核对 PostHog 官方事件报告 · <a href="https://posthog.com/blog/posthog-attack-dec-2026">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-12 12:15:12 北京时间</small></p>
+<p>PostHog 安全团队 12 月 11 日披露：12 月 6 日至 8 日，攻击者把多个漏洞串联起来进入其内部系统，主要目标是 AI 推理密钥，共取走 <b>329 个第三方 AI 提供商密钥</b>。这些密钥以明文形式发给了 PostHog，例如 LLM 链路追踪、AI 对话和 SQL 查询；来源包括客户在安装向导或 SQL 查询里粘贴的密钥、客户产品发来的链路追踪，以及 PostHog 自家 AI 功能留下的副本。</p>
+<ul><li><b>影响范围</b>：攻击者以提权账户查看了 321 位客户的姓名和邮箱；PostHog 称没有证据表明客户的分析事件、会话录制等产品数据被下载。受影响组织少于其客户总数的 0.5%。</li><li><b>处置</b>：PostHog 已与各提供商合作吊销密钥（Google 250、OpenAI 26、Anthropic 25、Groq 13、OpenRouter 12、xAI 3），并邮件通知了 760 位项目曾发送暴露密钥的用户。</li><li><b>值得借鉴</b>：不要把 API 密钥直接粘进 prompt、SQL 或追踪日志；观测平台会原样留存。</li></ul>
+<p><small>依据订阅源摘录，另核对 PostHog 官方事件报告 · <a href="https://posthog.com/blog/posthog-attack-dec-2026">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Tensordyne 用对数提升 AI 算力效率，代价是迁移与精度</title><link>https://www.zach.be/p/tensordyne-is-making-ai-compute-more</link><guid isPermaLink="false">f4f697a886b75e31444e5357655d188d8a4b3cfec13e75b0728a0facd6d407cb</guid><pubDate>Sat, 12 Dec 2026 04:15:12 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-12 12:15:12 北京时间</small></p>
+<p>一篇技术博客分析 Tensordyne 的芯片思路：用<b>对数数字格式</b>存储数值，把乘法转成加法，乘法器因此更小，省下的面积可以放更多片上内存、减少访问片外内存。</p>
+<p><strong>代价</strong>：乘法转加法需要近似处理；客户要自己把算子（kernel）移植到这种数字格式，难度高，而且这种格式让训练负载很难支持，实际更适合推理。</p>
+<p>作者没有给出实测数字，结论是：更高效的算力是否重要，取决于真实负载的瓶颈在计算还是访存。</p>
+<p><small>依据订阅源摘录，另核对博客原文 · <a href="https://www.zach.be/p/tensordyne-is-making-ai-compute-more">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-12 12:15:12 北京时间</small></p>
+<p>一篇技术博客分析 Tensordyne 的芯片思路：用<b>对数数字格式</b>存储数值，把乘法转成加法，乘法器因此更小，省下的面积可以放更多片上内存、减少访问片外内存。</p>
+<p><strong>代价</strong>：乘法转加法需要近似处理；客户要自己把算子（kernel）移植到这种数字格式，难度高，而且这种格式让训练负载很难支持，实际更适合推理。</p>
+<p>作者没有给出实测数字，结论是：更高效的算力是否重要，取决于真实负载的瓶颈在计算还是访存。</p>
+<p><small>依据订阅源摘录，另核对博客原文 · <a href="https://www.zach.be/p/tensordyne-is-making-ai-compute-more">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】RISC-V 指令集手册获批为 ISO/IEC 国际标准</title><link>https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/</link><guid isPermaLink="false">2158cf8f9e7e16a3b09d5f7b7ca627cfe2e8aaa880fe6cc17b65a2fbf985d3f7</guid><pubDate>Sat, 12 Dec 2026 04:15:12 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-12 12:15:12 北京时间</small></p>
+<p>RISC-V International 12 月 11 日宣布：ISO/IEC JTC 1 已批准 RISC-V 指令集手册第 I 卷（非特权架构）与第 II 卷（特权架构）为国际标准，将作为 <b>ISO/IEC 26791-1</b> 和 <b>ISO/IEC 26791-2</b> 发布。两项表决在「一国一票」程序下均以 100% 通过、无反对意见。</p>
+<p>RISC-V International 称，RISC-V 因此成为目前唯一获批为国际标准的指令集架构。</p>
+<p><small>依据订阅源摘录，另核对 RISC-V International 公告 · <a href="https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-12 12:15:12 北京时间</small></p>
+<p>RISC-V International 12 月 11 日宣布：ISO/IEC JTC 1 已批准 RISC-V 指令集手册第 I 卷（非特权架构）与第 II 卷（特权架构）为国际标准，将作为 <b>ISO/IEC 26791-1</b> 和 <b>ISO/IEC 26791-2</b> 发布。两项表决在「一国一票」程序下均以 100% 通过、无反对意见。</p>
+<p>RISC-V International 称，RISC-V 因此成为目前唯一获批为国际标准的指令集架构。</p>
+<p><small>依据订阅源摘录，另核对 RISC-V International 公告 · <a href="https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】使用 monk.party 的商店功能开自己的 GPT 充值小店</title><link>https://t.me/lover_links/10034</link><guid isPermaLink="false">966ea3300e8c4e641d61c79cbfc25babe405f580042edcedfff2d9a679cbe029</guid><pubDate>Sat, 12 Dec 2026 04:03:06 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-12 12:03:06 北京时间</small></p>
+<p>作者发帖介绍 monk.party 的商店功能：使用该站点的商店入口，大家可以开自己的 GPT 充值小店。帖子只有这一句介绍，未附价格、分成或接入说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10034">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-12 12:03:06 北京时间</small></p>
+<p>作者发帖介绍 monk.party 的商店功能：使用该站点的商店入口，大家可以开自己的 GPT 充值小店。帖子只有这一句介绍，未附价格、分成或接入说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10034">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【極客死亡計劃】佩恩先生</title><link>https://www.geedea.pro/library/2026/monsieur-pain/</link><guid isPermaLink="false">438e172cc3a537e701238b46373743b022bf571d99ef22bf88b2255b344b6ef4</guid><pubDate>Sat, 12 Dec 2026 03:36:07 GMT</pubDate><description><![CDATA[<p><small>極客死亡計劃 · 2026-12-12 11:36:07 北京时间</small></p>
+<p>作者读波拉尼奥的<b>《佩恩先生》</b>：一本情节并不明晰的悬疑小说，疑点到最后似乎都只是巧合，再加上主角自己的妄想；读到最后，眩晕、失落和空洞感会更强烈。</p>
+<p>故事设定在 1938 年。佩恩先生研究基于「动物磁性研究」的催眠术，不被医生看得起。雷诺夫人请他去帮朋友的丈夫巴列霍先生看病——医院查不出问题，人却眼看要死了。西班牙人给他两千法郎，要他不要参与治疗；他收了钱，纠结过后还是选择帮忙，原因是他爱上了雷诺夫人。此后他被跟踪的感觉愈发强烈，陷入妄想、逃跑与疯狂，叙述也随之阴森失常。</p>
+<p><strong>作者的理解</strong>：他承认自己没读懂这本书，但「不理解并不影响我欣赏和体验小说的故事」；他认为更值得追问的是「我为什么觉得挺好？」，而不是「这本书想表达什么」。读不懂可以先放下，世上的书多到读不完。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/library/2026/monsieur-pain/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>極客死亡計劃 · 2026-12-12 11:36:07 北京时间</small></p>
+<p>作者读波拉尼奥的<b>《佩恩先生》</b>：一本情节并不明晰的悬疑小说，疑点到最后似乎都只是巧合，再加上主角自己的妄想；读到最后，眩晕、失落和空洞感会更强烈。</p>
+<p>故事设定在 1938 年。佩恩先生研究基于「动物磁性研究」的催眠术，不被医生看得起。雷诺夫人请他去帮朋友的丈夫巴列霍先生看病——医院查不出问题，人却眼看要死了。西班牙人给他两千法郎，要他不要参与治疗；他收了钱，纠结过后还是选择帮忙，原因是他爱上了雷诺夫人。此后他被跟踪的感觉愈发强烈，陷入妄想、逃跑与疯狂，叙述也随之阴森失常。</p>
+<p><strong>作者的理解</strong>：他承认自己没读懂这本书，但「不理解并不影响我欣赏和体验小说的故事」；他认为更值得追问的是「我为什么觉得挺好？」，而不是「这本书想表达什么」。读不懂可以先放下，世上的书多到读不完。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/library/2026/monsieur-pain/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】据报道，OpenAI 考虑于 2027 年初上市</title><link>https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12</link><guid isPermaLink="false">dad2cfda63390705197f73807538f4c9ececb4fdb80eb40263304e5da18f4fd6</guid><pubDate>Sat, 12 Dec 2026 02:49:45 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 10:49:45 北京时间</small></p>
+<p><strong>前情提要</strong>：OpenAI 首席财务官 Sarah Friar 与总裁 Greg Brockman 曾公开表示，公司在 2027 年内某个时点上市的可能性较大。另据《华尔街日报》12 月 11 日看到的内部数字，OpenAI 11 月几乎所有业务线的第四季度营收都落后于内部目标，商用产品距目标差 42%；OpenAI 未公开确认这些数字。</p>
+<p><strong>本次进展</strong>：Business Insider 12 月 11 日报道，据一位近期与公司管理层讨论过时间安排的人士，OpenAI 正向 IPO 行业人士表示，他们对 2027 年上半年上市持乐观态度；私下目标是尽快就绪、争取年初。募资额与估值尚未确定，公司需要超过近期融资时 1.25 万亿美元的估值才能让现有投资者满意。OpenAI 拒绝置评。</p>
+<p><strong>接下来看什么</strong>：公司是否公开提交上市文件，以及营收增速能否在上市前回升。</p>
+<p><small>依据订阅源摘录，另核对 Business Insider 报道 · <a href="https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-12 10:49:45 北京时间</small></p>
+<p><strong>前情提要</strong>：OpenAI 首席财务官 Sarah Friar 与总裁 Greg Brockman 曾公开表示，公司在 2027 年内某个时点上市的可能性较大。另据《华尔街日报》12 月 11 日看到的内部数字，OpenAI 11 月几乎所有业务线的第四季度营收都落后于内部目标，商用产品距目标差 42%；OpenAI 未公开确认这些数字。</p>
+<p><strong>本次进展</strong>：Business Insider 12 月 11 日报道，据一位近期与公司管理层讨论过时间安排的人士，OpenAI 正向 IPO 行业人士表示，他们对 2027 年上半年上市持乐观态度；私下目标是尽快就绪、争取年初。募资额与估值尚未确定，公司需要超过近期融资时 1.25 万亿美元的估值才能让现有投资者满意。OpenAI 拒绝置评。</p>
+<p><strong>接下来看什么</strong>：公司是否公开提交上市文件，以及营收增速能否在上市前回升。</p>
+<p><small>依据订阅源摘录，另核对 Business Insider 报道 · <a href="https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】AIHOT 日报 12-12：AMD MOAT 用代理完成 127 个 CUDA 项目移植，Anthropic 上调错对齐风险评级</title><link>https://www.anthropic.com/news/risk-report-updates</link><guid isPermaLink="false">f58d91345d1e17daf8b5b57e646a11a14fad8e4088d439413bf7405ddb5b3958</guid><pubDate>Sat, 12 Dec 2026 02:07:50 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-12 10:07:50 北京时间</small></p>
+<p>日报头条 GPT-6.3 Astra 已在此前各批覆盖，这里只列其余两条新事实。</p>
+<ul><li><b>Anthropic 更新风险报告</b>：12 月 10 日，Anthropic 对 8 月风险报告发布两份更新。<b>错对齐（misalignment）</b>灾难性风险仍评为「低」，但较 8 月有所上升——不是因为出现了内部事件，而是当前最强的内部模型能力显著提高，评估更难有把握。<b>AI 研发自动化</b>风险由「低」改为「不确定」：公司已开始看到模型独立做出可直接用于生产的改进，主要理由之一是安全——模型越强，被窃取的后果越大。</li><li><b>AMD MOAT 项目</b>：AMD 12 月 11 日发文，用 AI 编程代理把 CUDA 项目移植到 ROCm。截至 11 月 30 日筛查 587 个候选仓库、完成 127 个移植（105 个同时通过两类 AMD GPU 与 Windows 测试），向上游提交 119 个 PR、其中 38 个已合并；每个上游 PR 都由人审批后才会提交给维护者。</li></ul>
+<p>Kimi Work 接入 30 多款办公插件已在 12-11 简讯覆盖，不再重复。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 公告与 AMD 博客 · <a href="https://www.anthropic.com/news/risk-report-updates">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-12 10:07:50 北京时间</small></p>
+<p>日报头条 GPT-6.3 Astra 已在此前各批覆盖，这里只列其余两条新事实。</p>
+<ul><li><b>Anthropic 更新风险报告</b>：12 月 10 日，Anthropic 对 8 月风险报告发布两份更新。<b>错对齐（misalignment）</b>灾难性风险仍评为「低」，但较 8 月有所上升——不是因为出现了内部事件，而是当前最强的内部模型能力显著提高，评估更难有把握。<b>AI 研发自动化</b>风险由「低」改为「不确定」：公司已开始看到模型独立做出可直接用于生产的改进，主要理由之一是安全——模型越强，被窃取的后果越大。</li><li><b>AMD MOAT 项目</b>：AMD 12 月 11 日发文，用 AI 编程代理把 CUDA 项目移植到 ROCm。截至 11 月 30 日筛查 587 个候选仓库、完成 127 个移植（105 个同时通过两类 AMD GPU 与 Windows 测试），向上游提交 119 个 PR、其中 38 个已合并；每个上游 PR 都由人审批后才会提交给维护者。</li></ul>
+<p>Kimi Work 接入 30 多款办公插件已在 12-11 简讯覆盖，不再重复。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 公告与 AMD 博客 · <a href="https://www.anthropic.com/news/risk-report-updates">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Hacker 播报 2026-12-11：百余名密码学研究者联名，MOAT 移植 127 个 CUDA 项目</title><link>https://hacker-podcast.agi.li/episode/2026-12-11</link><guid isPermaLink="false">08b48eafb482b598d7d1808ad472141e3cea1750493054330a4754f53efd0158</guid><pubDate>Sat, 12 Dec 2026 00:25:20 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-12 08:25:20 北京时间</small></p>
+<p>本期围绕同一条线索展开：<b>开放权重模型同时承受商业竞争与监管压力</b>。以下只列其他条目未覆盖的内容。</p>
+<ul><li><b>HN 对 STOP CSAM Act 的质疑</b>：密码学家 Matthew Green 称该法案被整体并入 2027 财年国防授权法案，可能迫使服务商扫描加密云媒体。HN 用户贴出条文反驳：法案保留「实际知情」才担责的要求，端到端加密通信、不掌握解密信息、不损害加密能力三类情形不能单独构成责任。另有用户算出：测试准确率 99.999% 时，5 万张照片的个人图库约有 40% 概率至少一张被误标。</li><li><b>Evangelion UI</b>：42 个 React 组件的界面库，MIT 许可，复刻《新世纪福音战士》NERV 操作台风格。讨论集中在安装命令背后没有许可证文件和源码仓库，以及它能装进哪些自托管面板。</li><li><b>AMD MOAT 项目</b>：AMD 12 月 11 日发文，用 AI 编程代理把 CUDA 项目移植到 ROCm。截至 11 月 30 日完成 127 个移植，向上游提交 119 个 PR、其中 38 个已合并；流程分 intake、planner、porter、reviewer、validator 五个角色，每个上游 PR 都由人审批。</li><li><b>把上网本带回来</b>：一位作者想要能塞进手提包、带正经键盘的小笔记本，考虑用树莓派自制。评论区的现实替代品是 GPD Pocket 4（1830 美元）、Chuwi Minibook X 与 MNT Pocket Reform（1599 欧元），争议在于今天的小屏软件是否还留得出内容区。</li><li><b>《你的儿子是开源 AI 黑客吗？》</b>：一篇套用 2001 年讽刺文章格式的戏仿，把当年的「电脑黑客恐慌」平移到本地运行开源模型。</li></ul>
+<p>TRACE Act、GPT-6.3 Astra、DeepSeek 上市计划、Claude 自造语言和 OpenFace 的内容已在近期各批覆盖，本期不再重复。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-11">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-12 08:25:20 北京时间</small></p>
+<p>本期围绕同一条线索展开：<b>开放权重模型同时承受商业竞争与监管压力</b>。以下只列其他条目未覆盖的内容。</p>
+<ul><li><b>HN 对 STOP CSAM Act 的质疑</b>：密码学家 Matthew Green 称该法案被整体并入 2027 财年国防授权法案，可能迫使服务商扫描加密云媒体。HN 用户贴出条文反驳：法案保留「实际知情」才担责的要求，端到端加密通信、不掌握解密信息、不损害加密能力三类情形不能单独构成责任。另有用户算出：测试准确率 99.999% 时，5 万张照片的个人图库约有 40% 概率至少一张被误标。</li><li><b>Evangelion UI</b>：42 个 React 组件的界面库，MIT 许可，复刻《新世纪福音战士》NERV 操作台风格。讨论集中在安装命令背后没有许可证文件和源码仓库，以及它能装进哪些自托管面板。</li><li><b>AMD MOAT 项目</b>：AMD 12 月 11 日发文，用 AI 编程代理把 CUDA 项目移植到 ROCm。截至 11 月 30 日完成 127 个移植，向上游提交 119 个 PR、其中 38 个已合并；流程分 intake、planner、porter、reviewer、validator 五个角色，每个上游 PR 都由人审批。</li><li><b>把上网本带回来</b>：一位作者想要能塞进手提包、带正经键盘的小笔记本，考虑用树莓派自制。评论区的现实替代品是 GPD Pocket 4（1830 美元）、Chuwi Minibook X 与 MNT Pocket Reform（1599 欧元），争议在于今天的小屏软件是否还留得出内容区。</li><li><b>《你的儿子是开源 AI 黑客吗？》</b>：一篇套用 2001 年讽刺文章格式的戏仿，把当年的「电脑黑客恐慌」平移到本地运行开源模型。</li></ul>
+<p>TRACE Act、GPT-6.3 Astra、DeepSeek 上市计划、Claude 自造语言和 OpenFace 的内容已在近期各批覆盖，本期不再重复。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-11">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
