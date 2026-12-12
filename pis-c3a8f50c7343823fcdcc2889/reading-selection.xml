@@ -9246,5 +9246,86 @@
 <small>在花🎗️科技圈 · 2026-12-12 18:29:50 北京时间 · <a href="https://t.me/zaihuapd/45733">原文</a></small></p>
 <p><strong>【产业与科技发展】lululemon 确认退出鞋类市场，新管理层推进品牌调整</strong><br />
 <small>理想生活实验室 · 2026-12-12 17:48:07 北京时间 · <a href="http://www.toodaylab.com/84324">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【唐巧的技术博客】生命的选择 - 读《遥远的救世主》</title><link>https://blog.devtang.com/2026/12/12/life-choice-distant-savior/</link><guid isPermaLink="false">0fe27d68c54f7602d2868d9ebd169c2d14a67606563fb883af2f429b5f3c7e51</guid><pubDate>Sat, 12 Dec 2026 15:52:00 GMT</pubDate><description><![CDATA[<p><small>唐巧的技术博客 · 2026-12-12 23:52:00 北京时间</small></p>
+<p>作者读完小说《遥远的救世主》，借女主角芮小丹的结局，谈自己关于「生命选择权」的感受：每个人是自己的主人、为自己的生命负责，理应也包括对自己生命的选择权。</p>
+<p><strong>情节与感触</strong></p>
+<ul>
+<li><b>芮小丹的选择</b>：她在与匪徒交火中被炸断双腿、毁容，没有等救援，先开枪打爆匪徒车辆轮胎、击伤一人，再朝自己胸口开枪，不愿做废人；因自杀未获烈士称号、不记功、不发抚恤金。</li>
+<li><b>延伸的争议</b>：作者由此联想到一些国家法律不允许放弃生命权，以及家庭里老人临终是否插管由儿女决定的两难，认为这是难以回答的哲学问题。</li>
+<li><b>男主的矛盾</b>：丁元英是私募基金经理出身，看破一切又利用一切，甚至靠算计间接导致小人刘冰自杀；作者认为这种「上帝加魔鬼」的人设现实中或不存在。</li>
+<li><b>小说与短剧</b>：作者读完花了约 7 小时（两个晚上），认为小说靠长时间铺垫带来强烈而低频的刺激，短剧靠每分钟冲突带来高频但强度弱、更易忘的刺激。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://blog.devtang.com/2026/12/12/life-choice-distant-savior/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>唐巧的技术博客 · 2026-12-12 23:52:00 北京时间</small></p>
+<p>作者读完小说《遥远的救世主》，借女主角芮小丹的结局，谈自己关于「生命选择权」的感受：每个人是自己的主人、为自己的生命负责，理应也包括对自己生命的选择权。</p>
+<p><strong>情节与感触</strong></p>
+<ul>
+<li><b>芮小丹的选择</b>：她在与匪徒交火中被炸断双腿、毁容，没有等救援，先开枪打爆匪徒车辆轮胎、击伤一人，再朝自己胸口开枪，不愿做废人；因自杀未获烈士称号、不记功、不发抚恤金。</li>
+<li><b>延伸的争议</b>：作者由此联想到一些国家法律不允许放弃生命权，以及家庭里老人临终是否插管由儿女决定的两难，认为这是难以回答的哲学问题。</li>
+<li><b>男主的矛盾</b>：丁元英是私募基金经理出身，看破一切又利用一切，甚至靠算计间接导致小人刘冰自杀；作者认为这种「上帝加魔鬼」的人设现实中或不存在。</li>
+<li><b>小说与短剧</b>：作者读完花了约 7 小时（两个晚上），认为小说靠长时间铺垫带来强烈而低频的刺激，短剧靠每分钟冲突带来高频但强度弱、更易忘的刺激。</li>
+</ul>
+<p><small>依据订阅源正文 · <a href="https://blog.devtang.com/2026/12/12/life-choice-distant-savior/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力</title><link>https://www.appinn.com/portable-markdown/</link><guid isPermaLink="false">b82e00f120742478fc388416a4c4ba7ecc900f8633748a92ca3df4f893d4f7b4</guid><pubDate>Sat, 12 Dec 2026 14:29:20 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-12 22:29:20 北京时间</small></p>
+<p>Portable Markdown（PMD）是一种新的开放文档格式，试图把 Markdown 的易读、PDF 的精确排版与 Word 的可编辑性合为一体：单个 UTF-8 纯文本 <code>.pmd</code> 文件里可同时保存正文、图片、字体、样式、页面布局，乃至可填写表单、可计算表格与数字签名。</p>
+<p><strong>它想解决什么</strong></p>
+<ul>
+<li><b>Markdown 的局限</b>：图片须单独保存易丢失、跨软件显示不一致、无法精确控制字体/页边距/分页，难以用于合同、发票、正式报告等固定排版场景。</li>
+<li><b>对标取舍</b>：相比 PDF 不便二次编辑、Word 结构复杂，PMD 既能用文本编辑器直接改、又支持固定分页与 Git 版本管理，接收方无需额外安装字体或 Word。</li>
+<li><b>AI 场景</b>：作者认为 AI 可直接生成含正文、图片、样式与布局的结构化纯文本，人类再修改后导出 PDF；AI 读取时也不必像 PDF 那样做文本提取与结构还原。</li>
+</ul>
+<p><strong>现状与限制</strong>：已有公开格式规范与 Rust 参考实现 <code>pmd-rs</code>（MIT 许可），支持 Markdown 转 PMD、导出 PDF/SVG、结构导出 JSON、表单填写与公式重算、WebAssembly 浏览器阅读等；但仍处早期，规范未到 1.0、默认字体仅覆盖拉丁字符（中文需另配字体）、尚无成熟可视化编辑器，能否找到足够用户仍是问题。</p>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/portable-markdown/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-12 22:29:20 北京时间</small></p>
+<p>Portable Markdown（PMD）是一种新的开放文档格式，试图把 Markdown 的易读、PDF 的精确排版与 Word 的可编辑性合为一体：单个 UTF-8 纯文本 <code>.pmd</code> 文件里可同时保存正文、图片、字体、样式、页面布局，乃至可填写表单、可计算表格与数字签名。</p>
+<p><strong>它想解决什么</strong></p>
+<ul>
+<li><b>Markdown 的局限</b>：图片须单独保存易丢失、跨软件显示不一致、无法精确控制字体/页边距/分页，难以用于合同、发票、正式报告等固定排版场景。</li>
+<li><b>对标取舍</b>：相比 PDF 不便二次编辑、Word 结构复杂，PMD 既能用文本编辑器直接改、又支持固定分页与 Git 版本管理，接收方无需额外安装字体或 Word。</li>
+<li><b>AI 场景</b>：作者认为 AI 可直接生成含正文、图片、样式与布局的结构化纯文本，人类再修改后导出 PDF；AI 读取时也不必像 PDF 那样做文本提取与结构还原。</li>
+</ul>
+<p><strong>现状与限制</strong>：已有公开格式规范与 Rust 参考实现 <code>pmd-rs</code>（MIT 许可），支持 Markdown 转 PMD、导出 PDF/SVG、结构导出 JSON、表单填写与公式重算、WebAssembly 浏览器阅读等；但仍处早期，规范未到 1.0、默认字体仅覆盖拉丁字符（中文需另配字体）、尚无成熟可视化编辑器，能否找到足够用户仍是问题。</p>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/portable-markdown/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（11 条）</title><guid isPermaLink="false">unselected-b4ca316c1a4586b376c8e823cb6aab0c1a38ef9108f558f0308a68f2957c662f</guid><pubDate>Sat, 12 Dec 2026 19:13:02 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】研究者用小游戏干扰执行网络攻击的 AI Agent</strong><br />
+<small>The Verge · 2026-12-13 03:13:02 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games">原文</a></small></p>
+<p><strong>【思想与认知】研究发现约 900 篇论文疑似未披露使用了随机数生成</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 02:15:43 北京时间 · <a href="https://monk.party/news/?id=6d7f393f599a">原文</a></small></p>
+<p><strong>【软件工程】Cosmopolitan Libc 5.0 发布，C/C++ 一次编译可在多系统原生运行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 02:15:43 北京时间 · <a href="https://monk.party/news/?id=8d786372dc1e">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 公布单次查询水电数据，但被指未反映数据中心整体影响</strong><br />
+<small>The Verge · 2026-12-13 01:24:57 北京时间 · <a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures">原文</a></small></p>
+<p><strong>【投资与金融】Ledger 确认旧版 Bitcoin 应用漏洞，提醒 Taproot 用户转移资金</strong><br />
+<small>The Verge · 2026-12-13 01:20:14 北京时间 · <a href="https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds">原文</a></small></p>
+<p><strong>【软件工程】HashiCorp 事故 52 小时无公开更新，称 IBM CEO 否决对外沟通</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 01:15:28 北京时间 · <a href="https://monk.party/news/?id=3a2ab550d381">原文</a></small></p>
+<p><strong>【人工智能】Crush v1.0.0 发布，新增可交互真实终端与上下文压缩</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 00:15:16 北京时间 · <a href="https://monk.party/news/?id=ae19a88457b9">原文</a></small></p>
+<p><strong>【思想与认知】Dan Shapiro 指出 AI 搜索可能挑选证据迎合既定观点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 00:15:16 北京时间 · <a href="https://monk.party/news/?id=e1872195c96c">原文</a></small></p>
+<p><strong>【软件工程】研究人员称可利用联发科 Wi-Fi 驱动漏洞绕过 WPA2 和 WPA3 认证</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 23:44:28 北京时间 · <a href="https://t.me/zaihuapd/45736">原文</a></small></p>
+<p><strong>【产业与科技发展】SpaceX 与特斯拉合并为何告吹</strong><br />
+<small>The Verge · 2026-12-12 23:00:00 北京时间 · <a href="https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart">原文</a></small></p>
+<p><strong>【人工智能】AI办公进企业，WPS Comate的To B生意怎么做？</strong><br />
+<small>雷锋网 · 2026-12-12 21:49:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】研究者用小游戏干扰执行网络攻击的 AI Agent</strong><br />
+<small>The Verge · 2026-12-13 03:13:02 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games">原文</a></small></p>
+<p><strong>【思想与认知】研究发现约 900 篇论文疑似未披露使用了随机数生成</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 02:15:43 北京时间 · <a href="https://monk.party/news/?id=6d7f393f599a">原文</a></small></p>
+<p><strong>【软件工程】Cosmopolitan Libc 5.0 发布，C/C++ 一次编译可在多系统原生运行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 02:15:43 北京时间 · <a href="https://monk.party/news/?id=8d786372dc1e">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 公布单次查询水电数据，但被指未反映数据中心整体影响</strong><br />
+<small>The Verge · 2026-12-13 01:24:57 北京时间 · <a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures">原文</a></small></p>
+<p><strong>【投资与金融】Ledger 确认旧版 Bitcoin 应用漏洞，提醒 Taproot 用户转移资金</strong><br />
+<small>The Verge · 2026-12-13 01:20:14 北京时间 · <a href="https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds">原文</a></small></p>
+<p><strong>【软件工程】HashiCorp 事故 52 小时无公开更新，称 IBM CEO 否决对外沟通</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 01:15:28 北京时间 · <a href="https://monk.party/news/?id=3a2ab550d381">原文</a></small></p>
+<p><strong>【人工智能】Crush v1.0.0 发布，新增可交互真实终端与上下文压缩</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 00:15:16 北京时间 · <a href="https://monk.party/news/?id=ae19a88457b9">原文</a></small></p>
+<p><strong>【思想与认知】Dan Shapiro 指出 AI 搜索可能挑选证据迎合既定观点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 00:15:16 北京时间 · <a href="https://monk.party/news/?id=e1872195c96c">原文</a></small></p>
+<p><strong>【软件工程】研究人员称可利用联发科 Wi-Fi 驱动漏洞绕过 WPA2 和 WPA3 认证</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 23:44:28 北京时间 · <a href="https://t.me/zaihuapd/45736">原文</a></small></p>
+<p><strong>【产业与科技发展】SpaceX 与特斯拉合并为何告吹</strong><br />
+<small>The Verge · 2026-12-12 23:00:00 北京时间 · <a href="https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart">原文</a></small></p>
+<p><strong>【人工智能】AI办公进企业，WPS Comate的To B生意怎么做？</strong><br />
+<small>雷锋网 · 2026-12-12 21:49:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
