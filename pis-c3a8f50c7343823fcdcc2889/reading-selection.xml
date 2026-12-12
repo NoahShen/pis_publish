@@ -8970,5 +8970,74 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-11 22:29:28 北京时间 · <a href="https://monk.party/news/?id=23d9176a6c43">原文</a></small></p>
 <p><strong>【人工智能】Mozilla 用 GPT-6 Cyber 三周找出 146 个 Firefox 漏洞</strong><br />
 <small>OpenAI News · 2026-12-11 08:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/mozilla-firefox-security">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】GPT-6.3 Astra 引入「持续模式」：可在 Codex 与 Responses API 突破 Max 推理时长，独立工作数小时至一天</title><link>https://t.me/lover_links/10033</link><guid isPermaLink="false">bfc9df86fffa0eb7db5746738f5d871d5b565830e3fcbc303bbe0fc62a554e9a</guid><pubDate>Sat, 12 Dec 2026 00:39:01 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-12 08:39:01 北京时间</small></p>
+<p>随着 GPT-6.3 Astra 发布，作者转述：OpenAI 在 Codex 和 Responses API 中引入了「<b>持续模式（Persistent Mode）</b>」，允许模型突破常规 Max 推理强度的时间限制，独立工作数小时，甚至超过一天。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10033">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-12 08:39:01 北京时间</small></p>
+<p>随着 GPT-6.3 Astra 发布，作者转述：OpenAI 在 Codex 和 Responses API 中引入了「<b>持续模式（Persistent Mode）</b>」，允许模型突破常规 Max 推理强度的时间限制，独立工作数小时，甚至超过一天。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10033">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天）</title><link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link><guid isPermaLink="false">b7227791c65421ab94a39855812d7190af5d997a71d0e6f670909ac1a7ce0e58</guid><pubDate>Fri, 11 Dec 2026 23:52:35 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-12 07:52:35 北京时间</small></p>
+<p>作者 Advent 系列第 11 天：<b>datasette-graphql</b> 插件为 Datasette 增加 GraphQL 端点，可直接对 SQLite 中的数据执行 GraphQL 查询；该插件最新版新增对 <b>Datasette Agent</b> 的支持，让 AI 协助组装 GraphQL 查询。</p>
+<p>作者用一段视频演示两者协作，其中新发布的 GPT-6.3 Astra 还为自己一处误建的反规范化（denormalized）鹈鹕数据想出了临时的变通解法。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-12 07:52:35 北京时间</small></p>
+<p>作者 Advent 系列第 11 天：<b>datasette-graphql</b> 插件为 Datasette 增加 GraphQL 端点，可直接对 SQLite 中的数据执行 GraphQL 查询；该插件最新版新增对 <b>Datasette Agent</b> 的支持，让 AI 协助组装 GraphQL 查询。</p>
+<p>作者用一段视频演示两者协作，其中新发布的 GPT-6.3 Astra 还为自己一处误建的反规范化（denormalized）鹈鹕数据想出了临时的变通解法。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】GPT-6.3 Astra 上手：用量增至 3 倍、API 提速 25%，多模态支持音频与视频理解</title><link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link><guid isPermaLink="false">fbc38f5f7764e61e5f2f2ba4f31c2abe5ef897e2f03cf084aa5ca5c67cef1aaa</guid><pubDate>Fri, 11 Dec 2026 22:30:41 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-12 06:30:41 北京时间</small></p>
+<p>作者称 GPT-6.3 Astra 大概是 OpenAI 2026 年最后一款旗舰模型，而且「确实很强」。自报基准：Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 与 Claude Fable 5.2，而每任务成本仅为后者的约十分之一。</p>
+<p>第三方 Artificial Analysis 仍把 Fable 5.2 Max 排高一分，但作者强调成本差异：Astra 相对 GPT-6.2 Astra 的 2 分提升每任务仅多约 4k 输出 token，而 Fable 5.2 为多出的 1 分每任务约多花 23 万输出 token。</p>
+<p>面向用户：ChatGPT Plus / Pro / Business 用量提升到上代 3 倍，API 标准与快速模式提速 25%，称其为迄今最快的旗舰模型。多模态不止图像：Responses API 可直接发送音频、用视频理解工具检查录像，或用「持续推理（persistent reasoning）」跨多次工具调用朝目标推进——作者示例把 reasoning 设为 persistent、deadline 24h；视频理解按工具方式执行（上传视频，或自行实现 video_read_call 拉取 2fps、768×432 帧）。作者还用 low～max 多档推理强度试跑鹈鹕图像做对比。</p>
+<p><small>依据作者原文摘录 · <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-12 06:30:41 北京时间</small></p>
+<p>作者称 GPT-6.3 Astra 大概是 OpenAI 2026 年最后一款旗舰模型，而且「确实很强」。自报基准：Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 与 Claude Fable 5.2，而每任务成本仅为后者的约十分之一。</p>
+<p>第三方 Artificial Analysis 仍把 Fable 5.2 Max 排高一分，但作者强调成本差异：Astra 相对 GPT-6.2 Astra 的 2 分提升每任务仅多约 4k 输出 token，而 Fable 5.2 为多出的 1 分每任务约多花 23 万输出 token。</p>
+<p>面向用户：ChatGPT Plus / Pro / Business 用量提升到上代 3 倍，API 标准与快速模式提速 25%，称其为迄今最快的旗舰模型。多模态不止图像：Responses API 可直接发送音频、用视频理解工具检查录像，或用「持续推理（persistent reasoning）」跨多次工具调用朝目标推进——作者示例把 reasoning 设为 persistent、deadline 24h；视频理解按工具方式执行（上传视频，或自行实现 video_read_call 拉取 2fps、768×432 帧）。作者还用 low～max 多档推理强度试跑鹈鹕图像做对比。</p>
+<p><small>依据作者原文摘录 · <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-graphql 3.2a0：可选集成 Datasette Agent</title><link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link><guid isPermaLink="false">f1ccd5d7df65d7c4283f467e2a31512f238df157b7694d051842ccdd161b7f89</guid><pubDate>Fri, 11 Dec 2026 21:16:05 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-12 05:16:05 北京时间</small></p>
+<p>作者发布 <b>datasette-graphql 3.2a0</b>：新增可选集成 Datasette Agent。若与 Datasette Agent 一并安装，代理会获得用于组装与测试 GraphQL 查询的工具（#110）。作者在最新一期 Advent 视频中演示了该功能。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-12 05:16:05 北京时间</small></p>
+<p>作者发布 <b>datasette-graphql 3.2a0</b>：新增可选集成 Datasette Agent。若与 Datasette Agent 一并安装，代理会获得用于组装与测试 GraphQL 查询的工具（#110）。作者在最新一期 Advent 视频中演示了该功能。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（11 条）</title><guid isPermaLink="false">unselected-817372db599d889bc5c38819690b22f8b8d9fa33f7cc80af31be7b23092fc9aa</guid><pubDate>Sat, 12 Dec 2026 01:15:44 GMT</pubDate><description><![CDATA[<p><strong>【软件工程】Sony 相机 BootROM 被曝存在后门，固件层隐患或无法靠改密码补救</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=45cb23689d2f">原文</a></small></p>
+<p><strong>【人工智能】VITRO：用高斯光线追踪校正密封容器内物体的拍摄变形</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=d82503c0f8ce">原文</a></small></p>
+<p><strong>【人工智能】Casual Exo2Ego：把单目第三人称录像转成第一人称视频</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=51dbd305d94f">原文</a></small></p>
+<p><strong>【工程实践】一位开发者为何坚持不把 LLM 引入编程工作流</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=9992dc576cde">原文</a></small></p>
+<p><strong>【人工智能】研究：视频/世界模型靠压缩伪影判断时间方向，而非真正理解时间</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=b0632685d77d">原文</a></small></p>
+<p><strong>【人工智能】DONK：多人世界模型同时生成一致多视角视频与显式实体状态</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=4728982a762b">原文</a></small></p>
+<p><strong>【软件工程】安全研究员公开 iOS 沙箱逃逸漏洞 Hotd0g，影响 iOS 15.0 至 27.3 RC</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 09:13:38 北京时间 · <a href="https://t.me/zaihuapd/45725">原文</a></small></p>
+<p><strong>【工程实践】23 位技术博主谈为何要写工程博客：护城河是「带上下文的思考轨迹」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=894e563130c5">原文</a></small></p>
+<p><strong>【产业与科技发展】Zoox 联创新项目 Roobot：变形外送机器人，主打零配送费与低单位成本</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=f94172acd1ba">原文</a></small></p>
+<p><strong>【人工智能】B-MEM：按信念状态筛选检索技能，避免 Agent 乱套用流程</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=43e471353575">原文</a></small></p>
+<p><strong>【人工智能】WM4VLA：用世界模型预测观测，缓解机器人动作延迟错位</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=10f21b99b561">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【软件工程】Sony 相机 BootROM 被曝存在后门，固件层隐患或无法靠改密码补救</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=45cb23689d2f">原文</a></small></p>
+<p><strong>【人工智能】VITRO：用高斯光线追踪校正密封容器内物体的拍摄变形</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=d82503c0f8ce">原文</a></small></p>
+<p><strong>【人工智能】Casual Exo2Ego：把单目第三人称录像转成第一人称视频</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=51dbd305d94f">原文</a></small></p>
+<p><strong>【工程实践】一位开发者为何坚持不把 LLM 引入编程工作流</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=9992dc576cde">原文</a></small></p>
+<p><strong>【人工智能】研究：视频/世界模型靠压缩伪影判断时间方向，而非真正理解时间</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=b0632685d77d">原文</a></small></p>
+<p><strong>【人工智能】DONK：多人世界模型同时生成一致多视角视频与显式实体状态</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 09:15:44 北京时间 · <a href="https://monk.party/news/?id=4728982a762b">原文</a></small></p>
+<p><strong>【软件工程】安全研究员公开 iOS 沙箱逃逸漏洞 Hotd0g，影响 iOS 15.0 至 27.3 RC</strong><br />
+<small>在花🎗️科技圈 · 2026-12-12 09:13:38 北京时间 · <a href="https://t.me/zaihuapd/45725">原文</a></small></p>
+<p><strong>【工程实践】23 位技术博主谈为何要写工程博客：护城河是「带上下文的思考轨迹」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=894e563130c5">原文</a></small></p>
+<p><strong>【产业与科技发展】Zoox 联创新项目 Roobot：变形外送机器人，主打零配送费与低单位成本</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=f94172acd1ba">原文</a></small></p>
+<p><strong>【人工智能】B-MEM：按信念状态筛选检索技能，避免 Agent 乱套用流程</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=43e471353575">原文</a></small></p>
+<p><strong>【人工智能】WM4VLA：用世界模型预测观测，缓解机器人动作延迟错位</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-12 08:17:55 北京时间 · <a href="https://monk.party/news/?id=10f21b99b561">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
