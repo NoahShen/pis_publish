@@ -9421,5 +9421,63 @@
 <small>少数派 · 2026-12-13 10:48:46 北京时间 · <a href="https://sspai.com/post/118271">原文</a></small></p>
 <p><strong>【人工智能】GPT-6.3 Astra 使用量激增导致响应速度下降，紧急调配算力后已恢复</strong><br />
 <small>在花🎗️科技圈 · 2026-12-13 10:29:26 北京时间 · <a href="https://t.me/zaihuapd/45738">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】MiniMax 的 M Plan 订阅套餐新增 DeepSeek Flash 模型</title><link>https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw</link><guid isPermaLink="false">61f6d2f1d6ef783e05029710fdcf527c0b2a41a426ea5ca747a6c85e709e70a4</guid><pubDate>Sun, 13 Dec 2026 08:25:23 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-13 16:25:23 北京时间</small></p>
+<p>12 月 13 日，MiniMax 宣布 M Plan 订阅套餐除自有模型外，即日起支持<strong>自部署的 DeepSeek Flash</strong>（DeepSeek-V4.1-Flash），用户可在 MiniMax Code 及任何 Agent 工具中直接调用。官方给出的动因是近期部分用户反馈 M Plan 中 MiniMax M4 消耗速度过快：解决办法是提供不同价格档位的模型选择，但选择过多又会割裂效果。</p>
+<p><strong>怎么搭配</strong>：高度依赖全局状态一致性的复杂任务，直接用 M4 单模型端到端执行，消除多智能体协调与上下文中转损耗；可拆解的多任务流，用 <strong>M4 做 Coordinator、DeepSeek Flash 做 Worker</strong>——M4 负责方案规划与把关，Flash 承担高频检索、编码与测试执行。MiniMax 称在常见基础研发任务上，这一组合整体效果接近 M4 独立执行，Token 成本降低 72%，M Plan 完成的任务量扩大约 3 倍。</p>
+<p><strong>推理与定价</strong>：MiniMax 在 DeepSeek 开源推理引擎 DeepInfer 上优化了投机解码、底层算子与运行时开销，并自研细粒度动态验证算法（Dynamic Verify）动态调整每轮投机解码的 Token 预算；官方称在相同计算卡型号和请求负载下，相比开源实现 Prefill 吞吐提升 5%、Decode 吞吐提升 15%。DeepSeek-V4.1-Flash 面向 M Plan 全档位开放，API 价格与 DeepSeek 官方刊例价完全一致并对齐峰谷分时定价，M Plan 额外提供数倍用量倍率。</p>
+<p><strong>可用范围</strong>：在 MiniMax Code 的模型选择器里直接选 DeepSeek Flash，无需配置 API Key；也可用 M Plan 订阅 Key 经 Anthropic / OpenAI 兼容接口接入 Claude Code、Codex、Cursor、OpenCode、DeepSeek Harness、OpenClaw 等 Agent Harness，共享同一份额度。</p>
+<p><small>依据订阅源摘录，另核对 MiniMax 官方公告 · <a href="https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-13 16:25:23 北京时间</small></p>
+<p>12 月 13 日，MiniMax 宣布 M Plan 订阅套餐除自有模型外，即日起支持<strong>自部署的 DeepSeek Flash</strong>（DeepSeek-V4.1-Flash），用户可在 MiniMax Code 及任何 Agent 工具中直接调用。官方给出的动因是近期部分用户反馈 M Plan 中 MiniMax M4 消耗速度过快：解决办法是提供不同价格档位的模型选择，但选择过多又会割裂效果。</p>
+<p><strong>怎么搭配</strong>：高度依赖全局状态一致性的复杂任务，直接用 M4 单模型端到端执行，消除多智能体协调与上下文中转损耗；可拆解的多任务流，用 <strong>M4 做 Coordinator、DeepSeek Flash 做 Worker</strong>——M4 负责方案规划与把关，Flash 承担高频检索、编码与测试执行。MiniMax 称在常见基础研发任务上，这一组合整体效果接近 M4 独立执行，Token 成本降低 72%，M Plan 完成的任务量扩大约 3 倍。</p>
+<p><strong>推理与定价</strong>：MiniMax 在 DeepSeek 开源推理引擎 DeepInfer 上优化了投机解码、底层算子与运行时开销，并自研细粒度动态验证算法（Dynamic Verify）动态调整每轮投机解码的 Token 预算；官方称在相同计算卡型号和请求负载下，相比开源实现 Prefill 吞吐提升 5%、Decode 吞吐提升 15%。DeepSeek-V4.1-Flash 面向 M Plan 全档位开放，API 价格与 DeepSeek 官方刊例价完全一致并对齐峰谷分时定价，M Plan 额外提供数倍用量倍率。</p>
+<p><strong>可用范围</strong>：在 MiniMax Code 的模型选择器里直接选 DeepSeek Flash，无需配置 API Key；也可用 M Plan 订阅 Key 经 Anthropic / OpenAI 兼容接口接入 Claude Code、Codex、Cursor、OpenCode、DeepSeek Harness、OpenClaw 等 Agent Harness，共享同一份额度。</p>
+<p><small>依据订阅源摘录，另核对 MiniMax 官方公告 · <a href="https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞</title><link>https://www.appinn.com/strata-0-2-30/</link><guid isPermaLink="false">c38408f26dac6683704e4b669c41ba0c5232739bade79b65f57621288fc98115</guid><pubDate>Sun, 13 Dec 2026 07:28:36 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-13 15:28:36 北京时间</small></p>
+<p>本地大模型运行工具 Strata 的最新版本 0.2.30 已可自动选用<strong>魔搭（ModelScope）国内下载源</strong>：下载前先对 Hugging Face 与 ModelScope 测速，选更快的一个，中途连接失败或速度过慢会自动切换。作者实测下载 Qwen4-35B-A3B 的量化模型时，地址已变成 cdn-lfs-cn-1.modelscope.cn，多线程跑满带宽。</p>
+<p><strong>边界</strong>：作者说明国内下载源从 12 月 5 日发布的 0.2.28 就已开始支持，0.2.29 补上了图形界面的下载源设置，0.2.30 并非首次引入；设置里可在 Automatic（默认）、Hugging Face、ModelScope 三者间选择。</p>
+<p><strong>下载服务重写</strong>：新增后台下载与下载队列、实时速度与剩余时间、断点续传、大文件分块、慢速连接自动重试、下载完成后自动校验，并可导入已下载到本地的模型文件。作者同时提醒新下载功能可能有 bug——他每次加载模型都会出现下载界面并卡住很久。</p>
+<p><strong>模型与引擎</strong>：Qwen4-35B-A3B 升级至 v3，Compact 15.3 GB、Balanced 24.9 GB；已下载 v2 的用户可自行决定是否升级，新模型通过校验后才会删除旧模型，中断下载不影响旧模型使用。v3 体积变大后，NVIDIA 或部分 Intel 显卡装不下完整模型时会自动切到主推理引擎，把专家权重放内存、其余放显存；官方在 RTX 5070 12GB 上测得提示词处理速度提升至原来的 2～2.2 倍，但 AMD 显卡仍用 q4-lite 引擎，升级 v3 后反而可能变慢。另新增 Intel Arc Pro B70 双卡张量并行推理。</p>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/strata-0-2-30/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-13 15:28:36 北京时间</small></p>
+<p>本地大模型运行工具 Strata 的最新版本 0.2.30 已可自动选用<strong>魔搭（ModelScope）国内下载源</strong>：下载前先对 Hugging Face 与 ModelScope 测速，选更快的一个，中途连接失败或速度过慢会自动切换。作者实测下载 Qwen4-35B-A3B 的量化模型时，地址已变成 cdn-lfs-cn-1.modelscope.cn，多线程跑满带宽。</p>
+<p><strong>边界</strong>：作者说明国内下载源从 12 月 5 日发布的 0.2.28 就已开始支持，0.2.29 补上了图形界面的下载源设置，0.2.30 并非首次引入；设置里可在 Automatic（默认）、Hugging Face、ModelScope 三者间选择。</p>
+<p><strong>下载服务重写</strong>：新增后台下载与下载队列、实时速度与剩余时间、断点续传、大文件分块、慢速连接自动重试、下载完成后自动校验，并可导入已下载到本地的模型文件。作者同时提醒新下载功能可能有 bug——他每次加载模型都会出现下载界面并卡住很久。</p>
+<p><strong>模型与引擎</strong>：Qwen4-35B-A3B 升级至 v3，Compact 15.3 GB、Balanced 24.9 GB；已下载 v2 的用户可自行决定是否升级，新模型通过校验后才会删除旧模型，中断下载不影响旧模型使用。v3 体积变大后，NVIDIA 或部分 Intel 显卡装不下完整模型时会自动切到主推理引擎，把专家权重放内存、其余放显存；官方在 RTX 5070 12GB 上测得提示词处理速度提升至原来的 2～2.2 倍，但 AMD 显卡仍用 q4-lite 引擎，升级 v3 后反而可能变慢。另新增 Intel Arc Pro B70 双卡张量并行推理。</p>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/strata-0-2-30/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【清霜之辰-博客】把重排从 0.8 秒压到 0.11 秒：Qwen3-Reranker 的两种部署方式与三个坑</title><link>https://h89.cn/archives/916.html</link><guid isPermaLink="false">94bba40e4447b9b4442b24cdef625083873d578c79143269896b5cf71870edaf</guid><pubDate>Sun, 13 Dec 2026 05:06:00 GMT</pubDate><description><![CDATA[<p><small>清霜之辰-博客 · 2026-12-13 13:06:00 北京时间</small></p>
+<p>作者的 RAG 链路是「粗召 40–50 条 → 重排取前 8」，向量检索是毫秒级，重排却要 0.8–1 秒。他先确认瓶颈不在 CPU——llama.cpp 日志写着 29 层全部 offload 到 Metal——而在逐条打分：50 条候选被拆成 50 次小前向，每次都要重新加载权重、启动 kernel，有效吞吐约 12k token/s，而同机 llama-bench 测同一模型的 prefill 是 25.7k tok/s。加槽位也没用，-np 8 反而更慢。</p>
+<p><strong>做法</strong>：改用 MLX 批量前向，一个请求一次前向；右侧 padding 配 causal attention，取每条序列最后一个真实 token 的 hidden state 与 (w_yes − w_no) 做点积再过 sigmoid。50 条候选、9730 token 时 llama.cpp p50 为 0.805 秒，MLX 为 0.114 秒，约 7.1 倍；有效吞吐从 12.1k 提到 85.7k tok/s。并发 4 时，MLX 排到第 4 个请求只要 0.47 秒，llama.cpp 已要 3.7 秒。</p>
+<p><strong>能不能替换</strong>：24 条主题相近的技术笔记 × 8 个查询的一致性测试里，平均 Spearman 0.9967（最低 0.984），8 个查询的 top-5 全部 5/5 重合；分数绝对值最大偏差 0.06，只出现在本来就接近的条目上，作者归因于 Q8_0 与 bf16 的数值差异。</p>
+<p><strong>三个坑</strong>：① 手工拼的 prompt 比 GGUF 里的模板少 19 字节（末尾一段空 think 块），模型照样出分但排序漂移，平均 Spearman 掉到 0.617，最差的查询只有 0.06，正确做法是从 GGUF 读出模板逐字节对齐；② 直接对 bf16 logits 做 softmax 时，50 条同质候选只输出 1 个不同分数，改成 fp32 并只算 yes/no 差值后恢复 50 个不同分数；③ MLX 的默认 stream 绑定在线程上，初始化线程里创建的惰性数组在请求线程报 There is no Stream(gpu, 1) in current thread，加一句 mx.eval(wdiff) 物化即可。</p>
+<p>测量口径也单独交代：llama.cpp 有 prompt 缓存，重复发同一请求会高估约 15%，脚本默认每次换 query；合成的同质候选只能测吞吐、不能评排序；冷启动首个请求要 1.3 秒；经公网网关还要多 0.35–0.4 秒。作者认为非 Apple Silicon 机器思路照样成立，PyTorch 里 tokenizer(padding=True) 加一次 model(**batch) 即可，模板与精度的结论通用。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/916.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>清霜之辰-博客 · 2026-12-13 13:06:00 北京时间</small></p>
+<p>作者的 RAG 链路是「粗召 40–50 条 → 重排取前 8」，向量检索是毫秒级，重排却要 0.8–1 秒。他先确认瓶颈不在 CPU——llama.cpp 日志写着 29 层全部 offload 到 Metal——而在逐条打分：50 条候选被拆成 50 次小前向，每次都要重新加载权重、启动 kernel，有效吞吐约 12k token/s，而同机 llama-bench 测同一模型的 prefill 是 25.7k tok/s。加槽位也没用，-np 8 反而更慢。</p>
+<p><strong>做法</strong>：改用 MLX 批量前向，一个请求一次前向；右侧 padding 配 causal attention，取每条序列最后一个真实 token 的 hidden state 与 (w_yes − w_no) 做点积再过 sigmoid。50 条候选、9730 token 时 llama.cpp p50 为 0.805 秒，MLX 为 0.114 秒，约 7.1 倍；有效吞吐从 12.1k 提到 85.7k tok/s。并发 4 时，MLX 排到第 4 个请求只要 0.47 秒，llama.cpp 已要 3.7 秒。</p>
+<p><strong>能不能替换</strong>：24 条主题相近的技术笔记 × 8 个查询的一致性测试里，平均 Spearman 0.9967（最低 0.984），8 个查询的 top-5 全部 5/5 重合；分数绝对值最大偏差 0.06，只出现在本来就接近的条目上，作者归因于 Q8_0 与 bf16 的数值差异。</p>
+<p><strong>三个坑</strong>：① 手工拼的 prompt 比 GGUF 里的模板少 19 字节（末尾一段空 think 块），模型照样出分但排序漂移，平均 Spearman 掉到 0.617，最差的查询只有 0.06，正确做法是从 GGUF 读出模板逐字节对齐；② 直接对 bf16 logits 做 softmax 时，50 条同质候选只输出 1 个不同分数，改成 fp32 并只算 yes/no 差值后恢复 50 个不同分数；③ MLX 的默认 stream 绑定在线程上，初始化线程里创建的惰性数组在请求线程报 There is no Stream(gpu, 1) in current thread，加一句 mx.eval(wdiff) 物化即可。</p>
+<p>测量口径也单独交代：llama.cpp 有 prompt 缓存，重复发同一请求会高估约 15%，脚本默认每次换 query；合成的同质候选只能测吞吐、不能评排序；冷启动首个请求要 1.3 秒；经公网网关还要多 0.35–0.4 秒。作者认为非 Apple Silicon 机器思路照样成立，PyTorch 里 tokenizer(padding=True) 加一次 model(**batch) 即可，模板与精度的结论通用。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/916.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（6 条）</title><guid isPermaLink="false">unselected-5157cc24f4e36a2a7170937434001a8e54d389232395db607b7de54dc8325470</guid><pubDate>Sun, 13 Dec 2026 09:10:23 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】HarmonyOS PC 有限开放侧载能力，应用须通过 DeveloperID 证书签名</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 17:10:23 北京时间 · <a href="https://t.me/zaihuapd/45743">原文</a></small></p>
+<p><strong>【开发工具】iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面</strong><br />
+<small>小众软件 · 2026-12-13 16:17:12 北京时间 · <a href="https://www.appinn.com/iterm2-3-7-10/">原文</a></small></p>
+<p><strong>【产业与科技发展】英国计算机先驱Chris Curry逝世，享年80岁</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 16:15:23 北京时间 · <a href="https://monk.party/news/?id=53a838a418f4">原文</a></small></p>
+<p><strong>【宏观与社会】南大洋接近溶解贝壳的临界阈值</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 15:14:09 北京时间 · <a href="https://monk.party/news/?id=1bb20961553d">原文</a></small></p>
+<p><strong>【产业与科技发展】IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一</strong><br />
+<small>雷锋网 · 2026-12-13 14:22:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html">原文</a></small></p>
+<p><strong>【开发工具】Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-13 07:40:23 北京时间 · <a href="https://www.oschina.net/news/504242">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】HarmonyOS PC 有限开放侧载能力，应用须通过 DeveloperID 证书签名</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 17:10:23 北京时间 · <a href="https://t.me/zaihuapd/45743">原文</a></small></p>
+<p><strong>【开发工具】iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面</strong><br />
+<small>小众软件 · 2026-12-13 16:17:12 北京时间 · <a href="https://www.appinn.com/iterm2-3-7-10/">原文</a></small></p>
+<p><strong>【产业与科技发展】英国计算机先驱Chris Curry逝世，享年80岁</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 16:15:23 北京时间 · <a href="https://monk.party/news/?id=53a838a418f4">原文</a></small></p>
+<p><strong>【宏观与社会】南大洋接近溶解贝壳的临界阈值</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 15:14:09 北京时间 · <a href="https://monk.party/news/?id=1bb20961553d">原文</a></small></p>
+<p><strong>【产业与科技发展】IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一</strong><br />
+<small>雷锋网 · 2026-12-13 14:22:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html">原文</a></small></p>
+<p><strong>【开发工具】Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-13 07:40:23 北京时间 · <a href="https://www.oschina.net/news/504242">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
