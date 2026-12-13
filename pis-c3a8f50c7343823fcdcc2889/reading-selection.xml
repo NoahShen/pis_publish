@@ -9533,5 +9533,19 @@
 <small>在花🎗️科技圈 · 2026-12-13 18:34:40 北京时间 · <a href="https://t.me/zaihuapd/45745">原文</a></small></p>
 <p><strong>【开源软件】28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩</strong><br />
 <small>小众软件 · 2026-12-13 17:06:47 北京时间 · <a href="https://www.appinn.com/pal98-hd/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能</title><link>https://www.appinn.com/pwa-cross-site-install/</link><guid isPermaLink="false">02dd4f043eeadae618e06949e25b19984acc7fbf752bd8d4e41b4a2349118e8b</guid><pubDate>Sun, 13 Dec 2026 13:19:24 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-13 21:19:24 北京时间</small></p>
+<p>微软 12 月 10 日在 Edge 官方博客发布 <strong>Web Install API</strong>，由 Edge 团队与 Chrome 团队在 Chromium 中共同实现，<strong>Edge 158 与 Chrome 158 起默认启用</strong>，覆盖 Windows、macOS、Linux 与 ChromeOS。网站不必再等用户去地址栏找安装图标，可以在自家页面里直接给出安装入口。</p>
+<p><strong>两种入口</strong>：浏览器渲染的 <strong>&lt;install&gt;</strong> HTML 元素，用 manifest 属性指向目标应用的清单文件，无需写脚本；以及 <strong>navigator.install()</strong> 方法，既可安装当前站点，也可传入清单地址与可选的 manifestId 安装别的站点。</p>
+<p><strong>跨站安装是这次的关键</strong>：第三方网站只要指向某个应用的清单，就能同时承担发现、介绍与安装，相当于网页版的应用商店；小众软件提到微软做了一个 Contoso 应用商店演示。安装仍须用户确认，不支持静默安装。</p>
+<p><strong>边界</strong>：目标应用须符合 PWA 安装条件；Edge 158 另提供 web-app-installation 权限策略，管理员可在内部站点与 iframe 上放行或禁止。小众软件称 Android 与 iOS 虽早已支持安装 PWA，但暂不支持这次新增的跨站安装。</p>
+<p><small>依据订阅源正文，另核对微软 Edge 官方公告、Edge 158 发布说明与 Chrome 发布日志 · <a href="https://www.appinn.com/pwa-cross-site-install/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-13 21:19:24 北京时间</small></p>
+<p>微软 12 月 10 日在 Edge 官方博客发布 <strong>Web Install API</strong>，由 Edge 团队与 Chrome 团队在 Chromium 中共同实现，<strong>Edge 158 与 Chrome 158 起默认启用</strong>，覆盖 Windows、macOS、Linux 与 ChromeOS。网站不必再等用户去地址栏找安装图标，可以在自家页面里直接给出安装入口。</p>
+<p><strong>两种入口</strong>：浏览器渲染的 <strong>&lt;install&gt;</strong> HTML 元素，用 manifest 属性指向目标应用的清单文件，无需写脚本；以及 <strong>navigator.install()</strong> 方法，既可安装当前站点，也可传入清单地址与可选的 manifestId 安装别的站点。</p>
+<p><strong>跨站安装是这次的关键</strong>：第三方网站只要指向某个应用的清单，就能同时承担发现、介绍与安装，相当于网页版的应用商店；小众软件提到微软做了一个 Contoso 应用商店演示。安装仍须用户确认，不支持静默安装。</p>
+<p><strong>边界</strong>：目标应用须符合 PWA 安装条件；Edge 158 另提供 web-app-installation 权限策略，管理员可在内部站点与 iframe 上放行或禁止。小众软件称 Android 与 iOS 虽早已支持安装 PWA，但暂不支持这次新增的跨站安装。</p>
+<p><small>依据订阅源正文，另核对微软 Edge 官方公告、Edge 158 发布说明与 Chrome 发布日志 · <a href="https://www.appinn.com/pwa-cross-site-install/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（1 条）</title><guid isPermaLink="false">unselected-f6cb3ef8b7d070e7d028cd4214f3262274cc23824aa8305be9b49d218b90c982</guid><pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate><description><![CDATA[<p><strong>【技术产品】Boox Picco 摘得迷你电子书阅读器桂冠</strong><br />
+<small>The Verge · 2026-12-13 23:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【技术产品】Boox Picco 摘得迷你电子书阅读器桂冠</strong><br />
+<small>The Verge · 2026-12-13 23:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
