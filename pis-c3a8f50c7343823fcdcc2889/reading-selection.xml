@@ -9327,5 +9327,36 @@
 <small>The Verge · 2026-12-12 23:00:00 北京时间 · <a href="https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart">原文</a></small></p>
 <p><strong>【人工智能】AI办公进企业，WPS Comate的To B生意怎么做？</strong><br />
 <small>雷锋网 · 2026-12-12 21:49:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】GPT-6.3 Astra + Opsu 5.5 干活好爽啊，4 Neon 额度一恢复，就又不用休息了。</title><link>https://t.me/lover_links/10037</link><guid isPermaLink="false">44afaf890caa0987aed085bf68d0404ed833c10cfde2972cab07ef54660da99d</guid><pubDate>Sun, 13 Dec 2026 00:54:20 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-13 08:54:20 北京时间</small></p>
+<p>作者称用 GPT-6.3 Astra 加 Opsu 5.5 干活「好爽」，Neon 额度一恢复就又能连续工作、不用休息。属个人使用感受，照录原意。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10037">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-13 08:54:20 北京时间</small></p>
+<p>作者称用 GPT-6.3 Astra 加 Opsu 5.5 干活「好爽」，Neon 额度一恢复就又能连续工作、不用休息。属个人使用感受，照录原意。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10037">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】https://pixel-world.lencx.chatgpt.site/</title><link>https://t.me/lover_links/10036</link><guid isPermaLink="false">288ee06f467357f31f36b1e85973617992513a7c1f3679bb3441d78339137998</guid><pubDate>Sun, 13 Dec 2026 00:40:47 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-13 08:40:47 北京时间</small></p>
+<p>作者分享一个网址：<code>https://pixel-world.lencx.chatgpt.site/</code>。订阅源仅有这一条链接，无文字说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10036">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-13 08:40:47 北京时间</small></p>
+<p>作者分享一个网址：<code>https://pixel-world.lencx.chatgpt.site/</code>。订阅源仅有这一条链接，无文字说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10036">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title><link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link><guid isPermaLink="false">b8dca81721f9b6273be7b85784f754d56a6414891c624aa25f958a799733d0c3</guid><pubDate>Sat, 12 Dec 2026 23:54:53 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-13 07:54:53 北京时间</small></p>
+<p>作者介绍全新的 datasette-auth-atproto 插件，为 Datasette 实例加上「用 Bluesky（或其他 AT Protocol 身份）登录」的能力。与 datasette-auth-github 不同，它无需先在第三方服务配置 OAuth，装好插件即可使用。</p>
+<p>文中还介绍了 Datasette 的认证与权限思路，并附 Advent 第 12 天的演示视频。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-13 07:54:53 北京时间</small></p>
+<p>作者介绍全新的 datasette-auth-atproto 插件，为 Datasette 实例加上「用 Bluesky（或其他 AT Protocol 身份）登录」的能力。与 datasette-auth-github 不同，它无需先在第三方服务配置 OAuth，装好插件即可使用。</p>
+<p>文中还介绍了 Datasette 的认证与权限思路，并附 Advent 第 12 天的演示视频。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-auth-atproto 0.1</title><link>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</link><guid isPermaLink="false">cfbefe5912dda8440de7008c8289c8e2e16873c30d3fffc2eaa73908db1f0d4b</guid><pubDate>Sat, 12 Dec 2026 23:35:39 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-13 07:35:39 北京时间</small></p>
+<p>datasette-auth-atproto 0.1 发布：这是一个新的 Datasette 认证插件，可用 Bluesky 账号或其他兼容的 AT Protocol 标识登录任意 Datasette 实例。</p>
+<p>作者称体验类似 OpenAI，甚至用类似 URL 的标识（他的句柄是 simonwillison.net）发起登录；相比 GitHub/Google 要先去后台配置 OAuth，AT Protocol 装好插件即可用、无需配置。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-13 07:35:39 北京时间</small></p>
+<p>datasette-auth-atproto 0.1 发布：这是一个新的 Datasette 认证插件，可用 Bluesky 账号或其他兼容的 AT Protocol 标识登录任意 Datasette 实例。</p>
+<p>作者称体验类似 OpenAI，甚至用类似 URL 的标识（他的句柄是 simonwillison.net）发起登录；相比 GitHub/Google 要先去后台配置 OAuth，AT Protocol 装好插件即可用、无需配置。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（2 条）</title><guid isPermaLink="false">unselected-e5b092ba75db3f77dbd6d31d897761277b3bc65ad6e03a43736683eb1b5b53cb</guid><pubDate>Sun, 13 Dec 2026 00:21:04 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】华为 2026 营收望超万亿、昇腾发货破百万；DeepSeek Harness 0.3.0-rc.1 发布；OpenAI 硬件推迟至 2027</strong><br />
+<small>极客公园-GeekPark · 2026-12-13 08:21:04 北京时间 · <a href="http://www.geekpark.net/news/375295">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 11月营收目标大面积未达成，增长明显放缓</strong><br />
+<small>AIHOT AI 日报 · 2026-12-13 08:00:00 北京时间 · <a href="https://aihot.news/daily/2026-12-13">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】华为 2026 营收望超万亿、昇腾发货破百万；DeepSeek Harness 0.3.0-rc.1 发布；OpenAI 硬件推迟至 2027</strong><br />
+<small>极客公园-GeekPark · 2026-12-13 08:21:04 北京时间 · <a href="http://www.geekpark.net/news/375295">原文</a></small></p>
+<p><strong>【人工智能】OpenAI 11月营收目标大面积未达成，增长明显放缓</strong><br />
+<small>AIHOT AI 日报 · 2026-12-13 08:00:00 北京时间 · <a href="https://aihot.news/daily/2026-12-13">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
