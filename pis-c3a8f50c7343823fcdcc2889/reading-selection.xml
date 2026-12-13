@@ -9479,5 +9479,59 @@
 <small>雷锋网 · 2026-12-13 14:22:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html">原文</a></small></p>
 <p><strong>【开发工具】Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-13 07:40:23 北京时间 · <a href="https://www.oschina.net/news/504242">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Pro 100，才是亲儿子。今天才知道，ChatGPT 100 美元的 Pro 订阅，Work 和 Codex 的用量居然是 20 美元 Plus 的 10 倍。</title><link>https://t.me/lover_links/10038</link><guid isPermaLink="false">2c10beed61baaba185e0f0b41b5fdb2b69a89e9fff9cd58f730241f7ed384b4e</guid><pubDate>Sun, 13 Dec 2026 12:53:08 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-13 20:53:08 北京时间</small></p>
+<p>作者对比 ChatGPT 各订阅档位后给出的判断：<strong>每月 100 美元的 Pro 100 才是眼下最划算的一档</strong>——价格是 20 美元 Plus 的 5 倍，但 Work 与 Codex 的用量是 Plus 的 10 倍。</p>
+<p><strong>作者的理由</strong>：Pro 200 被宣布砍额度时 Pro 100 躲过一劫；随后额度翻倍，Plus 没份、Pro 100 吃到了红利；如今 Astra 6.3 的有效使用量又提升至三倍，并带新模型与 Dots 的优先体验资格。作者还提到 Tibo 当天一口气送出 500 个 Pro 100 体验名额，并建议准备订阅或仍在 Plus 档位的读者直接上 Pro 100、把 Astra 6.3 拉到最高档。</p>
+<p><strong>边界</strong>：帖末附作者自家服务的推广（monk.party/gpt 的 ChatGPT 套餐与短信接码服务），属个人频道的商业推广；文中的额度倍数是作者自己的对比，未见 OpenAI 对各档位倍率差异的公开说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10038">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-13 20:53:08 北京时间</small></p>
+<p>作者对比 ChatGPT 各订阅档位后给出的判断：<strong>每月 100 美元的 Pro 100 才是眼下最划算的一档</strong>——价格是 20 美元 Plus 的 5 倍，但 Work 与 Codex 的用量是 Plus 的 10 倍。</p>
+<p><strong>作者的理由</strong>：Pro 200 被宣布砍额度时 Pro 100 躲过一劫；随后额度翻倍，Plus 没份、Pro 100 吃到了红利；如今 Astra 6.3 的有效使用量又提升至三倍，并带新模型与 Dots 的优先体验资格。作者还提到 Tibo 当天一口气送出 500 个 Pro 100 体验名额，并建议准备订阅或仍在 Plus 档位的读者直接上 Pro 100、把 Astra 6.3 拉到最高档。</p>
+<p><strong>边界</strong>：帖末附作者自家服务的推广（monk.party/gpt 的 ChatGPT 套餐与短信接码服务），属个人频道的商业推广；文中的额度倍数是作者自己的对比，未见 OpenAI 对各档位倍率差异的公开说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10038">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】JoyAI-Retail-VL发布电商多模态模型家族</title><link>https://arxiv.org/abs/2612.16321</link><guid isPermaLink="false">28629738eda10bde8795a1706324f051a04f94b6ab215f8e311f73de1d27f10c</guid><pubDate>Sun, 13 Dec 2026 11:17:54 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-13 19:17:54 北京时间</small></p>
+<p>京东（论文署名 JoyAI-Retail Multimodal, AIGC Group，arXiv:2612.16321，12 月 10 日提交）发布面向零售场景的多模态基础模型家族 <strong>JoyAI-Retail-VL</strong>，共三款：旗舰 <strong>27B 稠密</strong>、兼顾质量与吞吐的 <strong>35B-A3B MoE</strong>、面向低延迟高并发的 <strong>4B 稠密</strong>。论文的出发点是电商的实时延迟与成本约束让千亿参数模型难以规模化部署。</p>
+<p><strong>自建基准</strong>：JoyAI-Retail-VLBench 覆盖 11 个任务大类、59 个测试集、13,109 道题；27B 在思考（83.08）与非思考（82.62）两种模式下总成绩均列第一，35B-A3B 均列第二（80.70／82.10）。三款在通用多模态基准以及六个训练中未见过的下游电商微调任务上，都优于同规模的开放权重通用模型。</p>
+<p><strong>训练与基础设施</strong>：领域自适应中训练 → 两轮迭代 SFT 与强化学习（动态样本加权 WAM）→ 多业务在线策略蒸馏（RoadMOPD）；训练侧用异步负载解耦与动态序列打包（FlowTrain）提升吞吐，并完成对国产 AI 加速器的适配。</p>
+<p><strong>落地规模</strong>：已在京东数十个零售业务单元、数百个团队部署，共享服务平台处理数十亿次请求；京东主站 AI 视觉搜索在全量上线前的线上 A/B 测试中，点击率与转化率均有提升。</p>
+<p><strong>边界</strong>：论文与 Hugging Face 论文页都没有给出模型权重链接，未说明是否对外开放；基准为自建，横向对比的是同规模开放权重通用模型而非同类零售模型。</p>
+<p><small>依据订阅源摘录，另核对 arXiv 论文与 Hugging Face 论文页 · <a href="https://arxiv.org/abs/2612.16321">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-13 19:17:54 北京时间</small></p>
+<p>京东（论文署名 JoyAI-Retail Multimodal, AIGC Group，arXiv:2612.16321，12 月 10 日提交）发布面向零售场景的多模态基础模型家族 <strong>JoyAI-Retail-VL</strong>，共三款：旗舰 <strong>27B 稠密</strong>、兼顾质量与吞吐的 <strong>35B-A3B MoE</strong>、面向低延迟高并发的 <strong>4B 稠密</strong>。论文的出发点是电商的实时延迟与成本约束让千亿参数模型难以规模化部署。</p>
+<p><strong>自建基准</strong>：JoyAI-Retail-VLBench 覆盖 11 个任务大类、59 个测试集、13,109 道题；27B 在思考（83.08）与非思考（82.62）两种模式下总成绩均列第一，35B-A3B 均列第二（80.70／82.10）。三款在通用多模态基准以及六个训练中未见过的下游电商微调任务上，都优于同规模的开放权重通用模型。</p>
+<p><strong>训练与基础设施</strong>：领域自适应中训练 → 两轮迭代 SFT 与强化学习（动态样本加权 WAM）→ 多业务在线策略蒸馏（RoadMOPD）；训练侧用异步负载解耦与动态序列打包（FlowTrain）提升吞吐，并完成对国产 AI 加速器的适配。</p>
+<p><strong>落地规模</strong>：已在京东数十个零售业务单元、数百个团队部署，共享服务平台处理数十亿次请求；京东主站 AI 视觉搜索在全量上线前的线上 A/B 测试中，点击率与转化率均有提升。</p>
+<p><strong>边界</strong>：论文与 Hugging Face 论文页都没有给出模型权重链接，未说明是否对外开放；基准为自建，横向对比的是同规模开放权重通用模型而非同类零售模型。</p>
+<p><small>依据订阅源摘录，另核对 arXiv 论文与 Hugging Face 论文页 · <a href="https://arxiv.org/abs/2612.16321">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】GPT-6.3 Astra 从键盘敲击声中猜出一段中文</title><link>https://t.me/zaihuapd/45746</link><guid isPermaLink="false">b3700509b0e209c201283b43a807b093b44f1ba3f516e8e78f0bfccefd58fbc9</guid><pubDate>Sun, 13 Dec 2026 11:04:22 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-13 19:04:22 北京时间</small></p>
+<p>博主歸藏（guizang.ai）称，GPT-6.3 Astra 只凭一段 <strong>39.55 秒的打字录音</strong>，猜出了他随手输入的中文内容，包括「三胖蛋瓜子」这类生僻句子。</p>
+<p><strong>博主自己提出的疑问</strong>：有朋友认为模型可能读取了他电脑上的内容才得出结果；他把音频转给另一位朋友，<strong>两位朋友都无法复现</strong>。他又让 Gemini 独立审查 6.3 Astra 的全部任务日志，Gemini 的结论是没有作弊。</p>
+<p><strong>证据状态</strong>：这是单一博主的个人演示，频道只给出上述摘录，未取得原始帖、音频与任务日志；模型是否真的只凭键盘声得出结果，目前没有第三方可核对的证据。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45746">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-13 19:04:22 北京时间</small></p>
+<p>博主歸藏（guizang.ai）称，GPT-6.3 Astra 只凭一段 <strong>39.55 秒的打字录音</strong>，猜出了他随手输入的中文内容，包括「三胖蛋瓜子」这类生僻句子。</p>
+<p><strong>博主自己提出的疑问</strong>：有朋友认为模型可能读取了他电脑上的内容才得出结果；他把音频转给另一位朋友，<strong>两位朋友都无法复现</strong>。他又让 Gemini 独立审查 6.3 Astra 的全部任务日志，Gemini 的结论是没有作弊。</p>
+<p><strong>证据状态</strong>：这是单一博主的个人演示，频道只给出上述摘录，未取得原始帖、音频与任务日志；模型是否真的只凭键盘声得出结果，目前没有第三方可核对的证据。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45746">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（6 条）</title><guid isPermaLink="false">unselected-ccea651d85c46344d74344c83d36c75e4cc8ad92213d0c0111f7caab65210f58</guid><pubDate>Sun, 13 Dec 2026 13:22:28 GMT</pubDate><description><![CDATA[<p><strong>【AI 产业】Anthropic CEO Amodei 批评同行不理解 AI 系统本质</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 21:22:28 北京时间 · <a href="https://t.me/zaihuapd/45748">原文</a></small></p>
+<p><strong>【开发工具】用户称谷歌 Antigravity 命令行工具在 FreeBSD 上的日志每分钟增长数 GB</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 20:49:45 北京时间 · <a href="https://t.me/zaihuapd/45747">原文</a></small></p>
+<p><strong>【宏观与社会】引力通信实验：隔砖墙传0.7米，1比特/分钟</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 19:17:54 北京时间 · <a href="https://monk.party/news/?id=ce9c2de0806f">原文</a></small></p>
+<p><strong>【人工智能】MiDiVLA用网络视频预训练机器人VLA模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 19:17:54 北京时间 · <a href="https://monk.party/news/?id=1715c39d246f">原文</a></small></p>
+<p><strong>【产业与科技发展】特斯拉无人驾驶 Cybercab 在迈阿密被一只猫拦停，马斯克称将改进</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 18:34:40 北京时间 · <a href="https://t.me/zaihuapd/45745">原文</a></small></p>
+<p><strong>【开源软件】28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩</strong><br />
+<small>小众软件 · 2026-12-13 17:06:47 北京时间 · <a href="https://www.appinn.com/pal98-hd/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 产业】Anthropic CEO Amodei 批评同行不理解 AI 系统本质</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 21:22:28 北京时间 · <a href="https://t.me/zaihuapd/45748">原文</a></small></p>
+<p><strong>【开发工具】用户称谷歌 Antigravity 命令行工具在 FreeBSD 上的日志每分钟增长数 GB</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 20:49:45 北京时间 · <a href="https://t.me/zaihuapd/45747">原文</a></small></p>
+<p><strong>【宏观与社会】引力通信实验：隔砖墙传0.7米，1比特/分钟</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 19:17:54 北京时间 · <a href="https://monk.party/news/?id=ce9c2de0806f">原文</a></small></p>
+<p><strong>【人工智能】MiDiVLA用网络视频预训练机器人VLA模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 19:17:54 北京时间 · <a href="https://monk.party/news/?id=1715c39d246f">原文</a></small></p>
+<p><strong>【产业与科技发展】特斯拉无人驾驶 Cybercab 在迈阿密被一只猫拦停，马斯克称将改进</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 18:34:40 北京时间 · <a href="https://t.me/zaihuapd/45745">原文</a></small></p>
+<p><strong>【开源软件】28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩</strong><br />
+<small>小众软件 · 2026-12-13 17:06:47 北京时间 · <a href="https://www.appinn.com/pal98-hd/">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
