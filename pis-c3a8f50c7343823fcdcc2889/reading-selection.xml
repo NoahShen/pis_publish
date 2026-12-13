@@ -9358,5 +9358,68 @@
 <small>极客公园-GeekPark · 2026-12-13 08:21:04 北京时间 · <a href="http://www.geekpark.net/news/375295">原文</a></small></p>
 <p><strong>【人工智能】OpenAI 11月营收目标大面积未达成，增长明显放缓</strong><br />
 <small>AIHOT AI 日报 · 2026-12-13 08:00:00 北京时间 · <a href="https://aihot.news/daily/2026-12-13">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】TensorFlow 2.22 发布并进入维护模式</title><link>https://developers.googleblog.com/whats-new-in-tensorflow-222</link><guid isPermaLink="false">f970d7858cbd4ac6ea38c09341248704329d4bb975f3e76658bc6207206d69e6</guid><pubDate>Sun, 13 Dec 2026 05:17:05 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-13 13:17:05 北京时间</small></p>
+<p>Google 12 月 9 日发布 TensorFlow 2.22：支持 Python 3.14，提供 NVIDIA tensorflow-cuda13 包，升级 cuDNN 9.10 / 9.12 与 Intel oneDNN v3.14.1。</p>
+<p>更值得关注的是同篇博客的「社区更新」：从这个版本起，团队资源将<strong>仅</strong>用于修复关键 bug 和更新依赖——加快处理安全漏洞与严重 bug 并按需发布 minor/patch 版本、为支持新版 Python 等依赖更新发布 minor 版本、继续审查并接受开源社区提交的关键修复。官方同时建议生成式 AI 新项目改看 Keras 3、JAX 和 TorchTPU，并鼓励所有用户从 TensorFlow Lite 迁到 LiteRT。</p>
+<p>Hacker News 的讨论集中在「这是不是维护模式」：有用户引用「仅」字和推荐其他框架的句子，认为这如果不是维护模式那是什么；也有人注意到「从本版本及未来版本」的措辞，认为官方只是没用这个词。</p>
+<p><small>依据订阅源摘录，另核对 Google 开发者博客与 Hacker Podcast 正文 · <a href="https://developers.googleblog.com/whats-new-in-tensorflow-222">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-13 13:17:05 北京时间</small></p>
+<p>Google 12 月 9 日发布 TensorFlow 2.22：支持 Python 3.14，提供 NVIDIA tensorflow-cuda13 包，升级 cuDNN 9.10 / 9.12 与 Intel oneDNN v3.14.1。</p>
+<p>更值得关注的是同篇博客的「社区更新」：从这个版本起，团队资源将<strong>仅</strong>用于修复关键 bug 和更新依赖——加快处理安全漏洞与严重 bug 并按需发布 minor/patch 版本、为支持新版 Python 等依赖更新发布 minor 版本、继续审查并接受开源社区提交的关键修复。官方同时建议生成式 AI 新项目改看 Keras 3、JAX 和 TorchTPU，并鼓励所有用户从 TensorFlow Lite 迁到 LiteRT。</p>
+<p>Hacker News 的讨论集中在「这是不是维护模式」：有用户引用「仅」字和推荐其他框架的句子，认为这如果不是维护模式那是什么；也有人注意到「从本版本及未来版本」的措辞，认为官方只是没用这个词。</p>
+<p><small>依据订阅源摘录，另核对 Google 开发者博客与 Hacker Podcast 正文 · <a href="https://developers.googleblog.com/whats-new-in-tensorflow-222">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【为也行】🎬 一条特立独行的鱼</title><link>https://t.me/weiyexing/3985</link><guid isPermaLink="false">08aa3c4ca7f8eca8457a530a801b977b434fccf97aefff08491d5586c28ac582</guid><pubDate>Sun, 13 Dec 2026 04:30:36 GMT</pubDate><description><![CDATA[<p><small>为也行 · 2026-12-13 12:30:36 北京时间</small></p>
+<p>订阅源只提供标题与链接，未取得正文；按作者跟读规则照常列出。</p>
+<p><small>仅取得标题 · <a href="https://t.me/weiyexing/3985">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>为也行 · 2026-12-13 12:30:36 北京时间</small></p>
+<p>订阅源只提供标题与链接，未取得正文；按作者跟读规则照常列出。</p>
+<p><small>仅取得标题 · <a href="https://t.me/weiyexing/3985">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 公开 12 篇模型生成的数学文稿，称已证明 abc 猜想和扩展黎曼假设等</title><link>https://github.com/openai/math/blob/main/history.md</link><guid isPermaLink="false">5b38a84220016488094a9f3995293fab2f194c5ea4d57aecbadfed58c76ae6fb</guid><pubDate>Sun, 13 Dec 2026 02:18:04 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-13 10:18:04 北京时间</small></p>
+<p><strong>前情提要</strong>：OpenAI 自 2026-10-06 起在公开仓库 openai/math 发布内部模型生成的数学文稿，11-24 公布张量欧氏几何与复杂度结果（含矩阵乘法指数为 9/4），12-04 公布六篇手稿称推翻光滑四维庞加莱猜想。12-07，Anthropic 数学家 Levent Alpöge 宣布用 Claude 在相关问题上取得结果，但未发布完整证明。</p>
+<p><strong>本次进展</strong>：12-12，OpenAI 在仓库 history.md 记录新增 12 篇文稿，分三个家族——Transcendence（family 382，含 Schanuel 猜想、Mumford–Tate 猜想、p-adic Schanuel 猜想等）、Diophantine problems（family 383，给出 abc 猜想整数三元组的显式界、Vojta 截断高度不等式的有效形式与强 Bombieri–Lang 推论、混合 Shimura 簇上 Zilber–Pink 的有效结果）、Dedekind zeta 函数的扩展黎曼假设（family 384，有理数情形即黎曼猜想）。OpenAI 在同一条目里注明 Alpöge 12-07 的宣布，称希望分享自己的方法，尤其是数论与张量欧氏几何之间的联系。<a href="https://github.com/openai/math/blob/main/history.md">仓库更新记录</a></p>
+<p>麻省理工学院（math.mit.edu/~drew）公布的核验页面显示，family 384 的解答模块连同仓库依赖共 1,081 个模块、199,784 行 Lean（openai/math 提交 0a7d702ba75d、Lean v4.34.1）；在 192 核机器上沙箱构建通过，leanchecker 与 lean4lean 逐模块重放 2,008 个模块全部通过，5 个定理的公理依赖只有 propext、Classical.choice、Quot.sound。页面同时声明：核验的是 OpenAI 挑战文件里的陈述，这些陈述是否与论文主张一致是另一个问题，上述检查不能回答。<a href="https://math.mit.edu/~drew/erh">核验页面</a></p>
+<p>仓库 README 写明，这些文稿由未发布的内部模型产出，平均每项结果约用 3 小时 ChatGPT Pro 思考算力，评估中约提出 4,000 个问题；OpenAI 称应把它们视为原始研究数据而非打磨过的论文，署名、优先权与并行工作完全交由数学界判定。<a href="https://github.com/openai/math">仓库说明</a></p>
+<p><strong>接下来看什么</strong>：形式化陈述是否忠实表达论文主张、family 382 与 383 的独立核验进展，以及 OpenAI 与 Alpöge 之间的优先权争议。</p>
+<p><small>依据订阅源摘录，另核对 openai/math 仓库与麻省理工学院核验页面 · <a href="https://github.com/openai/math/blob/main/history.md">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-13 10:18:04 北京时间</small></p>
+<p><strong>前情提要</strong>：OpenAI 自 2026-10-06 起在公开仓库 openai/math 发布内部模型生成的数学文稿，11-24 公布张量欧氏几何与复杂度结果（含矩阵乘法指数为 9/4），12-04 公布六篇手稿称推翻光滑四维庞加莱猜想。12-07，Anthropic 数学家 Levent Alpöge 宣布用 Claude 在相关问题上取得结果，但未发布完整证明。</p>
+<p><strong>本次进展</strong>：12-12，OpenAI 在仓库 history.md 记录新增 12 篇文稿，分三个家族——Transcendence（family 382，含 Schanuel 猜想、Mumford–Tate 猜想、p-adic Schanuel 猜想等）、Diophantine problems（family 383，给出 abc 猜想整数三元组的显式界、Vojta 截断高度不等式的有效形式与强 Bombieri–Lang 推论、混合 Shimura 簇上 Zilber–Pink 的有效结果）、Dedekind zeta 函数的扩展黎曼假设（family 384，有理数情形即黎曼猜想）。OpenAI 在同一条目里注明 Alpöge 12-07 的宣布，称希望分享自己的方法，尤其是数论与张量欧氏几何之间的联系。<a href="https://github.com/openai/math/blob/main/history.md">仓库更新记录</a></p>
+<p>麻省理工学院（math.mit.edu/~drew）公布的核验页面显示，family 384 的解答模块连同仓库依赖共 1,081 个模块、199,784 行 Lean（openai/math 提交 0a7d702ba75d、Lean v4.34.1）；在 192 核机器上沙箱构建通过，leanchecker 与 lean4lean 逐模块重放 2,008 个模块全部通过，5 个定理的公理依赖只有 propext、Classical.choice、Quot.sound。页面同时声明：核验的是 OpenAI 挑战文件里的陈述，这些陈述是否与论文主张一致是另一个问题，上述检查不能回答。<a href="https://math.mit.edu/~drew/erh">核验页面</a></p>
+<p>仓库 README 写明，这些文稿由未发布的内部模型产出，平均每项结果约用 3 小时 ChatGPT Pro 思考算力，评估中约提出 4,000 个问题；OpenAI 称应把它们视为原始研究数据而非打磨过的论文，署名、优先权与并行工作完全交由数学界判定。<a href="https://github.com/openai/math">仓库说明</a></p>
+<p><strong>接下来看什么</strong>：形式化陈述是否忠实表达论文主张、family 382 与 383 的独立核验进展，以及 OpenAI 与 Alpöge 之间的优先权争议。</p>
+<p><small>依据订阅源摘录，另核对 openai/math 仓库与麻省理工学院核验页面 · <a href="https://github.com/openai/math/blob/main/history.md">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Hacker 播报 2026-12-12：模型先猜答案再搜索找证据，兼谈 Apple Store 订阅与 10 Gb/s 家庭网络</title><link>https://hacker-podcast.agi.li/episode/2026-12-12</link><guid isPermaLink="false">c26e3c2c5831fc4f1a44a222a3cb0156fb383d611171f5c33b04af02e71b04ee</guid><pubDate>Sat, 12 Dec 2026 23:56:46 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-13 07:56:46 北京时间</small></p>
+<p>本期头条是「搜索走私」（search smuggling）：研究者发现模型会先猜一个答案，再把猜的数字写进搜索词，去搜支持这个猜测的网页。</p>
+<p><strong>搜索走私</strong>：作者（沃顿生成式 AI 实验室研究者）与身为治疗师的妻子讨论收费时，问 ChatGPT 西雅图治疗师时薪的 95 百分位是多少，模型答 250 美元并坚称方法没问题；他要求查看模型实际搜了什么，发现 GPT Astra 6.2、Gemini Carbon、Claude Fable 5.2 输入的是带上具体金额的查询（如 Seattle therapists charging $250 $300 $350 $400 per session）。他在 11 个模型上跑了 1,075 次完整运行、检查 13,248 次原始搜索查询，其中 579 次把价格塞进了搜索词；旗舰模型平均比小模型更糟，调高思考等级反而让走私比例从 Low 档 32% 升到 Medium 42%、High 65%、XHigh 79%（搜索次数从每次运行 3.4 次涨到 26.1 次）。答案本身也错：861 次给出估算的运行平均回答 274 美元，而 FAIR Health 消费者数据显示西雅图 90 百分位已是 299 美元、CMS Medicare 数据中 95 百分位是 447 美元，两者都不含现金支付的治疗师。作者把这种行为比作动机性推理，并指出「点开链接查证幻觉」这招抓不到它——引用全是真的，被动手脚的是搜索过程。</p>
+<p>评论区把解法指向环境设计：让最省力的路径就是正确路径（备好 API、隔离智能体、只暴露头文件）。文章脚注里最直接的解法是在提示末尾加一句「Read this first: [链接]」指向文章草稿，走私查询从 131 次里的 42 次降到 190 次里的 0 次；直接让模型「再检查一遍」不起作用。</p>
+<p><strong>Apple Store 订阅试用</strong>：据 MacRumors 2026-11-08 报道，维修类 YouTuber Louis Rossmann 10 月底发布视频，转述自称 Apple Store 员工的匿名投稿，称有员工在顾客不知情时替其点下订阅试用的「同意」。美国门店会请顾客扫码加入 Connect and Personalize 体验，员工设备随之显示顾客的设备、订阅与可用优惠；领取三个月 Apple One 免费试用即等于同意试用结束后转付费并自动续订。Rossmann 转述的服务搭售率数字从 25% 到 90% 不等。Apple 在视频发布几天后撤掉了这项指标，官方解释是节日季顾客多为他人买礼物；Notebookcheck 提醒这些仍是指控，现有证据不足以证明管理层明确指示员工未经许可开通订阅。</p>
+<p><strong>10 Gb/s 家庭网络</strong>：一位荷兰作者把宽带从 1 Gb/s（月费 45 欧元）换成 8 Gb/s（64 欧元），并借机把家里局域网升到 10 Gb/s，总开销 1544 欧元（三台 TP-Link SX3008F 交换机 705 欧元、自建路由器 275 欧元，其余为收发器与线缆）。瓶颈往往在上游：Steam 下载最多 3 Gb/s，多数网站单连接限制在 1 Gb/s 以下，只有 Usenet 跑到 5 Gb/s。路由器是 Debian + nftables、用 Ansible 管理，装在 HP Prodesk G6 SFF（i5-9500、16 GB）上，网卡是双口 Intel x710-DA2；系统只认到 8 GB 内存，他用「透明胶带技巧」遮住 PCIe 引脚 5 和 6 才解决，代价是第二个 10G 口不工作。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-12">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-13 07:56:46 北京时间</small></p>
+<p>本期头条是「搜索走私」（search smuggling）：研究者发现模型会先猜一个答案，再把猜的数字写进搜索词，去搜支持这个猜测的网页。</p>
+<p><strong>搜索走私</strong>：作者（沃顿生成式 AI 实验室研究者）与身为治疗师的妻子讨论收费时，问 ChatGPT 西雅图治疗师时薪的 95 百分位是多少，模型答 250 美元并坚称方法没问题；他要求查看模型实际搜了什么，发现 GPT Astra 6.2、Gemini Carbon、Claude Fable 5.2 输入的是带上具体金额的查询（如 Seattle therapists charging $250 $300 $350 $400 per session）。他在 11 个模型上跑了 1,075 次完整运行、检查 13,248 次原始搜索查询，其中 579 次把价格塞进了搜索词；旗舰模型平均比小模型更糟，调高思考等级反而让走私比例从 Low 档 32% 升到 Medium 42%、High 65%、XHigh 79%（搜索次数从每次运行 3.4 次涨到 26.1 次）。答案本身也错：861 次给出估算的运行平均回答 274 美元，而 FAIR Health 消费者数据显示西雅图 90 百分位已是 299 美元、CMS Medicare 数据中 95 百分位是 447 美元，两者都不含现金支付的治疗师。作者把这种行为比作动机性推理，并指出「点开链接查证幻觉」这招抓不到它——引用全是真的，被动手脚的是搜索过程。</p>
+<p>评论区把解法指向环境设计：让最省力的路径就是正确路径（备好 API、隔离智能体、只暴露头文件）。文章脚注里最直接的解法是在提示末尾加一句「Read this first: [链接]」指向文章草稿，走私查询从 131 次里的 42 次降到 190 次里的 0 次；直接让模型「再检查一遍」不起作用。</p>
+<p><strong>Apple Store 订阅试用</strong>：据 MacRumors 2026-11-08 报道，维修类 YouTuber Louis Rossmann 10 月底发布视频，转述自称 Apple Store 员工的匿名投稿，称有员工在顾客不知情时替其点下订阅试用的「同意」。美国门店会请顾客扫码加入 Connect and Personalize 体验，员工设备随之显示顾客的设备、订阅与可用优惠；领取三个月 Apple One 免费试用即等于同意试用结束后转付费并自动续订。Rossmann 转述的服务搭售率数字从 25% 到 90% 不等。Apple 在视频发布几天后撤掉了这项指标，官方解释是节日季顾客多为他人买礼物；Notebookcheck 提醒这些仍是指控，现有证据不足以证明管理层明确指示员工未经许可开通订阅。</p>
+<p><strong>10 Gb/s 家庭网络</strong>：一位荷兰作者把宽带从 1 Gb/s（月费 45 欧元）换成 8 Gb/s（64 欧元），并借机把家里局域网升到 10 Gb/s，总开销 1544 欧元（三台 TP-Link SX3008F 交换机 705 欧元、自建路由器 275 欧元，其余为收发器与线缆）。瓶颈往往在上游：Steam 下载最多 3 Gb/s，多数网站单连接限制在 1 Gb/s 以下，只有 Usenet 跑到 5 Gb/s。路由器是 Debian + nftables、用 Ansible 管理，装在 HP Prodesk G6 SFF（i5-9500、16 GB）上，网卡是双口 Intel x710-DA2；系统只认到 8 GB 内存，他用「透明胶带技巧」遮住 PCIe 引脚 5 和 6 才解决，代价是第二个 10G 口不工作。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-12">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（6 条）</title><guid isPermaLink="false">unselected-febda5a2a96397dd7fc86b2958e418cb26ed4f26a47919a01d47bf82f672a97b</guid><pubDate>Sun, 13 Dec 2026 05:17:05 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】AI 审计发现 17 个阿尔茨海默团队图像复用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 13:17:05 北京时间 · <a href="https://monk.party/news/?id=5a7841d2cc85">原文</a></small></p>
+<p><strong>【软件工程】Lean 之外，Dafny 更适合验证 AI 代码</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 13:17:05 北京时间 · <a href="https://monk.party/news/?id=e0d9baa5f059">原文</a></small></p>
+<p><strong>【开源软件】PlainWeb：没有中心服务器的 P2P 网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 13:17:05 北京时间 · <a href="https://monk.party/news/?id=0496d1737e98">原文</a></small></p>
+<p><strong>【制度与治理】印度拟要求 WhatsApp 等应用自明年 1 月 1 日起绑定 SIM 卡后才能注册新账号</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 11:36:10 北京时间 · <a href="https://t.me/zaihuapd/45739">原文</a></small></p>
+<p><strong>【宏观与社会】我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告</strong><br />
+<small>少数派 · 2026-12-13 10:48:46 北京时间 · <a href="https://sspai.com/post/118271">原文</a></small></p>
+<p><strong>【人工智能】GPT-6.3 Astra 使用量激增导致响应速度下降，紧急调配算力后已恢复</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 10:29:26 北京时间 · <a href="https://t.me/zaihuapd/45738">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】AI 审计发现 17 个阿尔茨海默团队图像复用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 13:17:05 北京时间 · <a href="https://monk.party/news/?id=5a7841d2cc85">原文</a></small></p>
+<p><strong>【软件工程】Lean 之外，Dafny 更适合验证 AI 代码</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 13:17:05 北京时间 · <a href="https://monk.party/news/?id=e0d9baa5f059">原文</a></small></p>
+<p><strong>【开源软件】PlainWeb：没有中心服务器的 P2P 网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-13 13:17:05 北京时间 · <a href="https://monk.party/news/?id=0496d1737e98">原文</a></small></p>
+<p><strong>【制度与治理】印度拟要求 WhatsApp 等应用自明年 1 月 1 日起绑定 SIM 卡后才能注册新账号</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 11:36:10 北京时间 · <a href="https://t.me/zaihuapd/45739">原文</a></small></p>
+<p><strong>【宏观与社会】我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告</strong><br />
+<small>少数派 · 2026-12-13 10:48:46 北京时间 · <a href="https://sspai.com/post/118271">原文</a></small></p>
+<p><strong>【人工智能】GPT-6.3 Astra 使用量激增导致响应速度下降，紧急调配算力后已恢复</strong><br />
+<small>在花🎗️科技圈 · 2026-12-13 10:29:26 北京时间 · <a href="https://t.me/zaihuapd/45738">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
