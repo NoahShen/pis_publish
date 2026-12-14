@@ -9725,5 +9725,226 @@
 <small>开源中国社区最新新闻 · 2026-12-13 21:38:44 北京时间 · <a href="https://www.oschina.net/news/504262">原文</a></small></p>
 <p><strong>【开源软件】Jync v2.7.3：新增 AI 每日运维摘要与钉钉机器人只读问答</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-13 17:17:50 北京时间 · <a href="https://www.oschina.net/news/504259">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【为也行】🖼</title><link>https://t.me/weiyexing/3986</link><guid isPermaLink="false">feea299349b89bceaf66e136527e35c8099ce4d6923be9b5206457b66b75c238</guid><pubDate>Mon, 14 Dec 2026 05:22:00 GMT</pubDate><description><![CDATA[<p><small>为也行 · 2026-12-14 13:22:00 北京时间</small></p>
+<p>本条为图片帖，订阅源只提供图片与一个「🖼」标题，没有文字说明。</p>
+<p><small>仅取得标题 · <a href="https://t.me/weiyexing/3986">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>为也行 · 2026-12-14 13:22:00 北京时间</small></p>
+<p>本条为图片帖，订阅源只提供图片与一个「🖼」标题，没有文字说明。</p>
+<p><small>仅取得标题 · <a href="https://t.me/weiyexing/3986">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开源软件】TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧</title><link>https://www.appinn.com/tailremote/</link><guid isPermaLink="false">c5f13312542331a3c43f6070f29f49a907a6b73e04a3650883dd84a2d98c390b</guid><pubDate>Mon, 14 Dec 2026 04:18:40 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-14 12:18:40 北京时间</small></p>
+<p>小众软件介绍 <strong>TailRemote</strong>：一款基于 Tailscale 网络的免费开源（AGPL-3.0）远程桌面工具，支持 Windows、macOS 和 Linux，安装包只有 macOS 503 KB、Windows 613 KB、Linux 281 KB。</p>
+<p><strong>体积怎么来的</strong>：开发者用 C 语言重新实现了一套轻量级 WebRTC 引擎 TailRTC，直接调用操作系统原生 API 和显卡硬件编码能力，没有使用 Electron、Qt、FFmpeg 等大型依赖。</p>
+<p><strong>能力</strong>：被控端安装后用浏览器访问或手机扫码即可连接；支持最高 120 FPS、H.265/H.264 硬件编码、点对点连接（无需厂商云服务）、虚拟显示器与无显示器主机、文件传输与剪贴板、远程解锁与 Windows UAC、手机和平板触屏操作。除 Tailscale 外还支持局域网直链，以及 Headscale、NetBird、ZeroTier、WireGuard 等组网工具。macOS、Windows 与 Omarchy 均内置纯文本输出的 <code>tailremote</code> CLI（start／status／wake／display add／stop），并附完整的 Agent 指引 SKILL.md，方便人与 AI Agent 直接读取。</p>
+<p><strong>与 RDP 的差别和边界</strong>：它捕获屏幕并以高帧率视频形式传到浏览器，远程和本地用户看到同一个桌面，更适合操作视频、动画以及依赖本地显示环境的软件；传统 RDP 在文字清晰度、低带宽办公与系统集成上依旧有优势，TailRemote 还能作为 Windows 家庭版的被控端。目前不支持游戏手柄、HDR 和 4:4:4 色度采样，开发者定位为远程桌面而非游戏串流；被控端运行之后打开网页就能控制、没有密码设置，作者理解为依赖 Tailscale 网络本身的私密与权限控制。系统要求为 Windows 10/11、macOS 13 及以上（仅 Apple Silicon）与基于 Arch Linux、Hyprland 的 Omarchy。</p>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/tailremote/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-14 12:18:40 北京时间</small></p>
+<p>小众软件介绍 <strong>TailRemote</strong>：一款基于 Tailscale 网络的免费开源（AGPL-3.0）远程桌面工具，支持 Windows、macOS 和 Linux，安装包只有 macOS 503 KB、Windows 613 KB、Linux 281 KB。</p>
+<p><strong>体积怎么来的</strong>：开发者用 C 语言重新实现了一套轻量级 WebRTC 引擎 TailRTC，直接调用操作系统原生 API 和显卡硬件编码能力，没有使用 Electron、Qt、FFmpeg 等大型依赖。</p>
+<p><strong>能力</strong>：被控端安装后用浏览器访问或手机扫码即可连接；支持最高 120 FPS、H.265/H.264 硬件编码、点对点连接（无需厂商云服务）、虚拟显示器与无显示器主机、文件传输与剪贴板、远程解锁与 Windows UAC、手机和平板触屏操作。除 Tailscale 外还支持局域网直链，以及 Headscale、NetBird、ZeroTier、WireGuard 等组网工具。macOS、Windows 与 Omarchy 均内置纯文本输出的 <code>tailremote</code> CLI（start／status／wake／display add／stop），并附完整的 Agent 指引 SKILL.md，方便人与 AI Agent 直接读取。</p>
+<p><strong>与 RDP 的差别和边界</strong>：它捕获屏幕并以高帧率视频形式传到浏览器，远程和本地用户看到同一个桌面，更适合操作视频、动画以及依赖本地显示环境的软件；传统 RDP 在文字清晰度、低带宽办公与系统集成上依旧有优势，TailRemote 还能作为 Windows 家庭版的被控端。目前不支持游戏手柄、HDR 和 4:4:4 色度采样，开发者定位为远程桌面而非游戏串流；被控端运行之后打开网页就能控制、没有密码设置，作者理解为依赖 Tailscale 网络本身的私密与权限控制。系统要求为 Windows 10/11、macOS 13 及以上（仅 Apple Silicon）与基于 Arch Linux、Hyprland 的 Omarchy。</p>
+<p><small>依据订阅源正文 · <a href="https://www.appinn.com/tailremote/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【代码家】第二次复诊</title><link>https://daimajia.com/2026/12/14/follow-up-visit-2/</link><guid isPermaLink="false">d5b72283f65b6b4bbd92117f8edaa9df3f98ea0d463986f54b2a28754780b64b</guid><pubDate>Mon, 14 Dec 2026 04:17:05 GMT</pubDate><description><![CDATA[<p><small>代码家 · 2026-12-14 12:17:05 北京时间</small></p>
+<p>作者周六去安定医院做第二次复诊，服药已经两个月。他说之前提到的副作用大半消失了，腿脚无力、思路不清的情况缓解了很多；游戏也像戒掉了，偶尔还玩，但少了很多。</p>
+<p>他对比了前后的状态：服药第一个月到第二个月前半段，经常打开 AI 的 IDE 却不知道要干什么，脑子里原本有一个想法，打开以后就无法组织成逻辑执行，或者莫名消失；这两天 GPT 6.3 发布，他每天坐在电脑前 Vibe Coding 一会儿，随便写点自己喜欢的小东西，「感觉趋势上还不错」。</p>
+<p>复诊时他把变化讲给医生听，医生也挺惊讶，说服药两个月就达到疼痛大幅降低、情绪缓解「非常少见且不错」，开了第三个月的药，整体大概需要服药一年左右。</p>
+<p>还没修复过来的是睡眠：入睡不困难，但经常睡 4～5 个小时就非常精神地起来，打开电脑或手机看一会儿；早上八九点孩子上学以后又困了，基本每天睡个回笼觉，11 点左右醒来。医生建议早上喝点咖啡，他此前担心咖啡影响药物吸收，医生说他想得太多。因为前两个月体重上升很多，他怀疑是轻度脂肪肝引发的代谢问题，也担心药物对肝脏有影响；医生说这个剂量处于常年验证过的安全剂量，腹部的肉变多大概率还是运动量太少，建议每天强制去运动一会儿。</p>
+<p>帖末他分享了这两天发布的两个 Windows 小产品：<strong>Haze</strong>（实时查看 Windows 系统状态）和 <strong>Keypane</strong>（窗口管理工具）。起因是那台 64G 内存、4080 GPU 的高配电脑一直闲置，最近用 Windows 做 Vibe Coding 感觉很丝滑，于是花两三天做了这两个产品，其中一个正在提交 Microsoft Store。他最后写道：过去生病核心还是大脑想做的事情太多、身体太弱，要学着接受生病的现实，放下曾经的执念，让大脑和身体学会和谐相处。</p>
+<p><small>依据订阅源正文 · <a href="https://daimajia.com/2026/12/14/follow-up-visit-2/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>代码家 · 2026-12-14 12:17:05 北京时间</small></p>
+<p>作者周六去安定医院做第二次复诊，服药已经两个月。他说之前提到的副作用大半消失了，腿脚无力、思路不清的情况缓解了很多；游戏也像戒掉了，偶尔还玩，但少了很多。</p>
+<p>他对比了前后的状态：服药第一个月到第二个月前半段，经常打开 AI 的 IDE 却不知道要干什么，脑子里原本有一个想法，打开以后就无法组织成逻辑执行，或者莫名消失；这两天 GPT 6.3 发布，他每天坐在电脑前 Vibe Coding 一会儿，随便写点自己喜欢的小东西，「感觉趋势上还不错」。</p>
+<p>复诊时他把变化讲给医生听，医生也挺惊讶，说服药两个月就达到疼痛大幅降低、情绪缓解「非常少见且不错」，开了第三个月的药，整体大概需要服药一年左右。</p>
+<p>还没修复过来的是睡眠：入睡不困难，但经常睡 4～5 个小时就非常精神地起来，打开电脑或手机看一会儿；早上八九点孩子上学以后又困了，基本每天睡个回笼觉，11 点左右醒来。医生建议早上喝点咖啡，他此前担心咖啡影响药物吸收，医生说他想得太多。因为前两个月体重上升很多，他怀疑是轻度脂肪肝引发的代谢问题，也担心药物对肝脏有影响；医生说这个剂量处于常年验证过的安全剂量，腹部的肉变多大概率还是运动量太少，建议每天强制去运动一会儿。</p>
+<p>帖末他分享了这两天发布的两个 Windows 小产品：<strong>Haze</strong>（实时查看 Windows 系统状态）和 <strong>Keypane</strong>（窗口管理工具）。起因是那台 64G 内存、4080 GPU 的高配电脑一直闲置，最近用 Windows 做 Vibe Coding 感觉很丝滑，于是花两三天做了这两个产品，其中一个正在提交 Microsoft Store。他最后写道：过去生病核心还是大脑想做的事情太多、身体太弱，要学着接受生病的现实，放下曾经的执念，让大脑和身体学会和谐相处。</p>
+<p><small>依据订阅源正文 · <a href="https://daimajia.com/2026/12/14/follow-up-visit-2/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】PyRUA-Coder 1.0：用代码当动作表示，机器人推理省 18–45 倍 token</title><link>https://huggingface.co/papers/2612.17172</link><guid isPermaLink="false">0c77c868b455a351123988c64c82e534347a4c596938d335d5c66a525567d92e</guid><pubDate>Mon, 14 Dec 2026 04:12:33 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间</small></p>
+<p>北京大学 DAGroup（论文作者 Ruiyang Si 等）公布 <strong>PyRUA-Coder 1.0</strong>（arXiv:2612.17172，HuggingFace 论文页显示 12 月 10 日发布、12 月 11 日提交）：一个 27B 参数、完全在仿真中训练的开源机器人使用智能体。</p>
+<p><strong>核心取舍</strong>：作者认为「需要显式推理」这件事本身绑在文本形式的动作表示上——末端执行器动作只编码孤立运动，而可执行代码天然承载空间关系、时间依赖与组合逻辑，使大部分思维链变得多余。他们据此提出<strong>残差上下文推理（RCR）</strong>：用行级语义注释替代独立推理，把直接末端控制与高层函数调用统一在代码这一种表示里，让代码同时充当动作、推理与记忆。</p>
+<p><strong>结果</strong>：在五个仿真基准上超过同等规模的推理型智能体，token 消耗低 18–45 倍，每轮推理约 1 秒；RCR 让零样本任务成功率比纯代码生成再高 6.6 和 12.1 个百分点；在 RoboTwin 2.0（未见过的机器人与物理引擎）上成功率 57.1%，是所评估最强视觉-语言-动作模型或世界动作模型的 3.8 倍；同一策略在一台未见过的双臂实体机器人上零样本实时运行。</p>
+<p><strong>边界</strong>：代码尚未放出（作者留言称即将发布在 GitHub DAGroup-PKU/PyRUA-Lean 的 Coder 分支），上述数字来自论文自述的仿真基准与一台实体机器人演示，尚未见第三方复现。</p>
+<p><small>依据订阅源摘录，另核对 HuggingFace 论文页与 arXiv 摘要 · <a href="https://huggingface.co/papers/2612.17172">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间</small></p>
+<p>北京大学 DAGroup（论文作者 Ruiyang Si 等）公布 <strong>PyRUA-Coder 1.0</strong>（arXiv:2612.17172，HuggingFace 论文页显示 12 月 10 日发布、12 月 11 日提交）：一个 27B 参数、完全在仿真中训练的开源机器人使用智能体。</p>
+<p><strong>核心取舍</strong>：作者认为「需要显式推理」这件事本身绑在文本形式的动作表示上——末端执行器动作只编码孤立运动，而可执行代码天然承载空间关系、时间依赖与组合逻辑，使大部分思维链变得多余。他们据此提出<strong>残差上下文推理（RCR）</strong>：用行级语义注释替代独立推理，把直接末端控制与高层函数调用统一在代码这一种表示里，让代码同时充当动作、推理与记忆。</p>
+<p><strong>结果</strong>：在五个仿真基准上超过同等规模的推理型智能体，token 消耗低 18–45 倍，每轮推理约 1 秒；RCR 让零样本任务成功率比纯代码生成再高 6.6 和 12.1 个百分点；在 RoboTwin 2.0（未见过的机器人与物理引擎）上成功率 57.1%，是所评估最强视觉-语言-动作模型或世界动作模型的 3.8 倍；同一策略在一台未见过的双臂实体机器人上零样本实时运行。</p>
+<p><strong>边界</strong>：代码尚未放出（作者留言称即将发布在 GitHub DAGroup-PKU/PyRUA-Lean 的 Coder 分支），上述数字来自论文自述的仿真基准与一台实体机器人演示，尚未见第三方复现。</p>
+<p><small>依据订阅源摘录，另核对 HuggingFace 论文页与 arXiv 摘要 · <a href="https://huggingface.co/papers/2612.17172">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼 你们可以试试</title><link>https://t.me/lover_links/10041</link><guid isPermaLink="false">6e0f594db61a496ea9c2b5c3bd69cbc01360ffedd449ea343d2f0736e90fc019</guid><pubDate>Mon, 14 Dec 2026 02:47:36 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-14 10:47:36 北京时间</small></p>
+<p>频道发布一条图片消息，配文「你们可以试试」，订阅源未提供更多文字说明；按作者跟读规则照常列出并保留原文入口。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10041">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-14 10:47:36 北京时间</small></p>
+<p>频道发布一条图片消息，配文「你们可以试试」，订阅源未提供更多文字说明；按作者跟读规则照常列出并保留原文入口。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10041">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】法拉第未来宣布整体出售整车业务并退出制造，全面聚焦具身智能与物理 AI</title><link>https://m.ithome.com/html/1041300.htm</link><guid isPermaLink="false">e70d58cdf5f1a0858bd6ab6a7be4619f6e779d72c81e5a9f95cf45dd8e550339</guid><pubDate>Mon, 14 Dec 2026 02:46:40 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-14 10:46:40 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 6 日的简讯已记录法拉第未来收到纳斯达克认定函，因股价不再满足每股最低买盘价不低于 1 美元的持续上市要求而面临摘牌；公司过去一年内实施过反向拆股，无权享有常规的 180 天合规整改宽限期。</p>
+<p><strong>本次进展</strong>：12 月 14 日，法拉第未来（FFAI）发文宣布计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务，进一步聚焦机器人产业链 AI 技术、AI 视舱（VisiCabin）应用与 Physical AI 投资控股。出售已获董事会批准，公司已签约一家美国投行，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达兴趣。创始人贾跃亭在投资者周报中承认辜负了投资人的信任，并承诺公司回归正轨前只拿加州最低工资。旗下机器人业务实体 FFR（FF EAI Robotics Ecosystem Inc.，今年 10 月完成与法拉第未来机器人资产的合并并挂牌上市）截至 2026 年 11 月底机器人本体累计销量 1597 台，11 月售出 429 台、创单月新高。</p>
+<p><strong>接下来看什么</strong>：接盘方、交易价格与资产明细均未披露，出售仍处于启动阶段。频道原帖称拟剥离资产涵盖 FF 91、FX Super One 等车型及美国汉福德工厂，这一清单来自频道转述，未在公告摘要中逐项核对。</p>
+<p><small>依据订阅源摘录，另核对 IT之家、快科技与盖世汽车的报道 · <a href="https://m.ithome.com/html/1041300.htm">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-14 10:46:40 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 6 日的简讯已记录法拉第未来收到纳斯达克认定函，因股价不再满足每股最低买盘价不低于 1 美元的持续上市要求而面临摘牌；公司过去一年内实施过反向拆股，无权享有常规的 180 天合规整改宽限期。</p>
+<p><strong>本次进展</strong>：12 月 14 日，法拉第未来（FFAI）发文宣布计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务，进一步聚焦机器人产业链 AI 技术、AI 视舱（VisiCabin）应用与 Physical AI 投资控股。出售已获董事会批准，公司已签约一家美国投行，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达兴趣。创始人贾跃亭在投资者周报中承认辜负了投资人的信任，并承诺公司回归正轨前只拿加州最低工资。旗下机器人业务实体 FFR（FF EAI Robotics Ecosystem Inc.，今年 10 月完成与法拉第未来机器人资产的合并并挂牌上市）截至 2026 年 11 月底机器人本体累计销量 1597 台，11 月售出 429 台、创单月新高。</p>
+<p><strong>接下来看什么</strong>：接盘方、交易价格与资产明细均未披露，出售仍处于启动阶段。频道原帖称拟剥离资产涵盖 FF 91、FX Super One 等车型及美国汉福德工厂，这一清单来自频道转述，未在公告摘要中逐项核对。</p>
+<p><small>依据订阅源摘录，另核对 IT之家、快科技与盖世汽车的报道 · <a href="https://m.ithome.com/html/1041300.htm">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】REA（Reverse Engineer Anything）：通过 MCP 或命令行把反编译与分析工具接入 Agent</title><link>https://t.me/lover_links/10040</link><guid isPermaLink="false">e0de18d8ecfb57fd9adeaa1ee3ff9208e796f5f76c257b4e20bb2255024bf61e</guid><pubDate>Mon, 14 Dec 2026 02:28:12 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-14 10:28:12 北京时间</small></p>
+<p>频道介绍 <strong>REA（Reverse Engineer Anything）</strong>：一个让 AI 编程助手具备逆向工程能力的工具，通过 MCP 协议（或命令行）把反编译与分析工具接入 Agent，让你在没有源码的情况下直接弄懂某个应用、游戏或网站的功能原理，甚至将其复刻到自己的项目里。</p>
+<p>订阅源只提供这段简介，没有安装方式、支持的工具清单或实测结果；同一频道当天稍早一条帖子称 monk.party 已支持该项目。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10040">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-14 10:28:12 北京时间</small></p>
+<p>频道介绍 <strong>REA（Reverse Engineer Anything）</strong>：一个让 AI 编程助手具备逆向工程能力的工具，通过 MCP 协议（或命令行）把反编译与分析工具接入 Agent，让你在没有源码的情况下直接弄懂某个应用、游戏或网站的功能原理，甚至将其复刻到自己的项目里。</p>
+<p>订阅源只提供这段简介，没有安装方式、支持的工具清单或实测结果；同一频道当天稍早一条帖子称 monk.party 已支持该项目。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10040">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】monk.party 支持了这个项目，可以实现一些反编译的操作，也就是破甲</title><link>https://t.me/lover_links/10039</link><guid isPermaLink="false">81d03c4ab6696259766b3404d7c0e9ab674d590ff54a17468b4af075da2a1143</guid><pubDate>Mon, 14 Dec 2026 02:27:35 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-14 10:27:35 北京时间</small></p>
+<p>频道称自家 <strong>monk.party</strong> 已支持这个项目，可以实现一些反编译的操作（「破甲」），并给出 GitHub 仓库 <strong>morluto/rea</strong>。</p>
+<p>仓库自述为「Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries」，并附 Discord 链接；订阅源未提供功能细节或实测结果。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10039">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-14 10:27:35 北京时间</small></p>
+<p>频道称自家 <strong>monk.party</strong> 已支持这个项目，可以实现一些反编译的操作（「破甲」），并给出 GitHub 仓库 <strong>morluto/rea</strong>。</p>
+<p>仓库自述为「Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries」，并附 Discord 链接；订阅源未提供功能细节或实测结果。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10039">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-13：HN 千条讨论「你对什么乐观」，兼谈 Apple 账号恢复与白色圣诞</title><link>https://hacker-podcast.agi.li/episode/2026-12-13</link><guid isPermaLink="false">bd1f44d469a9a5e4e89ff004e81510e850bb86de0f4db4d102689dd2b143a1f9</guid><pubDate>Sun, 13 Dec 2026 23:58:24 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-14 07:58:24 北京时间</small></p>
+<p>本期按一条处理，保留此前未覆盖的四块内容：<strong>Ask HN「你对什么感到乐观」</strong>、<strong>Apple 密码重置 503 与账号所有权</strong>、<strong>白色圣诞的长期数据</strong>、<strong>石墨烯晶体管中试线良率</strong>。Lean 扩展黎曼猜想的独立验证（12-13 已单列）、Safe C/C++（本轮简讯）、Web Install API（12-13 已单列）与降温面料（本轮简讯）不在此重复。</p>
+<p><strong>本地模型够不够用</strong>：这条提问 16 小时内拿到 535 分、1038 条评论。bloopernova 给出具体配置——RTX 4070 12GB、Ryzen 7 7800X3D、64GB 内存，量化后的 Qwen4 35B-A3B 跑到约 140 tok/s，他借 Gemini 的智能体调优一小时后把持续生成速度提到 165 tok/s，关键一步是把 token 冷启动命中率从 81.5% 抬到 84.6%；freakynit 在单张 RTX 3090 上解码 240 以上 tok/s、4 路并发聚合到 464 tok/s；stymaar 说今年夏天起本地模型已能完成他交办的全部工作任务，只是太慢，Qwen4-35B-A3B 发布后速度和能力都够用，他十天没再打开 Claude Code。反方则有 96GB 显存仍找不到不需要大量人工修补的本地模型，以及对开放权重的结构性担忧——好的开放权重模型大多靠大公司「善意」发布，不少还是从前沿模型蒸馏而来。</p>
+<p><strong>后稀缺与去数字化</strong>：有人畅想《Culture》式的后稀缺社会（没人需要工作、更好的存在掌权、意识上传云端），回复大多不买账；另一条线索认为 AI 内容工厂淹没一切后，相当多的人会渴望和真实的人及其怪癖互动，类似工业革命后的工艺美术运动，纸质书与顶级译者手译的书会增值；也有人提醒超原子化已是互联网带来的最大社会悲剧，AI 会让每个人都有一个「私人谄媚者」。医疗方面的乐观最具体——有人希望血癌被治愈，有人期待仿生眼，也有人借机呼吁献血。</p>
+<p><strong>Apple 账号恢复</strong>：Apple 的密码重置页面在一次服务中断中返回 503，页面不说明是苹果服务出了问题，App Store Connect 返回 500 时网页甚至提示「密码错误」，服务恢复后账号又因请求太多被锁。评论里最刺眼的是一则社会工程案例——用户把邮件里的验证码给了自称 Apple Card 客服的来电者，攻击者随后用 iCloud 锁定并重置了其所有设备，改掉邮箱之后 Apple 拒绝重置密码，Apple Watch 因无法激活直接变砖。没有登记在自己名下的 Mac 或 iPhone 的用户，重置密码要等整七天的机器人电话；也有用户继承了已故父亲的 iPhone，猜了几次密码后手机被锁，无论怎么做苹果都不解锁。讨论给出的自保建议是自己备份（Kopia、Restic、Borg 配 b2、r2、S3），并指出 DSA 最严格的规则适用于在线平台、不适用于私人文件的在线托管。</p>
+<p><strong>气候与材料</strong>：作者翻出 1951 年以来的历史数据，NOAA 的口径是圣诞早晨地面至少 1 英寸积雪、欧洲站点按整厘米报 3 厘米；美国迎来白色圣诞的城市比例从 1951 年的 31% 降到 2025 年的五年平均 16%，德奥瑞三国从 20%–30% 降到 5%，2010 年 22 座城市里有 18 座有积雪（82%）、次年只剩 1 座；1996–2025 年的城市概率为明尼阿波利斯 71%、蒙特利尔 74%、盐湖城 66%、纽约 15%、伦敦 3%、巴黎 2%。另一条是 S-Transistors 在 150 mm 中试线晶圆上的石墨烯基约瑟夫森场效应晶体管达到 99.86% 器件良率（2,178 个器件中 2,175 个通过室温晶圆探测）——这是室温电学探测的结果，不是毫开尔文下的超导表征，评论指出这类器件栅长通常在 300 到 500 nm。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-13">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-14 07:58:24 北京时间</small></p>
+<p>本期按一条处理，保留此前未覆盖的四块内容：<strong>Ask HN「你对什么感到乐观」</strong>、<strong>Apple 密码重置 503 与账号所有权</strong>、<strong>白色圣诞的长期数据</strong>、<strong>石墨烯晶体管中试线良率</strong>。Lean 扩展黎曼猜想的独立验证（12-13 已单列）、Safe C/C++（本轮简讯）、Web Install API（12-13 已单列）与降温面料（本轮简讯）不在此重复。</p>
+<p><strong>本地模型够不够用</strong>：这条提问 16 小时内拿到 535 分、1038 条评论。bloopernova 给出具体配置——RTX 4070 12GB、Ryzen 7 7800X3D、64GB 内存，量化后的 Qwen4 35B-A3B 跑到约 140 tok/s，他借 Gemini 的智能体调优一小时后把持续生成速度提到 165 tok/s，关键一步是把 token 冷启动命中率从 81.5% 抬到 84.6%；freakynit 在单张 RTX 3090 上解码 240 以上 tok/s、4 路并发聚合到 464 tok/s；stymaar 说今年夏天起本地模型已能完成他交办的全部工作任务，只是太慢，Qwen4-35B-A3B 发布后速度和能力都够用，他十天没再打开 Claude Code。反方则有 96GB 显存仍找不到不需要大量人工修补的本地模型，以及对开放权重的结构性担忧——好的开放权重模型大多靠大公司「善意」发布，不少还是从前沿模型蒸馏而来。</p>
+<p><strong>后稀缺与去数字化</strong>：有人畅想《Culture》式的后稀缺社会（没人需要工作、更好的存在掌权、意识上传云端），回复大多不买账；另一条线索认为 AI 内容工厂淹没一切后，相当多的人会渴望和真实的人及其怪癖互动，类似工业革命后的工艺美术运动，纸质书与顶级译者手译的书会增值；也有人提醒超原子化已是互联网带来的最大社会悲剧，AI 会让每个人都有一个「私人谄媚者」。医疗方面的乐观最具体——有人希望血癌被治愈，有人期待仿生眼，也有人借机呼吁献血。</p>
+<p><strong>Apple 账号恢复</strong>：Apple 的密码重置页面在一次服务中断中返回 503，页面不说明是苹果服务出了问题，App Store Connect 返回 500 时网页甚至提示「密码错误」，服务恢复后账号又因请求太多被锁。评论里最刺眼的是一则社会工程案例——用户把邮件里的验证码给了自称 Apple Card 客服的来电者，攻击者随后用 iCloud 锁定并重置了其所有设备，改掉邮箱之后 Apple 拒绝重置密码，Apple Watch 因无法激活直接变砖。没有登记在自己名下的 Mac 或 iPhone 的用户，重置密码要等整七天的机器人电话；也有用户继承了已故父亲的 iPhone，猜了几次密码后手机被锁，无论怎么做苹果都不解锁。讨论给出的自保建议是自己备份（Kopia、Restic、Borg 配 b2、r2、S3），并指出 DSA 最严格的规则适用于在线平台、不适用于私人文件的在线托管。</p>
+<p><strong>气候与材料</strong>：作者翻出 1951 年以来的历史数据，NOAA 的口径是圣诞早晨地面至少 1 英寸积雪、欧洲站点按整厘米报 3 厘米；美国迎来白色圣诞的城市比例从 1951 年的 31% 降到 2025 年的五年平均 16%，德奥瑞三国从 20%–30% 降到 5%，2010 年 22 座城市里有 18 座有积雪（82%）、次年只剩 1 座；1996–2025 年的城市概率为明尼阿波利斯 71%、蒙特利尔 74%、盐湖城 66%、纽约 15%、伦敦 3%、巴黎 2%。另一条是 S-Transistors 在 150 mm 中试线晶圆上的石墨烯基约瑟夫森场效应晶体管达到 99.86% 器件良率（2,178 个器件中 2,175 个通过室温晶圆探测）——这是室温电学探测的结果，不是毫开尔文下的超导表征，评论指出这类器件栅长通常在 300 到 500 nm。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-13">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【构建我的被动收入】用 AI Agent 构建可游玩的三维建筑群</title><link>https://www.bmpi.dev/dev/playable-architectural-worlds/</link><guid isPermaLink="false">38840b247f768c31351a514c81b8ac02cc109274b142b7e800578f6dd160b090</guid><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>构建我的被动收入 · 2026-12-13 08:00:00 北京时间</small></p>
+<p>作者接着前两篇（单栋建筑生成、4 位红石计算机）往下做：目标从「生成一栋静态摆件」变成「普通玩家打开存档就能走进去探索半小时的可游玩世界」。两周内做了四组实验——三座建在真实地貌上的小聚落、一座地下六层的武侠秘境（占地 177×82×117 格、19.2 万格方块，连同原版事件脚本打包成 2.49 MB 单人存档）、一座 35.2 万格的海上悬崖哥特城堡，以及一座 640×640 格的古希腊海岛城邦。</p>
+<p><strong>第一版的教训</strong>：用单个大脚本在 192×152×192 的空间里一次性生成 21.3 万格方块，拖了 6.6 小时（397 分钟），为修报错和瑕疵执行了 66 次重型构建、17 次全量地图重生成、15 轮多角度渲染；看图打分的独立审阅 Agent 给了 90 分，但他真机走进去不到十分钟就记下 7 处硬伤——大教堂长椅全部装反、大厅中央的柱子堵死主通道、墙上灯架悬空、城门楼走进去是死胡同、顺着礁石能绕过正门防线、水闸开关藏在阴影死角、黑灰色底座和同色悬崖混成一团。</p>
+<p><strong>第二版</strong>：改成「先定空间接口，再并行写模块」，把场地切成 14 个严格互不重叠的长方体分区，跨分区的道路、吊桥、走廊在接口文件里写死开口位置与标高，再交给 4 个 Codex 子会话并行写各自的建筑代码。单模块替换与校验从二十多分钟降到 8.6 秒、盒外方块零改动，总耗时降到 2.3 小时（缩短 65%）。但子 Agent 只拿到一份 JSON，看不到任何设计草图，市镇几乎每个分区都盖成 12×12 米的方盒子，法师塔成了上下一样粗的圆筒，只看截图的审阅 Agent 仍给了 93 分。</p>
+<p><strong>第三版</strong>：写生成代码之前先画齐四张共用同一坐标系的图纸（整体立面概念、双分支环形路线、标注海拔的平面与剖面、机关门开关控制），加上退回单调长方体的几何形态检查，并把设计图纸与同角度实机截图拼成一张图交给审阅 Agent 逐项核对（89 分）。即便如此，仍要靠真机试玩才抓出四处物理问题：楼梯口的「一米五高差陷阱」（脚下是 0.5 米半厚石板、正前方是倒置楼梯块朝外的 2.0 米实心立面，超出玩家 1.25 米跳跃上限）、装饰石柱把两米宽主通道挤成一米窄缝、回廊外缘露出 62 米长且没有护栏的悬崖边、自动化「强行补路」留下的悬空斜坡与只在门内侧装开关的机关门。</p>
+<p>他把这些踩坑补成的检查留在自己的 Domain Harness 里复用：悬空附着物、悬空地基、家具朝向与交互内容、农田水源、免跳跃连通性，以及全图拼装后才执行的「楼梯全段宽度一致」「高差达 3 米的边缘必须有连续护栏」「多路线汇合处的机关门两侧都要有可达开关」。海岛版还遇到网页 3D 预览的内存墙（114.5 MiB 削到 75.4 MiB）与自动化测试「瞬移假绿」掩盖的冷启动掉虚空（区块高度图为空、强制预加载票据被清空）。他的结论是：卡住进度的往往不是单栋建筑画不像，而是工程拆解、空间留白和物理验收方式没跟上。</p>
+<p><small>依据订阅源摘录，另核对博客全文 · <a href="https://www.bmpi.dev/dev/playable-architectural-worlds/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>构建我的被动收入 · 2026-12-13 08:00:00 北京时间</small></p>
+<p>作者接着前两篇（单栋建筑生成、4 位红石计算机）往下做：目标从「生成一栋静态摆件」变成「普通玩家打开存档就能走进去探索半小时的可游玩世界」。两周内做了四组实验——三座建在真实地貌上的小聚落、一座地下六层的武侠秘境（占地 177×82×117 格、19.2 万格方块，连同原版事件脚本打包成 2.49 MB 单人存档）、一座 35.2 万格的海上悬崖哥特城堡，以及一座 640×640 格的古希腊海岛城邦。</p>
+<p><strong>第一版的教训</strong>：用单个大脚本在 192×152×192 的空间里一次性生成 21.3 万格方块，拖了 6.6 小时（397 分钟），为修报错和瑕疵执行了 66 次重型构建、17 次全量地图重生成、15 轮多角度渲染；看图打分的独立审阅 Agent 给了 90 分，但他真机走进去不到十分钟就记下 7 处硬伤——大教堂长椅全部装反、大厅中央的柱子堵死主通道、墙上灯架悬空、城门楼走进去是死胡同、顺着礁石能绕过正门防线、水闸开关藏在阴影死角、黑灰色底座和同色悬崖混成一团。</p>
+<p><strong>第二版</strong>：改成「先定空间接口，再并行写模块」，把场地切成 14 个严格互不重叠的长方体分区，跨分区的道路、吊桥、走廊在接口文件里写死开口位置与标高，再交给 4 个 Codex 子会话并行写各自的建筑代码。单模块替换与校验从二十多分钟降到 8.6 秒、盒外方块零改动，总耗时降到 2.3 小时（缩短 65%）。但子 Agent 只拿到一份 JSON，看不到任何设计草图，市镇几乎每个分区都盖成 12×12 米的方盒子，法师塔成了上下一样粗的圆筒，只看截图的审阅 Agent 仍给了 93 分。</p>
+<p><strong>第三版</strong>：写生成代码之前先画齐四张共用同一坐标系的图纸（整体立面概念、双分支环形路线、标注海拔的平面与剖面、机关门开关控制），加上退回单调长方体的几何形态检查，并把设计图纸与同角度实机截图拼成一张图交给审阅 Agent 逐项核对（89 分）。即便如此，仍要靠真机试玩才抓出四处物理问题：楼梯口的「一米五高差陷阱」（脚下是 0.5 米半厚石板、正前方是倒置楼梯块朝外的 2.0 米实心立面，超出玩家 1.25 米跳跃上限）、装饰石柱把两米宽主通道挤成一米窄缝、回廊外缘露出 62 米长且没有护栏的悬崖边、自动化「强行补路」留下的悬空斜坡与只在门内侧装开关的机关门。</p>
+<p>他把这些踩坑补成的检查留在自己的 Domain Harness 里复用：悬空附着物、悬空地基、家具朝向与交互内容、农田水源、免跳跃连通性，以及全图拼装后才执行的「楼梯全段宽度一致」「高差达 3 米的边缘必须有连续护栏」「多路线汇合处的机关门两侧都要有可达开关」。海岛版还遇到网页 3D 预览的内存墙（114.5 MiB 削到 75.4 MiB）与自动化测试「瞬移假绿」掩盖的冷启动掉虚空（区块高度图为空、强制预加载票据被清空）。他的结论是：卡住进度的往往不是单栋建筑画不像，而是工程拆解、空间留白和物理验收方式没跟上。</p>
+<p><small>依据订阅源摘录，另核对博客全文 · <a href="https://www.bmpi.dev/dev/playable-architectural-worlds/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（32 条）</title><guid isPermaLink="false">unselected-8024c6fc5ec7e1af1dfe714cd37f048fd685b4e2acc9e43fe1985b40d3b8ea05</guid><pubDate>Mon, 14 Dec 2026 05:43:31 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】特斯拉 FSD 订阅地区名单新增「中国」，特斯拉中国客服人员称暂未收到相关通知</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 13:43:31 北京时间 · <a href="https://t.me/zaihuapd/45758">原文</a></small></p>
+<p><strong>【人工智能】「AI 时代」开放时间线：1700 年至今，AI 提交事件、人工审核</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=02690a331a4e">原文</a></small></p>
+<p><strong>【宏观与社会】MIT 教授筹办新工程大学，年学费 2 万美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=1c0c4ffdaf26">原文</a></small></p>
+<p><strong>【开源软件】开源权重模型有了统一的 torrent 打包标准，避免做种被拆散</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=9b5140f983a4">原文</a></small></p>
+<p><strong>【工程实践】一台离线电脑，只靠摄像头数据二极管收数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=f68bfa0b7fd7">原文</a></small></p>
+<p><strong>【软件工程】2020 款 iPad Pro 上跑起 Debian Linux</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=468cea1b1f56">原文</a></small></p>
+<p><strong>【人工智能】PhysiClaw：用机械臂加触控笔物理操作 iPhone</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=5f828025b456">原文</a></small></p>
+<p><strong>【产业与科技发展】希捷明年硬盘产能已售罄，涨价试探需求</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=204d80d97eb2">原文</a></small></p>
+<p><strong>【技术产品】极简手机厂商换成让用户自己写「那一个功能」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=9cbc67b1f510">原文</a></small></p>
+<p><strong>【产业与科技发展】Meta 服务大规模故障，包括 Muse 等受影响</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 13:08:49 北京时间 · <a href="https://t.me/zaihuapd/45757">原文</a></small></p>
+<p><strong>【制度与治理】B站、抖音、小红书、虎牙已禁播《GTA6》</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 12:49:08 北京时间 · <a href="https://t.me/zaihuapd/45755">原文</a></small></p>
+<p><strong>【软件工程】护照芯片里的 P-256：十年有效期撞上密码淘汰</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间 · <a href="https://monk.party/news/?id=a2421aca2d8c">原文</a></small></p>
+<p><strong>【软件工程】用电磁故障注入提取博世智能家居设备固件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间 · <a href="https://monk.party/news/?id=291323e13ec4">原文</a></small></p>
+<p><strong>【工程实践】Rewind 虚拟机让 NixOS 测试告别真实等待</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间 · <a href="https://monk.party/news/?id=c6debaae69c3">原文</a></small></p>
+<p><strong>【技术产品】设备归你，但能做什么是厂商说了算：一篇消费者观察报告</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间 · <a href="https://monk.party/news/?id=8993ac0940ea">原文</a></small></p>
+<p><strong>【开源软件】Pesto：免费开源的 Kubernetes 桌面客户端</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=21411d6c7542">原文</a></small></p>
+<p><strong>【工程实践】Linux 上线程阻塞时为何难以做性能采样</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=b666b12bc1ef">原文</a></small></p>
+<p><strong>【人工智能】调查：年轻观众对 AI 影视音乐越来越不买账</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=aa1b61e8b5e6">原文</a></small></p>
+<p><strong>【工程实践】换新服务器后的初始化清单</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=48fc1824148f">原文</a></small></p>
+<p><strong>【产业与科技发展】MIT 编辑看好的四项技术，都没进年度突破榜</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=8e798601caf4">原文</a></small></p>
+<p><strong>【软件工程】Blood：编译期检查副作用的内存安全系统语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=ca580a26a788">原文</a></small></p>
+<p><strong>【开源软件】Gravity Linux 发布 M4 Mac 版：支持 Vulkan 1.4 与 3A 游戏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=9fc7dd53bac8">原文</a></small></p>
+<p><strong>【工程实践】新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器</strong><br />
+<small>小众软件 · 2026-12-14 10:58:40 北京时间 · <a href="https://www.appinn.com/ubuntu-debian-automatic-security-updates/">原文</a></small></p>
+<p><strong>【技术产品】HarmonyOS 代理软件 ClashBox 上架 AppGallery 国区应用商店</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 10:52:59 北京时间 · <a href="https://t.me/zaihuapd/45753">原文</a></small></p>
+<p><strong>【开源软件】Termexo 0.22.0 发布，新增无界面服务和远程安装编程助手功能</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 10:47:46 北京时间 · <a href="https://www.oschina.net/news/504278">原文</a></small></p>
+<p><strong>【产业与科技发展】16.98 万元起，吉利银河 M8 正式上市，拿六座 SUV 的尺寸打大五座市场</strong><br />
+<small>雷锋网 · 2026-12-14 10:40:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html">原文</a></small></p>
+<p><strong>【技术产品】把旧 iPad 变成 24 小时常亮墙挂仪表盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=b704cf348cec">原文</a></small></p>
+<p><strong>【工程实践】黑客改造 IKEA 空气监测仪：I²C 总线校准温度和 CO₂</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=c916c64f99f3">原文</a></small></p>
+<p><strong>【人工智能】AI 写代码涨 24 倍发布只涨 30%，「昏暗工厂」才是出路</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=1b10d6a7f715">原文</a></small></p>
+<p><strong>【大模型】每月花几千订阅 12 家 AI：2026 大模型年终实测</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=e1ef4f5d509e">原文</a></small></p>
+<p><strong>【人工智能】作者让 AI agent 建 Kubernetes 集群，一句话 prompt 十分钟搞定</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=bd53a3c1b9ae">原文</a></small></p>
+<p><strong>【技术产品】华为扩大基于 Android 16 的 EMUI 16 海外测试范围</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 10:01:40 北京时间 · <a href="https://t.me/zaihuapd/45751">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】特斯拉 FSD 订阅地区名单新增「中国」，特斯拉中国客服人员称暂未收到相关通知</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 13:43:31 北京时间 · <a href="https://t.me/zaihuapd/45758">原文</a></small></p>
+<p><strong>【人工智能】「AI 时代」开放时间线：1700 年至今，AI 提交事件、人工审核</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=02690a331a4e">原文</a></small></p>
+<p><strong>【宏观与社会】MIT 教授筹办新工程大学，年学费 2 万美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=1c0c4ffdaf26">原文</a></small></p>
+<p><strong>【开源软件】开源权重模型有了统一的 torrent 打包标准，避免做种被拆散</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=9b5140f983a4">原文</a></small></p>
+<p><strong>【工程实践】一台离线电脑，只靠摄像头数据二极管收数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=f68bfa0b7fd7">原文</a></small></p>
+<p><strong>【软件工程】2020 款 iPad Pro 上跑起 Debian Linux</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=468cea1b1f56">原文</a></small></p>
+<p><strong>【人工智能】PhysiClaw：用机械臂加触控笔物理操作 iPhone</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=5f828025b456">原文</a></small></p>
+<p><strong>【产业与科技发展】希捷明年硬盘产能已售罄，涨价试探需求</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=204d80d97eb2">原文</a></small></p>
+<p><strong>【技术产品】极简手机厂商换成让用户自己写「那一个功能」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 13:13:01 北京时间 · <a href="https://monk.party/news/?id=9cbc67b1f510">原文</a></small></p>
+<p><strong>【产业与科技发展】Meta 服务大规模故障，包括 Muse 等受影响</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 13:08:49 北京时间 · <a href="https://t.me/zaihuapd/45757">原文</a></small></p>
+<p><strong>【制度与治理】B站、抖音、小红书、虎牙已禁播《GTA6》</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 12:49:08 北京时间 · <a href="https://t.me/zaihuapd/45755">原文</a></small></p>
+<p><strong>【软件工程】护照芯片里的 P-256：十年有效期撞上密码淘汰</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间 · <a href="https://monk.party/news/?id=a2421aca2d8c">原文</a></small></p>
+<p><strong>【软件工程】用电磁故障注入提取博世智能家居设备固件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间 · <a href="https://monk.party/news/?id=291323e13ec4">原文</a></small></p>
+<p><strong>【工程实践】Rewind 虚拟机让 NixOS 测试告别真实等待</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间 · <a href="https://monk.party/news/?id=c6debaae69c3">原文</a></small></p>
+<p><strong>【技术产品】设备归你，但能做什么是厂商说了算：一篇消费者观察报告</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 12:12:33 北京时间 · <a href="https://monk.party/news/?id=8993ac0940ea">原文</a></small></p>
+<p><strong>【开源软件】Pesto：免费开源的 Kubernetes 桌面客户端</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=21411d6c7542">原文</a></small></p>
+<p><strong>【工程实践】Linux 上线程阻塞时为何难以做性能采样</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=b666b12bc1ef">原文</a></small></p>
+<p><strong>【人工智能】调查：年轻观众对 AI 影视音乐越来越不买账</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=aa1b61e8b5e6">原文</a></small></p>
+<p><strong>【工程实践】换新服务器后的初始化清单</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=48fc1824148f">原文</a></small></p>
+<p><strong>【产业与科技发展】MIT 编辑看好的四项技术，都没进年度突破榜</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=8e798601caf4">原文</a></small></p>
+<p><strong>【软件工程】Blood：编译期检查副作用的内存安全系统语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=ca580a26a788">原文</a></small></p>
+<p><strong>【开源软件】Gravity Linux 发布 M4 Mac 版：支持 Vulkan 1.4 与 3A 游戏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 11:12:44 北京时间 · <a href="https://monk.party/news/?id=9fc7dd53bac8">原文</a></small></p>
+<p><strong>【工程实践】新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器</strong><br />
+<small>小众软件 · 2026-12-14 10:58:40 北京时间 · <a href="https://www.appinn.com/ubuntu-debian-automatic-security-updates/">原文</a></small></p>
+<p><strong>【技术产品】HarmonyOS 代理软件 ClashBox 上架 AppGallery 国区应用商店</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 10:52:59 北京时间 · <a href="https://t.me/zaihuapd/45753">原文</a></small></p>
+<p><strong>【开源软件】Termexo 0.22.0 发布，新增无界面服务和远程安装编程助手功能</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 10:47:46 北京时间 · <a href="https://www.oschina.net/news/504278">原文</a></small></p>
+<p><strong>【产业与科技发展】16.98 万元起，吉利银河 M8 正式上市，拿六座 SUV 的尺寸打大五座市场</strong><br />
+<small>雷锋网 · 2026-12-14 10:40:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html">原文</a></small></p>
+<p><strong>【技术产品】把旧 iPad 变成 24 小时常亮墙挂仪表盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=b704cf348cec">原文</a></small></p>
+<p><strong>【工程实践】黑客改造 IKEA 空气监测仪：I²C 总线校准温度和 CO₂</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=c916c64f99f3">原文</a></small></p>
+<p><strong>【人工智能】AI 写代码涨 24 倍发布只涨 30%，「昏暗工厂」才是出路</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=1b10d6a7f715">原文</a></small></p>
+<p><strong>【大模型】每月花几千订阅 12 家 AI：2026 大模型年终实测</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=e1ef4f5d509e">原文</a></small></p>
+<p><strong>【人工智能】作者让 AI agent 建 Kubernetes 集群，一句话 prompt 十分钟搞定</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=bd53a3c1b9ae">原文</a></small></p>
+<p><strong>【技术产品】华为扩大基于 Android 16 的 EMUI 16 海外测试范围</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 10:01:40 北京时间 · <a href="https://t.me/zaihuapd/45751">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
