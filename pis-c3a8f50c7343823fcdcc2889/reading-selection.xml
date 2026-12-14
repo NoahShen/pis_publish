@@ -10264,5 +10264,205 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-14 18:12:51 北京时间 · <a href="https://monk.party/news/?id=8d6318bff612">原文</a></small></p>
 <p><strong>【开源软件】Solid Pod：把个人数据存回自己手里，澳大利亚国立大学团队提供免费工具</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-14 18:12:51 北京时间 · <a href="https://monk.party/news/?id=11a9bc11b482">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】苹果 iOS 27.3 更新扩展 Siri AI</title><link>https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability</link><guid isPermaLink="false">ab5e14c9e6da22b92840f779abf942d71af6b0b30378935a26f02afcb8c8cdf4</guid><pubDate>Mon, 14 Dec 2026 18:32:19 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-15 02:32:19 北京时间</small></p>
+<p>苹果发布 iOS 27.3，Siri AI 现在能在信息、邮件、音乐、照片、日历等自家应用里执行更多操作，而不只是回答问题或执行基本语音指令。用户可以让 Siri 管理日历事件、创建 Apple Music 播放列表、定时发送或撤回消息、整理「文件」文件夹和 Safari 标签页。</p>
+<p><strong>其他更新</strong>：苹果 9 月预览的改版「健康」应用随本次更新上线，新增 Insights 标签页展示最相关的健康数据，以及给出「健康年龄」的 Longevity 标签页。Safari、「健康」和 Apple TV 应用也都有更新。</p>
+<p><strong>iPhone Duo</strong>：新增用前置摄像头解锁手机和 Safari 竖排标签页；苹果称 iPhone Duo 已有超过 50 万款适配应用。</p>
+<p><strong>可用范围</strong>：iOS 27.3 支持 iPhone 11、iPhone SE（第二代）及之后机型。同日发布的还有 iPadOS 27.3、macOS 27.3 Golden Gate、tvOS 27.3、HomePod 27.3 和 visionOS 27.3；watchOS 27.3 今日同样可用，但不含 Siri Recap 和 Live Rewind，苹果称推迟这两项功能的公开发布以回应反馈。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文 · <a href="https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-15 02:32:19 北京时间</small></p>
+<p>苹果发布 iOS 27.3，Siri AI 现在能在信息、邮件、音乐、照片、日历等自家应用里执行更多操作，而不只是回答问题或执行基本语音指令。用户可以让 Siri 管理日历事件、创建 Apple Music 播放列表、定时发送或撤回消息、整理「文件」文件夹和 Safari 标签页。</p>
+<p><strong>其他更新</strong>：苹果 9 月预览的改版「健康」应用随本次更新上线，新增 Insights 标签页展示最相关的健康数据，以及给出「健康年龄」的 Longevity 标签页。Safari、「健康」和 Apple TV 应用也都有更新。</p>
+<p><strong>iPhone Duo</strong>：新增用前置摄像头解锁手机和 Safari 竖排标签页；苹果称 iPhone Duo 已有超过 50 万款适配应用。</p>
+<p><strong>可用范围</strong>：iOS 27.3 支持 iPhone 11、iPhone SE（第二代）及之后机型。同日发布的还有 iPadOS 27.3、macOS 27.3 Golden Gate、tvOS 27.3、HomePod 27.3 和 visionOS 27.3；watchOS 27.3 今日同样可用，但不含 Siri Recap 和 Live Rewind，苹果称推迟这两项功能的公开发布以回应反馈。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文 · <a href="https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Meet Skydive：ChatGPT macOS 桌面版可实时查看并操作你的电脑</title><link>https://openai.com/index/meet-skydive</link><guid isPermaLink="false">e51a862df558a0903ce7872a8bb894cd4d87b93a44624b3c95cf12d32c166186</guid><pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-15 02:00:00 北京时间</small></p>
+<p>OpenAI 12 月 14 日在 ChatGPT macOS 桌面版推出新界面 Skydive。用户用打字或语音说明意图，Skydive 实时查看屏幕并点击、输入、在应用间导航；它会在屏幕上叠加文字、图画和标注说明正在做什么，用户可以随时给反馈或改变方向。官方称它的速度比 ChatGPT 现有的电脑操作能力快 10 倍以上。</p>
+<p><strong>速度与评测</strong>：官方称在默认档位下，Skydive 的响应时间比用同一模型（GPT-6.1 Terra，Fast 档）跑现有电脑操作功能快 17 倍，最快档位快 26 倍。在桌面软件任务基准 OSWorld 2.1 上，Skydive 完成一个任务约需 2 分钟，此前为 11 分钟，即快 5 倍以上；准确率与现有功能下的 GPT-6.1 Terra 相近。官方给出的参照是，人类完成同类任务的中位时间为 1.6 小时。</p>
+<p><strong>实现方式</strong>：OpenAI 重写了电脑操作的整套实现，向模型持续传送整个桌面的实时视频流，而不是「截图—执行—再截图」的循环；语音以音频 token 流直接进入模型。官方称这让模型理解了时间流逝，也带来实时音视频协作的可能。</p>
+<p><strong>可用范围与用量</strong>：即日起面向 macOS 版 ChatGPT 桌面应用的所有 Pro 用户（欧洲经济区、英国和瑞士除外）以及全球 Business Premium 用户开放；官方称正努力把这三个地区的 Pro 用户和 Windows 版纳入。用户可以调节鼠标移动速度。按官方说明，若把全部额度用于 Skydive，Pro 100 每周约 5 小时、Pro 200 约 10 小时、Pro 500 默认档约 25 小时、Pro 500 最快档约 2.7 小时、Business Premium 约 5 小时，额度从现有 ChatGPT 与 Codex 用量中扣除。</p>
+<p><strong>安全与隐私</strong>：执行发送消息、永久删除文件等动作前，Skydive 会请用户确认并暂停数秒；用户移动鼠标即可随时接管，也可以点屏幕上的停止按钮、连按两次 Esc 或用启动快捷键退出。OpenAI 称 Skydive 应用捕获的图像、视频和音频不会被存储或保留；若安全检查标记风险，可能保留提示与对话的文字转录、屏幕内容的文字摘要以及操作记录。官方同时说明，Skydive 仍要等待应用和网站响应，页面加载慢会拖慢它的速度。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 官方公告与 The Verge 报道 · <a href="https://openai.com/index/meet-skydive">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-15 02:00:00 北京时间</small></p>
+<p>OpenAI 12 月 14 日在 ChatGPT macOS 桌面版推出新界面 Skydive。用户用打字或语音说明意图，Skydive 实时查看屏幕并点击、输入、在应用间导航；它会在屏幕上叠加文字、图画和标注说明正在做什么，用户可以随时给反馈或改变方向。官方称它的速度比 ChatGPT 现有的电脑操作能力快 10 倍以上。</p>
+<p><strong>速度与评测</strong>：官方称在默认档位下，Skydive 的响应时间比用同一模型（GPT-6.1 Terra，Fast 档）跑现有电脑操作功能快 17 倍，最快档位快 26 倍。在桌面软件任务基准 OSWorld 2.1 上，Skydive 完成一个任务约需 2 分钟，此前为 11 分钟，即快 5 倍以上；准确率与现有功能下的 GPT-6.1 Terra 相近。官方给出的参照是，人类完成同类任务的中位时间为 1.6 小时。</p>
+<p><strong>实现方式</strong>：OpenAI 重写了电脑操作的整套实现，向模型持续传送整个桌面的实时视频流，而不是「截图—执行—再截图」的循环；语音以音频 token 流直接进入模型。官方称这让模型理解了时间流逝，也带来实时音视频协作的可能。</p>
+<p><strong>可用范围与用量</strong>：即日起面向 macOS 版 ChatGPT 桌面应用的所有 Pro 用户（欧洲经济区、英国和瑞士除外）以及全球 Business Premium 用户开放；官方称正努力把这三个地区的 Pro 用户和 Windows 版纳入。用户可以调节鼠标移动速度。按官方说明，若把全部额度用于 Skydive，Pro 100 每周约 5 小时、Pro 200 约 10 小时、Pro 500 默认档约 25 小时、Pro 500 最快档约 2.7 小时、Business Premium 约 5 小时，额度从现有 ChatGPT 与 Codex 用量中扣除。</p>
+<p><strong>安全与隐私</strong>：执行发送消息、永久删除文件等动作前，Skydive 会请用户确认并暂停数秒；用户移动鼠标即可随时接管，也可以点屏幕上的停止按钮、连按两次 Esc 或用启动快捷键退出。OpenAI 称 Skydive 应用捕获的图像、视频和音频不会被存储或保留；若安全检查标记风险，可能保留提示与对话的文字转录、屏幕内容的文字摘要以及操作记录。官方同时说明，Skydive 仍要等待应用和网站响应，页面加载慢会拖慢它的速度。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 官方公告与 The Verge 报道 · <a href="https://openai.com/index/meet-skydive">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Gemini AI 迎来类似 Muse 的智能体改版</title><link>https://www.theverge.com/tech/1055733/google-gemini-ai-agent</link><guid isPermaLink="false">039071a8b0ad1dd12f2f13eaab221ee28aefa1bead1bdaf86eec6adfdda8146c</guid><pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-15 01:00:00 北京时间</small></p>
+<p>Google 12 月 14 日给 Gemini 做了大改版，新的 Agent 标签页把 Gemini 定位成提供「个人化、主动、强大」帮助的助手，形态向 Meta 的 Muse 等智能体靠拢。The Verge 指出，Google 今年早些时候已凭 Gemini Spark 率先做智能体，但当时锁在 AI Ultra 套餐之后，影响力不及免费的 Muse；Google 随后把 Spark 改名为 Tasks 并免费开放。</p>
+<p><strong>能做什么</strong>：Google 称新版 Gemini 智能体可以完成典型的智能体任务，例如提示邮件更新、选购商品、代替用户打电话；在后台和网页上执行的任务运行在「专用、硬件隔离的虚拟机」里。它的优势可能来自 Google 选装的 Personal Intelligence 功能——该功能让 Gemini 能读取 Gmail、日历等应用里的数据。</p>
+<p><strong>交互变化</strong>：新版支持在一次连续对话里与智能体交流。Gemini 的星形图标位于对话顶部，执行任务、使用不同 Google 应用时会变成 Docs、Gmail 等对应的图标。Gemini Live 也获得新的智能体能力，可以在后台处理用户口头讨论的任务。</p>
+<p><strong>可用范围</strong>：即日起在美国、加拿大、澳大利亚和韩国上线，覆盖移动端、网页和桌面端。Google 面向工作场景的 Gemini 智能体也已在此前一周开始全球推送。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文 · <a href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-15 01:00:00 北京时间</small></p>
+<p>Google 12 月 14 日给 Gemini 做了大改版，新的 Agent 标签页把 Gemini 定位成提供「个人化、主动、强大」帮助的助手，形态向 Meta 的 Muse 等智能体靠拢。The Verge 指出，Google 今年早些时候已凭 Gemini Spark 率先做智能体，但当时锁在 AI Ultra 套餐之后，影响力不及免费的 Muse；Google 随后把 Spark 改名为 Tasks 并免费开放。</p>
+<p><strong>能做什么</strong>：Google 称新版 Gemini 智能体可以完成典型的智能体任务，例如提示邮件更新、选购商品、代替用户打电话；在后台和网页上执行的任务运行在「专用、硬件隔离的虚拟机」里。它的优势可能来自 Google 选装的 Personal Intelligence 功能——该功能让 Gemini 能读取 Gmail、日历等应用里的数据。</p>
+<p><strong>交互变化</strong>：新版支持在一次连续对话里与智能体交流。Gemini 的星形图标位于对话顶部，执行任务、使用不同 Google 应用时会变成 Docs、Gmail 等对应的图标。Gemini Live 也获得新的智能体能力，可以在后台处理用户口头讨论的任务。</p>
+<p><strong>可用范围</strong>：即日起在美国、加拿大、澳大利亚和韩国上线，覆盖移动端、网页和桌面端。Google 面向工作场景的 Gemini 智能体也已在此前一周开始全球推送。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文 · <a href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Kotlin Toolchain 0.15：支持 Kotlin 2.5 与 KAR 格式</title><link>https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/</link><guid isPermaLink="false">c111035f7c6c89b625008bd2d31c8556486b6f6b7297938accb45abb01425ba6</guid><pubDate>Mon, 14 Dec 2026 16:18:54 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-15 00:18:54 北京时间</small></p>
+<p>Kotlin Toolchain 0.15 是一次小而重要的更新，核心变化是能消费 KAR（Kotlin Archive）格式的依赖。Kotlin 2.5.0 引入了这种新的库发布格式，用来减小发布产物体积、避免超出 Maven Central 的限制；这些依赖已经可以用新的 Kotlin Gradle Plugin 2.5.0 发布。Kotlin Toolchain 目前还不能用 KAR 格式发布，官方称已在短期计划内。</p>
+<p><strong>资源占用</strong>：模块多的项目过去会并行启动大量子进程，容易压垮较小的 CI 机器。官方先限制了 CPU 密集型任务的并行度，防止进程过多和内存占用过高，后续再考虑把这一行为做成可配置。</p>
+<p><strong>清理命令</strong>：用 <code>kotlin clean</code> 命令的新参数取代了别扭的 <code>kotlin clean-shared-caches</code>——<code>kotlin clean</code> 只清项目级缓存（不变），<code>kotlin clean --shared</code> 清共享缓存，<code>kotlin clean --all</code> 两者都清；新增的 <code>--old</code> 只删一段时间内没用过的组件，保留仍在用的依赖和工具，可与 <code>--shared</code>、<code>--all</code> 组合。</p>
+<p><strong>默认版本</strong>：内置工具和库的默认版本刷新为 Kotlin 2.5.0、kotlinx.serialization 1.13.0、Compose Multiplatform 1.13.0、Compose Hot Reload 1.3.0、KSP 2.3.14、Android compile API level 37.2、Ktor 3.6.2、Dataframe 1.0.0-rc02；官方提醒升级时把想保留的版本固定下来。要在 IDE 里用上最新特性，需要 IntelliJ IDEA 2026.3.1（或更新）或 Android Studio Rabbit 2 2026.2.2（或更新），并装好最新的 Kotlin Toolchain 插件。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-15 00:18:54 北京时间</small></p>
+<p>Kotlin Toolchain 0.15 是一次小而重要的更新，核心变化是能消费 KAR（Kotlin Archive）格式的依赖。Kotlin 2.5.0 引入了这种新的库发布格式，用来减小发布产物体积、避免超出 Maven Central 的限制；这些依赖已经可以用新的 Kotlin Gradle Plugin 2.5.0 发布。Kotlin Toolchain 目前还不能用 KAR 格式发布，官方称已在短期计划内。</p>
+<p><strong>资源占用</strong>：模块多的项目过去会并行启动大量子进程，容易压垮较小的 CI 机器。官方先限制了 CPU 密集型任务的并行度，防止进程过多和内存占用过高，后续再考虑把这一行为做成可配置。</p>
+<p><strong>清理命令</strong>：用 <code>kotlin clean</code> 命令的新参数取代了别扭的 <code>kotlin clean-shared-caches</code>——<code>kotlin clean</code> 只清项目级缓存（不变），<code>kotlin clean --shared</code> 清共享缓存，<code>kotlin clean --all</code> 两者都清；新增的 <code>--old</code> 只删一段时间内没用过的组件，保留仍在用的依赖和工具，可与 <code>--shared</code>、<code>--all</code> 组合。</p>
+<p><strong>默认版本</strong>：内置工具和库的默认版本刷新为 Kotlin 2.5.0、kotlinx.serialization 1.13.0、Compose Multiplatform 1.13.0、Compose Hot Reload 1.3.0、KSP 2.3.14、Android compile API level 37.2、Ktor 3.6.2、Dataframe 1.0.0-rc02；官方提醒升级时把想保留的版本固定下来。要在 IDE 里用上最新特性，需要 IntelliJ IDEA 2026.3.1（或更新）或 Android Studio Rabbit 2 2026.2.2（或更新），并装好最新的 Kotlin Toolchain 插件。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】MiniMax 上线 M4 Highspeed，称输出速度为 M4 的 2 至 3 倍</title><link>https://x.com/MiniMax_AI/status/2132492682094133596</link><guid isPermaLink="false">65ea11128469ec4a569d3d35a4e09936696d5557887e62e113dd2615029ab2b0</guid><pubDate>Mon, 14 Dec 2026 16:18:05 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 00:18:05 北京时间</small></p>
+<p>MiniMax 12 月 14 日在官方 X 账号宣布旗舰模型 M4 的高速版本 MiniMax M4 Highspeed 上线并开放 API 调用。官方称新版本与标准版 M4 智能水平相同、推理更快，输出速度达到 200+ TPS，约为标准版的 2 至 3 倍。</p>
+<p><strong>定价</strong>：官方定价页列出 MiniMax-M4-Highspeed 每百万词元输入 1.60 美元、输出 6.20 美元、缓存读取 0.10 美元，正好是标准版 MiniMax-M4（输入 0.80 美元、输出 3.10 美元、缓存读取 0.05 美元）的两倍。</p>
+<p><strong>使用方式与边界</strong>：目前只能通过 MiniMax 官方 API 平台按量付费调用，官方模型页把 Highspeed 标为「同等能力、更快输出」，没有单独的订阅入口；官方公告也没有说明 Highspeed 运行在哪套硬件上。</p>
+<p><small>依据订阅源摘录，另核对 MiniMax 官方 X 公告与官方定价页 · <a href="https://x.com/MiniMax_AI/status/2132492682094133596">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 00:18:05 北京时间</small></p>
+<p>MiniMax 12 月 14 日在官方 X 账号宣布旗舰模型 M4 的高速版本 MiniMax M4 Highspeed 上线并开放 API 调用。官方称新版本与标准版 M4 智能水平相同、推理更快，输出速度达到 200+ TPS，约为标准版的 2 至 3 倍。</p>
+<p><strong>定价</strong>：官方定价页列出 MiniMax-M4-Highspeed 每百万词元输入 1.60 美元、输出 6.20 美元、缓存读取 0.10 美元，正好是标准版 MiniMax-M4（输入 0.80 美元、输出 3.10 美元、缓存读取 0.05 美元）的两倍。</p>
+<p><strong>使用方式与边界</strong>：目前只能通过 MiniMax 官方 API 平台按量付费调用，官方模型页把 Highspeed 标为「同等能力、更快输出」，没有单独的订阅入口；官方公告也没有说明 Highspeed 运行在哪套硬件上。</p>
+<p><small>依据订阅源摘录，另核对 MiniMax 官方 X 公告与官方定价页 · <a href="https://x.com/MiniMax_AI/status/2132492682094133596">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】出版商称 Meta 曾计划扫描数百万本实体书训练 AI</title><link>https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning</link><guid isPermaLink="false">6929ab7ee5694616925456649e171df95d04097f248103c46bef568811c78692</guid><pubDate>Mon, 14 Dec 2026 15:27:04 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-14 23:27:04 北京时间</small></p>
+<p>据 Politico 报道，Meta 为避免训练 AI 模型时涉及盗版争议，计划购买数百万本实体书并用工业扫描仪扫描，过程中可能销毁这些书。版权诉讼中披露的内部文件显示，这项名为「Project Vellum」的行动一度计划在数月内购买并扫描最多 2000 万本书。</p>
+<p><strong>前情</strong>：这些文件出现在出版商与数百名作者起诉 Meta 的案件中，原告指控 Meta 用盗版书籍训练 Muse Spark 模型，并未经授权扫描实体书。</p>
+<p><strong>内部文件里的判断</strong>：尚不清楚 Project Vellum 是否真的销毁了扫描过的书，但文件显示 Meta 考虑过这一做法。一份内部幻灯片引用去年关于 Anthropic 的判决写道：「Bartz v. Anthropic；用盗版站点的书训练：不可以。买一本书、切下书脊、扫描页面：可以。」另一份文件显示，一名 Meta 员工提议两周内花最多 8000 万美元买 100 万本书，并称公司的努力「开始影响全球扫描仪供应」。</p>
+<p><strong>Meta 回应</strong>：发言人 Emil Vasquez 向 The Verge 表示，「法院已认定这种做法属于合理使用，正如我们在 Anthropic 案中所见」，并称开源 AI 模型正在为个人和企业带来变革，合理使用是构建这类技术的关键法律框架。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文（引 Politico 报道） · <a href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-14 23:27:04 北京时间</small></p>
+<p>据 Politico 报道，Meta 为避免训练 AI 模型时涉及盗版争议，计划购买数百万本实体书并用工业扫描仪扫描，过程中可能销毁这些书。版权诉讼中披露的内部文件显示，这项名为「Project Vellum」的行动一度计划在数月内购买并扫描最多 2000 万本书。</p>
+<p><strong>前情</strong>：这些文件出现在出版商与数百名作者起诉 Meta 的案件中，原告指控 Meta 用盗版书籍训练 Muse Spark 模型，并未经授权扫描实体书。</p>
+<p><strong>内部文件里的判断</strong>：尚不清楚 Project Vellum 是否真的销毁了扫描过的书，但文件显示 Meta 考虑过这一做法。一份内部幻灯片引用去年关于 Anthropic 的判决写道：「Bartz v. Anthropic；用盗版站点的书训练：不可以。买一本书、切下书脊、扫描页面：可以。」另一份文件显示，一名 Meta 员工提议两周内花最多 8000 万美元买 100 万本书，并称公司的努力「开始影响全球扫描仪供应」。</p>
+<p><strong>Meta 回应</strong>：发言人 Emil Vasquez 向 The Verge 表示，「法院已认定这种做法属于合理使用，正如我们在 Anthropic 案中所见」，并称开源 AI 模型正在为个人和企业带来变革，合理使用是构建这类技术的关键法律框架。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文（引 Politico 报道） · <a href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Compose Multiplatform 五周年：团队与社区的故事</title><link>https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/</link><guid isPermaLink="false">cc30cb30b10efc20212f8cdcf949d3c7633c07ddbba291583a16e6bb98b12d93</guid><pubDate>Mon, 14 Dec 2026 13:10:58 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-14 21:10:58 北京时间</small></p>
+<p>Compose Multiplatform 今年满五周年。JetBrains 团队回顾，iOS 版最早在 2022 年以 uikitMain 为源集名公开开发，以免引起过多关注，开发者还是发现了它；正式公布之前，已有团队用这个原型做出了 iOS 版 Droidcon 官方应用。现在 Compose Multiplatform 在 Android、iOS 和桌面上都已稳定，1.13.0 刚刚发布。</p>
+<p><strong>三个来自开发者的故事</strong>：一位用户排查 Android 应用卡死时，Konstantin Tskhovrebov 定位到 UI 线程会等待另一线程释放资源缓存的锁，改了缓存的加锁方式后，该用户的应用在 Google Play 的「应用无响应」率降到 0%。移植 iOS 示例时，为「图片该放哪」这个问题，Nikita Lipsky 推动做出了标准的 Kotlin Multiplatform 资源库，如今可以用 Res 类的类型安全访问器在共享代码里引用图片，还支持字符串、字体和原始文件。Alexander Maryanovsky 发现同一应用拷到另一台 Windows 机器后，AppCDS/AOT 带来的启动加速几乎消失：JVM 会反复查找构建机上的路径且不记录失败查找，2000 个类的测试应用启动时多出约 6 万次文件查找；这是 JVM 本身的缺陷，从发现到修复进入 JetBrains Runtime 用了约一年半，修复后他的应用启动时间约为原来的一半。</p>
+<p><strong>AI 时代的定位</strong>：团队负责人 Victor Kropp 认为，编程智能体解决了「写代码」这一段，但写规格和验证结果仍要人做。他的判断是，把同一份规格交给多个智能体分别实现 Android 和 iOS 原生应用，会得到两套架构、取舍和缺陷都不同的代码库，token 也要花两倍；Compose Multiplatform 用一份实现保证两端外观和行为一致，同时不必放弃平台原生组件——Kotlin Multiplatform 原生支持 iOS 框架，Compose Multiplatform 可以把 UIKit 和 SwiftUI 组件嵌进任意界面。</p>
+<p><strong>社区案例</strong>：Count It 的开发者迁移到 Compose Multiplatform 后约 20 天上线首个 iOS 版本，迁移大部分由 AI 完成、开发者逐条审阅改动；Instabox 在共享大部分界面和逻辑的同时保留原生地图、相机和视频；LogBoost 的独立开发者此前没做过 iOS 应用，用 KMP 和 CMP 两周上线首个 iOS 版本，跨平台共享代码超过 99%。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-14 21:10:58 北京时间</small></p>
+<p>Compose Multiplatform 今年满五周年。JetBrains 团队回顾，iOS 版最早在 2022 年以 uikitMain 为源集名公开开发，以免引起过多关注，开发者还是发现了它；正式公布之前，已有团队用这个原型做出了 iOS 版 Droidcon 官方应用。现在 Compose Multiplatform 在 Android、iOS 和桌面上都已稳定，1.13.0 刚刚发布。</p>
+<p><strong>三个来自开发者的故事</strong>：一位用户排查 Android 应用卡死时，Konstantin Tskhovrebov 定位到 UI 线程会等待另一线程释放资源缓存的锁，改了缓存的加锁方式后，该用户的应用在 Google Play 的「应用无响应」率降到 0%。移植 iOS 示例时，为「图片该放哪」这个问题，Nikita Lipsky 推动做出了标准的 Kotlin Multiplatform 资源库，如今可以用 Res 类的类型安全访问器在共享代码里引用图片，还支持字符串、字体和原始文件。Alexander Maryanovsky 发现同一应用拷到另一台 Windows 机器后，AppCDS/AOT 带来的启动加速几乎消失：JVM 会反复查找构建机上的路径且不记录失败查找，2000 个类的测试应用启动时多出约 6 万次文件查找；这是 JVM 本身的缺陷，从发现到修复进入 JetBrains Runtime 用了约一年半，修复后他的应用启动时间约为原来的一半。</p>
+<p><strong>AI 时代的定位</strong>：团队负责人 Victor Kropp 认为，编程智能体解决了「写代码」这一段，但写规格和验证结果仍要人做。他的判断是，把同一份规格交给多个智能体分别实现 Android 和 iOS 原生应用，会得到两套架构、取舍和缺陷都不同的代码库，token 也要花两倍；Compose Multiplatform 用一份实现保证两端外观和行为一致，同时不必放弃平台原生组件——Kotlin Multiplatform 原生支持 iOS 框架，Compose Multiplatform 可以把 UIKit 和 SwiftUI 组件嵌进任意界面。</p>
+<p><strong>社区案例</strong>：Count It 的开发者迁移到 Compose Multiplatform 后约 20 天上线首个 iOS 版本，迁移大部分由 AI 完成、开发者逐条审阅改动；Instabox 在共享大部分界面和逻辑的同时保留原生地图、相机和视频；LogBoost 的独立开发者此前没做过 iOS 应用，用 KMP 和 CMP 两周上线首个 iOS 版本，跨平台共享代码超过 99%。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（31 条）</title><guid isPermaLink="false">unselected-9d3cf08728f138c518a377b5d1a099d7198f139580a9dc17da8b8c855faae840</guid><pubDate>Mon, 14 Dec 2026 21:12:17 GMT</pubDate><description><![CDATA[<p><strong>【AI 产业】Perplexity 以 350 亿美元估值融资，Nvidia 大额参投</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 05:12:17 北京时间 · <a href="https://monk.party/news/?id=1efe02627213">原文</a></small></p>
+<p><strong>【开源软件】MacBook 运动传感器能还原击键，准确率 87.9%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 05:12:17 北京时间 · <a href="https://monk.party/news/?id=a93e48f13411">原文</a></small></p>
+<p><strong>【开源软件】Emacs 32 新增 canvas 图像类型，图形能力有了新底座</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 05:12:17 北京时间 · <a href="https://monk.party/news/?id=b463d3ccad11">原文</a></small></p>
+<p><strong>【制度与治理】美国环保署即将关闭保存 30 年环境记录的网页档案（12 月 31 日）</strong><br />
+<small>The Verge · 2026-12-15 04:48:44 北京时间 · <a href="https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters">原文</a></small></p>
+<p><strong>【工程实践】我不再写代码的那一年：一篇 agentic 开发复盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 04:14:10 北京时间 · <a href="https://monk.party/news/?id=8b9dac063719">原文</a></small></p>
+<p><strong>【制度与治理】一个标签即将改变你的网购方式：FCC 要求 2027 年 6 月 1 日起网店展示无线电设备 FCC ID</strong><br />
+<small>The Verge · 2026-12-15 03:41:50 北京时间 · <a href="https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok">原文</a></small></p>
+<p><strong>【宏观与社会】美国招聘数据：管人岗位薪资比同经验 IC 高 16%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 03:13:12 北京时间 · <a href="https://monk.party/news/?id=e6df22da9162">原文</a></small></p>
+<p><strong>【人工智能】WSJ：AI 如何影响哈佛 Math 55（仅取得标题）</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 03:13:12 北京时间 · <a href="https://monk.party/news/?id=e192fd476aff">原文</a></small></p>
+<p><strong>【AI 应用】苹果推迟 Siri Recap 与 Live Rewind</strong><br />
+<small>The Verge · 2026-12-15 02:16:12 北京时间 · <a href="https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind">原文</a></small></p>
+<p><strong>【大模型】Hugging Face 公开模型破 300 万，开源权重落后约 8 个月</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 02:14:09 北京时间 · <a href="https://monk.party/news/?id=f41a806832c3">原文</a></small></p>
+<p><strong>【开源软件】Grad：把生产 trace 训成专用小模型的开源工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 02:14:09 北京时间 · <a href="https://monk.party/news/?id=a23d8ac84e77">原文</a></small></p>
+<p><strong>【制度与治理】保险是答案吗？Dean Ball 谈用独立评估为前沿 AI 智能体失控风险定价</strong><br />
+<small>OpenAI News · 2026-12-15 02:00:00 北京时间 · <a href="https://openai.com/index/is-insurance-the-answer">原文</a></small></p>
+<p><strong>【AI 产业】苹果 CEO John Ternus 称自己每天多次使用 AI，不只 Siri</strong><br />
+<small>The Verge · 2026-12-15 01:37:01 北京时间 · <a href="https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview">原文</a></small></p>
+<p><strong>【开源软件】OXIL：Mac 上 24 秒恢复 1M token 上下文</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 01:13:52 北京时间 · <a href="https://monk.party/news/?id=8fac39ee9477">原文</a></small></p>
+<p><strong>【软件工程】微软宣传 WinUI，主角却是苹果的应用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 01:13:52 北京时间 · <a href="https://monk.party/news/?id=1b5834bc1320">原文</a></small></p>
+<p><strong>【开源软件】TabRetake：改几行 JSON 就能重录 App 演示视频</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=f142e0ed76ae">原文</a></small></p>
+<p><strong>【开源软件】x2c：一个 C 超集，换范式不用换语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=bd9a9f45b0e3">原文</a></small></p>
+<p><strong>【开发工具】DevBeacon：从 Mac 刘海盯住 AI 编程助手</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=2eb016036be0">原文</a></small></p>
+<p><strong>【制度与治理】同班同岗不同价：算法正在拆解护理零工</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=64ce207dcb95">原文</a></small></p>
+<p><strong>【开源软件】GPUI Kit 1.0 发布，API 转入语义化版本</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=a482e3502e61">原文</a></small></p>
+<p><strong>【AI 应用】AgentJam：让 agent 互相发现、通信并付费</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=8fecc1485992">原文</a></small></p>
+<p><strong>【工程实践】用 TLA+ 给 Rails 的并发设计做形式化建模</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=a0812c896b4a">原文</a></small></p>
+<p><strong>【开源软件】Pomar：48ms 编译 5 万行的系统编程语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=53b1b3682669">原文</a></small></p>
+<p><strong>【软件工程】重新算一遍 WebAssembly 的账</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=d8878a9ad7c2">原文</a></small></p>
+<p><strong>【开源软件】HackiOS 团队称苹果无意对该项目采取法律行动</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 23:36:33 北京时间 · <a href="https://t.me/zaihuapd/45768">原文</a></small></p>
+<p><strong>【AI 产业】GPT-6.3 冲击波，又让这几个行业开始震颤了</strong><br />
+<small>极客公园-GeekPark · 2026-12-14 23:14:30 北京时间 · <a href="http://www.geekpark.net/news/375371">原文</a></small></p>
+<p><strong>【AI 产业】Stack Overflow CEO 回应：我们没死</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 23:13:04 北京时间 · <a href="https://monk.party/news/?id=4c7ba7f7d66a">原文</a></small></p>
+<p><strong>【软件工程】HCP Terraform 遭未授权访问停摆 4 天</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 23:13:04 北京时间 · <a href="https://monk.party/news/?id=270b7d44ddac">原文</a></small></p>
+<p><strong>【开源软件】SKILL.md 开源检查器，规则逐条引用官方文档</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 23:13:04 北京时间 · <a href="https://monk.party/news/?id=83b57e48f808">原文</a></small></p>
+<p><strong>【产业与科技发展】从《持械入宋》看 AI 影像这一年：AI 重构了生产，也在重构谁来生产</strong><br />
+<small>极客公园-GeekPark · 2026-12-14 23:10:10 北京时间 · <a href="http://www.geekpark.net/news/375370">原文</a></small></p>
+<p><strong>【AI 应用】CodeRabbit：一位设计师用 Codex 把想法做成软件</strong><br />
+<small>OpenAI News · 2026-12-14 08:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/coderabbit-design-production-codex">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 产业】Perplexity 以 350 亿美元估值融资，Nvidia 大额参投</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 05:12:17 北京时间 · <a href="https://monk.party/news/?id=1efe02627213">原文</a></small></p>
+<p><strong>【开源软件】MacBook 运动传感器能还原击键，准确率 87.9%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 05:12:17 北京时间 · <a href="https://monk.party/news/?id=a93e48f13411">原文</a></small></p>
+<p><strong>【开源软件】Emacs 32 新增 canvas 图像类型，图形能力有了新底座</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 05:12:17 北京时间 · <a href="https://monk.party/news/?id=b463d3ccad11">原文</a></small></p>
+<p><strong>【制度与治理】美国环保署即将关闭保存 30 年环境记录的网页档案（12 月 31 日）</strong><br />
+<small>The Verge · 2026-12-15 04:48:44 北京时间 · <a href="https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters">原文</a></small></p>
+<p><strong>【工程实践】我不再写代码的那一年：一篇 agentic 开发复盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 04:14:10 北京时间 · <a href="https://monk.party/news/?id=8b9dac063719">原文</a></small></p>
+<p><strong>【制度与治理】一个标签即将改变你的网购方式：FCC 要求 2027 年 6 月 1 日起网店展示无线电设备 FCC ID</strong><br />
+<small>The Verge · 2026-12-15 03:41:50 北京时间 · <a href="https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok">原文</a></small></p>
+<p><strong>【宏观与社会】美国招聘数据：管人岗位薪资比同经验 IC 高 16%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 03:13:12 北京时间 · <a href="https://monk.party/news/?id=e6df22da9162">原文</a></small></p>
+<p><strong>【人工智能】WSJ：AI 如何影响哈佛 Math 55（仅取得标题）</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 03:13:12 北京时间 · <a href="https://monk.party/news/?id=e192fd476aff">原文</a></small></p>
+<p><strong>【AI 应用】苹果推迟 Siri Recap 与 Live Rewind</strong><br />
+<small>The Verge · 2026-12-15 02:16:12 北京时间 · <a href="https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind">原文</a></small></p>
+<p><strong>【大模型】Hugging Face 公开模型破 300 万，开源权重落后约 8 个月</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 02:14:09 北京时间 · <a href="https://monk.party/news/?id=f41a806832c3">原文</a></small></p>
+<p><strong>【开源软件】Grad：把生产 trace 训成专用小模型的开源工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 02:14:09 北京时间 · <a href="https://monk.party/news/?id=a23d8ac84e77">原文</a></small></p>
+<p><strong>【制度与治理】保险是答案吗？Dean Ball 谈用独立评估为前沿 AI 智能体失控风险定价</strong><br />
+<small>OpenAI News · 2026-12-15 02:00:00 北京时间 · <a href="https://openai.com/index/is-insurance-the-answer">原文</a></small></p>
+<p><strong>【AI 产业】苹果 CEO John Ternus 称自己每天多次使用 AI，不只 Siri</strong><br />
+<small>The Verge · 2026-12-15 01:37:01 北京时间 · <a href="https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview">原文</a></small></p>
+<p><strong>【开源软件】OXIL：Mac 上 24 秒恢复 1M token 上下文</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 01:13:52 北京时间 · <a href="https://monk.party/news/?id=8fac39ee9477">原文</a></small></p>
+<p><strong>【软件工程】微软宣传 WinUI，主角却是苹果的应用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 01:13:52 北京时间 · <a href="https://monk.party/news/?id=1b5834bc1320">原文</a></small></p>
+<p><strong>【开源软件】TabRetake：改几行 JSON 就能重录 App 演示视频</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=f142e0ed76ae">原文</a></small></p>
+<p><strong>【开源软件】x2c：一个 C 超集，换范式不用换语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=bd9a9f45b0e3">原文</a></small></p>
+<p><strong>【开发工具】DevBeacon：从 Mac 刘海盯住 AI 编程助手</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=2eb016036be0">原文</a></small></p>
+<p><strong>【制度与治理】同班同岗不同价：算法正在拆解护理零工</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=64ce207dcb95">原文</a></small></p>
+<p><strong>【开源软件】GPUI Kit 1.0 发布，API 转入语义化版本</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=a482e3502e61">原文</a></small></p>
+<p><strong>【AI 应用】AgentJam：让 agent 互相发现、通信并付费</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=8fecc1485992">原文</a></small></p>
+<p><strong>【工程实践】用 TLA+ 给 Rails 的并发设计做形式化建模</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=a0812c896b4a">原文</a></small></p>
+<p><strong>【开源软件】Pomar：48ms 编译 5 万行的系统编程语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=53b1b3682669">原文</a></small></p>
+<p><strong>【软件工程】重新算一遍 WebAssembly 的账</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 00:13:34 北京时间 · <a href="https://monk.party/news/?id=d8878a9ad7c2">原文</a></small></p>
+<p><strong>【开源软件】HackiOS 团队称苹果无意对该项目采取法律行动</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 23:36:33 北京时间 · <a href="https://t.me/zaihuapd/45768">原文</a></small></p>
+<p><strong>【AI 产业】GPT-6.3 冲击波，又让这几个行业开始震颤了</strong><br />
+<small>极客公园-GeekPark · 2026-12-14 23:14:30 北京时间 · <a href="http://www.geekpark.net/news/375371">原文</a></small></p>
+<p><strong>【AI 产业】Stack Overflow CEO 回应：我们没死</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 23:13:04 北京时间 · <a href="https://monk.party/news/?id=4c7ba7f7d66a">原文</a></small></p>
+<p><strong>【软件工程】HCP Terraform 遭未授权访问停摆 4 天</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 23:13:04 北京时间 · <a href="https://monk.party/news/?id=270b7d44ddac">原文</a></small></p>
+<p><strong>【开源软件】SKILL.md 开源检查器，规则逐条引用官方文档</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 23:13:04 北京时间 · <a href="https://monk.party/news/?id=83b57e48f808">原文</a></small></p>
+<p><strong>【产业与科技发展】从《持械入宋》看 AI 影像这一年：AI 重构了生产，也在重构谁来生产</strong><br />
+<small>极客公园-GeekPark · 2026-12-14 23:10:10 北京时间 · <a href="http://www.geekpark.net/news/375370">原文</a></small></p>
+<p><strong>【AI 应用】CodeRabbit：一位设计师用 Codex 把想法做成软件</strong><br />
+<small>OpenAI News · 2026-12-14 08:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/coderabbit-design-production-codex">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
