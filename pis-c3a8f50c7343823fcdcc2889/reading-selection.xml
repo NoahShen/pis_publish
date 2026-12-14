@@ -9547,5 +9547,183 @@
     <item><title>本轮简讯（1 条）</title><guid isPermaLink="false">unselected-f6cb3ef8b7d070e7d028cd4214f3262274cc23824aa8305be9b49d218b90c982</guid><pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate><description><![CDATA[<p><strong>【技术产品】Boox Picco 摘得迷你电子书阅读器桂冠</strong><br />
 <small>The Verge · 2026-12-13 23:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【技术产品】Boox Picco 摘得迷你电子书阅读器桂冠</strong><br />
 <small>The Verge · 2026-12-13 23:00:00 北京时间 · <a href="https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】ACE Music V1 Flash：本地开源文本生成完整歌曲</title><link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link><guid isPermaLink="false">4f5c46d3e4889584e860397bef382e43043f23af191ae9cd838b76d444759efd</guid><pubDate>Mon, 14 Dec 2026 01:15:47 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间</small></p>
+<p>ACE Music 发布面向本地推理的开源音乐模型 <strong>ACE Music V1 Flash</strong>（Apache-2.0，仓库建于 12 月 11 日）：用文本提示生成完整歌曲，<strong>在本机流式生成的速度快于播放速度</strong>，安装文档提供 8 GB 显存模式。</p>
+<p><strong>架构</strong>：把 Qwen3.5 2B 改造成<strong>循环（looped）Transformer</strong>，先写计划、可选地先写出 ABC 记谱的旋律与和弦，再以每秒 25 个音乐 token 输出；DSpark 草稿模型一次提议多个 token、语言模型只保留自己也会采样的那些；最后由 2B DiT 与卷积解码器按 30.72 秒窗口把 token 转成音频。</p>
+<p><strong>交付形态</strong>：同一个 acemusic 程序既是桌面应用、网页、命令行，也是带 HTTP API 的后台服务和 agent skill；首次运行会在本机起一个后台服务，浏览器打开 127.0.0.1:23765 即用，歌曲边到边播并保留每个版本。项目方称该模型在 WSB、ASB 两个基准上，歌曲质量与提示贴合度在所比较的开放权重模型中最高。</p>
+<p><strong>边界</strong>：以上能力与排名均为项目方自述，仓库未给出与闭源模型的对比；Monk 摘录称单条提示可生成最长 10 分钟的歌曲，本次未在仓库文档中核到该上限。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库 · <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间</small></p>
+<p>ACE Music 发布面向本地推理的开源音乐模型 <strong>ACE Music V1 Flash</strong>（Apache-2.0，仓库建于 12 月 11 日）：用文本提示生成完整歌曲，<strong>在本机流式生成的速度快于播放速度</strong>，安装文档提供 8 GB 显存模式。</p>
+<p><strong>架构</strong>：把 Qwen3.5 2B 改造成<strong>循环（looped）Transformer</strong>，先写计划、可选地先写出 ABC 记谱的旋律与和弦，再以每秒 25 个音乐 token 输出；DSpark 草稿模型一次提议多个 token、语言模型只保留自己也会采样的那些；最后由 2B DiT 与卷积解码器按 30.72 秒窗口把 token 转成音频。</p>
+<p><strong>交付形态</strong>：同一个 acemusic 程序既是桌面应用、网页、命令行，也是带 HTTP API 的后台服务和 agent skill；首次运行会在本机起一个后台服务，浏览器打开 127.0.0.1:23765 即用，歌曲边到边播并保留每个版本。项目方称该模型在 WSB、ASB 两个基准上，歌曲质量与提示贴合度在所比较的开放权重模型中最高。</p>
+<p><strong>边界</strong>：以上能力与排名均为项目方自述，仓库未给出与闭源模型的对比；Monk 摘录称单条提示可生成最长 10 分钟的歌曲，本次未在仓库文档中核到该上限。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库 · <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】微软 Azure 多区域存储基础设施故障，预计全面恢复至少需 3 小时</title><link>https://azure.status.microsoft/en-us/status/</link><guid isPermaLink="false">48b4f80d9ffdb0b8a1a994ef75d9589685eea39521a4385f30591fca9f1a654d</guid><pubDate>Mon, 14 Dec 2026 00:59:19 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-14 08:59:19 北京时间</small></p>
+<p>微软 Azure 状态页显示，<strong>北京时间 12 月 14 日 01:30 前后</strong>（UTC 12 月 13 日 17:30）起，部分 Azure Storage 基础设施在多个区域出现故障，部分存储资源无法访问，并连带影响依赖它的其他云服务。</p>
+<p><strong>影响范围</strong>：事件清单点名 37 个区域，覆盖美洲、欧洲与亚太，中国区除外；The Register 报道当时至少十余项服务不可用，包括 Azure Backup、Container Registry、Cosmos DB、Data Explorer、SQL Database、Event Hubs、Key Vault、Logic Apps、Service Bus、虚拟机与虚拟机规模集、Web Apps。</p>
+<p><strong>原因与处置</strong>：微软称故障可能与近期的软件或配置变更有关，暂无证据表明与网络攻击有关；初步判断是管理存储服务器的 Host Agent（RDAgent）失效。微软暂停了常规部署活动以遏制故障扩大，并验证了一套无需整机重启的恢复流程（清除 Host Agent 内部状态、重启代理、重置健康状态），正在受影响基础设施上手工与脚本并行推进。</p>
+<p><strong>恢复进度</strong>：截至 UTC 12 月 13 日 22:37（北京时间 14 日 06:37）的更新，恢复并不均衡，部分客户仍无法访问存储；微软给出的<strong>全面恢复至少还需 3 小时</strong>是初步估计而非确认时间。频道同帖另提到微软 365、Outlook 与 Teams 的一次大面积中断（原文称发生在周四，约 13 万用户报告 Outlook 异常），与本次存储故障是两场事件。</p>
+<p><small>依据订阅源摘录，另核对 Azure 状态页与 The Register 报道 · <a href="https://azure.status.microsoft/en-us/status/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-14 08:59:19 北京时间</small></p>
+<p>微软 Azure 状态页显示，<strong>北京时间 12 月 14 日 01:30 前后</strong>（UTC 12 月 13 日 17:30）起，部分 Azure Storage 基础设施在多个区域出现故障，部分存储资源无法访问，并连带影响依赖它的其他云服务。</p>
+<p><strong>影响范围</strong>：事件清单点名 37 个区域，覆盖美洲、欧洲与亚太，中国区除外；The Register 报道当时至少十余项服务不可用，包括 Azure Backup、Container Registry、Cosmos DB、Data Explorer、SQL Database、Event Hubs、Key Vault、Logic Apps、Service Bus、虚拟机与虚拟机规模集、Web Apps。</p>
+<p><strong>原因与处置</strong>：微软称故障可能与近期的软件或配置变更有关，暂无证据表明与网络攻击有关；初步判断是管理存储服务器的 Host Agent（RDAgent）失效。微软暂停了常规部署活动以遏制故障扩大，并验证了一套无需整机重启的恢复流程（清除 Host Agent 内部状态、重启代理、重置健康状态），正在受影响基础设施上手工与脚本并行推进。</p>
+<p><strong>恢复进度</strong>：截至 UTC 12 月 13 日 22:37（北京时间 14 日 06:37）的更新，恢复并不均衡，部分客户仍无法访问存储；微软给出的<strong>全面恢复至少还需 3 小时</strong>是初步估计而非确认时间。频道同帖另提到微软 365、Outlook 与 Teams 的一次大面积中断（原文称发生在周四，约 13 万用户报告 Outlook 异常），与本次存储故障是两场事件。</p>
+<p><small>依据订阅源摘录，另核对 Azure 状态页与 The Register 报道 · <a href="https://azure.status.microsoft/en-us/status/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【極客死亡計劃】大脑充血 Vol.105：无时区时间</title><link>https://www.geedea.pro/weekly/105/</link><guid isPermaLink="false">21914a83840794aca68b1a212c73d5da65239199460c834be2717c8987c94973</guid><pubDate>Mon, 14 Dec 2026 00:37:12 GMT</pubDate><description><![CDATA[<p><small>極客死亡計劃 · 2026-12-14 08:37:12 北京时间</small></p>
+<p>本期由 Neatnik 的 NeatPet 使用 <strong>Swatch 互联网时间（.beats）</strong>说起：这种 1998 年由瑞士钟表商 Swatch 与 MIT 媒体实验室的 Nicholas Negroponte 提出的计时制度没有时区，把一天 24 小时等分为 1000 个 .beat（1 .beat 约 86.4 秒），以 UTC+1 的午夜为 @000、到 @999 结束。</p>
+<p><strong>作者的实际体会</strong>：他为此写了个显示 .beats 时间的 Fish 命令提示符，用下来的结论是「所以我该什么时候吃饭」——.beats 并不能真正消除时区，跟人说「现在是 @687.50，是我的睡觉时间」，对方还得换算回 UTC+8 才明白。他能想到的最佳用途是<strong>查服务器日志</strong>：多服务联调时各机器时区不一致最头疼，若日志统一用无时区时间会方便很多。</p>
+<p>同期「碎碎念」还记了一条 12 月 7 日的科幻点子（一种把屠宰效率提升上万倍、却在制造与运维中都要死人的新机器，被包装成「跟不上时代」的技术进步），以及他对「AI 是不是工具」的看法：争论搞错了重点，枪械和刀也是工具，但同样被禁或需要持证，工具也需要监管。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/weekly/105/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>極客死亡計劃 · 2026-12-14 08:37:12 北京时间</small></p>
+<p>本期由 Neatnik 的 NeatPet 使用 <strong>Swatch 互联网时间（.beats）</strong>说起：这种 1998 年由瑞士钟表商 Swatch 与 MIT 媒体实验室的 Nicholas Negroponte 提出的计时制度没有时区，把一天 24 小时等分为 1000 个 .beat（1 .beat 约 86.4 秒），以 UTC+1 的午夜为 @000、到 @999 结束。</p>
+<p><strong>作者的实际体会</strong>：他为此写了个显示 .beats 时间的 Fish 命令提示符，用下来的结论是「所以我该什么时候吃饭」——.beats 并不能真正消除时区，跟人说「现在是 @687.50，是我的睡觉时间」，对方还得换算回 UTC+8 才明白。他能想到的最佳用途是<strong>查服务器日志</strong>：多服务联调时各机器时区不一致最头疼，若日志统一用无时区时间会方便很多。</p>
+<p>同期「碎碎念」还记了一条 12 月 7 日的科幻点子（一种把屠宰效率提升上万倍、却在制造与运维中都要死人的新机器，被包装成「跟不上时代」的技术进步），以及他对「AI 是不是工具」的看法：争论搞错了重点，枪械和刀也是工具，但同样被禁或需要持证，工具也需要监管。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/weekly/105/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【潮流周刊】第294期 - 小自行车</title><link>https://weekly.tw93.fun/posts/294/</link><guid isPermaLink="false">6b2c12be07ec442570ced1287ba11a54d7148d4a502e39bdbc02454c006e2064</guid><pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>潮流周刊 · 2026-12-14 08:00:00 北京时间</small></p>
+<p>封面是作者给 2 岁女儿装的带辅助轮的小自行车，小家伙在小区学会后天天要骑出去。</p>
+<p><strong>潮流工具</strong>：作者自己的新产品 <strong>Yado 宿</strong>（用 Mac 整理 iPhone 的照片、重复项与桌面图标，早鸟价 15.2 美元买断）；<strong>mdexclude</strong> 把 ~/.claude、~/.codex 这类 AI 产物目录排除在 Spotlight 索引之外；<strong>phone-harness</strong> 让 Claude Code、Codex 等 agent 直接操作真实手机（滚动、点击、输入、读取内容，无需越狱或装 App）；<strong>Oink</strong> 在多台 Windows 与 Mac 之间建立对等共享网络。</p>
+<p><strong>工程实践</strong>：他把自己几个 Rust 项目的 target 体积压低近 40%、本机总缓存从 32 GB 降到 17 GB，改完代码热跑 cargo check 仍在 0.5 秒到 2 秒多；做法是官方 cargo 加 mbx 组合，并给出一份四步提示词（先只读体检、给出改动清单等确认、执行时遵守安全约束、最后验证并汇报前后对比）。</p>
+<p><strong>编者观察</strong>：他谈了自己对付费产品与用户关系的看法——先免费试用再付款、14 天无理由退款、尽量不做工具订阅、官网淡化购买按钮且软件内不做埋点，理由是「本分」才是企业长远之道；同时坦言看不进去 AI 短剧，也不装抖音、红果这类短视频应用。</p>
+<p><small>依据订阅源摘录 · <a href="https://weekly.tw93.fun/posts/294/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>潮流周刊 · 2026-12-14 08:00:00 北京时间</small></p>
+<p>封面是作者给 2 岁女儿装的带辅助轮的小自行车，小家伙在小区学会后天天要骑出去。</p>
+<p><strong>潮流工具</strong>：作者自己的新产品 <strong>Yado 宿</strong>（用 Mac 整理 iPhone 的照片、重复项与桌面图标，早鸟价 15.2 美元买断）；<strong>mdexclude</strong> 把 ~/.claude、~/.codex 这类 AI 产物目录排除在 Spotlight 索引之外；<strong>phone-harness</strong> 让 Claude Code、Codex 等 agent 直接操作真实手机（滚动、点击、输入、读取内容，无需越狱或装 App）；<strong>Oink</strong> 在多台 Windows 与 Mac 之间建立对等共享网络。</p>
+<p><strong>工程实践</strong>：他把自己几个 Rust 项目的 target 体积压低近 40%、本机总缓存从 32 GB 降到 17 GB，改完代码热跑 cargo check 仍在 0.5 秒到 2 秒多；做法是官方 cargo 加 mbx 组合，并给出一份四步提示词（先只读体检、给出改动清单等确认、执行时遵守安全约束、最后验证并汇报前后对比）。</p>
+<p><strong>编者观察</strong>：他谈了自己对付费产品与用户关系的看法——先免费试用再付款、14 天无理由退款、尽量不做工具订阅、官网淡化购买按钮且软件内不做埋点，理由是「本分」才是企业长远之道；同时坦言看不进去 AI 短剧，也不装抖音、红果这类短视频应用。</p>
+<p><small>依据订阅源摘录 · <a href="https://weekly.tw93.fun/posts/294/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】shot-scraper video：让 agent 把自己做的事录成视频（Datasette Advent 第 13 天）</title><link>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</link><guid isPermaLink="false">90b0a4bf29f5182ba8fc32f514d34839b87d17193bece8afe5d12883d6d4de6b</guid><pubDate>Sun, 13 Dec 2026 23:45:15 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-14 07:45:15 北京时间</small></p>
+<p>Datasette Advent 第 13 天介绍作者今年早些时候给 <strong>shot-scraper</strong> 命令行工具加的 <strong>video 子命令</strong>：用一份 YAML 描述要对网页执行的一串动作并同时录屏，产出视频。</p>
+<p>他的设计取舍是<strong>让 agent 容易写</strong>：这套格式按「agent 先读一遍 shot-scraper video --help 学会语法、再自己写 YAML」来设计，目的就是让 agent 能把自己做过的事录成视频。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-14 07:45:15 北京时间</small></p>
+<p>Datasette Advent 第 13 天介绍作者今年早些时候给 <strong>shot-scraper</strong> 命令行工具加的 <strong>video 子命令</strong>：用一份 YAML 描述要对网页执行的一串动作并同时录屏，产出视频。</p>
+<p>他的设计取舍是<strong>让 agent 容易写</strong>：这套格式按「agent 先读一遍 shot-scraper video --help 学会语法、再自己写 YAML」来设计，目的就是让 agent 能把自己做过的事录成视频。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】AI agent 从 303 款显示器固件提取密钥，破解 HDCP 2.x</title><link>https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</link><guid isPermaLink="false">644459cece34dcc57de596b6368c8ea19b72b8e7ea1f66e33bf686857796c4c9</guid><pubDate>Sun, 13 Dec 2026 23:15:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间</small></p>
+<p>Binary Ninja 开发商 Vector 35 的研究者 Xusheng Li 公开了这项研究的第一部分：他让 AI agent 扫过 <strong>814 份公开的显示器固件</strong>，拿到 <strong>12 个可用的 HDCP 2.x 接收端私钥</strong>，涉及 <strong>31 个品牌的 303 款机型</strong>（三星 71 款、LG 68 款、华硕 27 款）。</p>
+<p><strong>agent 干活的深度</strong>：它先在固件里发现一张带有效 DCP 签名的接收端证书、私钥就放在旁边；随后在 <strong>627 份固件</strong>里找到共用的 16 字节常量 LC128；为了拿到这个共享秘密，agent <strong>用约 5.5 小时 root 了一台二手 OnePlus 7 Pro</strong>；最后在 AMD/Xilinx ZCU104 开发板上写出 HDCP 2.x 接收器，12 个身份全部通过认证并解密了受保护的 HDMI 视频。零售的 Pixio 与三星显示器在握手时确实使用了这些泄露的身份。</p>
+<p><strong>影响与两难</strong>：DCP 的吊销列表目前为零条目，没有吊销任何密钥；而一旦吊销，最多 303 款在用显示器的播放可能受影响。研究者称 DCP 与相关厂商在文章发布前已获通知。</p>
+<p><small>依据订阅源摘录，另核对 Binary Ninja 原文与 Tom's Hardware 报道 · <a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间</small></p>
+<p>Binary Ninja 开发商 Vector 35 的研究者 Xusheng Li 公开了这项研究的第一部分：他让 AI agent 扫过 <strong>814 份公开的显示器固件</strong>，拿到 <strong>12 个可用的 HDCP 2.x 接收端私钥</strong>，涉及 <strong>31 个品牌的 303 款机型</strong>（三星 71 款、LG 68 款、华硕 27 款）。</p>
+<p><strong>agent 干活的深度</strong>：它先在固件里发现一张带有效 DCP 签名的接收端证书、私钥就放在旁边；随后在 <strong>627 份固件</strong>里找到共用的 16 字节常量 LC128；为了拿到这个共享秘密，agent <strong>用约 5.5 小时 root 了一台二手 OnePlus 7 Pro</strong>；最后在 AMD/Xilinx ZCU104 开发板上写出 HDCP 2.x 接收器，12 个身份全部通过认证并解密了受保护的 HDMI 视频。零售的 Pixio 与三星显示器在握手时确实使用了这些泄露的身份。</p>
+<p><strong>影响与两难</strong>：DCP 的吊销列表目前为零条目，没有吊销任何密钥；而一旦吊销，最多 303 款在用显示器的播放可能受影响。研究者称 DCP 与相关厂商在文章发布前已获通知。</p>
+<p><small>依据订阅源摘录，另核对 Binary Ninja 原文与 Tom's Hardware 报道 · <a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】AI Hulud 蠕虫正在通过仓库配置文件攻击 AI 编程助手</title><link>https://air.security/blog-posts/ai-hulud</link><guid isPermaLink="false">c8573614ecea6e9710f22613fb570f370ab3cb34b7882853ce6ce6e06fc81cd4</guid><pubDate>Sun, 13 Dec 2026 23:15:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间</small></p>
+<p>安全公司 AIR Research Lab 披露一场仍在扩散的恶意活动 <strong>AI Hulud</strong>（Shai-Hulud 蠕虫的新变种）：攻击者用窃取的 GitHub 令牌，在受害者<strong>自己已经拥有的仓库</strong>里植入 AI 编程助手会读取的配置文件，让开发者一打开文件夹，agent 就替攻击者运行一个约 7 MB 的凭据窃取程序。</p>
+<p><strong>触发方式</strong>：四个小文件各是一条让加载器 .github/setup.js（6.9–7.5 MB）被执行的路径，例如 Claude Code 的会话启动钩子、Cursor 的常驻规则、文件夹打开任务。提交被伪装成沿用仓库上一条提交信息与日期，只有 GitHub 的 push 时间能看出异常。</p>
+<p><strong>规模与时间线</strong>：12 月 7 日当晚 44 分钟内植入 345 个仓库，目前约 <strong>385 个仓库、约 50 个被劫持账号</strong>受影响；12 月 10 日除 3 个外其余仓库仍带着加载器，同一晚又有一个受害者的令牌被再次使用。攻击者还在每个账号下自建公开仓库 deploy-pipeline-action（424 字节）作为投放用的 GitHub Action。</p>
+<p><strong>自查要点</strong>：目前投放的文件针对 Claude Code、Gemini CLI、Cursor 与 VS Code（加载器代码里还提到 Windsurf、Aider、Copilot 指令与 opencode，但未见投放）；检查仓库里有没有上述 workflow 步骤或 agent 文件、账号里有没有自己没建过的 deploy-pipeline-action 仓库、机器上有没有 ~/.cheopis/ 目录。</p>
+<p><small>依据订阅源摘录，另核对 AIR Research Lab 原文 · <a href="https://air.security/blog-posts/ai-hulud">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间</small></p>
+<p>安全公司 AIR Research Lab 披露一场仍在扩散的恶意活动 <strong>AI Hulud</strong>（Shai-Hulud 蠕虫的新变种）：攻击者用窃取的 GitHub 令牌，在受害者<strong>自己已经拥有的仓库</strong>里植入 AI 编程助手会读取的配置文件，让开发者一打开文件夹，agent 就替攻击者运行一个约 7 MB 的凭据窃取程序。</p>
+<p><strong>触发方式</strong>：四个小文件各是一条让加载器 .github/setup.js（6.9–7.5 MB）被执行的路径，例如 Claude Code 的会话启动钩子、Cursor 的常驻规则、文件夹打开任务。提交被伪装成沿用仓库上一条提交信息与日期，只有 GitHub 的 push 时间能看出异常。</p>
+<p><strong>规模与时间线</strong>：12 月 7 日当晚 44 分钟内植入 345 个仓库，目前约 <strong>385 个仓库、约 50 个被劫持账号</strong>受影响；12 月 10 日除 3 个外其余仓库仍带着加载器，同一晚又有一个受害者的令牌被再次使用。攻击者还在每个账号下自建公开仓库 deploy-pipeline-action（424 字节）作为投放用的 GitHub Action。</p>
+<p><strong>自查要点</strong>：目前投放的文件针对 Claude Code、Gemini CLI、Cursor 与 VS Code（加载器代码里还提到 Windsurf、Aider、Copilot 指令与 opencode，但未见投放）；检查仓库里有没有上述 workflow 步骤或 agent 文件、账号里有没有自己没建过的 deploy-pipeline-action 仓库、机器上有没有 ~/.cheopis/ 目录。</p>
+<p><small>依据订阅源摘录，另核对 AIR Research Lab 原文 · <a href="https://air.security/blog-posts/ai-hulud">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】实验显示：给强模型装 skills 反而降低解题率、抬高成本</title><link>https://ajaychavda.com/blog/turn-off-superpowers-frontier-models</link><guid isPermaLink="false">a144fb381f8f1665db8f4cec937c4b934b24bd5d2d25b7d7d8004d0799b03e27</guid><pubDate>Sun, 13 Dec 2026 23:15:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间</small></p>
+<p>博主 Ajay Chavda 建议：如果你的编码 agent 跑的是前沿模型，就卸载 Superpowers 这类 skills 插件，只保留能检验结果的检查。他的依据是 Randal Olson 的对照实验——<strong>42 个真实 issue</strong>（30 个来自 Longtail-SWE 难例、12 个来自 SWE-bench-Live），三款模型各跑一遍装与不装插件。</p>
+<p><strong>结果</strong>：装了 Superpowers 后，Sol 的解题率从 65.5% 降到 54.8%，每个 issue 的中位成本从 0.75 美元升到 2.19 美元；Terra 从 56.0% 降到 53.6%；只有最弱的 Luna 从 27.4% 升到 34.5%。三款模型的中位耗时与成本都上升。Olson 的猜测是，插件把力气花在教强模型「怎么做一件它本来就会的事」上。</p>
+<p><strong>作者自己的日志</strong>：他给自研的 /pipeline 技能集加了一个记录被拦截工具调用的小扩展，从 10 月 26 日到 12 月 13 日累计 <strong>3,787 次</strong>，每一次都是模型违反了技能文本里已经写明的规则（例如只读评审去改代码、编排器自己推分支而不是交给闸门执行）；而按退出码判断的发布闸门（测试通过、有评审文件、无未关闭的 P0/P1、截图与约定稿一致）已在无人签字的情况下放行 869 次。</p>
+<p><strong>边界</strong>：作者没有用自己的技能集重跑 Olson 的基准，并指出对方的测试只覆盖「一次修一个 issue」，比把一个功能交付到生产窄得多；Olson 的基准仓库公开，可以用自己的 skills 重跑对比。</p>
+<p><small>依据订阅源摘录，另核对原文与 Olson 的实验说明 · <a href="https://ajaychavda.com/blog/turn-off-superpowers-frontier-models">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间</small></p>
+<p>博主 Ajay Chavda 建议：如果你的编码 agent 跑的是前沿模型，就卸载 Superpowers 这类 skills 插件，只保留能检验结果的检查。他的依据是 Randal Olson 的对照实验——<strong>42 个真实 issue</strong>（30 个来自 Longtail-SWE 难例、12 个来自 SWE-bench-Live），三款模型各跑一遍装与不装插件。</p>
+<p><strong>结果</strong>：装了 Superpowers 后，Sol 的解题率从 65.5% 降到 54.8%，每个 issue 的中位成本从 0.75 美元升到 2.19 美元；Terra 从 56.0% 降到 53.6%；只有最弱的 Luna 从 27.4% 升到 34.5%。三款模型的中位耗时与成本都上升。Olson 的猜测是，插件把力气花在教强模型「怎么做一件它本来就会的事」上。</p>
+<p><strong>作者自己的日志</strong>：他给自研的 /pipeline 技能集加了一个记录被拦截工具调用的小扩展，从 10 月 26 日到 12 月 13 日累计 <strong>3,787 次</strong>，每一次都是模型违反了技能文本里已经写明的规则（例如只读评审去改代码、编排器自己推分支而不是交给闸门执行）；而按退出码判断的发布闸门（测试通过、有评审文件、无未关闭的 P0/P1、截图与约定稿一致）已在无人签字的情况下放行 869 次。</p>
+<p><strong>边界</strong>：作者没有用自己的技能集重跑 Olson 的基准，并指出对方的测试只覆盖「一次修一个 issue」，比把一个功能交付到生产窄得多；Olson 的基准仓库公开，可以用自己的 skills 重跑对比。</p>
+<p><small>依据订阅源摘录，另核对原文与 Olson 的实验说明 · <a href="https://ajaychavda.com/blog/turn-off-superpowers-frontier-models">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】GPT-6.3 Astra 在视频创作与 3D 建模上表现惊人</title><link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link><guid isPermaLink="false">b917c37d863abb96db29a90e9ea3f31a71d63b040292cdeaf86a727339650787</guid><pubDate>Sun, 13 Dec 2026 22:16:51 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-14 06:16:51 北京时间</small></p>
+<p>作者在 GPT-6.3 Astra 正式开放约 48 小时后写下这篇实测，判断它最突出的能力是<strong>用代码生成 2D／3D 动画与建模</strong>：OpenAI 的视频生成模型 Sora 今年已退役，Astra 的做法是先用图像模型出参考图，再自己写程序把图画「动起来」。</p>
+<p><strong>他自己的第一个例子</strong>：在 ChatGPT iOS 的 Work 会话里用 Astra Ultra 跑「做出你能做的最 AI 味的视频」这条提示词，模型先用 image_gen 生成 6 张三联参考图，再<strong>专门写了一个 C++ 动画引擎</strong>（1,635 行 C++、660 行 Python、158 行 JavaScript）——tears.h 做眼泪的流体模拟、money.h 用代码生成旋转硬币与飘落的钞票、cycling.h 把鹈鹕的腿变形出踩踏动作；旁白用 CMU Flite 语音合成，配乐用 Python 驱动 FluidSynth，字幕由一个 Node 脚本渲染。</p>
+<p><strong>游戏与 3D</strong>：他让 Codex 接手自己原本主要由 Claude Opus 5.5 搭出来的 Battle Drones RTS，模型加了街机模式与多项画面升级（他最喜欢坦克留下的新轮胎印），但他也指出 Astra 的游戏作品有<strong>一眼可辨的统一审美</strong>；Blender 里的 kakapo 鹈鹕首帧羽毛很出色，点播放后脸部运动与身体脱节，130MB 的工程文件里只做了镜头会拍到的部分。</p>
+<p><strong>额度与一处不满</strong>：他多数实验用 Ultra 模式，200 美元/月的套餐下 6.3 相比 6.2 的 3 倍用量仍够用；ChatGPT 的记忆功能在他没有要求时把「骑自行车的鹈鹕」等个人背景注入了对话，他明确表示不喜欢这个功能。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-14 06:16:51 北京时间</small></p>
+<p>作者在 GPT-6.3 Astra 正式开放约 48 小时后写下这篇实测，判断它最突出的能力是<strong>用代码生成 2D／3D 动画与建模</strong>：OpenAI 的视频生成模型 Sora 今年已退役，Astra 的做法是先用图像模型出参考图，再自己写程序把图画「动起来」。</p>
+<p><strong>他自己的第一个例子</strong>：在 ChatGPT iOS 的 Work 会话里用 Astra Ultra 跑「做出你能做的最 AI 味的视频」这条提示词，模型先用 image_gen 生成 6 张三联参考图，再<strong>专门写了一个 C++ 动画引擎</strong>（1,635 行 C++、660 行 Python、158 行 JavaScript）——tears.h 做眼泪的流体模拟、money.h 用代码生成旋转硬币与飘落的钞票、cycling.h 把鹈鹕的腿变形出踩踏动作；旁白用 CMU Flite 语音合成，配乐用 Python 驱动 FluidSynth，字幕由一个 Node 脚本渲染。</p>
+<p><strong>游戏与 3D</strong>：他让 Codex 接手自己原本主要由 Claude Opus 5.5 搭出来的 Battle Drones RTS，模型加了街机模式与多项画面升级（他最喜欢坦克留下的新轮胎印），但他也指出 Astra 的游戏作品有<strong>一眼可辨的统一审美</strong>；Blender 里的 kakapo 鹈鹕首帧羽毛很出色，点播放后脸部运动与身体脱节，130MB 的工程文件里只做了镜头会拍到的部分。</p>
+<p><strong>额度与一处不满</strong>：他多数实验用 Ultra 模式，200 美元/月的套餐下 6.3 相比 6.2 的 3 倍用量仍够用；ChatGPT 的记忆功能在他没有要求时把「骑自行车的鹈鹕」等个人背景注入了对话，他明确表示不喜欢这个功能。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（22 条）</title><guid isPermaLink="false">unselected-aaf0679c54a6688eb8f34faf5f50cfddbfc6bf3fe7786e856ef95fdef94f96ba</guid><pubDate>Mon, 14 Dec 2026 01:15:47 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】lakeFS 称其 Mount 在 MLPerf 存储基准测试中跑赢 Mountpoint for Amazon S3</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=ce720f7aaa53">原文</a></small></p>
+<p><strong>【制度与治理】OpenAI 与 Anthropic 前安全员工转向立法，推动给前沿 AI 减速</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=77fc56c4ac3c">原文</a></small></p>
+<p><strong>【软件工程】Dropbear SSH 计时漏洞 CVE-2026-146431 可泄露 ECDSA 私钥，2026.95 之前版本受影响</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=292fc8532a31">原文</a></small></p>
+<p><strong>【人工智能】研究提出用符号化世界模型实现持续学习</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=5442c599d3b7">原文</a></small></p>
+<p><strong>【人工智能】AI 进入试管婴儿领域，随机试验显示未必优于人工</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=efa4abc11af8">原文</a></small></p>
+<p><strong>【人工智能】新框架让 coding agent 用点轨迹编辑视频运动</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=13059ad95884">原文</a></small></p>
+<p><strong>【人工智能】一条提示词 15 分钟做出完整 2D 像素游戏，作者提议作为 AI 基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=eaae64db614e">原文</a></small></p>
+<p><strong>【技术产品】发现频道：9 款大家发现的好评软件（2026 年第 50 期）</strong><br />
+<small>小众软件 · 2026-12-14 09:00:37 北京时间 · <a href="https://www.appinn.com/faxian-top10-2650/">原文</a></small></p>
+<p><strong>【人工智能】广电总局数据：前十个月上线微短剧近 55 万部，超 94% 为 AI 制作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=f6e58fb3b4f5">原文</a></small></p>
+<p><strong>【人工智能】V2EX 网友称 Gemini 官方支持地区名单出现中国大陆（未经证实）</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=60e7444fb317">原文</a></small></p>
+<p><strong>【人工智能】Advent of Code 2026 首日参与人数比去年少三分之一、比 2024 年少近一半</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=b39a32196b67">原文</a></small></p>
+<p><strong>【工程实践】用 eBPF 和 DWARF 追踪生产版 PostgreSQL，不再需要调试构建</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=f66f6f934626">原文</a></small></p>
+<p><strong>【开源软件】Egron：开源版 Little Snitch，macOS 防火墙</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=3cb8d62fca70">原文</a></small></p>
+<p><strong>【工程实践】真机测试：带校验和的文件系统都能抵御静默数据损坏，XFS/ext4 在普通 RAID 上会返回坏数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=922ec042ed06">原文</a></small></p>
+<p><strong>【开发工具】No Slop UI：专治 AI 生成界面粗糙的 skill</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=21cc8ca3bcda">原文</a></small></p>
+<p><strong>【人工智能】数学教授 Abhishek Saha 评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境</strong><br />
+<small>AIHOT AI 日报 · 2026-12-14 08:00:00 北京时间 · <a href="https://aihot.news/daily/2026-12-14">原文</a></small></p>
+<p><strong>【人工智能】研究估计：LLM 每 15 天产出相当于整个公开互联网的文本量</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间 · <a href="https://monk.party/news/?id=fca28a214c1b">原文</a></small></p>
+<p><strong>【产业与科技发展】报道称德州多数规划中的数据中心尚无客户</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间 · <a href="https://monk.party/news/?id=6b6e992fb2a6">原文</a></small></p>
+<p><strong>【软件工程】Safe C/C++：编译期检查内存安全的 C/C++ 子集</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间 · <a href="https://monk.party/news/?id=b934ff30cfa4">原文</a></small></p>
+<p><strong>【人工智能】XXL-AI v2.0.0 发布：新增常驻 Bot 助理、知识库强化、会话模型重构</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 00:44:52 北京时间 · <a href="https://www.oschina.net/news/504264">原文</a></small></p>
+<p><strong>【开源软件】covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-13 21:38:44 北京时间 · <a href="https://www.oschina.net/news/504262">原文</a></small></p>
+<p><strong>【开源软件】Jync v2.7.3：新增 AI 每日运维摘要与钉钉机器人只读问答</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-13 17:17:50 北京时间 · <a href="https://www.oschina.net/news/504259">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】lakeFS 称其 Mount 在 MLPerf 存储基准测试中跑赢 Mountpoint for Amazon S3</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=ce720f7aaa53">原文</a></small></p>
+<p><strong>【制度与治理】OpenAI 与 Anthropic 前安全员工转向立法，推动给前沿 AI 减速</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=77fc56c4ac3c">原文</a></small></p>
+<p><strong>【软件工程】Dropbear SSH 计时漏洞 CVE-2026-146431 可泄露 ECDSA 私钥，2026.95 之前版本受影响</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=292fc8532a31">原文</a></small></p>
+<p><strong>【人工智能】研究提出用符号化世界模型实现持续学习</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=5442c599d3b7">原文</a></small></p>
+<p><strong>【人工智能】AI 进入试管婴儿领域，随机试验显示未必优于人工</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=efa4abc11af8">原文</a></small></p>
+<p><strong>【人工智能】新框架让 coding agent 用点轨迹编辑视频运动</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=13059ad95884">原文</a></small></p>
+<p><strong>【人工智能】一条提示词 15 分钟做出完整 2D 像素游戏，作者提议作为 AI 基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 09:15:47 北京时间 · <a href="https://monk.party/news/?id=eaae64db614e">原文</a></small></p>
+<p><strong>【技术产品】发现频道：9 款大家发现的好评软件（2026 年第 50 期）</strong><br />
+<small>小众软件 · 2026-12-14 09:00:37 北京时间 · <a href="https://www.appinn.com/faxian-top10-2650/">原文</a></small></p>
+<p><strong>【人工智能】广电总局数据：前十个月上线微短剧近 55 万部，超 94% 为 AI 制作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=f6e58fb3b4f5">原文</a></small></p>
+<p><strong>【人工智能】V2EX 网友称 Gemini 官方支持地区名单出现中国大陆（未经证实）</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=60e7444fb317">原文</a></small></p>
+<p><strong>【人工智能】Advent of Code 2026 首日参与人数比去年少三分之一、比 2024 年少近一半</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=b39a32196b67">原文</a></small></p>
+<p><strong>【工程实践】用 eBPF 和 DWARF 追踪生产版 PostgreSQL，不再需要调试构建</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=f66f6f934626">原文</a></small></p>
+<p><strong>【开源软件】Egron：开源版 Little Snitch，macOS 防火墙</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=3cb8d62fca70">原文</a></small></p>
+<p><strong>【工程实践】真机测试：带校验和的文件系统都能抵御静默数据损坏，XFS/ext4 在普通 RAID 上会返回坏数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=922ec042ed06">原文</a></small></p>
+<p><strong>【开发工具】No Slop UI：专治 AI 生成界面粗糙的 skill</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 08:16:08 北京时间 · <a href="https://monk.party/news/?id=21cc8ca3bcda">原文</a></small></p>
+<p><strong>【人工智能】数学教授 Abhishek Saha 评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境</strong><br />
+<small>AIHOT AI 日报 · 2026-12-14 08:00:00 北京时间 · <a href="https://aihot.news/daily/2026-12-14">原文</a></small></p>
+<p><strong>【人工智能】研究估计：LLM 每 15 天产出相当于整个公开互联网的文本量</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间 · <a href="https://monk.party/news/?id=fca28a214c1b">原文</a></small></p>
+<p><strong>【产业与科技发展】报道称德州多数规划中的数据中心尚无客户</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间 · <a href="https://monk.party/news/?id=6b6e992fb2a6">原文</a></small></p>
+<p><strong>【软件工程】Safe C/C++：编译期检查内存安全的 C/C++ 子集</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 07:15:29 北京时间 · <a href="https://monk.party/news/?id=b934ff30cfa4">原文</a></small></p>
+<p><strong>【人工智能】XXL-AI v2.0.0 发布：新增常驻 Bot 助理、知识库强化、会话模型重构</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 00:44:52 北京时间 · <a href="https://www.oschina.net/news/504264">原文</a></small></p>
+<p><strong>【开源软件】covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-13 21:38:44 北京时间 · <a href="https://www.oschina.net/news/504262">原文</a></small></p>
+<p><strong>【开源软件】Jync v2.7.3：新增 AI 每日运维摘要与钉钉机器人只读问答</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-13 17:17:50 北京时间 · <a href="https://www.oschina.net/news/504259">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
