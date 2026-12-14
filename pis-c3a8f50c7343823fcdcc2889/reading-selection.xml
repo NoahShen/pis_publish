@@ -9946,5 +9946,206 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-14 10:14:00 北京时间 · <a href="https://monk.party/news/?id=bd53a3c1b9ae">原文</a></small></p>
 <p><strong>【技术产品】华为扩大基于 Android 16 的 EMUI 16 海外测试范围</strong><br />
 <small>在花🎗️科技圈 · 2026-12-14 10:01:40 北京时间 · <a href="https://t.me/zaihuapd/45751">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】豆包手机，没能扛过 2026</title><link>http://www.geekpark.net/news/375362</link><guid isPermaLink="false">2ad54baf0e4279fefa89dbc425fa7dd980968ad08f2651f3d1162bf4013feb81</guid><pubDate>Mon, 14 Dec 2026 09:48:36 GMT</pubDate><description><![CDATA[<p><small>极客公园-GeekPark · 2026-12-14 17:48:36 北京时间</small></p>
+<p>12 月 14 日，豆包手机助手团队发布公告，称「因功能调整」将于当晚 22 时下线系统级智能体服务（含图形界面智能体等功能），涉及努比亚 M153 与努比亚 NaviX Ultra 两款机型；这两款手机上的豆包 App 和语音助手仍可正常使用。公告只给了「因功能调整」五个字，没有说明原因，也没有给退换货方案。</p>
+<p>极客公园把这一年的收紧过程连起来看：2025 年 12 月 1 日搭载豆包手机助手技术预览版、售价 3499 元的工程样机努比亚 M153 发布，次日就有用户反映使用助手时微信被强制下线，12 月 3 日豆包下线了操作微信的功能，淘宝、中国农业银行、中国建设银行等应用随后也出现无法登录或无法支付的情况；12 月 5 日豆包公告要规范化调整刷分刷激励、金融类应用和游戏三类场景的 AI 操作能力。</p>
+<p>面向消费者售卖的努比亚 NaviX Ultra（9 月 16 日发布开卖，起售价 5999 元）也没能绕开：发布前两天豆包公布规则，允许第三方应用声明是否接受 AI 助手在自己的应用里自动操作；到 10 月 14 日公示的清单，已有超过 150 款应用拒绝豆包代替用户操作，微信、淘宝、美团都在其中。从开卖到功能下线一共 89 天。</p>
+<p>文章把阻力归到两笔账上。<strong>生意账</strong>：平台收入依赖用户亲自翻看广告位和推荐流，AI 替用户点屏会把平台变成只在后台接单、送货和履约的管道，而想坐上总入口位置的是竞争对手字节跳动。<strong>安全与风控账</strong>：靠识别屏幕画面、模拟人手点击干活的图形界面智能体，在应用后台的风控系统眼里与黑灰产外挂脚本很难区分，下错单或点错转账确认时该由谁负责也没有现成规矩。12 月 3 日微信安全中心刚发过一份针对外挂软件的公告，明确严禁「利用模拟按键、自动化脚本或私自构造通信协议的外挂程序操控微信」。</p>
+<p><small>依据订阅源摘录，另核对豆包公告与 IT之家、财新报道 · <a href="http://www.geekpark.net/news/375362">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>极客公园-GeekPark · 2026-12-14 17:48:36 北京时间</small></p>
+<p>12 月 14 日，豆包手机助手团队发布公告，称「因功能调整」将于当晚 22 时下线系统级智能体服务（含图形界面智能体等功能），涉及努比亚 M153 与努比亚 NaviX Ultra 两款机型；这两款手机上的豆包 App 和语音助手仍可正常使用。公告只给了「因功能调整」五个字，没有说明原因，也没有给退换货方案。</p>
+<p>极客公园把这一年的收紧过程连起来看：2025 年 12 月 1 日搭载豆包手机助手技术预览版、售价 3499 元的工程样机努比亚 M153 发布，次日就有用户反映使用助手时微信被强制下线，12 月 3 日豆包下线了操作微信的功能，淘宝、中国农业银行、中国建设银行等应用随后也出现无法登录或无法支付的情况；12 月 5 日豆包公告要规范化调整刷分刷激励、金融类应用和游戏三类场景的 AI 操作能力。</p>
+<p>面向消费者售卖的努比亚 NaviX Ultra（9 月 16 日发布开卖，起售价 5999 元）也没能绕开：发布前两天豆包公布规则，允许第三方应用声明是否接受 AI 助手在自己的应用里自动操作；到 10 月 14 日公示的清单，已有超过 150 款应用拒绝豆包代替用户操作，微信、淘宝、美团都在其中。从开卖到功能下线一共 89 天。</p>
+<p>文章把阻力归到两笔账上。<strong>生意账</strong>：平台收入依赖用户亲自翻看广告位和推荐流，AI 替用户点屏会把平台变成只在后台接单、送货和履约的管道，而想坐上总入口位置的是竞争对手字节跳动。<strong>安全与风控账</strong>：靠识别屏幕画面、模拟人手点击干活的图形界面智能体，在应用后台的风控系统眼里与黑灰产外挂脚本很难区分，下错单或点错转账确认时该由谁负责也没有现成规矩。12 月 3 日微信安全中心刚发过一份针对外挂软件的公告，明确严禁「利用模拟按键、自动化脚本或私自构造通信协议的外挂程序操控微信」。</p>
+<p><small>依据订阅源摘录，另核对豆包公告与 IT之家、财新报道 · <a href="http://www.geekpark.net/news/375362">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【宏观与社会】三部门宣布自 2027 年 1 月 1 日起将小汽车、摩托车等消费税改在零售环节征收</title><link>https://t.me/zaihuapd/45764</link><guid isPermaLink="false">a9a7103f216e88b7882535cc8855d128df9d9a3347aa8dafa2d3a45c3730522a</guid><pubDate>Mon, 14 Dec 2026 09:34:31 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-14 17:34:31 北京时间</small></p>
+<p>财政部、海关总署、税务总局 12 月 14 日发布《关于调整消费税征收环节等有关事项的公告》（2026 年第 31 号），自 2027 年 1 月 1 日起实施。</p>
+<p><strong>征收环节后移</strong>：小汽车、摩托车、游艇、贵重首饰及珠宝玉石的消费税由生产（进口）环节改在零售环节征收。零售是指把小汽车、摩托车、游艇销售给需依法办理注册登记的单位和个人，或把贵重首饰及珠宝玉石销售给经营主体以外的单位和个人；销售方为零售环节纳税人，消费者不需要办理消费税纳税申报。贵重首饰及珠宝玉石的子目（金银首饰、铂金首饰和钻石及钻石饰品、其他贵重首饰和珠宝玉石）同时取消，税率统一为 5%。</p>
+<p><strong>烟花爆竹</strong>：税目名称由「鞭炮、焰火」调整为「烟花爆竹」，在生产、委托加工、批发和进口环节征收，生产和进口环节税率 10%、批发环节税率 5%。公告还取消了木制一次性筷子税目。</p>
+<p><strong>衔接</strong>：公告实施前制造或进口的小汽车（超豪华小汽车除外）、摩托车、游艇、烟花爆竹，在零售或批发环节销售时不缴纳消费税；二手交易不征收消费税；贵重首饰及珠宝玉石另有过渡期，2027 年 3 月 1 日起零售、自用一律按调整后的征收环节和税率申报。</p>
+<p>公告原文见<a href="https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm">财政部税政司</a>。</p>
+<p><small>依据订阅源摘录，另核对财政部公告原文 · <a href="https://t.me/zaihuapd/45764">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-14 17:34:31 北京时间</small></p>
+<p>财政部、海关总署、税务总局 12 月 14 日发布《关于调整消费税征收环节等有关事项的公告》（2026 年第 31 号），自 2027 年 1 月 1 日起实施。</p>
+<p><strong>征收环节后移</strong>：小汽车、摩托车、游艇、贵重首饰及珠宝玉石的消费税由生产（进口）环节改在零售环节征收。零售是指把小汽车、摩托车、游艇销售给需依法办理注册登记的单位和个人，或把贵重首饰及珠宝玉石销售给经营主体以外的单位和个人；销售方为零售环节纳税人，消费者不需要办理消费税纳税申报。贵重首饰及珠宝玉石的子目（金银首饰、铂金首饰和钻石及钻石饰品、其他贵重首饰和珠宝玉石）同时取消，税率统一为 5%。</p>
+<p><strong>烟花爆竹</strong>：税目名称由「鞭炮、焰火」调整为「烟花爆竹」，在生产、委托加工、批发和进口环节征收，生产和进口环节税率 10%、批发环节税率 5%。公告还取消了木制一次性筷子税目。</p>
+<p><strong>衔接</strong>：公告实施前制造或进口的小汽车（超豪华小汽车除外）、摩托车、游艇、烟花爆竹，在零售或批发环节销售时不缴纳消费税；二手交易不征收消费税；贵重首饰及珠宝玉石另有过渡期，2027 年 3 月 1 日起零售、自用一律按调整后的征收环节和税率申报。</p>
+<p>公告原文见<a href="https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm">财政部税政司</a>。</p>
+<p><small>依据订阅源摘录，另核对财政部公告原文 · <a href="https://t.me/zaihuapd/45764">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【投资与金融】雷峰早报 12-14：黄峥拟套现 5.81 亿元，腾讯晋升据称无需答辩</title><link>https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html</link><guid isPermaLink="false">ca00584bee83e4baf3245156a5c8d65a9fd1ec67a4003628a1dc761c22973632</guid><pubDate>Mon, 14 Dec 2026 06:41:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-14 14:41:00 北京时间</small></p>
+<p><strong>黄峥减持意向</strong>：一份递交美国证券交易委员会（SEC）的 Form144 文件显示，黄峥关联持股主体 Walnut Street Investment, Ltd 于当地时间 12 月 11 日提交拟出售证券通知，计划通过花旗集团全球市场出售 95 万份拼多多美国存托股份（ADS），每份 ADS 代表 4 股 A 类普通股，对应约 380 万股。按 12 月 11 日拼多多最新收盘价 91.52 美元测算，这批 ADS 对应市值约 8694.4 万美元，折合人民币约 5.81 亿元。文件披露 Walnut Street Investment 为持股 10% 以上股东，本次拟出售股份对应 A 类普通股，系 2018 年 3 月 5 日拼多多向创始人发行的创始人股份。Form144 属于拟出售证券通知，申报只代表出售意向，不代表股份已实际成交。</p>
+<p><strong>腾讯晋升</strong>：市场消息称「腾讯未来晋升无论任何级别，都不再需要答辩」，媒体向腾讯官方求证，截至发稿暂无回应。报道称腾讯每年有一次薪资普调，结合绩效和职级综合评估调薪幅度，晋级成功的年份调薪幅度通常在 20%–50% 之间。</p>
+<p>同一期早报还报道三星电子会长李在镕的长女李元珠入职谷歌担任数据科学家、奥迪 A6L 终端价低至 26 万元、苹果首款产品 Apple-1 电脑将被拍卖等人事与消费市场消息。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-14 14:41:00 北京时间</small></p>
+<p><strong>黄峥减持意向</strong>：一份递交美国证券交易委员会（SEC）的 Form144 文件显示，黄峥关联持股主体 Walnut Street Investment, Ltd 于当地时间 12 月 11 日提交拟出售证券通知，计划通过花旗集团全球市场出售 95 万份拼多多美国存托股份（ADS），每份 ADS 代表 4 股 A 类普通股，对应约 380 万股。按 12 月 11 日拼多多最新收盘价 91.52 美元测算，这批 ADS 对应市值约 8694.4 万美元，折合人民币约 5.81 亿元。文件披露 Walnut Street Investment 为持股 10% 以上股东，本次拟出售股份对应 A 类普通股，系 2018 年 3 月 5 日拼多多向创始人发行的创始人股份。Form144 属于拟出售证券通知，申报只代表出售意向，不代表股份已实际成交。</p>
+<p><strong>腾讯晋升</strong>：市场消息称「腾讯未来晋升无论任何级别，都不再需要答辩」，媒体向腾讯官方求证，截至发稿暂无回应。报道称腾讯每年有一次薪资普调，结合绩效和职级综合评估调薪幅度，晋级成功的年份调薪幅度通常在 20%–50% 之间。</p>
+<p>同一期早报还报道三星电子会长李在镕的长女李元珠入职谷歌担任数据科学家、奥迪 A6L 终端价低至 26 万元、苹果首款产品 Apple-1 电脑将被拍卖等人事与消费市场消息。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】Kimi 将推出首款「Flash」级别模型，支持使用国产芯片进行推理</title><link>https://www.oschina.net/news/504285</link><guid isPermaLink="false">02aad37f2d70cc790a020a21387de780de97cf9603d80e870eecf9a8cd0b3104</guid><pubDate>Mon, 14 Dec 2026 06:37:58 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-14 14:37:58 北京时间</small></p>
+<p>据晚点 LatePost 12 月 10 日报道（开源中国 12 月 14 日转述），月之暗面（Kimi）近期将发布旗下首款 Flash 模型，目前已有体验版；多个独立信源称这款模型将能用国产芯片推理。月之暗面尚未正式发布，发布时间、参数规模与价格均未公布。</p>
+<p>报道给出的背景是成本与算力：Kimi 旗舰模型定价一直处于国内较高区间，大参数模型对显存性能、容量和连接能力要求高，而这正是国产芯片的相对短板；报道称 K3、K3.1 Pro 在中端芯片上运行效率偏低，推理主要依赖高端芯片。今年 8 月起 Kimi 内部已开始讨论调整模型架构、降低成本，目标是在速度和成本上对齐 DeepSeek 同类产品，同时尽可能保留 K3 的能力。</p>
+<p>国产芯片推理在国内已不是孤例：报道列举 DeepSeek 于 12 月 1 日开源 V4.1 Flash 在华为昇腾芯片上的推理代码，MiniMax 新一代旗舰 M4 在华为昇腾和平头哥真武上完成推理部署，智谱 GLM 5.3-Flash 通过中科海光算力集群提供服务。</p>
+<p><small>依据订阅源摘录，另核对晚点 LatePost 报道的多家转述 · <a href="https://www.oschina.net/news/504285">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-14 14:37:58 北京时间</small></p>
+<p>据晚点 LatePost 12 月 10 日报道（开源中国 12 月 14 日转述），月之暗面（Kimi）近期将发布旗下首款 Flash 模型，目前已有体验版；多个独立信源称这款模型将能用国产芯片推理。月之暗面尚未正式发布，发布时间、参数规模与价格均未公布。</p>
+<p>报道给出的背景是成本与算力：Kimi 旗舰模型定价一直处于国内较高区间，大参数模型对显存性能、容量和连接能力要求高，而这正是国产芯片的相对短板；报道称 K3、K3.1 Pro 在中端芯片上运行效率偏低，推理主要依赖高端芯片。今年 8 月起 Kimi 内部已开始讨论调整模型架构、降低成本，目标是在速度和成本上对齐 DeepSeek 同类产品，同时尽可能保留 K3 的能力。</p>
+<p>国产芯片推理在国内已不是孤例：报道列举 DeepSeek 于 12 月 1 日开源 V4.1 Flash 在华为昇腾芯片上的推理代码，MiniMax 新一代旗舰 M4 在华为昇腾和平头哥真武上完成推理部署，智谱 GLM 5.3-Flash 通过中科海光算力集群提供服务。</p>
+<p><small>依据订阅源摘录，另核对晚点 LatePost 报道的多家转述 · <a href="https://www.oschina.net/news/504285">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】港中文 MMLab 群英传之李怡康：技术人做投资，懂技术既是优势，也是盲区</title><link>https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html</link><guid isPermaLink="false">bfc1e1ede0d66f34fe98a21338d12eaf24693ecf36335900b2c31e4861291e8b</guid><pubDate>Mon, 14 Dec 2026 06:23:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-14 14:23:00 北京时间</small></p>
+<p>雷峰网左林右狸频道 2026 年 12 月起系统拜访「汤晓鸥和他的学生们」，这是第一篇。李怡康本科在清华读电子系并修经济学双学位，原本计划出国读金融，2014 年因汤晓鸥一通招生电话留在港中文 MMLab 读博，是组里第一个做视觉与语言融合研究的人。</p>
+<p>此后十年他几乎踩中每一轮 AI 热潮：2015 年在商汤闫俊杰团队优化检测算法，2018 年赴 Facebook Reality Labs 做图像生成；博士毕业后加入商汤，从自动驾驶测试切入，管过 L4 产品研发和无人小巴；2022 年加入 IDG 做一级市场投资，2024 年转向量化，2025 年加入上海创智学院任副教授并创立 DELTA Lab，研究大模型的能力边界，同时低调创办一家做 AI for X 的公司。</p>
+<p>他的几条判断：VC 的钱是隐含负债率很高的贷款，所以不急于大规模融资；通用能力要在积累足够 know-how 之后才会释放；在中国无论是创始人还是投资人，很少靠投中技术挣到了钱，所以一定要想清楚商业逻辑；创业要兜售现实，理想只用来筛选同行者。他也承认自己「本质上还是一个感性的人」，在管理人的复杂性上做得并不好。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-14 14:23:00 北京时间</small></p>
+<p>雷峰网左林右狸频道 2026 年 12 月起系统拜访「汤晓鸥和他的学生们」，这是第一篇。李怡康本科在清华读电子系并修经济学双学位，原本计划出国读金融，2014 年因汤晓鸥一通招生电话留在港中文 MMLab 读博，是组里第一个做视觉与语言融合研究的人。</p>
+<p>此后十年他几乎踩中每一轮 AI 热潮：2015 年在商汤闫俊杰团队优化检测算法，2018 年赴 Facebook Reality Labs 做图像生成；博士毕业后加入商汤，从自动驾驶测试切入，管过 L4 产品研发和无人小巴；2022 年加入 IDG 做一级市场投资，2024 年转向量化，2025 年加入上海创智学院任副教授并创立 DELTA Lab，研究大模型的能力边界，同时低调创办一家做 AI for X 的公司。</p>
+<p>他的几条判断：VC 的钱是隐含负债率很高的贷款，所以不急于大规模融资；通用能力要在积累足够 know-how 之后才会释放；在中国无论是创始人还是投资人，很少靠投中技术挣到了钱，所以一定要想清楚商业逻辑；创业要兜售现实，理想只用来筛选同行者。他也承认自己「本质上还是一个感性的人」，在管理人的复杂性上做得并不好。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开发工具】虚幻引擎 5.9 发布，将 AI Agent 接进编辑器的工具层</title><link>https://www.oschina.net/news/504284/unreal-engine-5-9-is-now-available</link><guid isPermaLink="false">dc080d9179f6c81c21e1d746da8c5b483c0a0bc2126426f352f46cfa97931e8c</guid><pubDate>Mon, 14 Dec 2026 06:20:01 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-14 14:20:01 北京时间</small></p>
+<p>Epic 发布虚幻引擎 5.9（开源中国报道为 12 月 10 日发布），官方对这一版的定位是把更多工作流搬进编辑器内部，重点是 Unreal MCP、编辑器内扩展的 Python 脚本和用 Unreal Canvas 做资产生成。</p>
+<p><strong>Unreal MCP</strong> 是实验性功能，这一版随编辑器自动启动，重启后智能体会话仍保持连接；接入的智能体可以查看视口截图、渲染场景、做性能剖析、调试和测试玩法、搭建关卡。新增的生产工具集覆盖源码管理、World Partition 与 Data Layers 的世界搭建、Game Features、输入、导航、MetaSounds、纹理图、媒体和编辑器自身的数据存储；PerfToolset 插件把 CPU 周期统计和 GPU 分析器暴露给 MCP，并把遥测映射回项目自己的资产。</p>
+<p>编辑器还新增 <strong>Doodle</strong> 草图模式，可以在视口上用鼠标或手写笔画记号，供协作者和 AI 智能体参考；Unreal Assistant 可通过 Agent Client Protocol 连接外部智能体（默认关闭，在编辑器偏好设置里开启）；扩展后的 Python 脚本功能，AI 智能体可以调用同样的函数。</p>
+<p>官方发布说明见<a href="https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes">Unreal Engine 5.9 Release Notes</a>。</p>
+<p><small>依据订阅源摘录，另核对 Epic 官方发布说明 · <a href="https://www.oschina.net/news/504284/unreal-engine-5-9-is-now-available">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-14 14:20:01 北京时间</small></p>
+<p>Epic 发布虚幻引擎 5.9（开源中国报道为 12 月 10 日发布），官方对这一版的定位是把更多工作流搬进编辑器内部，重点是 Unreal MCP、编辑器内扩展的 Python 脚本和用 Unreal Canvas 做资产生成。</p>
+<p><strong>Unreal MCP</strong> 是实验性功能，这一版随编辑器自动启动，重启后智能体会话仍保持连接；接入的智能体可以查看视口截图、渲染场景、做性能剖析、调试和测试玩法、搭建关卡。新增的生产工具集覆盖源码管理、World Partition 与 Data Layers 的世界搭建、Game Features、输入、导航、MetaSounds、纹理图、媒体和编辑器自身的数据存储；PerfToolset 插件把 CPU 周期统计和 GPU 分析器暴露给 MCP，并把遥测映射回项目自己的资产。</p>
+<p>编辑器还新增 <strong>Doodle</strong> 草图模式，可以在视口上用鼠标或手写笔画记号，供协作者和 AI 智能体参考；Unreal Assistant 可通过 Agent Client Protocol 连接外部智能体（默认关闭，在编辑器偏好设置里开启）；扩展后的 Python 脚本功能，AI 智能体可以调用同样的函数。</p>
+<p>官方发布说明见<a href="https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes">Unreal Engine 5.9 Release Notes</a>。</p>
+<p><small>依据订阅源摘录，另核对 Epic 官方发布说明 · <a href="https://www.oschina.net/news/504284/unreal-engine-5-9-is-now-available">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（35 条）</title><guid isPermaLink="false">unselected-b5f4c9e2c407446898b00c5893f23ee11f3a52b90b23d36376cecf0e54843d2a</guid><pubDate>Mon, 14 Dec 2026 09:14:08 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】Planopolis：从平面布局生成 3D 城市网格</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=d672259a1c1d">原文</a></small></p>
+<p><strong>【开源软件】Rust 需要去中心化：作者呼吁拆解单体架构</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=88d2f0568a25">原文</a></small></p>
+<p><strong>【开源软件】Just Dashboard 单机自托管面板</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=3d49578ba74a">原文</a></small></p>
+<p><strong>【工程实践】比 realloc 更好的内存扩容方式</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=f325630bec02">原文</a></small></p>
+<p><strong>【产业与科技发展】「NDA 时代结束」：科技公司在压力下收缩</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=9c57d599ce98">原文</a></small></p>
+<p><strong>【思想与认知】「老互联网」指什么，为何被怀念</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=cfd786e92137">原文</a></small></p>
+<p><strong>【软件工程】123 云盘澄清 PC 端 3.3.3 版系非官方包，已报警并强制升级至 3.3.4 版</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 17:10:51 北京时间 · <a href="https://t.me/zaihuapd/45763">原文</a></small></p>
+<p><strong>【大模型】OpenAI 正在公开征集相关案例以让 GPT 的常识与用户意图理解能力超越人类</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 16:24:31 北京时间 · <a href="https://t.me/zaihuapd/45762">原文</a></small></p>
+<p><strong>【AI 应用】Filament：朋友与 Agent 的免费群聊</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=2b11db37ec78">原文</a></small></p>
+<p><strong>【AI 应用】Enio：本地 AI Agent 在电脑上执行任务</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=16edeebbddec">原文</a></small></p>
+<p><strong>【产业与科技发展】硬件成本翻三倍，Wikimedia 预算承压</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=4092fe9168d3">原文</a></small></p>
+<p><strong>【大模型】PixVerse V7：快速精准的 AI 视频模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=62ea8e89ca28">原文</a></small></p>
+<p><strong>【技术产品】Searchlight：统一搜 Mac 文件与 AI 对话</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=a977dfbbbe96">原文</a></small></p>
+<p><strong>【开发工具】Antigravity v2.39.0 支持 Fork</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=d4ba6cb33dde">原文</a></small></p>
+<p><strong>【家庭与生活】可穿戴健康建议背后：传感器与算法叙事之争</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=f7bc131bccf7">原文</a></small></p>
+<p><strong>【AI 应用】Oey! AI 会议笔记与一句话日记</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=9ff8582a0a76">原文</a></small></p>
+<p><strong>【AI 应用】Doc2Doodle：把文档几分钟做成 AI 解说视频</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=6df31be25c4c">原文</a></small></p>
+<p><strong>【AI 应用】语音指挥 Codex，用 100 美元做 144km² 家乡游戏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=f6b56b6d7f0c">原文</a></small></p>
+<p><strong>【开发工具】TortillaGit：把 TortoiseGit 体验带到 Linux 的原生 Git 客户端</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=92f74ca2c86c">原文</a></small></p>
+<p><strong>【开源软件】GCPU：把操作系统搬进一张 CUDA graph，CPU 归零</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=61bd04cba34f">原文</a></small></p>
+<p><strong>【产业与科技发展】Karman 融资 3.2 亿美元做数据中心冷却</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=5263ad0c38bb">原文</a></small></p>
+<p><strong>【开发工具】Hacker News Power Tools：给 HN 装上暗色主题、AI 摘要和快捷键</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=b9789c552a0a">原文</a></small></p>
+<p><strong>【思想与认知】数学里有两种定理，却从没人向学生讲清这个区别</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=283cfc25cce1">原文</a></small></p>
+<p><strong>【思想与认知】两种快乐：如何获得更持久的那一种</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=9e5e6efba879">原文</a></small></p>
+<p><strong>【AI 产业】Google 或暂停与 Mercor 合作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=534a152f98bc">原文</a></small></p>
+<p><strong>【开发工具】phimint：Rust 写的终端 AI 编程 agent — v0.17.0 发布：没装 Python 也能跑代码、工具面按场景选、上下文轮转自动化</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 14:47:08 北京时间 · <a href="https://www.oschina.net/news/504286">原文</a></small></p>
+<p><strong>【AI 产业】从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统</strong><br />
+<small>雷锋网 · 2026-12-14 14:41:00 北京时间 · <a href="https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html">原文</a></small></p>
+<p><strong>【工程实践】给 Macintosh SE 写的纯 SSH 操作系统，能跑 Claude Code</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=126b5d273686">原文</a></small></p>
+<p><strong>【人工智能】Left to Solve：把癌症演化等开放问题交给 AI agent 攻关</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=59c017831bb1">原文</a></small></p>
+<p><strong>【软件工程】Postgres 19：JIT 默认配置反复摇摆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=9ecf2df7ee92">原文</a></small></p>
+<p><strong>【工程实践】1994 年在 90MHz 奔腾上实现 30FPS 照片级 VR</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=1e1e90cba2d3">原文</a></small></p>
+<p><strong>【开发工具】Mirror Hub：用手机远程操控真机/模拟器验收 App</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=c21fc37a1ec2">原文</a></small></p>
+<p><strong>【工程实践】GradScaler 的坑：被过滤的 NaN 梯度如何变成 NaN 权重</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=90cb1776f1bc">原文</a></small></p>
+<p><strong>【AI 产业】独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎</strong><br />
+<small>雷锋网 · 2026-12-14 12:35:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html">原文</a></small></p>
+<p><strong>【AI 产业】物理 AI 从加速走向兑现，德勤的关键词是「可复制性」</strong><br />
+<small>雷锋网 · 2026-12-14 12:04:00 北京时间 · <a href="https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】Planopolis：从平面布局生成 3D 城市网格</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=d672259a1c1d">原文</a></small></p>
+<p><strong>【开源软件】Rust 需要去中心化：作者呼吁拆解单体架构</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=88d2f0568a25">原文</a></small></p>
+<p><strong>【开源软件】Just Dashboard 单机自托管面板</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=3d49578ba74a">原文</a></small></p>
+<p><strong>【工程实践】比 realloc 更好的内存扩容方式</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=f325630bec02">原文</a></small></p>
+<p><strong>【产业与科技发展】「NDA 时代结束」：科技公司在压力下收缩</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=9c57d599ce98">原文</a></small></p>
+<p><strong>【思想与认知】「老互联网」指什么，为何被怀念</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 17:14:08 北京时间 · <a href="https://monk.party/news/?id=cfd786e92137">原文</a></small></p>
+<p><strong>【软件工程】123 云盘澄清 PC 端 3.3.3 版系非官方包，已报警并强制升级至 3.3.4 版</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 17:10:51 北京时间 · <a href="https://t.me/zaihuapd/45763">原文</a></small></p>
+<p><strong>【大模型】OpenAI 正在公开征集相关案例以让 GPT 的常识与用户意图理解能力超越人类</strong><br />
+<small>在花🎗️科技圈 · 2026-12-14 16:24:31 北京时间 · <a href="https://t.me/zaihuapd/45762">原文</a></small></p>
+<p><strong>【AI 应用】Filament：朋友与 Agent 的免费群聊</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=2b11db37ec78">原文</a></small></p>
+<p><strong>【AI 应用】Enio：本地 AI Agent 在电脑上执行任务</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=16edeebbddec">原文</a></small></p>
+<p><strong>【产业与科技发展】硬件成本翻三倍，Wikimedia 预算承压</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=4092fe9168d3">原文</a></small></p>
+<p><strong>【大模型】PixVerse V7：快速精准的 AI 视频模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=62ea8e89ca28">原文</a></small></p>
+<p><strong>【技术产品】Searchlight：统一搜 Mac 文件与 AI 对话</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=a977dfbbbe96">原文</a></small></p>
+<p><strong>【开发工具】Antigravity v2.39.0 支持 Fork</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=d4ba6cb33dde">原文</a></small></p>
+<p><strong>【家庭与生活】可穿戴健康建议背后：传感器与算法叙事之争</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=f7bc131bccf7">原文</a></small></p>
+<p><strong>【AI 应用】Oey! AI 会议笔记与一句话日记</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=9ff8582a0a76">原文</a></small></p>
+<p><strong>【AI 应用】Doc2Doodle：把文档几分钟做成 AI 解说视频</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=6df31be25c4c">原文</a></small></p>
+<p><strong>【AI 应用】语音指挥 Codex，用 100 美元做 144km² 家乡游戏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 16:12:44 北京时间 · <a href="https://monk.party/news/?id=f6b56b6d7f0c">原文</a></small></p>
+<p><strong>【开发工具】TortillaGit：把 TortoiseGit 体验带到 Linux 的原生 Git 客户端</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=92f74ca2c86c">原文</a></small></p>
+<p><strong>【开源软件】GCPU：把操作系统搬进一张 CUDA graph，CPU 归零</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=61bd04cba34f">原文</a></small></p>
+<p><strong>【产业与科技发展】Karman 融资 3.2 亿美元做数据中心冷却</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=5263ad0c38bb">原文</a></small></p>
+<p><strong>【开发工具】Hacker News Power Tools：给 HN 装上暗色主题、AI 摘要和快捷键</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=b9789c552a0a">原文</a></small></p>
+<p><strong>【思想与认知】数学里有两种定理，却从没人向学生讲清这个区别</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=283cfc25cce1">原文</a></small></p>
+<p><strong>【思想与认知】两种快乐：如何获得更持久的那一种</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=9e5e6efba879">原文</a></small></p>
+<p><strong>【AI 产业】Google 或暂停与 Mercor 合作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 15:12:58 北京时间 · <a href="https://monk.party/news/?id=534a152f98bc">原文</a></small></p>
+<p><strong>【开发工具】phimint：Rust 写的终端 AI 编程 agent — v0.17.0 发布：没装 Python 也能跑代码、工具面按场景选、上下文轮转自动化</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 14:47:08 北京时间 · <a href="https://www.oschina.net/news/504286">原文</a></small></p>
+<p><strong>【AI 产业】从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统</strong><br />
+<small>雷锋网 · 2026-12-14 14:41:00 北京时间 · <a href="https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html">原文</a></small></p>
+<p><strong>【工程实践】给 Macintosh SE 写的纯 SSH 操作系统，能跑 Claude Code</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=126b5d273686">原文</a></small></p>
+<p><strong>【人工智能】Left to Solve：把癌症演化等开放问题交给 AI agent 攻关</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=59c017831bb1">原文</a></small></p>
+<p><strong>【软件工程】Postgres 19：JIT 默认配置反复摇摆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=9ecf2df7ee92">原文</a></small></p>
+<p><strong>【工程实践】1994 年在 90MHz 奔腾上实现 30FPS 照片级 VR</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=1e1e90cba2d3">原文</a></small></p>
+<p><strong>【开发工具】Mirror Hub：用手机远程操控真机/模拟器验收 App</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=c21fc37a1ec2">原文</a></small></p>
+<p><strong>【工程实践】GradScaler 的坑：被过滤的 NaN 梯度如何变成 NaN 权重</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-14 14:14:17 北京时间 · <a href="https://monk.party/news/?id=90cb1776f1bc">原文</a></small></p>
+<p><strong>【AI 产业】独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎</strong><br />
+<small>雷锋网 · 2026-12-14 12:35:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html">原文</a></small></p>
+<p><strong>【AI 产业】物理 AI 从加速走向兑现，德勤的关键词是「可复制性」</strong><br />
+<small>雷锋网 · 2026-12-14 12:04:00 北京时间 · <a href="https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
