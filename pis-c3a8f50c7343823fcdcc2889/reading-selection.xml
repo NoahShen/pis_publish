@@ -10940,5 +10940,178 @@
 <small>理想生活实验室 · 2026-12-15 13:39:44 北京时间 · <a href="http://www.toodaylab.com/84329">原文</a></small></p>
 <p><strong>【产业与科技发展】2026 To B观察：AI工作平台会取代企业软件吗？</strong><br />
 <small>雷锋网 · 2026-12-15 13:24:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】维基媒体 2025 年人类页面访问量下降约 8%，自动化抓取让多媒体带宽涨 50%</title><link>https://t.me/weekly_books/2658</link><guid isPermaLink="false">d1ead3d4ca4d8f21557fddd92ec148b8b0afe9788de3fb5421a1f0f1ea6ed8cf</guid><pubDate>Tue, 15 Dec 2026 12:14:22 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-12-15 20:14:22 北京时间</small></p>
+<p>作者从维基媒体基金会披露的数据出发：2025 年人类页面访问量下降约 8%，而自动化数据抓取推动多媒体下载带宽增长了 50%。</p>
+<p><strong>同类信号</strong>：Stack Overflow 正面临人类访问需求下降；Shopify 12 月初披露涉及 AI 的订单数量同比增长 560%；Fedora 开源代码仓库受到大量 AI 爬虫访问，甚至不得不部署专门的反爬虫系统。作者自己的 Monk 服务也呈现同样特征——用户未必每天打开网站，但他们的 Codex、Claude Code、Antigravity 等 Agent 在持续调用；此前有单个用户一天消耗约两亿 Token 用于 OCR 数据处理。</p>
+<p><strong>作者的判断</strong>：Agent 才是用户，人类是授权者和买单者。人类只需完成一次购买、授权和配置，剩下的服务发现、接口调用、任务执行乃至故障排查，都可以逐渐交给 Agent。</p>
+<p><strong>他给出的做法</strong>：做产品要同时考虑 Agent 如何发现、理解、接入、调用，以及出问题如何自行解决——有没有完善的 API、机器可读的文档、是否支持 MCP、能否被封装成 Skill、能否在无人干预的情况下完成整个业务流程。衡量指标也从 DAU、MAU、停留时长和转化率，转向 API 调用量、Token 消耗量、任务完成率，以及有多少 Agent 把服务纳入了自己的工作流。</p>
+<p><strong>阅读边界</strong>：“过去二十年建的是供人类阅读的互联网，接下来二十年要建供机器使用的互联网”是作者的判断；文末附有作者自家服务的价格信息，属推广内容，不计入事实。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2658">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-12-15 20:14:22 北京时间</small></p>
+<p>作者从维基媒体基金会披露的数据出发：2025 年人类页面访问量下降约 8%，而自动化数据抓取推动多媒体下载带宽增长了 50%。</p>
+<p><strong>同类信号</strong>：Stack Overflow 正面临人类访问需求下降；Shopify 12 月初披露涉及 AI 的订单数量同比增长 560%；Fedora 开源代码仓库受到大量 AI 爬虫访问，甚至不得不部署专门的反爬虫系统。作者自己的 Monk 服务也呈现同样特征——用户未必每天打开网站，但他们的 Codex、Claude Code、Antigravity 等 Agent 在持续调用；此前有单个用户一天消耗约两亿 Token 用于 OCR 数据处理。</p>
+<p><strong>作者的判断</strong>：Agent 才是用户，人类是授权者和买单者。人类只需完成一次购买、授权和配置，剩下的服务发现、接口调用、任务执行乃至故障排查，都可以逐渐交给 Agent。</p>
+<p><strong>他给出的做法</strong>：做产品要同时考虑 Agent 如何发现、理解、接入、调用，以及出问题如何自行解决——有没有完善的 API、机器可读的文档、是否支持 MCP、能否被封装成 Skill、能否在无人干预的情况下完成整个业务流程。衡量指标也从 DAU、MAU、停留时长和转化率，转向 API 调用量、Token 消耗量、任务完成率，以及有多少 Agent 把服务纳入了自己的工作流。</p>
+<p><strong>阅读边界</strong>：“过去二十年建的是供人类阅读的互联网，接下来二十年要建供机器使用的互联网”是作者的判断；文末附有作者自家服务的价格信息，属推广内容，不计入事实。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2658">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】转发 #SiriLLM：iOS 27.3 国行 AI Siri 可改用自己的大模型</title><link>https://github.com/githubdulong/Script/tree/master/BabyBackup/siri-llm</link><guid isPermaLink="false">96c8b7f0ce7aeadbaf2e483f00479347bcc9ffe035533625ea4d525d604d4264</guid><pubDate>Tue, 15 Dec 2026 12:06:37 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-15 20:06:37 北京时间</small></p>
+<p>频道转发一条 #SiriLLM 帖：iOS 27.3 国行 AI Siri 可以不走千问，改用自己的大模型。脚本在手机本地运行，不需要服务器。</p>
+<p><strong>接管范围</strong>：通用问答、画图、写作工具的“撰写”和视觉智能四项，每项可单独开关，关掉的仍交给千问。</p>
+<p><strong>支持的模型</strong>：Grok、Claude、GPT、Gemini、DeepSeek，以及 OpenAI 兼容和 Claude 格式的中转，还能添加自定义服务商。</p>
+<p><strong>打开方法</strong>：装好并开启 MITM 后，打开 iOS 设置 → 千问 → 反馈与申诉，浏览器会直接打开设置面板，模型、密钥、提示词和每一项开关都在里面改；Surge 和 Loon 也可以在模块／插件参数里填。Surge、Loon、Quantumult X、Stash 通用。</p>
+<p><strong>验证范围（仓库自述）</strong>：真机验证过 Surge 和 Loon 的文字回答与 Loon 的设置面板；画图、撰写、视觉智能、账号名以及 Quantumult X、Stash 没有在真机上用过，依据抓包、官方文档和自动测试编写。项目声明仅供学习交流、与千问及其关联公司无关，使用后果由使用者自负，MIT 许可。</p>
+<p><strong>阅读边界</strong>：这是通过 MITM 改写系统请求的第三方脚本，需要信任并安装证书，会接触你的模型密钥与对话内容，是否使用自行判断。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库说明（githubdulong/Script 的 BabyBackup/siri-llm 目录） · <a href="https://github.com/githubdulong/Script/tree/master/BabyBackup/siri-llm">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-15 20:06:37 北京时间</small></p>
+<p>频道转发一条 #SiriLLM 帖：iOS 27.3 国行 AI Siri 可以不走千问，改用自己的大模型。脚本在手机本地运行，不需要服务器。</p>
+<p><strong>接管范围</strong>：通用问答、画图、写作工具的“撰写”和视觉智能四项，每项可单独开关，关掉的仍交给千问。</p>
+<p><strong>支持的模型</strong>：Grok、Claude、GPT、Gemini、DeepSeek，以及 OpenAI 兼容和 Claude 格式的中转，还能添加自定义服务商。</p>
+<p><strong>打开方法</strong>：装好并开启 MITM 后，打开 iOS 设置 → 千问 → 反馈与申诉，浏览器会直接打开设置面板，模型、密钥、提示词和每一项开关都在里面改；Surge 和 Loon 也可以在模块／插件参数里填。Surge、Loon、Quantumult X、Stash 通用。</p>
+<p><strong>验证范围（仓库自述）</strong>：真机验证过 Surge 和 Loon 的文字回答与 Loon 的设置面板；画图、撰写、视觉智能、账号名以及 Quantumult X、Stash 没有在真机上用过，依据抓包、官方文档和自动测试编写。项目声明仅供学习交流、与千问及其关联公司无关，使用后果由使用者自负，MIT 许可。</p>
+<p><strong>阅读边界</strong>：这是通过 MITM 改写系统请求的第三方脚本，需要信任并安装证书，会接触你的模型密钥与对话内容，是否使用自行判断。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库说明（githubdulong/Script 的 BabyBackup/siri-llm 目录） · <a href="https://github.com/githubdulong/Script/tree/master/BabyBackup/siri-llm">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼</title><link>https://t.me/lover_links/10046</link><guid isPermaLink="false">05123e47a38adaa09bcc76ae2007293d14ac3329589c17cfe0595c0255a8c308</guid><pubDate>Tue, 15 Dec 2026 11:58:03 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-15 19:58:03 北京时间</small></p>
+<p>作者发布一条纯图片消息，订阅源只取得标题「🖼」，没有配文。</p>
+<p>已核对频道公开页：该条（10046）只有图片、没有文字说明，前一条（10045）才是带文字的帖子。</p>
+<p>仅取得标题，按作者跟读规则照常列出，保留原文入口。</p>
+<p><small>依据订阅源标题，另核对频道公开页 · <a href="https://t.me/lover_links/10046">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-15 19:58:03 北京时间</small></p>
+<p>作者发布一条纯图片消息，订阅源只取得标题「🖼」，没有配文。</p>
+<p>已核对频道公开页：该条（10046）只有图片、没有文字说明，前一条（10045）才是带文字的帖子。</p>
+<p>仅取得标题，按作者跟读规则照常列出，保留原文入口。</p>
+<p><small>依据订阅源标题，另核对频道公开页 · <a href="https://t.me/lover_links/10046">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】模思智能发布全双工交互系统 MOSS-Live 1.1，API 12 月 20 日前限时免费</title><link>https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html</link><guid isPermaLink="false">6357a1edd5f39b9fe3630db1eda6937b2ffc463318df4350849184014f96bfaa</guid><pubDate>Tue, 15 Dec 2026 11:28:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-15 19:28:00 北京时间</small></p>
+<p>模思智能 12 月 14 日发布全双工实时交互系统 MOSS-Live 1.1，升级视觉主动交互、多人对话识别与场景化接话策略，并新增面向 Always On（持续在线）场景的 Standby 待机模式：对话暂停达到设定时长后自动待机并保持会话连接，再次开口即可唤醒，无需重新发起对话。</p>
+<p><strong>架构</strong>：前台交互模型负责实时视听理解与语音交流，后台模型负责复杂推理、工具调用和耗时较长的任务，两者共享对话上下文和任务进度；系统结合语义与上下文区分停顿、附和与打断。新版本另新增以图搜图和对话记录管理等 API 接口。</p>
+<p><strong>基准（厂商口径）</strong>：在 Full-Duplex-Bench（FDB）与 τ-Voice 两项公开测试中，六项全双工交互指标均优于 OpenAI 的 GPT-Live-1；停顿抢话率 1.44%（GPT-Live-1 为 10.37%），无关语音误接话率 2%（GPT-Live-1 为 68%）。μ-Bench 多人语音评测中，无工具调用与工具增强成功率分别为 70.7% 和 63.5%。</p>
+<p><strong>可用范围</strong>：12 月 14 日至 20 日，MOSS-Live 1.1 API 面向开发者限时免费；开发者可在 MOSS API 平台 Playground 体验，或通过 WebSocket 指定模型 moss-live-1.1 实时传入音视频。Demo 征集计划持续至 2027 年 1 月 1 日，报名可获 2000 点 API 积分；官方称计划推出月度 Token Plan。</p>
+<p><strong>生态</strong>：过去一个多月在北京、上海、深圳办了三场开发者活动，开发者已把 MOSS-Live 接入宇树机器人、Hugging Face 开源桌面机器人 Reachy Mini 和 Rokid 智能眼镜（实现同声传译）等设备。</p>
+<p><strong>阅读边界</strong>：基准成绩与“六项指标全面优于”均为模思智能自述口径，订阅源未给出第三方复测；发布时间与免费窗口已由证券时报等媒体确认。</p>
+<p><small>依据订阅源摘录，另核对证券时报与多家媒体快讯 · <a href="https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-15 19:28:00 北京时间</small></p>
+<p>模思智能 12 月 14 日发布全双工实时交互系统 MOSS-Live 1.1，升级视觉主动交互、多人对话识别与场景化接话策略，并新增面向 Always On（持续在线）场景的 Standby 待机模式：对话暂停达到设定时长后自动待机并保持会话连接，再次开口即可唤醒，无需重新发起对话。</p>
+<p><strong>架构</strong>：前台交互模型负责实时视听理解与语音交流，后台模型负责复杂推理、工具调用和耗时较长的任务，两者共享对话上下文和任务进度；系统结合语义与上下文区分停顿、附和与打断。新版本另新增以图搜图和对话记录管理等 API 接口。</p>
+<p><strong>基准（厂商口径）</strong>：在 Full-Duplex-Bench（FDB）与 τ-Voice 两项公开测试中，六项全双工交互指标均优于 OpenAI 的 GPT-Live-1；停顿抢话率 1.44%（GPT-Live-1 为 10.37%），无关语音误接话率 2%（GPT-Live-1 为 68%）。μ-Bench 多人语音评测中，无工具调用与工具增强成功率分别为 70.7% 和 63.5%。</p>
+<p><strong>可用范围</strong>：12 月 14 日至 20 日，MOSS-Live 1.1 API 面向开发者限时免费；开发者可在 MOSS API 平台 Playground 体验，或通过 WebSocket 指定模型 moss-live-1.1 实时传入音视频。Demo 征集计划持续至 2027 年 1 月 1 日，报名可获 2000 点 API 积分；官方称计划推出月度 Token Plan。</p>
+<p><strong>生态</strong>：过去一个多月在北京、上海、深圳办了三场开发者活动，开发者已把 MOSS-Live 接入宇树机器人、Hugging Face 开源桌面机器人 Reachy Mini 和 Rokid 智能眼镜（实现同声传译）等设备。</p>
+<p><strong>阅读边界</strong>：基准成绩与“六项指标全面优于”均为模思智能自述口径，订阅源未给出第三方复测；发布时间与免费窗口已由证券时报等媒体确认。</p>
+<p><small>依据订阅源摘录，另核对证券时报与多家媒体快讯 · <a href="https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】大晓机器人开源世界动作模型 Kairos 3.2：真机少样本成功率 46.4% 升至 75%</title><link>https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html</link><guid isPermaLink="false">d698c9e577f3a67f1613d378d25d9cffbac1708b3fe80b34e73bea7211808358</guid><pubDate>Tue, 15 Dec 2026 09:32:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-15 17:32:00 北京时间</small></p>
+<p>大晓机器人近日发布并开源开悟世界模型 3.2（Kairos 3.2），定位是具身行业第一个为物理智能体原生设计的世界动作基础模型：在双脑协同架构中作为 System 1 在端侧实时闭环运行，执行 System 2 下发的多粒度指令，并自行判断何时请云端介入。</p>
+<p><strong>训练规模与真机成绩（厂商口径）</strong>：20 万小时第一视角（ego）视频、22.9 亿条多粒度指令树预训练；在配备 O6 灵巧手的宇树 G1 上，十项操作与全身任务的少样本平均成功率从 46.4% 升到 75.0%，20 万小时版本是 5 万小时版本的 1.62 倍。</p>
+<p><strong>上下文学习</strong>：给一条人类示范视频、不更新策略权重即可适配新技能——没见过的“倒咖啡”成功率从纯语言指令的 0% 升到 70%，“用香蕉把苹果扫进簸箕”从 10% 升到 42%。</p>
+<p><strong>端云协同与推理</strong>：按大晓披露，76.4% 的执行回合全程由端侧独立完成，23.6% 的回合调用云端纠偏，平均每回合调用高层规划 1.09 次；与 GPT-6 Astra 全托管方案相比，任务完成时间加速 7.2 倍、Token 调用量降低 13.8 倍。在 NVIDIA Jetson AGX Thor 上，单次动作块推理平均 100 毫秒。</p>
+<p><strong>榜单与适配</strong>：LIBERO-Plus 96.5%（对照 GPT-6 Astra 智能体 90.6%）、RoboTwin 2.0 91.3%（88.4%）、RoboCasa50 84.2%（专用模型 X-WAM + GeoBoN 82.5%）、WorldFailBench 失败边界准确率 OA 0.683（最佳对照 0.617）、PAI-Bench-G 具身视频生成 94.07／综合 85.54（PF-Cosmos 93.26／85.17）。原文注明前三项为 Kairos 3.2 与 JiL 智能体系统协同取得。发布首日已与沐曦股份、华为云、海光信息、壁仞科技、阿里云完成 Day-0 适配。</p>
+<p><strong>商业口径</strong>：董事长王晓刚称大晓不造本体、卖软硬一体方案，“开源本身不是一个生意”，开源是为了数据对齐与标准、社区反馈和芯片适配；他给出的落地条件是无人便利店客户要求 18 个月内回本。</p>
+<p><strong>阅读边界</strong>：零样本与上下文学习能否复现需第三方自行验证（模型、数据、工具链均已开放）。商汤官网新闻稿另称它是“国内首个同时具备零样本泛化与上下文学习能力的开源世界动作模型”，并称未学习技能成功率可提升高达 62%，与访谈中的 One-Shot 70% 属不同口径。</p>
+<p><small>依据订阅源摘录，另核对商汤官网新闻稿与多家媒体转载 · <a href="https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-15 17:32:00 北京时间</small></p>
+<p>大晓机器人近日发布并开源开悟世界模型 3.2（Kairos 3.2），定位是具身行业第一个为物理智能体原生设计的世界动作基础模型：在双脑协同架构中作为 System 1 在端侧实时闭环运行，执行 System 2 下发的多粒度指令，并自行判断何时请云端介入。</p>
+<p><strong>训练规模与真机成绩（厂商口径）</strong>：20 万小时第一视角（ego）视频、22.9 亿条多粒度指令树预训练；在配备 O6 灵巧手的宇树 G1 上，十项操作与全身任务的少样本平均成功率从 46.4% 升到 75.0%，20 万小时版本是 5 万小时版本的 1.62 倍。</p>
+<p><strong>上下文学习</strong>：给一条人类示范视频、不更新策略权重即可适配新技能——没见过的“倒咖啡”成功率从纯语言指令的 0% 升到 70%，“用香蕉把苹果扫进簸箕”从 10% 升到 42%。</p>
+<p><strong>端云协同与推理</strong>：按大晓披露，76.4% 的执行回合全程由端侧独立完成，23.6% 的回合调用云端纠偏，平均每回合调用高层规划 1.09 次；与 GPT-6 Astra 全托管方案相比，任务完成时间加速 7.2 倍、Token 调用量降低 13.8 倍。在 NVIDIA Jetson AGX Thor 上，单次动作块推理平均 100 毫秒。</p>
+<p><strong>榜单与适配</strong>：LIBERO-Plus 96.5%（对照 GPT-6 Astra 智能体 90.6%）、RoboTwin 2.0 91.3%（88.4%）、RoboCasa50 84.2%（专用模型 X-WAM + GeoBoN 82.5%）、WorldFailBench 失败边界准确率 OA 0.683（最佳对照 0.617）、PAI-Bench-G 具身视频生成 94.07／综合 85.54（PF-Cosmos 93.26／85.17）。原文注明前三项为 Kairos 3.2 与 JiL 智能体系统协同取得。发布首日已与沐曦股份、华为云、海光信息、壁仞科技、阿里云完成 Day-0 适配。</p>
+<p><strong>商业口径</strong>：董事长王晓刚称大晓不造本体、卖软硬一体方案，“开源本身不是一个生意”，开源是为了数据对齐与标准、社区反馈和芯片适配；他给出的落地条件是无人便利店客户要求 18 个月内回本。</p>
+<p><strong>阅读边界</strong>：零样本与上下文学习能否复现需第三方自行验证（模型、数据、工具链均已开放）。商汤官网新闻稿另称它是“国内首个同时具备零样本泛化与上下文学习能力的开源世界动作模型”，并称未学习技能成功率可提升高达 62%，与访谈中的 One-Shot 70% 属不同口径。</p>
+<p><small>依据订阅源摘录，另核对商汤官网新闻稿与多家媒体转载 · <a href="https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【投资与金融】集邦咨询 MTS 2027：DRAM 缺口继续扩大，NAND 明年或供过于求约 3.5%</title><link>https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html</link><guid isPermaLink="false">5dd932e2f57ecc4492b6edb4c7f924650e7e28e4ebf859f9c7cc59ff1452ee78</guid><pubDate>Tue, 15 Dec 2026 08:26:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-15 16:26:00 北京时间</small></p>
+<p>集邦咨询在 MTS 2027 存储产业趋势研讨会期间给出预测：2027 年全球 DRAM 供需缺口将进一步扩大，而 NAND 可能供过于求约 3.5%——AI 推高了存储需求，但两类产品并不同步。</p>
+<p><strong>价格与周期</strong>：本轮内存超级周期始于 2025 年第三季度，当时部分服务器内存约每 Gb 0.3—0.4 美元，到 2026 年 12 月最高曾接近 3 美元，涨幅接近十倍。除 HBM 外的常规 DRAM 合约价 2026 年第四季度环比上涨 10%—15%，2027 年第一季度再涨 3%—8%，第二季度收窄至低个位数，下半年大体持平；HBM 采用一年一议价，2027 年每 Gb 平均价格将升至 4 美元以上，接近翻倍或翻倍以上。</p>
+<p><strong>需求结构</strong>：集邦咨询预测 2027 年全球服务器出货量同比增长约 21%，其中 AI 服务器增速超过 30%，第四季度约占整体服务器采购量的 19%；通用与 AI 服务器合计将消耗全球六成以上的 DRAM。以英伟达 GB200 为例，GPU 侧搭载 372GB HBM3E、CPU 侧最高 480GB LPDDR5X；LPDDR 在服务器和 AI 应用中的渗透率预计从 2024 年的 1% 升至 2027 年的 33%。</p>
+<p><strong>产能与配置</strong>：HBM 裸片面积大于 DDR5，还需 TSV 堆叠和封装，扩产会挤压 DDR5 空间。整机厂已在降容——单条 96GB 换 64GB、64GB 换 32GB；分析师许家源判断 2027 年 64GB 将成服务器内存主流。2027 年三星、SK 海力士、美光的 DRAM 资本开支分别同比增长 67%、40%、55%，但新厂从建成到全面量产通常要三个季度以上：2027 年晶圆投片量增长约 15%，新增产能大部分要到 2028 年；按位元计，DRAM 与 HBM 合计供给增速从 2026 年的 32% 放缓到 2027 年的 25%。</p>
+<p><strong>NAND 转松</strong>：2027 年全球 NAND 资本开支增长 26.7%，供应量按容量计增长 25%—30%，服务器将消耗全球 57.7% 的闪存；美系云厂商对企业级 SSD 的需求预估一度从 500EB 上调至 593EB，部分国内云厂商受 GPU 等芯片供应限制下调了预期。消费端，部分入门级 PC 已把 SSD 从 512GB 降到 256GB；按当时销售速度，部分手机品牌的存储库存覆盖周期从三季度的约 5—6 周升到四季度的约 10—15 周（通常约 8—10 周）。集邦咨询预计 2027 年一季度 NAND 晶圆价格先承压，全年全产品线均价下跌 15%—20%。</p>
+<p><strong>分化与 AI SSD</strong>：高端消费级与数据中心颗粒价格仍然坚挺。DeepSeek 把可复用的 KV Cache 写入 SSD、月之暗面 Mooncake 把 SSD 纳入分布式 KV Cache 存储池、MiniMax 在 Decode 阶段由 GPU 直接读 SSD 缓存——SSD 正从保存模型权重的设备变成推理可调度的容量层。国产厂商的瓶颈之一是主控芯片及其先进制程代工产能；PCIe 6.0 将在 2027 年更明显地进入企业级 SSD。</p>
+<p><strong>阅读边界</strong>：文中数字均为集邦咨询分析师在研讨会上的预测与厂商口径，订阅源未提供第三方验证。</p>
+<p><small>依据订阅源摘录（雷锋网原文全文） · <a href="https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-15 16:26:00 北京时间</small></p>
+<p>集邦咨询在 MTS 2027 存储产业趋势研讨会期间给出预测：2027 年全球 DRAM 供需缺口将进一步扩大，而 NAND 可能供过于求约 3.5%——AI 推高了存储需求，但两类产品并不同步。</p>
+<p><strong>价格与周期</strong>：本轮内存超级周期始于 2025 年第三季度，当时部分服务器内存约每 Gb 0.3—0.4 美元，到 2026 年 12 月最高曾接近 3 美元，涨幅接近十倍。除 HBM 外的常规 DRAM 合约价 2026 年第四季度环比上涨 10%—15%，2027 年第一季度再涨 3%—8%，第二季度收窄至低个位数，下半年大体持平；HBM 采用一年一议价，2027 年每 Gb 平均价格将升至 4 美元以上，接近翻倍或翻倍以上。</p>
+<p><strong>需求结构</strong>：集邦咨询预测 2027 年全球服务器出货量同比增长约 21%，其中 AI 服务器增速超过 30%，第四季度约占整体服务器采购量的 19%；通用与 AI 服务器合计将消耗全球六成以上的 DRAM。以英伟达 GB200 为例，GPU 侧搭载 372GB HBM3E、CPU 侧最高 480GB LPDDR5X；LPDDR 在服务器和 AI 应用中的渗透率预计从 2024 年的 1% 升至 2027 年的 33%。</p>
+<p><strong>产能与配置</strong>：HBM 裸片面积大于 DDR5，还需 TSV 堆叠和封装，扩产会挤压 DDR5 空间。整机厂已在降容——单条 96GB 换 64GB、64GB 换 32GB；分析师许家源判断 2027 年 64GB 将成服务器内存主流。2027 年三星、SK 海力士、美光的 DRAM 资本开支分别同比增长 67%、40%、55%，但新厂从建成到全面量产通常要三个季度以上：2027 年晶圆投片量增长约 15%，新增产能大部分要到 2028 年；按位元计，DRAM 与 HBM 合计供给增速从 2026 年的 32% 放缓到 2027 年的 25%。</p>
+<p><strong>NAND 转松</strong>：2027 年全球 NAND 资本开支增长 26.7%，供应量按容量计增长 25%—30%，服务器将消耗全球 57.7% 的闪存；美系云厂商对企业级 SSD 的需求预估一度从 500EB 上调至 593EB，部分国内云厂商受 GPU 等芯片供应限制下调了预期。消费端，部分入门级 PC 已把 SSD 从 512GB 降到 256GB；按当时销售速度，部分手机品牌的存储库存覆盖周期从三季度的约 5—6 周升到四季度的约 10—15 周（通常约 8—10 周）。集邦咨询预计 2027 年一季度 NAND 晶圆价格先承压，全年全产品线均价下跌 15%—20%。</p>
+<p><strong>分化与 AI SSD</strong>：高端消费级与数据中心颗粒价格仍然坚挺。DeepSeek 把可复用的 KV Cache 写入 SSD、月之暗面 Mooncake 把 SSD 纳入分布式 KV Cache 存储池、MiniMax 在 Decode 阶段由 GPU 直接读 SSD 缓存——SSD 正从保存模型权重的设备变成推理可调度的容量层。国产厂商的瓶颈之一是主控芯片及其先进制程代工产能；PCIe 6.0 将在 2027 年更明显地进入企业级 SSD。</p>
+<p><strong>阅读边界</strong>：文中数字均为集邦咨询分析师在研讨会上的预测与厂商口径，订阅源未提供第三方验证。</p>
+<p><small>依据订阅源摘录（雷锋网原文全文） · <a href="https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（22 条）</title><guid isPermaLink="false">unselected-34660c039d8a5e735e6cb79eff3d834b7eb7050223e9b174b491c9d94daa75e8</guid><pubDate>Tue, 15 Dec 2026 13:39:56 GMT</pubDate><description><![CDATA[<p><strong>【技术产品】iOS 27.3 让 iCloud 私人中继漏洞重现，WebTransport 绕过中继泄露真实 IP</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 21:39:56 北京时间 · <a href="https://t.me/zaihuapd/45789">原文</a></small></p>
+<p><strong>【AI 产业】Neuralwatt 称电源管理软件可让现有数据中心推理容量翻倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 21:13:59 北京时间 · <a href="https://monk.party/news/?id=c8211fa74e7c">原文</a></small></p>
+<p><strong>【制度与治理】英国 CMA 要求 Meta 在反垄断调查期间允许第三方 AI 代理接入 WhatsApp</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 21:13:59 北京时间 · <a href="https://monk.party/news/?id=cb009366685f">原文</a></small></p>
+<p><strong>【AI 应用】Claude 可在 iOS 和 Android 上按自然语言生成自定义小组件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 21:13:59 北京时间 · <a href="https://monk.party/news/?id=9eb48f9693ec">原文</a></small></p>
+<p><strong>【宏观与社会】新版欧元纸币定稿“河流与鸟类”，最早 2030 年流通</strong><br />
+<small>理想生活实验室 · 2026-12-15 21:04:27 北京时间 · <a href="http://www.toodaylab.com/84331">原文</a></small></p>
+<p><strong>【产业与科技发展】欧盟成员国投票支持特斯拉 TAD 辅助驾驶获得欧盟型式认证</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 20:56:22 北京时间 · <a href="https://t.me/zaihuapd/45788">原文</a></small></p>
+<p><strong>【产业与科技发展】追觅拖欠合作款将被停用飞书账号，坏账规模预估超百万元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 20:16:44 北京时间 · <a href="https://t.me/zaihuapd/45787">原文</a></small></p>
+<p><strong>【人工智能】TAM：把预训练 3D 点追踪器改造成操作策略，仅用合成数据即可零样本上真机</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 20:13:54 北京时间 · <a href="https://monk.party/news/?id=04de41762b3c">原文</a></small></p>
+<p><strong>【工程实践】Loop Engineering 九原则：回压、单一归属、减法与急停开关</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 20:13:54 北京时间 · <a href="https://monk.party/news/?id=448d59bce58d">原文</a></small></p>
+<p><strong>【人工智能】The Verge：2026 年 AI 影视作品多数仍粗糙，少数靠定制流程突围</strong><br />
+<small>The Verge · 2026-12-15 20:00:00 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky">原文</a></small></p>
+<p><strong>【技术产品】Insta360 Toast：3.7 英寸彩色 E Ink 相框，12 月 15 日开售 74.99 美元</strong><br />
+<small>The Verge · 2026-12-15 20:00:00 北京时间 · <a href="https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame">原文</a></small></p>
+<p><strong>【技术产品】富士警告：AI 编程工具改写的相机固件可能损坏设备并使保修失效</strong><br />
+<small>The Verge · 2026-12-15 19:30:59 北京时间 · <a href="https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software">原文</a></small></p>
+<p><strong>【制度与治理】深圳电动自行车新规 2027 年 1 月 15 日施行：号牌有效期 5 年，改装最高罚 5000 元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 19:21:52 北京时间 · <a href="https://t.me/zaihuapd/45786">原文</a></small></p>
+<p><strong>【大模型】SWE-Quant：200 个真实量化任务，最强模型只解出 53.5%，72% 的失败是静默算错</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 19:13:26 北京时间 · <a href="https://monk.party/news/?id=f3517b3c8be6">原文</a></small></p>
+<p><strong>【人工智能】景烁科技霍达：文远 001 号员工带队做数据基础设施，自营采集团队约 5000 人</strong><br />
+<small>雷锋网 · 2026-12-15 18:53:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html">原文</a></small></p>
+<p><strong>【产业与科技发展】智驾重卡入局潮再起：实测节油 4.5%—7.5%，规模化盈利仍未跑通</strong><br />
+<small>雷锋网 · 2026-12-15 18:45:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html">原文</a></small></p>
+<p><strong>【产业与科技发展】Waymo 真实里程 2.713 亿英里、虚拟里程超 200 亿英里：世界模型放大偏差的风险</strong><br />
+<small>雷锋网 · 2026-12-15 18:40:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html">原文</a></small></p>
+<p><strong>【技术产品】iOS 27.3 新增中国公共预警系统支持，可接收地震、台风警报</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 18:26:45 北京时间 · <a href="https://t.me/zaihuapd/45785">原文</a></small></p>
+<p><strong>【大模型】Dragstrip：258 个程序移植 CUDA，通过率 95%—97% 下 10 倍加速覆盖率仅 29%—59%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 18:12:29 北京时间 · <a href="https://monk.party/news/?id=d7aa62aef69c">原文</a></small></p>
+<p><strong>【AI 应用】百川智能与中再寿险发布个体保险风险预测大模型，可预判 367 种疾病风险</strong><br />
+<small>雷锋网 · 2026-12-15 17:12:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/V5jshch7g8z93TGR.html">原文</a></small></p>
+<p><strong>【AI 应用】QuestMobile：Personal Agent 成 AI 应用下一站，灵光 2.0 周活达 561.2 万</strong><br />
+<small>雷锋网 · 2026-12-15 16:43:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/NXjnNZcAEYvzBc8F.html">原文</a></small></p>
+<p><strong>【AI 应用】HappyWan 12 月 16 日上线 4K 与 4K HDR：4:4:4 色度采样、10-bit 色深</strong><br />
+<small>雷锋网 · 2026-12-15 16:23:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/AiipYUUPW8u7oEQg.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【技术产品】iOS 27.3 让 iCloud 私人中继漏洞重现，WebTransport 绕过中继泄露真实 IP</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 21:39:56 北京时间 · <a href="https://t.me/zaihuapd/45789">原文</a></small></p>
+<p><strong>【AI 产业】Neuralwatt 称电源管理软件可让现有数据中心推理容量翻倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 21:13:59 北京时间 · <a href="https://monk.party/news/?id=c8211fa74e7c">原文</a></small></p>
+<p><strong>【制度与治理】英国 CMA 要求 Meta 在反垄断调查期间允许第三方 AI 代理接入 WhatsApp</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 21:13:59 北京时间 · <a href="https://monk.party/news/?id=cb009366685f">原文</a></small></p>
+<p><strong>【AI 应用】Claude 可在 iOS 和 Android 上按自然语言生成自定义小组件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 21:13:59 北京时间 · <a href="https://monk.party/news/?id=9eb48f9693ec">原文</a></small></p>
+<p><strong>【宏观与社会】新版欧元纸币定稿“河流与鸟类”，最早 2030 年流通</strong><br />
+<small>理想生活实验室 · 2026-12-15 21:04:27 北京时间 · <a href="http://www.toodaylab.com/84331">原文</a></small></p>
+<p><strong>【产业与科技发展】欧盟成员国投票支持特斯拉 TAD 辅助驾驶获得欧盟型式认证</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 20:56:22 北京时间 · <a href="https://t.me/zaihuapd/45788">原文</a></small></p>
+<p><strong>【产业与科技发展】追觅拖欠合作款将被停用飞书账号，坏账规模预估超百万元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 20:16:44 北京时间 · <a href="https://t.me/zaihuapd/45787">原文</a></small></p>
+<p><strong>【人工智能】TAM：把预训练 3D 点追踪器改造成操作策略，仅用合成数据即可零样本上真机</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 20:13:54 北京时间 · <a href="https://monk.party/news/?id=04de41762b3c">原文</a></small></p>
+<p><strong>【工程实践】Loop Engineering 九原则：回压、单一归属、减法与急停开关</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 20:13:54 北京时间 · <a href="https://monk.party/news/?id=448d59bce58d">原文</a></small></p>
+<p><strong>【人工智能】The Verge：2026 年 AI 影视作品多数仍粗糙，少数靠定制流程突围</strong><br />
+<small>The Verge · 2026-12-15 20:00:00 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky">原文</a></small></p>
+<p><strong>【技术产品】Insta360 Toast：3.7 英寸彩色 E Ink 相框，12 月 15 日开售 74.99 美元</strong><br />
+<small>The Verge · 2026-12-15 20:00:00 北京时间 · <a href="https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame">原文</a></small></p>
+<p><strong>【技术产品】富士警告：AI 编程工具改写的相机固件可能损坏设备并使保修失效</strong><br />
+<small>The Verge · 2026-12-15 19:30:59 北京时间 · <a href="https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software">原文</a></small></p>
+<p><strong>【制度与治理】深圳电动自行车新规 2027 年 1 月 15 日施行：号牌有效期 5 年，改装最高罚 5000 元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 19:21:52 北京时间 · <a href="https://t.me/zaihuapd/45786">原文</a></small></p>
+<p><strong>【大模型】SWE-Quant：200 个真实量化任务，最强模型只解出 53.5%，72% 的失败是静默算错</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 19:13:26 北京时间 · <a href="https://monk.party/news/?id=f3517b3c8be6">原文</a></small></p>
+<p><strong>【人工智能】景烁科技霍达：文远 001 号员工带队做数据基础设施，自营采集团队约 5000 人</strong><br />
+<small>雷锋网 · 2026-12-15 18:53:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html">原文</a></small></p>
+<p><strong>【产业与科技发展】智驾重卡入局潮再起：实测节油 4.5%—7.5%，规模化盈利仍未跑通</strong><br />
+<small>雷锋网 · 2026-12-15 18:45:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html">原文</a></small></p>
+<p><strong>【产业与科技发展】Waymo 真实里程 2.713 亿英里、虚拟里程超 200 亿英里：世界模型放大偏差的风险</strong><br />
+<small>雷锋网 · 2026-12-15 18:40:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html">原文</a></small></p>
+<p><strong>【技术产品】iOS 27.3 新增中国公共预警系统支持，可接收地震、台风警报</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 18:26:45 北京时间 · <a href="https://t.me/zaihuapd/45785">原文</a></small></p>
+<p><strong>【大模型】Dragstrip：258 个程序移植 CUDA，通过率 95%—97% 下 10 倍加速覆盖率仅 29%—59%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 18:12:29 北京时间 · <a href="https://monk.party/news/?id=d7aa62aef69c">原文</a></small></p>
+<p><strong>【AI 应用】百川智能与中再寿险发布个体保险风险预测大模型，可预判 367 种疾病风险</strong><br />
+<small>雷锋网 · 2026-12-15 17:12:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/V5jshch7g8z93TGR.html">原文</a></small></p>
+<p><strong>【AI 应用】QuestMobile：Personal Agent 成 AI 应用下一站，灵光 2.0 周活达 561.2 万</strong><br />
+<small>雷锋网 · 2026-12-15 16:43:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/NXjnNZcAEYvzBc8F.html">原文</a></small></p>
+<p><strong>【AI 应用】HappyWan 12 月 16 日上线 4K 与 4K HDR：4:4:4 色度采样、10-bit 色深</strong><br />
+<small>雷锋网 · 2026-12-15 16:23:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/AiipYUUPW8u7oEQg.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
