@@ -10603,5 +10603,129 @@
 <small>开源中国社区最新新闻 · 2026-12-14 20:46:57 北京时间 · <a href="https://www.oschina.net/news/504294">原文</a></small></p>
 <p><strong>【AI 应用】Ollive AI 用 Decisions API 与 Codex 约束智能体</strong><br />
 <small>OpenAI News · 2026-12-14 08:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/ollive-ai-decisions-api">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Nubank 将为 AI agent 提供 MCP server</title><link>https://monk.party/news/?id=2d99a3143649</link><guid isPermaLink="false">705be3279d74e0a7f6e47c18bb6b0b0c1d7531d8ce05be4e2b9a5d459cce1b59</guid><pubDate>Tue, 15 Dec 2026 05:13:33 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 13:13:33 北京时间</small></p>
+<p>巴西数字银行 Nubank 上线面向 AI 的接入服务「Nubank for Agents」，落地页标题是「Send a Pix with your AI, safely」，远程 MCP 服务器地址为 https://mcp.nubank.com.br/mcp。</p>
+<p><strong>授权方式</strong>：用户在 Nubank App 里设置权限、给 agent 命名，并决定是否授权连接；连接指南明确要求密码、PIN 与验证码只在官方界面输入，不在对话里索取。</p>
+<p><strong>可用范围</strong>：ChatGPT 与 Cursor 有官方连接器或插件，Codex 可用官方插件或手动添加，Claude 需要手动添加自定义 MCP 服务器（Claude Code 可用 <code>claude mcp add --transport http nubank https://mcp.nubank.com.br/mcp</code>）。指南同时说明，MCP 连接是否可用会因 agent、套餐、模型和平台而异。</p>
+<p><strong>为什么值得看</strong>：MCP 从开发者工具变成银行这类持牌机构的正式接口，授权范围与操作记录的设计因此更早进入产品阶段。</p>
+<p><small>依据订阅源摘录，另核对 Nubank 官方页面与连接指南 · <a href="https://monk.party/news/?id=2d99a3143649">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 13:13:33 北京时间</small></p>
+<p>巴西数字银行 Nubank 上线面向 AI 的接入服务「Nubank for Agents」，落地页标题是「Send a Pix with your AI, safely」，远程 MCP 服务器地址为 https://mcp.nubank.com.br/mcp。</p>
+<p><strong>授权方式</strong>：用户在 Nubank App 里设置权限、给 agent 命名，并决定是否授权连接；连接指南明确要求密码、PIN 与验证码只在官方界面输入，不在对话里索取。</p>
+<p><strong>可用范围</strong>：ChatGPT 与 Cursor 有官方连接器或插件，Codex 可用官方插件或手动添加，Claude 需要手动添加自定义 MCP 服务器（Claude Code 可用 <code>claude mcp add --transport http nubank https://mcp.nubank.com.br/mcp</code>）。指南同时说明，MCP 连接是否可用会因 agent、套餐、模型和平台而异。</p>
+<p><strong>为什么值得看</strong>：MCP 从开发者工具变成银行这类持牌机构的正式接口，授权范围与操作记录的设计因此更早进入产品阶段。</p>
+<p><small>依据订阅源摘录，另核对 Nubank 官方页面与连接指南 · <a href="https://monk.party/news/?id=2d99a3143649">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼</title><link>https://t.me/lover_links/10042</link><guid isPermaLink="false">741f483e18b3e9d9f4d7f45b575c9cc094d630d4dbe08bade7a5601bf4d34b69</guid><pubDate>Tue, 15 Dec 2026 04:24:11 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-15 12:24:11 北京时间</small></p>
+<p>频道发布一张图片，订阅源没有提供任何文字说明，仅取得标题。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10042">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-15 12:24:11 北京时间</small></p>
+<p>频道发布一张图片，订阅源没有提供任何文字说明，仅取得标题。</p>
+<p><small>仅取得标题 · <a href="https://t.me/lover_links/10042">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Go 项目：LLM 时代贡献激增，维护者压力倍增</title><link>https://monk.party/news/?id=ee80c8b267d0</link><guid isPermaLink="false">80f096bceeca47c6fae90b4b1cf594dd750fa0fae78c28015b2632341ea02f48</guid><pubDate>Tue, 15 Dec 2026 04:13:43 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 12:13:43 北京时间</small></p>
+<p>Go 团队 12 月 14 日发表《Go Contributions in the LLM Era》：过去三个月提交到 Go 项目的 CL（Change List，相当于 pull request）总量比去年同期翻了一倍以上，并且仍在加速；「随意」贡献（经 GitHub PR 提交，或过去六个月没有落地过 CL 的个人）数量翻了三倍，落地率却减半到只有 30%。</p>
+<p><strong>新要求</strong>：贡献者在请求审查前必须自己复核并完全理解改动，能逐行解释改了什么；AI 工具不得列为共同作者，只有人能签署 CLA；CL 描述顶部要有手写的简明摘要；bug 报告与修复要说明影响范围。不符合要求的贡献，维护者可以不经审查直接关闭，屡次违反者可能被禁止贡献。</p>
+<p><strong>技术手段</strong>：团队正在探索给项目加 AGENTS.md 向 LLM 直接说明项目要求，以及新贡献者提交 CL 时的自我声明。文中提到 Flutter、LLVM 与 Bytecode Alliance 已有类似的 AI 贡献政策。</p>
+<p><strong>作者判断</strong>：贡献变便宜之后，贡献的价值从「做了什么」转向「为什么值得做」，判断力比以往更重要。</p>
+<p><small>依据订阅源摘录，另核对 Go 官方博客全文 · <a href="https://monk.party/news/?id=ee80c8b267d0">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 12:13:43 北京时间</small></p>
+<p>Go 团队 12 月 14 日发表《Go Contributions in the LLM Era》：过去三个月提交到 Go 项目的 CL（Change List，相当于 pull request）总量比去年同期翻了一倍以上，并且仍在加速；「随意」贡献（经 GitHub PR 提交，或过去六个月没有落地过 CL 的个人）数量翻了三倍，落地率却减半到只有 30%。</p>
+<p><strong>新要求</strong>：贡献者在请求审查前必须自己复核并完全理解改动，能逐行解释改了什么；AI 工具不得列为共同作者，只有人能签署 CLA；CL 描述顶部要有手写的简明摘要；bug 报告与修复要说明影响范围。不符合要求的贡献，维护者可以不经审查直接关闭，屡次违反者可能被禁止贡献。</p>
+<p><strong>技术手段</strong>：团队正在探索给项目加 AGENTS.md 向 LLM 直接说明项目要求，以及新贡献者提交 CL 时的自我声明。文中提到 Flutter、LLVM 与 Bytecode Alliance 已有类似的 AI 贡献政策。</p>
+<p><strong>作者判断</strong>：贡献变便宜之后，贡献的价值从「做了什么」转向「为什么值得做」，判断力比以往更重要。</p>
+<p><small>依据订阅源摘录，另核对 Go 官方博客全文 · <a href="https://monk.party/news/?id=ee80c8b267d0">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】OpenAI 与中国广告公司合作，在 2027 年上市前提升收入</title><link>https://t.me/zaihuapd/45778</link><guid isPermaLink="false">b69b422db509e9fd0066eb495922b5fb0b567bc862563c7e75b9e2be9f99c7c7</guid><pubDate>Tue, 15 Dec 2026 04:07:54 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 12:07:54 北京时间</small></p>
+<p>彭博社 12 月 15 日报道，OpenAI 已开始与中国广告公司合作，以便在明年上市前提升收入。近几个月的合作伙伴包括 BlueMedia（蓝色光标旗下）、飞书深诺（Meetsocial Group）和钛动科技（Tec-Do），这些公司为中国企业在大陆以外的市场投放广告。</p>
+<p><strong>背景</strong>：Meta 与谷歌不在中国提供服务，但长期与中国广告公司合作，OpenAI 沿用了这一做法。OpenAI 已把首次公开招股推迟到 2027 年；公司今年 8 月称广告业务在不到 200 天内达到 10 亿美元年化营收。</p>
+<p><strong>证据边界</strong>：彭博社没有给出营收、广告主支出、投放量或合作条款的数字。蓝色光标旗下 BlueMedia 上月称正与 ChatGPT 合作，帮助中国品牌进入 AI 对话与决策场景；飞书深诺上月宣布合作，钛动科技今年早些时候宣布与 OpenAI 合作。</p>
+<p><small>依据订阅源摘录，另核对彭博社原文与 The Edge Malaysia 转载 · <a href="https://t.me/zaihuapd/45778">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 12:07:54 北京时间</small></p>
+<p>彭博社 12 月 15 日报道，OpenAI 已开始与中国广告公司合作，以便在明年上市前提升收入。近几个月的合作伙伴包括 BlueMedia（蓝色光标旗下）、飞书深诺（Meetsocial Group）和钛动科技（Tec-Do），这些公司为中国企业在大陆以外的市场投放广告。</p>
+<p><strong>背景</strong>：Meta 与谷歌不在中国提供服务，但长期与中国广告公司合作，OpenAI 沿用了这一做法。OpenAI 已把首次公开招股推迟到 2027 年；公司今年 8 月称广告业务在不到 200 天内达到 10 亿美元年化营收。</p>
+<p><strong>证据边界</strong>：彭博社没有给出营收、广告主支出、投放量或合作条款的数字。蓝色光标旗下 BlueMedia 上月称正与 ChatGPT 合作，帮助中国品牌进入 AI 对话与决策场景；飞书深诺上月宣布合作，钛动科技今年早些时候宣布与 OpenAI 合作。</p>
+<p><small>依据订阅源摘录，另核对彭博社原文与 The Edge Malaysia 转载 · <a href="https://t.me/zaihuapd/45778">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜</title><link>https://www.leiphone.com/category/industrynews/goQtpZFHRVAwdb7j.html</link><guid isPermaLink="false">d79036c279f7ce64b26fdd1ff28ef739faacc3452868bf4c25c6bc5fef65f617</guid><pubDate>Tue, 15 Dec 2026 03:24:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-15 11:24:00 北京时间</small></p>
+<p>爱诗科技（AIsphere）12 月 15 日发布新一代旗舰视频生成模型 PixVerse V7，面向专业创作与规模化商业生产，基于自研的 PixVerse-Omni 统一音视频生成技术体系。</p>
+<p><strong>能力变化（厂商自述）</strong>：首次开放最高 60 秒连续音视频生成的 Beta 模式；支持 0.1 秒（100 毫秒）粒度的时间戳指令，可在提示词里用 [0.x秒] 标注时间点或时间段；提升复杂指令遵循与多模态参考编辑，强调商品包装文字与跨镜头一致性；测试环境中 480P 约百秒交付一条 30 秒视频，称耗时约为同类顶尖旗舰模型的五分之一。</p>
+<p><strong>榜单</strong>：发布之际，PixVerse V7 在国际评测平台 Artificial Analysis 的文生视频、图生视频榜单均位列全球第一，订阅源未给出具体分数。</p>
+<p><strong>架构</strong>：统一全模态生成架构 PixVerse OmniCore 把文本、图像、视频、音频纳入同一主干；爱诗科技称其自研视频稀疏注意力最高可实现 99% 的注意力稀疏度，并配合混合专家架构控制计算开销。</p>
+<p><strong>阅读边界</strong>：本文为厂商发布通稿，速度、榜单与稀疏度数字均为公司口径，订阅源未提供第三方实测。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/industrynews/goQtpZFHRVAwdb7j.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-15 11:24:00 北京时间</small></p>
+<p>爱诗科技（AIsphere）12 月 15 日发布新一代旗舰视频生成模型 PixVerse V7，面向专业创作与规模化商业生产，基于自研的 PixVerse-Omni 统一音视频生成技术体系。</p>
+<p><strong>能力变化（厂商自述）</strong>：首次开放最高 60 秒连续音视频生成的 Beta 模式；支持 0.1 秒（100 毫秒）粒度的时间戳指令，可在提示词里用 [0.x秒] 标注时间点或时间段；提升复杂指令遵循与多模态参考编辑，强调商品包装文字与跨镜头一致性；测试环境中 480P 约百秒交付一条 30 秒视频，称耗时约为同类顶尖旗舰模型的五分之一。</p>
+<p><strong>榜单</strong>：发布之际，PixVerse V7 在国际评测平台 Artificial Analysis 的文生视频、图生视频榜单均位列全球第一，订阅源未给出具体分数。</p>
+<p><strong>架构</strong>：统一全模态生成架构 PixVerse OmniCore 把文本、图像、视频、音频纳入同一主干；爱诗科技称其自研视频稀疏注意力最高可实现 99% 的注意力稀疏度，并配合混合专家架构控制计算开销。</p>
+<p><strong>阅读边界</strong>：本文为厂商发布通稿，速度、榜单与稀疏度数字均为公司口径，订阅源未提供第三方实测。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/industrynews/goQtpZFHRVAwdb7j.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】OpenAI 合并 ChatGPT 的 Chat 和 Work，用户可在同一对话中提问、建站</title><link>https://t.me/zaihuapd/45777</link><guid isPermaLink="false">01a05735acb23636cfd85aa751000a40b645040387e216e34c33df1bfdea1537</guid><pubDate>Tue, 15 Dec 2026 03:20:54 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 11:20:54 北京时间</small></p>
+<p>OpenAI 12 月 14 日更新说明：取消 ChatGPT 里独立的 Chat 与 Work 标签页，两者能力合并进同一个对话，用户可以从一句提问直接做到建站、做幻灯片、在网页上执行操作。</p>
+<p><strong>推理档位</strong>：默认从 Instant 起步，遇到复杂任务 ChatGPT 可以自动切到更高推理，也可以只提示、由用户决定；点消息框里的模型名可打开滑块手动选择，随时回到 Instant。中等及以上推理档位下，任何模型都能在云端创建或编辑文件，并使用 ChatGPT 内置浏览器操作网页。</p>
+<p><strong>用量</strong>：ChatGPT 与 Codex 现在共用一份额度；Instant 的文字对话在达到额度后仍然不限量，剩余额度与重置时间在「设置 → 用量」里查看。</p>
+<p><strong>可用范围</strong>：面向 Plus、Pro、Business 用户全球推送，Enterprise 未来几周开放；Codex 在 ChatGPT 桌面版里仍是独立入口。不希望自动升档的用户可在「设置 → 常规」关闭自动使用更高智能。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 帮助中心更新说明与合并说明 · <a href="https://t.me/zaihuapd/45777">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 11:20:54 北京时间</small></p>
+<p>OpenAI 12 月 14 日更新说明：取消 ChatGPT 里独立的 Chat 与 Work 标签页，两者能力合并进同一个对话，用户可以从一句提问直接做到建站、做幻灯片、在网页上执行操作。</p>
+<p><strong>推理档位</strong>：默认从 Instant 起步，遇到复杂任务 ChatGPT 可以自动切到更高推理，也可以只提示、由用户决定；点消息框里的模型名可打开滑块手动选择，随时回到 Instant。中等及以上推理档位下，任何模型都能在云端创建或编辑文件，并使用 ChatGPT 内置浏览器操作网页。</p>
+<p><strong>用量</strong>：ChatGPT 与 Codex 现在共用一份额度；Instant 的文字对话在达到额度后仍然不限量，剩余额度与重置时间在「设置 → 用量」里查看。</p>
+<p><strong>可用范围</strong>：面向 Plus、Pro、Business 用户全球推送，Enterprise 未来几周开放；Codex 在 ChatGPT 桌面版里仍是独立入口。不希望自动升档的用户可在「设置 → 常规」关闭自动使用更高智能。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 帮助中心更新说明与合并说明 · <a href="https://t.me/zaihuapd/45777">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】ChatGPT 产出 Vaught 猜想一阶逻辑反例</title><link>https://monk.party/news/?id=fbc22b808a87</link><guid isPermaLink="false">5705e10b7e6343b0260d06378ef77e1bd2328803e58825164832fe1be8747514</guid><pubDate>Tue, 15 Dec 2026 02:13:35 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 10:13:35 北京时间</small></p>
+<p>预印本《Vaught's conjecture is false》（hexagonmath.org，v1，2026 年 12 月 14 日，署名 Gabriel Conant、James Freitag、Matthew Harrison Trainor、Caroline Terry）给出论证：无穷逻辑中 Vaught 猜想的反例可以转移到一阶逻辑；套用 Ackerman、Freer 与 Knight 的反例后，一阶逻辑中的 Vaught 猜想不成立。</p>
+<p><strong>作者自述</strong>：这是 ChatGPT 产出的论证。ChatGPT 6.3 Astra 12 月 11 日给出 Martin 猜想的反例，12 月 13 日说明无穷逻辑的反例可以转移到一阶逻辑；作者称自己最主要的贡献是提示 ChatGPT「Martin 猜想说明某些无穷逻辑行为可以在一阶逻辑中模拟」。Lean 形式化放在 github.com/MatthewHT/Vaughts-conjecture。</p>
+<p><strong>阅读边界</strong>：页面标注正文「主要为 AI 生成文本」，作者称该文很难读，计划很快补一个更易读的版本；这是预印本，尚未经同行评审。</p>
+<p><small>依据订阅源摘录，另核对预印本原文 · <a href="https://monk.party/news/?id=fbc22b808a87">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 10:13:35 北京时间</small></p>
+<p>预印本《Vaught's conjecture is false》（hexagonmath.org，v1，2026 年 12 月 14 日，署名 Gabriel Conant、James Freitag、Matthew Harrison Trainor、Caroline Terry）给出论证：无穷逻辑中 Vaught 猜想的反例可以转移到一阶逻辑；套用 Ackerman、Freer 与 Knight 的反例后，一阶逻辑中的 Vaught 猜想不成立。</p>
+<p><strong>作者自述</strong>：这是 ChatGPT 产出的论证。ChatGPT 6.3 Astra 12 月 11 日给出 Martin 猜想的反例，12 月 13 日说明无穷逻辑的反例可以转移到一阶逻辑；作者称自己最主要的贡献是提示 ChatGPT「Martin 猜想说明某些无穷逻辑行为可以在一阶逻辑中模拟」。Lean 形式化放在 github.com/MatthewHT/Vaughts-conjecture。</p>
+<p><strong>阅读边界</strong>：页面标注正文「主要为 AI 生成文本」，作者称该文很难读，计划很快补一个更易读的版本；这是预印本，尚未经同行评审。</p>
+<p><small>依据订阅源摘录，另核对预印本原文 · <a href="https://monk.party/news/?id=fbc22b808a87">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【投资与金融】清华金融博士用千问APP搭建工具实测「大A祖训」，「高开不追」十年亏掉99.68%</title><link>https://www.leiphone.com/category/industrynews/fHwArfGVnlaPqNdO.html</link><guid isPermaLink="false">c69045cd9f04fac9e78d6debc4c1894a07e5e81ae9563bdf474558da245b2780</guid><pubDate>Tue, 15 Dec 2026 01:47:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-15 09:47:00 北京时间</small></p>
+<p>清华大学五道口金融学院五位博士生借助千问 APP 搭建回测引擎「拣字」，把上百条「A 股祖训」转成具体买卖规则，用过去十年 A 股历史行情做模拟验证。</p>
+<p><strong>回测结果</strong>：在设定的回测条件下，上百条单条策略里只有 3 个账户累计收益为正；52 组组合策略中 36 组取得正向收益，最高收益率 73.38%。其中「高开不追」以 100 万元本金回测十年后只剩约 3200 元，累计亏损 99.68%。</p>
+<p><strong>团队说法</strong>：成员马博涵认为「炒股不能认死理」，许多经验需要结合情况、综合使用。</p>
+<p><strong>口径</strong>：这是历史回测，不是实盘；报道注明历史回测无法完全还原真实交易，结果不代表实盘表现，不构成投资建议。</p>
+<p><small>依据订阅源摘录，另核对观点网与东方财富报道 · <a href="https://www.leiphone.com/category/industrynews/fHwArfGVnlaPqNdO.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-15 09:47:00 北京时间</small></p>
+<p>清华大学五道口金融学院五位博士生借助千问 APP 搭建回测引擎「拣字」，把上百条「A 股祖训」转成具体买卖规则，用过去十年 A 股历史行情做模拟验证。</p>
+<p><strong>回测结果</strong>：在设定的回测条件下，上百条单条策略里只有 3 个账户累计收益为正；52 组组合策略中 36 组取得正向收益，最高收益率 73.38%。其中「高开不追」以 100 万元本金回测十年后只剩约 3200 元，累计亏损 99.68%。</p>
+<p><strong>团队说法</strong>：成员马博涵认为「炒股不能认死理」，许多经验需要结合情况、综合使用。</p>
+<p><strong>口径</strong>：这是历史回测，不是实盘；报道注明历史回测无法完全还原真实交易，结果不代表实盘表现，不构成投资建议。</p>
+<p><small>依据订阅源摘录，另核对观点网与东方财富报道 · <a href="https://www.leiphone.com/category/industrynews/fHwArfGVnlaPqNdO.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-14：HN 讨论如何应对 AI 焦虑，兼谈 Procida 离开 Canonical 与 Arm 授权社区站点</title><link>https://hacker-podcast.agi.li/episode/2026-12-14</link><guid isPermaLink="false">2e44b6cf6a798bdd3cf2f8a0093713d43aca8d35c8ddb47f79db6b2763421050</guid><pubDate>Tue, 15 Dec 2026 00:49:17 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-15 08:49:17 北京时间</small></p>
+<p>本期播报里的 DeepSeek V4.1 Flash、GitHub Sponsors 拖欠、Antigravity CLI 日志写入、HCP Terraform 停服、Skydive 与 Dropbear 漏洞此前已另有报道，这里只取尚未覆盖的部分。</p>
+<p><strong>Daniele Procida 离开 Canonical</strong>：他宣布 2026 年 12 月 31 日离职。2021 年加入时公司 650 人、文档团队 4 人，现在是 1650 人和 40 人；他是 Diátaxis 文档框架（把文档分为教程、操作指南、解释和参考资料四类）的作者，2027 年计划帮助纳米比亚各界通过开源取得实际成果。评论区对 Canonical 的招聘流程（10 页书面材料、约 40 小时投入）和「开源能否解决纳米比亚的问题」都有争议。</p>
+<p><strong>Arm 授权社区指令集站点继续运营</strong>：Jon 的 Arm 指令集参考站点上月收到下架通知，联系到 Arm 内部人员后拿到继续运营的许可，页面更新写明「这个站点会留下来」；站点提供 Armv8-A 与 Armv9-A 架构文档与指令检索。评论提到 Arm 2023 年曾以商标问题收回专家域名。</p>
+<p><strong>HN 讨论如何应对 AI 焦虑</strong>：用户 JacquesLRB 的帖子拿到 265 分、318 条回复。最高票回复认为世界会调整，理由是工程师高估了非工程师自己动手的意愿；反对者指出「每次自动化都把人推向价值链更高处」被反复复读，而能容纳中产阶级的价值链已经不多。多条建议是把注意力收回家人、邻居、身体和线下爱好，把考虑的时间跨度缩到一周、一天甚至一小时。</p>
+<p><strong>年轻观众对 AI 制作内容的兴趣继续下降</strong>：Luminate 报告（Kidscreen 报道）覆盖 2000 名 13 岁以上受访者，比较 2025 年 5 月与 11 月，美国 Gen Alpha 与 Gen Z 合并样本对观看 AI 编写电影和剧集的净舒适比例从 -6% 降到 -13%，对 AI 生成音乐的兴趣从 -6% 降到 -16%。有用户引用 CHI 2019 的 Replicant Effect 研究：一旦怀疑内容是 AI 写的，信任就会下降，即使作者自己写。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-14">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-15 08:49:17 北京时间</small></p>
+<p>本期播报里的 DeepSeek V4.1 Flash、GitHub Sponsors 拖欠、Antigravity CLI 日志写入、HCP Terraform 停服、Skydive 与 Dropbear 漏洞此前已另有报道，这里只取尚未覆盖的部分。</p>
+<p><strong>Daniele Procida 离开 Canonical</strong>：他宣布 2026 年 12 月 31 日离职。2021 年加入时公司 650 人、文档团队 4 人，现在是 1650 人和 40 人；他是 Diátaxis 文档框架（把文档分为教程、操作指南、解释和参考资料四类）的作者，2027 年计划帮助纳米比亚各界通过开源取得实际成果。评论区对 Canonical 的招聘流程（10 页书面材料、约 40 小时投入）和「开源能否解决纳米比亚的问题」都有争议。</p>
+<p><strong>Arm 授权社区指令集站点继续运营</strong>：Jon 的 Arm 指令集参考站点上月收到下架通知，联系到 Arm 内部人员后拿到继续运营的许可，页面更新写明「这个站点会留下来」；站点提供 Armv8-A 与 Armv9-A 架构文档与指令检索。评论提到 Arm 2023 年曾以商标问题收回专家域名。</p>
+<p><strong>HN 讨论如何应对 AI 焦虑</strong>：用户 JacquesLRB 的帖子拿到 265 分、318 条回复。最高票回复认为世界会调整，理由是工程师高估了非工程师自己动手的意愿；反对者指出「每次自动化都把人推向价值链更高处」被反复复读，而能容纳中产阶级的价值链已经不多。多条建议是把注意力收回家人、邻居、身体和线下爱好，把考虑的时间跨度缩到一周、一天甚至一小时。</p>
+<p><strong>年轻观众对 AI 制作内容的兴趣继续下降</strong>：Luminate 报告（Kidscreen 报道）覆盖 2000 名 13 岁以上受访者，比较 2025 年 5 月与 11 月，美国 Gen Alpha 与 Gen Z 合并样本对观看 AI 编写电影和剧集的净舒适比例从 -6% 降到 -13%，对 AI 生成音乐的兴趣从 -6% 降到 -16%。有用户引用 CHI 2019 的 Replicant Effect 研究：一旦怀疑内容是 AI 写的，信任就会下降，即使作者自己写。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-14">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（8 条）</title><guid isPermaLink="false">unselected-d00c6e492b616988985ad6eacddf17acc107240bd919da16491a790fe6cf2de5</guid><pubDate>Tue, 15 Dec 2026 05:13:33 GMT</pubDate><description><![CDATA[<p><strong>【大模型】MSP：零梯度修复基础模型，补丁可同时改权重与架构</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 13:13:33 北京时间 · <a href="https://monk.party/news/?id=b639e75d090f">原文</a></small></p>
+<p><strong>【大模型】FLEx：把失败尝试变成信号，样本效率提升 2.46 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 13:13:33 北京时间 · <a href="https://monk.party/news/?id=e1aa29bc758b">原文</a></small></p>
+<p><strong>【软件工程】用 Gemini 协议复刻 IRC 聊天室</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 11:12:39 北京时间 · <a href="https://monk.party/news/?id=1b470803bfad">原文</a></small></p>
+<p><strong>【工程实践】FPVSIM 通过 HID 实现亚毫秒级 HIL</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 11:12:39 北京时间 · <a href="https://monk.party/news/?id=c9597dbb1c1b">原文</a></small></p>
+<p><strong>【投资与金融】告别爆款时代，九阳、小熊、苏泊尔如何走出增长困局？</strong><br />
+<small>雷锋网 · 2026-12-15 11:08:00 北京时间 · <a href="https://www.leiphone.com/category/weiwu/cFCJ182IIxDOQXy2.html">原文</a></small></p>
+<p><strong>【技术产品】苹果发布 iOS 27.3，Apple 智能正式入华，手表 Siri Recap 与 Live Rewind 推迟</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 10:52:09 北京时间 · <a href="https://t.me/zaihuapd/45776">原文</a></small></p>
+<p><strong>【开源软件】qOntology 本体工程平台开源版 V1.1.6 发布：新增场景化模型调用配置，优化数据留存与任务管理体验</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-15 10:27:16 北京时间 · <a href="https://www.oschina.net/news/504300">原文</a></small></p>
+<p><strong>【投资与金融】巴菲特遗嘱公布，给伯克希尔哈萨韦总部员工每人 10 万美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 10:13:52 北京时间 · <a href="https://t.me/zaihuapd/45775">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【大模型】MSP：零梯度修复基础模型，补丁可同时改权重与架构</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 13:13:33 北京时间 · <a href="https://monk.party/news/?id=b639e75d090f">原文</a></small></p>
+<p><strong>【大模型】FLEx：把失败尝试变成信号，样本效率提升 2.46 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 13:13:33 北京时间 · <a href="https://monk.party/news/?id=e1aa29bc758b">原文</a></small></p>
+<p><strong>【软件工程】用 Gemini 协议复刻 IRC 聊天室</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 11:12:39 北京时间 · <a href="https://monk.party/news/?id=1b470803bfad">原文</a></small></p>
+<p><strong>【工程实践】FPVSIM 通过 HID 实现亚毫秒级 HIL</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 11:12:39 北京时间 · <a href="https://monk.party/news/?id=c9597dbb1c1b">原文</a></small></p>
+<p><strong>【投资与金融】告别爆款时代，九阳、小熊、苏泊尔如何走出增长困局？</strong><br />
+<small>雷锋网 · 2026-12-15 11:08:00 北京时间 · <a href="https://www.leiphone.com/category/weiwu/cFCJ182IIxDOQXy2.html">原文</a></small></p>
+<p><strong>【技术产品】苹果发布 iOS 27.3，Apple 智能正式入华，手表 Siri Recap 与 Live Rewind 推迟</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 10:52:09 北京时间 · <a href="https://t.me/zaihuapd/45776">原文</a></small></p>
+<p><strong>【开源软件】qOntology 本体工程平台开源版 V1.1.6 发布：新增场景化模型调用配置，优化数据留存与任务管理体验</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-15 10:27:16 北京时间 · <a href="https://www.oschina.net/news/504300">原文</a></small></p>
+<p><strong>【投资与金融】巴菲特遗嘱公布，给伯克希尔哈萨韦总部员工每人 10 万美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 10:13:52 北京时间 · <a href="https://t.me/zaihuapd/45775">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
