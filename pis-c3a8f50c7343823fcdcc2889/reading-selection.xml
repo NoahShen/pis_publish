@@ -10464,5 +10464,144 @@
 <small>极客公园-GeekPark · 2026-12-14 23:10:10 北京时间 · <a href="http://www.geekpark.net/news/375370">原文</a></small></p>
 <p><strong>【AI 应用】CodeRabbit：一位设计师用 Codex 把想法做成软件</strong><br />
 <small>OpenAI News · 2026-12-14 08:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/coderabbit-design-production-codex">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】谷歌将调整 Gemini 4 提示词缓存计费，写入费为基础输入价的 1.25 倍</title><link>https://t.me/zaihuapd/45774</link><guid isPermaLink="false">9f35f6295d928a3d289ff7d982350415d51a8071b02a77f3ca2c62f1ae932bf0</guid><pubDate>Tue, 15 Dec 2026 01:58:52 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 09:58:52 北京时间</small></p>
+<p>谷歌宣布，自 2027 年 1 月 12 日起，Gemini API 上所有 Gemini 4 模型的提示词缓存写入将按所用服务档位基础输入价的 1.25 倍计费；目前缓存写入不收费。</p>
+<p><strong>同时变化</strong>：写入缓存的上下文在默认至少 5 分钟的有效期内可继续享受 95% 的读取折扣，即按基础输入价的 0.05 倍计费，谷歌称这让重复前缀的工作负载（例如智能体循环）的缓存命中更可预测。缓存仍默认开启，不改请求就会以 5 分钟有效期、1.25 倍写入价写入符合条件的上下文。</p>
+<p><strong>开发者可以怎么做</strong>：可以在任何请求上关闭缓存写入。很少重复上下文的单轮或一次性提示工作负载，关闭后按基础输入价的 1.0 倍计费，避免从 2027 年 1 月 12 日起多付 0.25 倍。谷歌在 12 月 11 日的 Gemini API 更新说明里发布了这一变更。</p>
+<p><small>依据订阅源摘录，另核对 Google AI for Developers 缓存文档与 Gemini API 更新说明 · <a href="https://t.me/zaihuapd/45774">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 09:58:52 北京时间</small></p>
+<p>谷歌宣布，自 2027 年 1 月 12 日起，Gemini API 上所有 Gemini 4 模型的提示词缓存写入将按所用服务档位基础输入价的 1.25 倍计费；目前缓存写入不收费。</p>
+<p><strong>同时变化</strong>：写入缓存的上下文在默认至少 5 分钟的有效期内可继续享受 95% 的读取折扣，即按基础输入价的 0.05 倍计费，谷歌称这让重复前缀的工作负载（例如智能体循环）的缓存命中更可预测。缓存仍默认开启，不改请求就会以 5 分钟有效期、1.25 倍写入价写入符合条件的上下文。</p>
+<p><strong>开发者可以怎么做</strong>：可以在任何请求上关闭缓存写入。很少重复上下文的单轮或一次性提示工作负载，关闭后按基础输入价的 1.0 倍计费，避免从 2027 年 1 月 12 日起多付 0.25 倍。谷歌在 12 月 11 日的 Gemini API 更新说明里发布了这一变更。</p>
+<p><small>依据订阅源摘录，另核对 Google AI for Developers 缓存文档与 Gemini API 更新说明 · <a href="https://t.me/zaihuapd/45774">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Apple 正式面向中国用户推出 Apple 智能功能，部分体验接入阿里巴巴千问</title><link>https://t.me/zaihuapd/45772</link><guid isPermaLink="false">3a21130db01e95245ace9bce5e6c8c2dfc211483dbb1940f39bd4abce8c4fca0</guid><pubDate>Tue, 15 Dec 2026 00:03:21 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 08:03:21 北京时间</small></p>
+<p>苹果 12 月 15 日随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 更新，面向中国用户推出首批 Apple 智能功能。苹果中国新闻稿列出的首批功能包括实时翻译、写作工具、视觉智能、照片 app 的消除工具、智绘表情、照片自然语言搜索、邮件摘要、通知摘要与通话转录摘要等。</p>
+<p><strong>与千问的合作</strong>：苹果与阿里巴巴达成合作，在部分 Apple 智能体验中加入对千问的支持，中国用户可直接在 Siri、写作工具和视觉智能中使用千问的文本与图像理解能力；登录千问账户或使用「通过 Apple 登录」即可访问，写作工具的「创作」功能还能让千问从零创作原创内容。</p>
+<p><strong>可用范围</strong>：支持的设备包括 iPhone 16 及后续机型、iPhone Duo、iPhone 15 Pro、iPhone 15 Pro Max、iPhone Air、iPad mini (A17 Pro) 及后续机型、MacBook Neo (A18 Pro)，以及配备 M1 及后续芯片的 iPad 与 Mac，且 Siri 与设备语言均需设置为英文或中文（简体）。</p>
+<p><strong>不包含什么</strong>：苹果在新闻稿中说明，本次更新不包含 Siri AI 及苹果在 WWDC 2026 上宣布的其他下一代 Apple 智能功能。</p>
+<p><small>依据订阅源摘录，另核对 Apple 中国新闻稿 · <a href="https://t.me/zaihuapd/45772">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 08:03:21 北京时间</small></p>
+<p>苹果 12 月 15 日随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 更新，面向中国用户推出首批 Apple 智能功能。苹果中国新闻稿列出的首批功能包括实时翻译、写作工具、视觉智能、照片 app 的消除工具、智绘表情、照片自然语言搜索、邮件摘要、通知摘要与通话转录摘要等。</p>
+<p><strong>与千问的合作</strong>：苹果与阿里巴巴达成合作，在部分 Apple 智能体验中加入对千问的支持，中国用户可直接在 Siri、写作工具和视觉智能中使用千问的文本与图像理解能力；登录千问账户或使用「通过 Apple 登录」即可访问，写作工具的「创作」功能还能让千问从零创作原创内容。</p>
+<p><strong>可用范围</strong>：支持的设备包括 iPhone 16 及后续机型、iPhone Duo、iPhone 15 Pro、iPhone 15 Pro Max、iPhone Air、iPad mini (A17 Pro) 及后续机型、MacBook Neo (A18 Pro)，以及配备 M1 及后续芯片的 iPad 与 Mac，且 Siri 与设备语言均需设置为英文或中文（简体）。</p>
+<p><strong>不包含什么</strong>：苹果在新闻稿中说明，本次更新不包含 Siri AI 及苹果在 WWDC 2026 上宣布的其他下一代 Apple 智能功能。</p>
+<p><small>依据订阅源摘录，另核对 Apple 中国新闻稿 · <a href="https://t.me/zaihuapd/45772">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】AIHOT 日报 · 2026-12-15 — 可灵 Kling 4.5 Preview 单次生成最长 45 秒视频</title><link>https://aihot.news/daily/2026-12-15</link><guid isPermaLink="false">94476d2a93e11bb99a7289174f3e36121005f48bb5306bc541713143498478a6</guid><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-15 08:00:00 北京时间</small></p>
+<p>本期日报列出的 Skydive、DeepSeek-V4.1-Flash、Gemini 智能体与 Meta 扫描实体书等条目此前已另有报道，这里只取两条尚未覆盖的新事实。</p>
+<p><strong>可灵 Kling 4.5 Preview</strong>：快手可灵 AI 12 月 14 日晚发布视频生成模型 Kling 4.5 Preview，面向会员开放体验，并向部分企业客户与开发者开放 API 接入，支持 MCP 与 CLI 调用。官方发布说明称单次生成最长 45 秒（3 至 45 秒，按秒可调），提示词输入上限提升到 16,000 token；新增「样片模式」，先用 480p 草稿验证创意，再生成 1080p 正片。目前上线的是预览版，正式版仍在迭代。</p>
+<p><strong>Checkpoint Forensics 更新</strong>：这项分析把样本从四家中国 AI 实验室扩到六家，并给出中国大陆境内存在 Blackwell 集群的直接证据；估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300，区间约 10.5 万至 15 万块），其中约 2.7 万至 4 万块位于中国大陆境内，其余约 8.5 万块在亚洲离岸集群。</p>
+<p><small>依据订阅源摘录，另核对可灵官方发布说明与 Checkpoint Forensics 估算的转述页 · <a href="https://aihot.news/daily/2026-12-15">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-15 08:00:00 北京时间</small></p>
+<p>本期日报列出的 Skydive、DeepSeek-V4.1-Flash、Gemini 智能体与 Meta 扫描实体书等条目此前已另有报道，这里只取两条尚未覆盖的新事实。</p>
+<p><strong>可灵 Kling 4.5 Preview</strong>：快手可灵 AI 12 月 14 日晚发布视频生成模型 Kling 4.5 Preview，面向会员开放体验，并向部分企业客户与开发者开放 API 接入，支持 MCP 与 CLI 调用。官方发布说明称单次生成最长 45 秒（3 至 45 秒，按秒可调），提示词输入上限提升到 16,000 token；新增「样片模式」，先用 480p 草稿验证创意，再生成 1080p 正片。目前上线的是预览版，正式版仍在迭代。</p>
+<p><strong>Checkpoint Forensics 更新</strong>：这项分析把样本从四家中国 AI 实验室扩到六家，并给出中国大陆境内存在 Blackwell 集群的直接证据；估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300，区间约 10.5 万至 15 万块），其中约 2.7 万至 4 万块位于中国大陆境内，其余约 8.5 万块在亚洲离岸集群。</p>
+<p><small>依据订阅源摘录，另核对可灵官方发布说明与 Checkpoint Forensics 估算的转述页 · <a href="https://aihot.news/daily/2026-12-15">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】用「extract columns」在 Datasette 里重构数据表（Datasette Advent 第 14 天）</title><link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link><guid isPermaLink="false">cca72d56d9f751db7bb03e65ac57298e045f9d67254925c807e614cd921aaa65</guid><pubDate>Mon, 14 Dec 2026 23:52:55 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-15 07:52:55 北京时间</small></p>
+<p>作者在 Datasette 降临日历第 14 天演示他刚合并、尚未发布到 alpha 的功能「extract columns」（PR 已提交）：给 Datasette 加一个界面，把一张反规范化的表重构掉——把其中一列或几列抽成独立的外键关系表。</p>
+<p>他说自己正在把 Datasette 往数据清洗方向扩展，这个功能是 sqlite-utils extract 机制的一个界面，而「Datasette 的功能建立在 sqlite-utils 已有能力之上」正渐渐成为趋势。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-15 07:52:55 北京时间</small></p>
+<p>作者在 Datasette 降临日历第 14 天演示他刚合并、尚未发布到 alpha 的功能「extract columns」（PR 已提交）：给 Datasette 加一个界面，把一张反规范化的表重构掉——把其中一列或几列抽成独立的外键关系表。</p>
+<p>他说自己正在把 Datasette 往数据清洗方向扩展，这个功能是 sqlite-utils extract 机制的一个界面，而「Datasette 的功能建立在 sqlite-utils 已有能力之上」正渐渐成为趋势。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】24 个州总检察长起诉，要求阻止允许预测市场提供体育博彩的联邦规则</title><link>https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule</link><guid isPermaLink="false">5101907b88c332eeaf460cd889af607d0196aad1ab39957e1288a33229f45f68</guid><pubDate>Mon, 14 Dec 2026 23:29:12 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-15 07:29:12 北京时间</small></p>
+<p>12 月 14 日，纽约、俄亥俄、亚利桑那、宾夕法尼亚等 24 个州的总检察长提起诉讼，要求阻止美国商品期货交易委员会（CFTC）的一项联邦规则；该规则将允许 Kalshi、Polymarket 等预测市场提供体育博彩。州总检察长们主张 CFTC 无权制定这条规则，因为它会凌驾于各州的博彩法之上。</p>
+<p><strong>规则内容</strong>：这项规则在本月早些时候定稿，为 CFTC 判定某一事件合约是否违背公共利益建立框架，The Verge 认为这将打开在全国范围内通过预测市场进行体育投注的大门。</p>
+<p><strong>双方说法</strong>：纽约州总检察长 Letitia James 在 X 上写道，「在体育上押钱就是赌博，无论发生在赌场还是预测市场」，并称该规则「会通过预测市场允许体育博彩，违反各州博彩法」。Kalshi 总法律顾问 Yaakov Roth 回应称他「完全同意」这项 CFTC 新规则的影响，并称它对预测市场是「改变游戏规则」的。</p>
+<p><strong>背景</strong>：多个州曾试图监管预测市场，CFTC 则提起诉讼阻止，声称自己对这些市场拥有「专属管辖权」。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文 · <a href="https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-15 07:29:12 北京时间</small></p>
+<p>12 月 14 日，纽约、俄亥俄、亚利桑那、宾夕法尼亚等 24 个州的总检察长提起诉讼，要求阻止美国商品期货交易委员会（CFTC）的一项联邦规则；该规则将允许 Kalshi、Polymarket 等预测市场提供体育博彩。州总检察长们主张 CFTC 无权制定这条规则，因为它会凌驾于各州的博彩法之上。</p>
+<p><strong>规则内容</strong>：这项规则在本月早些时候定稿，为 CFTC 判定某一事件合约是否违背公共利益建立框架，The Verge 认为这将打开在全国范围内通过预测市场进行体育投注的大门。</p>
+<p><strong>双方说法</strong>：纽约州总检察长 Letitia James 在 X 上写道，「在体育上押钱就是赌博，无论发生在赌场还是预测市场」，并称该规则「会通过预测市场允许体育博彩，违反各州博彩法」。Kalshi 总法律顾问 Yaakov Roth 回应称他「完全同意」这项 CFTC 新规则的影响，并称它对预测市场是「改变游戏规则」的。</p>
+<p><strong>背景</strong>：多个州曾试图监管预测市场，CFTC 则提起诉讼阻止，声称自己对这些市场拥有「专属管辖权」。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文 · <a href="https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】引用 Sarah Drasner</title><link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link><guid isPermaLink="false">6d23bcf7d0cc50591f13edc0d42ba90d74ecce12d29b81954eff445be73bc276</guid><pubDate>Mon, 14 Dec 2026 23:01:10 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-15 07:01:10 北京时间</small></p>
+<p>本条为作者的引用帖，引用的是 Sarah Drasner 的文章《Recalculating How We Use WebAssembly》。</p>
+<p>被引用的两段话是：AI 改变了很多事，它吸收了大量工具链以及 FFI 与绑定层面的摩擦，而这些摩擦过去让团队不愿把 WebAssembly 作为目标平台，同时也带来了对快速、可移植沙箱的巨大新需求；以及你不再需要 Google 规模的平台团队才会关心这件事——如果你在做插件系统、边缘计算、多客户端共享逻辑，或者为智能体生成的代码准备沙箱，WebAssembly 的这笔账已经变了，几年前把它划掉的话值得重新看一眼。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-15 07:01:10 北京时间</small></p>
+<p>本条为作者的引用帖，引用的是 Sarah Drasner 的文章《Recalculating How We Use WebAssembly》。</p>
+<p>被引用的两段话是：AI 改变了很多事，它吸收了大量工具链以及 FFI 与绑定层面的摩擦，而这些摩擦过去让团队不愿把 WebAssembly 作为目标平台，同时也带来了对快速、可移植沙箱的巨大新需求；以及你不再需要 Google 规模的平台团队才会关心这件事——如果你在做插件系统、边缘计算、多客户端共享逻辑，或者为智能体生成的代码准备沙箱，WebAssembly 的这笔账已经变了，几年前把它划掉的话值得重新看一眼。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】sqlite-utils 4.4</title><link>https://simonwillison.net/2026/Dec/14/sqlite-utils/</link><guid isPermaLink="false">554b3632dc7e8007ca1258c247d33b18276b0d03eb0ea2a0bdf41768de709473</guid><pubDate>Mon, 14 Dec 2026 22:41:58 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-15 06:41:58 北京时间</small></p>
+<p>作者发布 sqlite-utils 4.4：<code>table.transform()</code> 与 <code>table.extract()</code> 现在接受 <code>before_swap=</code> 回调，可以在数据行已复制、替换表尚未顶替原表之前检查或修改新表（#1064）。</p>
+<p>他说这个功能是 GPT-6.3 Astra 为解决 Datasette 列抽取实现里的一个边界情况而提出的建议。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/14/sqlite-utils/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-15 06:41:58 北京时间</small></p>
+<p>作者发布 sqlite-utils 4.4：<code>table.transform()</code> 与 <code>table.extract()</code> 现在接受 <code>before_swap=</code> 回调，可以在数据行已复制、替换表尚未顶替原表之前检查或修改新表（#1064）。</p>
+<p>他说这个功能是 GPT-6.3 Astra 为解决 Datasette 列抽取实现里的一个边界情况而提出的建议。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/14/sqlite-utils/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】NemesISS 漏洞遭 AI 辅助攻击，数千服务器沦陷</title><link>https://monk.party/news/?id=fe4873228d23</link><guid isPermaLink="false">193b995856ed31c64dc65254d17727c82806b94138c99ec706dbc3b069d5b586</guid><pubDate>Mon, 14 Dec 2026 22:12:49 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 06:12:49 北京时间</small></p>
+<p><strong>前情提要</strong>：NemesIIS（CVE-2026-142748，Monk 摘要写作 NemesISS）是微软 IIS ASP.NET 的代码注入漏洞，严重度评分 9.8/10，由 Searchlight Security 在用 OpenAI 的 Daybreak 模型审查 IIS 安全时发现，微软在 12 月 8 日的月度更新中修补。补丁发布数小时内就出现了利用。</p>
+<p><strong>本次进展</strong>：Ars Technica 12 月 10 日报道，攻击者用智能体框架 Artex 自动化多条攻击链，约 8 小时后公开的验证代码与扫描模板引发了更大范围的攻击；截至 12 月 10 日上午，Huntress 统计已有 2,724 家机构的 3,000 多台服务器受影响。12 月 14 日 Infrawatch 报告称，一名讲中文的攻击者很可能用 Artex 并行编排入侵，在 12 月 9 日至 10 日不到 13 小时内为 81 台美国政府服务器植入 webshell，涉及 65 个实体（7 个联邦机构、3 个联邦法院、10 个州机构、45 个市政机构），其中 31 台被记录到完整的系统级控制；路透社同日报道受害者包括 NASA、能源部与专利商标局，潜在受害者超过 300 个。</p>
+<p><strong>接下来看什么</strong>：安全研究者称，未在 12 月 8 日打补丁的 ASP.NET 服务器应视为已失陷；攻击者还在尝试窃取 machineKey 植入后门，以便在打补丁后仍能执行代码。美国网络安全与基础设施安全局已在 12 月 12 日把该漏洞标记为已被勒索软件利用。</p>
+<p><small>依据订阅源摘录，另核对 Ars Technica 与 SecurityWeek 报道 · <a href="https://monk.party/news/?id=fe4873228d23">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 06:12:49 北京时间</small></p>
+<p><strong>前情提要</strong>：NemesIIS（CVE-2026-142748，Monk 摘要写作 NemesISS）是微软 IIS ASP.NET 的代码注入漏洞，严重度评分 9.8/10，由 Searchlight Security 在用 OpenAI 的 Daybreak 模型审查 IIS 安全时发现，微软在 12 月 8 日的月度更新中修补。补丁发布数小时内就出现了利用。</p>
+<p><strong>本次进展</strong>：Ars Technica 12 月 10 日报道，攻击者用智能体框架 Artex 自动化多条攻击链，约 8 小时后公开的验证代码与扫描模板引发了更大范围的攻击；截至 12 月 10 日上午，Huntress 统计已有 2,724 家机构的 3,000 多台服务器受影响。12 月 14 日 Infrawatch 报告称，一名讲中文的攻击者很可能用 Artex 并行编排入侵，在 12 月 9 日至 10 日不到 13 小时内为 81 台美国政府服务器植入 webshell，涉及 65 个实体（7 个联邦机构、3 个联邦法院、10 个州机构、45 个市政机构），其中 31 台被记录到完整的系统级控制；路透社同日报道受害者包括 NASA、能源部与专利商标局，潜在受害者超过 300 个。</p>
+<p><strong>接下来看什么</strong>：安全研究者称，未在 12 月 8 日打补丁的 ASP.NET 服务器应视为已失陷；攻击者还在尝试窃取 machineKey 植入后门，以便在打补丁后仍能执行代码。美国网络安全与基础设施安全局已在 12 月 12 日把该漏洞标记为已被勒索软件利用。</p>
+<p><small>依据订阅源摘录，另核对 Ars Technica 与 SecurityWeek 报道 · <a href="https://monk.party/news/?id=fe4873228d23">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】在超级智能时代保住人类的理解力</title><link>https://openai.com/index/preserving-human-understanding</link><guid isPermaLink="false">f5d0ebb4fc0afbbccd000dc24734e3c74cfa61e21c456c01ee6d93624aca8e18</guid><pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-14 20:00:00 北京时间</small></p>
+<p>OpenAI 12 月 14 日发文说明它打算怎样让 AI 研究保持在人的主导之下，并解释为什么不去追求完全的递归自我改进。</p>
+<p><strong>核心主张</strong>：文章认为保住理解与主导能力并不必然限制 AI 能做到的事，理由有两条——人的理解力不是固定的，模型应当被训练来帮助人发展概念与推理工具；一个可被理解的未来仍然可以带来变革，许多今天只能想象的进展，在 AI 增强的人类理解力范围内大概可以实现，而一个解答往往比发现它更容易理解。</p>
+<p><strong>做法</strong>：OpenAI 通过人的署名与对安全论证（safety cases）的显式复核来维持问责，工作负载负责人必须能解释证据为何支持其判断，以及什么会改变他们的看法。文章重申此前的表态：宁可永远不建造超级智能，也不以交出人类对自身未来的控制权的方式去建造它，并称这是每家前沿实验室都应愿意做出的承诺。</p>
+<p><strong>一处改名</strong>：OpenAI 把名为 RSI 的研究团队改名为 Research Intelligence，理由是这个名字让人误以为公司打算让 AI 系统在没有人的指导或监督下建造自己的继任者。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 原文 · <a href="https://openai.com/index/preserving-human-understanding">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-14 20:00:00 北京时间</small></p>
+<p>OpenAI 12 月 14 日发文说明它打算怎样让 AI 研究保持在人的主导之下，并解释为什么不去追求完全的递归自我改进。</p>
+<p><strong>核心主张</strong>：文章认为保住理解与主导能力并不必然限制 AI 能做到的事，理由有两条——人的理解力不是固定的，模型应当被训练来帮助人发展概念与推理工具；一个可被理解的未来仍然可以带来变革，许多今天只能想象的进展，在 AI 增强的人类理解力范围内大概可以实现，而一个解答往往比发现它更容易理解。</p>
+<p><strong>做法</strong>：OpenAI 通过人的署名与对安全论证（safety cases）的显式复核来维持问责，工作负载负责人必须能解释证据为何支持其判断，以及什么会改变他们的看法。文章重申此前的表态：宁可永远不建造超级智能，也不以交出人类对自身未来的控制权的方式去建造它，并称这是每家前沿实验室都应愿意做出的承诺。</p>
+<p><strong>一处改名</strong>：OpenAI 把名为 RSI 的研究团队改名为 Research Intelligence，理由是这个名字让人误以为公司打算让 AI 系统在没有人的指导或监督下建造自己的继任者。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 原文 · <a href="https://openai.com/index/preserving-human-understanding">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】MIXI 各团队如何用 Codex 开发软件</title><link>https://openai.com/business/customer-stories/mixi-codex</link><guid isPermaLink="false">e0a39747271db616671a48772f58afd6ccb30babe5585c912d9a1feeca983754</guid><pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-14 08:00:00 北京时间</small></p>
+<p>日本公司 MIXI（手游《怪物弹珠》、家庭相册应用 FamilyAlbum、对话机器人 Romi）在 2025 年 3 月全公司铺开 ChatGPT Enterprise，2026 年春季起 Codex 在各团队快速扩散。首席 AI 官 Tatsuma Murase 说，Codex「像同事一样嵌进我们的工作方式」，现在总裁办公室、法务、知识产权和人力资源都在为自己的工作做工具并在公司内分享。</p>
+<p><strong>测试团队用 Codex 玩游戏</strong>：团队通过 MCP 把 Codex 接到真实的 Android 与 iOS 设备上，由 Codex 读屏并实际玩游戏。Murase 说，AI 卡住的地方往往也是很少玩游戏的人会卡住的地方，团队在找 bug 的同时还能发现按测试步骤走时容易漏掉的问题。</p>
+<p><strong>非工程员工也在造工具</strong>：为帮助老人感知室温过高，MIXI 与横滨市立大学、Gakken Cocofump 在养老院做试验，看 Romi 在房间变热时的口头提醒能否促使住户开空调。负责该试验的员工此前从未写过代码，在 Codex 指导下设计系统、写软件、到东京秋叶原买零件并组装红外接收器，一天做出软件原型，约一周让整套系统达到可测试状态（含采购零件的时间）。</p>
+<p><strong>小团队做新服务</strong>：MIXI 把新服务放进 4 至 6 人的 Small Pods，用 Codex 生成代码并跑测试，每个小组几个月就能验证一项新服务，而过去同样流程约需 18 个月。案例页称截至 2026 年 10 月，AI 参与了 MIXI 至少 80% 的编码工作；这些数字为厂商自述，未经第三方验证。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 客户案例全文 · <a href="https://openai.com/business/customer-stories/mixi-codex">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-14 08:00:00 北京时间</small></p>
+<p>日本公司 MIXI（手游《怪物弹珠》、家庭相册应用 FamilyAlbum、对话机器人 Romi）在 2025 年 3 月全公司铺开 ChatGPT Enterprise，2026 年春季起 Codex 在各团队快速扩散。首席 AI 官 Tatsuma Murase 说，Codex「像同事一样嵌进我们的工作方式」，现在总裁办公室、法务、知识产权和人力资源都在为自己的工作做工具并在公司内分享。</p>
+<p><strong>测试团队用 Codex 玩游戏</strong>：团队通过 MCP 把 Codex 接到真实的 Android 与 iOS 设备上，由 Codex 读屏并实际玩游戏。Murase 说，AI 卡住的地方往往也是很少玩游戏的人会卡住的地方，团队在找 bug 的同时还能发现按测试步骤走时容易漏掉的问题。</p>
+<p><strong>非工程员工也在造工具</strong>：为帮助老人感知室温过高，MIXI 与横滨市立大学、Gakken Cocofump 在养老院做试验，看 Romi 在房间变热时的口头提醒能否促使住户开空调。负责该试验的员工此前从未写过代码，在 Codex 指导下设计系统、写软件、到东京秋叶原买零件并组装红外接收器，一天做出软件原型，约一周让整套系统达到可测试状态（含采购零件的时间）。</p>
+<p><strong>小团队做新服务</strong>：MIXI 把新服务放进 4 至 6 人的 Small Pods，用 Codex 生成代码并跑测试，每个小组几个月就能验证一项新服务，而过去同样流程约需 18 个月。案例页称截至 2026 年 10 月，AI 参与了 MIXI 至少 80% 的编码工作；这些数字为厂商自述，未经第三方验证。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 客户案例全文 · <a href="https://openai.com/business/customer-stories/mixi-codex">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（12 条）</title><guid isPermaLink="false">unselected-e400053825b3985da660a59cd7d1e78e28bd4106b5937854595ecf95da320834</guid><pubDate>Tue, 15 Dec 2026 01:13:30 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】41 条 Lean 命题通过独立验证，AI 证明可被复核</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 09:13:30 北京时间 · <a href="https://monk.party/news/?id=1135b00329c4">原文</a></small></p>
+<p><strong>【AI 产业】Oracle 称 AI 建设到 2030 财年资金充足，RPO 达 6380 亿</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 09:13:30 北京时间 · <a href="https://monk.party/news/?id=375bba7ee0e5">原文</a></small></p>
+<p><strong>【产业与科技发展】DeepSeek V4.1 Flash 新版本发布，跑分不输 M4、K3.1 Pro；贾跃亭宣布放弃造车；Apple 智能正式登陆中国</strong><br />
+<small>极客公园-GeekPark · 2026-12-15 08:54:30 北京时间 · <a href="http://www.geekpark.net/news/375375">原文</a></small></p>
+<p><strong>【人工智能】360-JEPA：潜空间预测就能做全景理解</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 08:13:53 北京时间 · <a href="https://monk.party/news/?id=529a583d41c5">原文</a></small></p>
+<p><strong>【开发工具】LLM 显存计算器：估算推理显存，按显卡挑选模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 08:13:53 北京时间 · <a href="https://monk.party/news/?id=bb18d9852ed1">原文</a></small></p>
+<p><strong>【软件工程】漏洞洪水，是 40 年蓄意的技术债</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 08:13:53 北京时间 · <a href="https://monk.party/news/?id=26c0683c8031">原文</a></small></p>
+<p><strong>【AI 产业】Kara 融资 820 万美元，用培育钻石给 AI 芯片降温</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 07:13:03 北京时间 · <a href="https://monk.party/news/?id=159b9c9c724d">原文</a></small></p>
+<p><strong>【人工智能】一个 SVG 文件启动 Linux，GPT 6.3 花了两小时</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 06:12:49 北京时间 · <a href="https://monk.party/news/?id=ef3315c47e6d">原文</a></small></p>
+<p><strong>【产业与科技发展】Kodiak 在得州启动每日无人驾驶货运班次</strong><br />
+<small>The Verge · 2026-12-15 06:00:00 北京时间 · <a href="https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas">原文</a></small></p>
+<p><strong>【开源软件】Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 22:45:36 北京时间 · <a href="https://www.oschina.net/news/504295">原文</a></small></p>
+<p><strong>【开源软件】SmartCall v2.1.1发布 智能IVR升级，AI通话支持流程编排与按键收号</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 20:46:57 北京时间 · <a href="https://www.oschina.net/news/504294">原文</a></small></p>
+<p><strong>【AI 应用】Ollive AI 用 Decisions API 与 Codex 约束智能体</strong><br />
+<small>OpenAI News · 2026-12-14 08:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/ollive-ai-decisions-api">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】41 条 Lean 命题通过独立验证，AI 证明可被复核</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 09:13:30 北京时间 · <a href="https://monk.party/news/?id=1135b00329c4">原文</a></small></p>
+<p><strong>【AI 产业】Oracle 称 AI 建设到 2030 财年资金充足，RPO 达 6380 亿</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 09:13:30 北京时间 · <a href="https://monk.party/news/?id=375bba7ee0e5">原文</a></small></p>
+<p><strong>【产业与科技发展】DeepSeek V4.1 Flash 新版本发布，跑分不输 M4、K3.1 Pro；贾跃亭宣布放弃造车；Apple 智能正式登陆中国</strong><br />
+<small>极客公园-GeekPark · 2026-12-15 08:54:30 北京时间 · <a href="http://www.geekpark.net/news/375375">原文</a></small></p>
+<p><strong>【人工智能】360-JEPA：潜空间预测就能做全景理解</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 08:13:53 北京时间 · <a href="https://monk.party/news/?id=529a583d41c5">原文</a></small></p>
+<p><strong>【开发工具】LLM 显存计算器：估算推理显存，按显卡挑选模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 08:13:53 北京时间 · <a href="https://monk.party/news/?id=bb18d9852ed1">原文</a></small></p>
+<p><strong>【软件工程】漏洞洪水，是 40 年蓄意的技术债</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 08:13:53 北京时间 · <a href="https://monk.party/news/?id=26c0683c8031">原文</a></small></p>
+<p><strong>【AI 产业】Kara 融资 820 万美元，用培育钻石给 AI 芯片降温</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 07:13:03 北京时间 · <a href="https://monk.party/news/?id=159b9c9c724d">原文</a></small></p>
+<p><strong>【人工智能】一个 SVG 文件启动 Linux，GPT 6.3 花了两小时</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 06:12:49 北京时间 · <a href="https://monk.party/news/?id=ef3315c47e6d">原文</a></small></p>
+<p><strong>【产业与科技发展】Kodiak 在得州启动每日无人驾驶货运班次</strong><br />
+<small>The Verge · 2026-12-15 06:00:00 北京时间 · <a href="https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas">原文</a></small></p>
+<p><strong>【开源软件】Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 22:45:36 北京时间 · <a href="https://www.oschina.net/news/504295">原文</a></small></p>
+<p><strong>【开源软件】SmartCall v2.1.1发布 智能IVR升级，AI通话支持流程编排与按键收号</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-14 20:46:57 北京时间 · <a href="https://www.oschina.net/news/504294">原文</a></small></p>
+<p><strong>【AI 应用】Ollive AI 用 Decisions API 与 Codex 约束智能体</strong><br />
+<small>OpenAI News · 2026-12-14 08:00:00 北京时间 · <a href="https://openai.com/business/customer-stories/ollive-ai-decisions-api">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
