@@ -10727,5 +10727,218 @@
 <small>开源中国社区最新新闻 · 2026-12-15 10:27:16 北京时间 · <a href="https://www.oschina.net/news/504300">原文</a></small></p>
 <p><strong>【投资与金融】巴菲特遗嘱公布，给伯克希尔哈萨韦总部员工每人 10 万美元</strong><br />
 <small>在花🎗️科技圈 · 2026-12-15 10:13:52 北京时间 · <a href="https://t.me/zaihuapd/45775">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】GitHub 上出现一份声称证明 Beal 猜想的 PDF</title><link>https://monk.party/news/?id=baeb5cb495d6</link><guid isPermaLink="false">7feb181ed1cf045d4800ef9a398c35fd14fb383ac0fdc30b10ad261641928067</guid><pubDate>Tue, 15 Dec 2026 09:13:55 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 17:13:55 北京时间</small></p>
+<p>OpenAI 12 月 14 日在 GitHub 的 openai/math 仓库发布预印本《Beal’s conjecture and primes of order three》（paper.pdf 约 684 KB），署名 OpenAI，没有配套博客或发布说明。</p>
+<p><strong>仓库说明的自述结论</strong>：定理 1.1 证明了 Beal 猜想；指数相等的情形给出费马大定理的新证明；论文还解决了正整数范围内的 Nagell–Ljunggren 方程与有理数上的带符号 Catalan 方程。</p>
+<p><strong>依赖与验证材料</strong>：高度界用到同日发布的另外两篇预印本（射影直线上的绝对谱高度不等式、频率区间测量的乘积公式）；Beal 猜想的证明不依赖强数对的枚举。仓库附有 Lean 形式化指南和计算补充材料，用于复现第 2 节与第 7 节的有限搜索。</p>
+<p><strong>阅读边界</strong>：这是 GitHub 上的预印本，尚未经同行评审。Beal 猜想自 1985 年提出、悬赏 100 万美元；同一仓库此前已发布多篇同类预印本，是否成立要看后续审稿与复现。</p>
+<p><small>依据订阅源摘录，另核对 openai/math 仓库说明与论文目录 · <a href="https://monk.party/news/?id=baeb5cb495d6">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 17:13:55 北京时间</small></p>
+<p>OpenAI 12 月 14 日在 GitHub 的 openai/math 仓库发布预印本《Beal’s conjecture and primes of order three》（paper.pdf 约 684 KB），署名 OpenAI，没有配套博客或发布说明。</p>
+<p><strong>仓库说明的自述结论</strong>：定理 1.1 证明了 Beal 猜想；指数相等的情形给出费马大定理的新证明；论文还解决了正整数范围内的 Nagell–Ljunggren 方程与有理数上的带符号 Catalan 方程。</p>
+<p><strong>依赖与验证材料</strong>：高度界用到同日发布的另外两篇预印本（射影直线上的绝对谱高度不等式、频率区间测量的乘积公式）；Beal 猜想的证明不依赖强数对的枚举。仓库附有 Lean 形式化指南和计算补充材料，用于复现第 2 节与第 7 节的有限搜索。</p>
+<p><strong>阅读边界</strong>：这是 GitHub 上的预印本，尚未经同行评审。Beal 猜想自 1985 年提出、悬赏 100 万美元；同一仓库此前已发布多篇同类预印本，是否成立要看后续审稿与复现。</p>
+<p><small>依据订阅源摘录，另核对 openai/math 仓库说明与论文目录 · <a href="https://monk.party/news/?id=baeb5cb495d6">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】阿里云发布AI视频解决方案，支持完整作品生成及全球发布</title><link>https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html</link><guid isPermaLink="false">1bd4982e24e057fbcd5ea29e23ba0dc4a5ac968fd1542c4576a28cc009a58763</guid><pubDate>Tue, 15 Dec 2026 07:52:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-15 15:52:00 北京时间</small></p>
+<p>12 月 15 日在 HappyWan 创作大会上，阿里云发布“AI 视频精品化创作+出海解决方案”，覆盖创意策划、分镜预演、资产创建、视频制作、剪辑成片和全球发行六个环节。</p>
+<p><strong>制作阶段</strong>：Qwen4-Max 可结合人物设定和前集剧情撰写对白，并调用 Blender 生成三维场景，预演演员走位、机位和运镜；预演连同人物、场景参考图交给 HappyWan 生成镜头，已确定的角色形象、场景和音色可跨镜头复用。Qwen-Image-3.0 用于设计角色、场景和道具。</p>
+<p><strong>成片阶段</strong>：Qwen-Omni 全模态模型对照脚本检查画面与声音，把偏差定位到具体待修改的镜头，无需重新生成整段成片。面向影视与品牌广告，HappyWan 即将上线 4K 与 4K HDR 模式，支持原生 UHD 和 DCI 4K 直出。</p>
+<p><strong>出海环节</strong>：画面和表演适合本地需求的作品可快速制作多语字幕和配音；需要调整人物关系、动作或道具的作品，可基于 Qwen、HappyWan 调整剧本与分镜而非整部重做。发行依托视频云与全球分发网络，并用数据分析服务看投放数据与观看反馈。</p>
+<p><strong>阅读边界</strong>：本文为厂商发布通稿，能力描述均为阿里云口径；订阅源没有给出价格、可用范围或第三方实测。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-15 15:52:00 北京时间</small></p>
+<p>12 月 15 日在 HappyWan 创作大会上，阿里云发布“AI 视频精品化创作+出海解决方案”，覆盖创意策划、分镜预演、资产创建、视频制作、剪辑成片和全球发行六个环节。</p>
+<p><strong>制作阶段</strong>：Qwen4-Max 可结合人物设定和前集剧情撰写对白，并调用 Blender 生成三维场景，预演演员走位、机位和运镜；预演连同人物、场景参考图交给 HappyWan 生成镜头，已确定的角色形象、场景和音色可跨镜头复用。Qwen-Image-3.0 用于设计角色、场景和道具。</p>
+<p><strong>成片阶段</strong>：Qwen-Omni 全模态模型对照脚本检查画面与声音，把偏差定位到具体待修改的镜头，无需重新生成整段成片。面向影视与品牌广告，HappyWan 即将上线 4K 与 4K HDR 模式，支持原生 UHD 和 DCI 4K 直出。</p>
+<p><strong>出海环节</strong>：画面和表演适合本地需求的作品可快速制作多语字幕和配音；需要调整人物关系、动作或道具的作品，可基于 Qwen、HappyWan 调整剧本与分镜而非整部重做。发行依托视频云与全球分发网络，并用数据分析服务看投放数据与观看反馈。</p>
+<p><strong>阅读边界</strong>：本文为厂商发布通稿，能力描述均为阿里云口径；订阅源没有给出价格、可用范围或第三方实测。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】美团发布 AI 浏览器 Tabbit 2.0，启用中文名“页问”</title><link>https://t.me/zaihuapd/45781</link><guid isPermaLink="false">a1f79b8ad2e4033fb120c005f8b974897d1174864c656c657022dea8fae7d018</guid><pubDate>Tue, 15 Dec 2026 07:02:23 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 15:02:23 北京时间</small></p>
+<p>美团 12 月 14 日宣布旗下 AI 浏览器 Tabbit 2.0 正式上线，同时启用中文名“页问”，并发布全功能 Linux 版。新版本把 AI 的执行环境从云端延伸到本机。</p>
+<p><strong>本地任务模式</strong>：基于 Codex CLI，用户指定本地磁盘中的任意文件夹作为项目目录后，AI 可在本机执行命令行、运行代码，并原地读取和处理大型素材，不必上传云端。该模式率先向专业版会员开放，后续逐步覆盖标准版用户。</p>
+<p><strong>“妙用”</strong>：用户可用自然语言描述需求，搭建自己的桌面应用。同期还上线了定制首页与多账户数据隔离。</p>
+<p><strong>迭代数据（媒体口径）</strong>：自今年 6 月 1.0 版本发布以来，页问累计新增 173 项功能、优化 156 处体验、接入 34 款主流模型，Chromium 内核升级至 v158；手机端 2.0 版本将于近期上线。官网 tabbit.com 与 yewen.com 已开放下载。</p>
+<p><strong>同名提醒</strong>：Product Hunt 上另有一款同名的 Tabbit，是 Mac 上的免费 AI 自动补全工具，与美团这款浏览器无关。</p>
+<p><small>依据订阅源摘录，另核对 IT之家、新浪科技与网易科技报道 · <a href="https://t.me/zaihuapd/45781">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 15:02:23 北京时间</small></p>
+<p>美团 12 月 14 日宣布旗下 AI 浏览器 Tabbit 2.0 正式上线，同时启用中文名“页问”，并发布全功能 Linux 版。新版本把 AI 的执行环境从云端延伸到本机。</p>
+<p><strong>本地任务模式</strong>：基于 Codex CLI，用户指定本地磁盘中的任意文件夹作为项目目录后，AI 可在本机执行命令行、运行代码，并原地读取和处理大型素材，不必上传云端。该模式率先向专业版会员开放，后续逐步覆盖标准版用户。</p>
+<p><strong>“妙用”</strong>：用户可用自然语言描述需求，搭建自己的桌面应用。同期还上线了定制首页与多账户数据隔离。</p>
+<p><strong>迭代数据（媒体口径）</strong>：自今年 6 月 1.0 版本发布以来，页问累计新增 173 项功能、优化 156 处体验、接入 34 款主流模型，Chromium 内核升级至 v158；手机端 2.0 版本将于近期上线。官网 tabbit.com 与 yewen.com 已开放下载。</p>
+<p><strong>同名提醒</strong>：Product Hunt 上另有一款同名的 Tabbit，是 Mac 上的免费 AI 自动补全工具，与美团这款浏览器无关。</p>
+<p><small>依据订阅源摘录，另核对 IT之家、新浪科技与网易科技报道 · <a href="https://t.me/zaihuapd/45781">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【个人工作记录】两个鸡肋</title><link>https://retire50blog.wang/invest/%e4%b8%a4%e4%b8%aa%e9%b8%a1%e8%82%8b.html</link><guid isPermaLink="false">5acd45a9d42e40afad0827652b8b0e53b696b91d5d78048553ebecf8c5f46369</guid><pubDate>Tue, 15 Dec 2026 06:58:25 GMT</pubDate><description><![CDATA[<p><small>个人工作记录 · 2026-12-15 14:58:25 北京时间</small></p>
+<p>作者实测了最近两个跨境支付新动向，结论是“挺鸡肋的”。</p>
+<p><strong>香港 FPS 扫银联</strong>：香港银行 App 可以扫内地银联和微信码，直接扣账户里的港币或人民币。作者用工银亚洲扫微信小微商户码支付成功，扣的是银行人民币账户，但收款费率按 0.38% 的信用卡费率计——他指出理论上非信用卡应是 0.1% 费率。他列出的不便：速度慢（支付要转圈好久）、麻烦（要打开银行 App）、费率高、限额（日限额 1 万、单笔 8000 港币）、没有返现。他的判断是，有带返现的银联双币信用卡就根本没必要用。</p>
+<p><strong>澳门跨境支付通</strong>：规则与香港跨境支付通基本一样，可以打人民币或澳门币，一笔一万。作者用建行转了一笔人民币到澳门国际银行，秒到账，但想不出钱在澳门能做什么用——消费、投资还是走资，能选香港的话没必要考虑澳门。</p>
+<p><small>依据订阅源摘录，另核对博客全文 · <a href="https://retire50blog.wang/invest/%e4%b8%a4%e4%b8%aa%e9%b8%a1%e8%82%8b.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>个人工作记录 · 2026-12-15 14:58:25 北京时间</small></p>
+<p>作者实测了最近两个跨境支付新动向，结论是“挺鸡肋的”。</p>
+<p><strong>香港 FPS 扫银联</strong>：香港银行 App 可以扫内地银联和微信码，直接扣账户里的港币或人民币。作者用工银亚洲扫微信小微商户码支付成功，扣的是银行人民币账户，但收款费率按 0.38% 的信用卡费率计——他指出理论上非信用卡应是 0.1% 费率。他列出的不便：速度慢（支付要转圈好久）、麻烦（要打开银行 App）、费率高、限额（日限额 1 万、单笔 8000 港币）、没有返现。他的判断是，有带返现的银联双币信用卡就根本没必要用。</p>
+<p><strong>澳门跨境支付通</strong>：规则与香港跨境支付通基本一样，可以打人民币或澳门币，一笔一万。作者用建行转了一笔人民币到澳门国际银行，秒到账，但想不出钱在澳门能做什么用——消费、投资还是走资，能选香港的话没必要考虑澳门。</p>
+<p><small>依据订阅源摘录，另核对博客全文 · <a href="https://retire50blog.wang/invest/%e4%b8%a4%e4%b8%aa%e9%b8%a1%e8%82%8b.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【个人工作记录】血亏2000红利税</title><link>https://retire50blog.wang/invest/%e8%a1%80%e4%ba%8f2000%e7%ba%a2%e5%88%a9%e7%a8%8e.html</link><guid isPermaLink="false">dfbea991d6f4599b649404f0c1f1e06b728d45cecb29202d220b5d36db49be76</guid><pubDate>Tue, 15 Dec 2026 06:39:13 GMT</pubDate><description><![CDATA[<p><small>个人工作记录 · 2026-12-15 14:39:13 北京时间</small></p>
+<p>作者长持长江电力多年，今年两次交易最多动了三分之一仓位，却被券商弹窗告知扣了 2000 元红利税。</p>
+<p><strong>经过</strong>：这段时间长电冲高到 32 元以上又回落到 30 元附近，他先卖出又买回。卖出本应用普通账户（里面全部股数持股都超过一年），买入用信用账户融资。其中一笔卖出登错了账号，在融资账户里卖出了 2 万股长电；按先进先出原则，这 2 万股对应到今年 1 月的一笔买入，于是被扣 10% 的税。今年每股分红 1 元（一次 0.79 元、一次 0.21 元），扣税明细两笔分别为 -1580 元和 -420 元。</p>
+<p><strong>规则要点</strong>：国内红利税按卖出时的持股时长计——超过一年免税；不足 1 个月且期间拿过分红扣 20%；1 至 12 个月且拿过分红扣 10%。持股时长按先进先出计算，两融划转不改变买入日期。</p>
+<p><strong>作者的做法</strong>：他为此新增一张表记录卖出红利税的计算——打印该股最近一年的交易记录，用当前股数和近一年累计交易股数反推一年前的持股数量，再按先进先出逐笔加减，汇总出小于 1 月、1 至 12 月、大于 12 月的股数；大于一年的不需要知道具体买入日期。</p>
+<p><small>依据订阅源摘录，另核对博客全文 · <a href="https://retire50blog.wang/invest/%e8%a1%80%e4%ba%8f2000%e7%ba%a2%e5%88%a9%e7%a8%8e.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>个人工作记录 · 2026-12-15 14:39:13 北京时间</small></p>
+<p>作者长持长江电力多年，今年两次交易最多动了三分之一仓位，却被券商弹窗告知扣了 2000 元红利税。</p>
+<p><strong>经过</strong>：这段时间长电冲高到 32 元以上又回落到 30 元附近，他先卖出又买回。卖出本应用普通账户（里面全部股数持股都超过一年），买入用信用账户融资。其中一笔卖出登错了账号，在融资账户里卖出了 2 万股长电；按先进先出原则，这 2 万股对应到今年 1 月的一笔买入，于是被扣 10% 的税。今年每股分红 1 元（一次 0.79 元、一次 0.21 元），扣税明细两笔分别为 -1580 元和 -420 元。</p>
+<p><strong>规则要点</strong>：国内红利税按卖出时的持股时长计——超过一年免税；不足 1 个月且期间拿过分红扣 20%；1 至 12 个月且拿过分红扣 10%。持股时长按先进先出计算，两融划转不改变买入日期。</p>
+<p><strong>作者的做法</strong>：他为此新增一张表记录卖出红利税的计算——打印该股最近一年的交易记录，用当前股数和近一年累计交易股数反推一年前的持股数量，再按先进先出逐笔加减，汇总出小于 1 月、1 至 12 月、大于 12 月的股数；大于一年的不需要知道具体买入日期。</p>
+<p><small>依据订阅源摘录，另核对博客全文 · <a href="https://retire50blog.wang/invest/%e8%a1%80%e4%ba%8f2000%e7%ba%a2%e5%88%a9%e7%a8%8e.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】英伟达暂停向中国供应四款符合美国出口管制规定的 AI 芯片</title><link>https://t.me/zaihuapd/45780</link><guid isPermaLink="false">cd21c3bcb2bb6a57cda1f8d811b6906f4fab1570a979e7c153a29804549f3d75</guid><pubDate>Tue, 15 Dec 2026 06:31:26 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 14:31:26 北京时间</small></p>
+<p>路透社 12 月 15 日援引两名知情人士报道，英伟达已通知中国客户，暂停供应多款<strong>符合美国出口管制规定、原本允许对华销售</strong>的 AI 芯片，涉及四款产品，报道点名的有 L20、RTX Pro 5000 和 RTX Pro 6000D。这些芯片在中国主要用于运行 AI 模型；受先进硬件短缺影响，部分中国企业也用它们训练较小的模型。</p>
+<p><strong>同时取消的交付</strong>：英伟达还通知客户取消原定 12 月的 RTX Pro 5500 小批量发货。知情人士称英伟达原计划销售由 256 张 RTX Pro 5500 组成的机架级系统，该系统的总算力会超过美国出口限制设定的上限；公司原本预计 2027 年第一季度开始商业交付。</p>
+<p><strong>订单规模</strong>：路透社今年 10 月报道，字节跳动、阿里巴巴和腾讯已订购超过 300 万张 RTX Pro 5500，按标价合计超过 350 亿美元。</p>
+<p><strong>证据边界</strong>：知情人士没有说明暂停发货的原因和期限，英伟达未回应置评请求。路透社把这次暂停称为英伟达对华策略的重大逆转——自 2022 年美国限制最先进芯片对华销售后，英伟达的对华业务一直依赖这类降规产品。</p>
+<p><small>依据订阅源摘录，另核对路透社原文与《联合早报》转载 · <a href="https://t.me/zaihuapd/45780">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-15 14:31:26 北京时间</small></p>
+<p>路透社 12 月 15 日援引两名知情人士报道，英伟达已通知中国客户，暂停供应多款<strong>符合美国出口管制规定、原本允许对华销售</strong>的 AI 芯片，涉及四款产品，报道点名的有 L20、RTX Pro 5000 和 RTX Pro 6000D。这些芯片在中国主要用于运行 AI 模型；受先进硬件短缺影响，部分中国企业也用它们训练较小的模型。</p>
+<p><strong>同时取消的交付</strong>：英伟达还通知客户取消原定 12 月的 RTX Pro 5500 小批量发货。知情人士称英伟达原计划销售由 256 张 RTX Pro 5500 组成的机架级系统，该系统的总算力会超过美国出口限制设定的上限；公司原本预计 2027 年第一季度开始商业交付。</p>
+<p><strong>订单规模</strong>：路透社今年 10 月报道，字节跳动、阿里巴巴和腾讯已订购超过 300 万张 RTX Pro 5500，按标价合计超过 350 亿美元。</p>
+<p><strong>证据边界</strong>：知情人士没有说明暂停发货的原因和期限，英伟达未回应置评请求。路透社把这次暂停称为英伟达对华策略的重大逆转——自 2022 年美国限制最先进芯片对华销售后，英伟达的对华业务一直依赖这类降规产品。</p>
+<p><small>依据订阅源摘录，另核对路透社原文与《联合早报》转载 · <a href="https://t.me/zaihuapd/45780">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开源软件】VirtualBox 疑似走到尽头，开发团队已散去</title><link>https://monk.party/news/?id=3a55f32dfb49</link><guid isPermaLink="false">5fffc13bbc9461ad447be1e1ecc45ebf6d38c3f75e641d514b715ada1f589378</guid><pubDate>Tue, 15 Dec 2026 06:12:44 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间</small></p>
+<p>Phoronix 12 月 15 日报道，Oracle 的 VirtualBox 疑似停止开发。长期开发者 Klaus Espenlaub 在 Flathub 一个关于收录 VirtualBox 的 PR 评论区写道：“被你们 @ 的人里，已经没有人能更新官方 VirtualBox 仓库了。”几小时后，一个新建的 GitHub 账号留言称 Oracle 已裁掉整个开发团队并放弃该项目。</p>
+<p><strong>现状</strong>：VirtualBox 7.2 系列只剩零星小版本，当前为 7.2.22；Git 活动自 9 月底明显下降；多名 VirtualBox 开发者已在求职。Oracle 至今没有发布任何弃用或终止支持的公告。</p>
+<p><strong>为什么值得看</strong>：VirtualBox 常被用来跑本地测试环境或给 AI agent 开沙箱。若确实无人维护，迁移到 KVM、Multipass 或云开发机的成本远低于某天发现问题没人修。</p>
+<p><strong>证据边界</strong>：Oracle 未正式确认。Phoronix 的判断来自上述评论、开发者离职和 Git 活动下降；报道也提到另一种可能——像 Solaris 那样转为面向企业客户的长期维护。</p>
+<p><small>依据订阅源摘录，另核对 Phoronix 原文 · <a href="https://monk.party/news/?id=3a55f32dfb49">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间</small></p>
+<p>Phoronix 12 月 15 日报道，Oracle 的 VirtualBox 疑似停止开发。长期开发者 Klaus Espenlaub 在 Flathub 一个关于收录 VirtualBox 的 PR 评论区写道：“被你们 @ 的人里，已经没有人能更新官方 VirtualBox 仓库了。”几小时后，一个新建的 GitHub 账号留言称 Oracle 已裁掉整个开发团队并放弃该项目。</p>
+<p><strong>现状</strong>：VirtualBox 7.2 系列只剩零星小版本，当前为 7.2.22；Git 活动自 9 月底明显下降；多名 VirtualBox 开发者已在求职。Oracle 至今没有发布任何弃用或终止支持的公告。</p>
+<p><strong>为什么值得看</strong>：VirtualBox 常被用来跑本地测试环境或给 AI agent 开沙箱。若确实无人维护，迁移到 KVM、Multipass 或云开发机的成本远低于某天发现问题没人修。</p>
+<p><strong>证据边界</strong>：Oracle 未正式确认。Phoronix 的判断来自上述评论、开发者离职和 Git 活动下降；报道也提到另一种可能——像 Solaris 那样转为面向企业客户的长期维护。</p>
+<p><small>依据订阅源摘录，另核对 Phoronix 原文 · <a href="https://monk.party/news/?id=3a55f32dfb49">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】https://github.com/wrong-nebula/sculta</title><link>https://github.com/wrong-nebula/sculta</link><guid isPermaLink="false">da5e39a8bddd3deda6dc61a0fa5a6c11c5c5430c4869040e47bb9c8e37c64a9a</guid><pubDate>Tue, 15 Dec 2026 06:07:42 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-15 14:07:42 北京时间</small></p>
+<p>频道转发一条 GitHub 链接，订阅源只有仓库简介；下面是仓库说明的内容。</p>
+<p>sculta 是一个纯 Rust 的无界面 3D 建模引擎，定位是给 AI agent 用的 headless Blender 替代品，提供 B-rep 建模、CLI 和 MCP server。仓库采用 GPL-3.0 许可，2026 年 12 月 2 日建仓。</p>
+<p><strong>仓库自述指标（作者口径，未见第三方复测）</strong>：原生约 1.7 MB、WASM 约 0.8 MB，对比 headless Blender 5.3 的 953 MB；冷启动评测加导出 GLB 约 15.3 ms，对比 1306.8 ms；12 个模型的完成 token 总量少 3.49 倍（最多 15.5 倍）；通过率 95.5%–100%，对比 bpy 的 79.1%。</p>
+<p><strong>值得注意的取舍</strong>：它用声明式的管道语言（Sculta-Pipe）和语义化的边、面选择器，替代容易出错的整数顶点索引；布尔运算默认要求流形结果；内置不依赖 GPU 的工作室渲染器。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库说明 · <a href="https://github.com/wrong-nebula/sculta">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-15 14:07:42 北京时间</small></p>
+<p>频道转发一条 GitHub 链接，订阅源只有仓库简介；下面是仓库说明的内容。</p>
+<p>sculta 是一个纯 Rust 的无界面 3D 建模引擎，定位是给 AI agent 用的 headless Blender 替代品，提供 B-rep 建模、CLI 和 MCP server。仓库采用 GPL-3.0 许可，2026 年 12 月 2 日建仓。</p>
+<p><strong>仓库自述指标（作者口径，未见第三方复测）</strong>：原生约 1.7 MB、WASM 约 0.8 MB，对比 headless Blender 5.3 的 953 MB；冷启动评测加导出 GLB 约 15.3 ms，对比 1306.8 ms；12 个模型的完成 token 总量少 3.49 倍（最多 15.5 倍）；通过率 95.5%–100%，对比 bpy 的 79.1%。</p>
+<p><strong>值得注意的取舍</strong>：它用声明式的管道语言（Sculta-Pipe）和语义化的边、面选择器，替代容易出错的整数顶点索引；布尔运算默认要求流形结果；内置不依赖 GPU 的工作室渲染器。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库说明 · <a href="https://github.com/wrong-nebula/sculta">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】雷峰早报 · 2026-12-15 — 大众印度 80 亿元追税申诉被驳回；美国国会拟用 1 毫秒信号定位芯片</title><link>https://www.leiphone.com/category/zaobao/y9P66D54YDPdvSsO.html</link><guid isPermaLink="false">a2d2f753d25cc9949d469477d9ec1641db54e58594f960c67e233a7577474f97</guid><pubDate>Tue, 15 Dec 2026 06:07:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-15 14:07:00 北京时间</small></p>
+<p>本期早报里的贾跃亭退出整车制造、豆包手机下线系统级智能体、DeepSeek V4.1-Flash-1214、可灵 Kling 4.5 Preview、字节 Seed3D 3.0 此前已另有报道，这里只取本期新增事实。</p>
+<p><strong>大众印度追税</strong>：12 月 14 日，印度孟买高等法院驳回大众汽车对印度税务部门 12 亿美元（约合人民币 80 亿元）追税要求的申诉，裁定税务部门可继续推进并给予大众六周回应时间；这是该案首个重大司法裁决。纠纷始于 2024 年 9 月，涉及大众 2012 年 3 月至 2024 年 7 月期间近 3.3 万笔进口交易。印方指控大众把接近完整的汽车拆成零部件分批进口，以适用约 10% 的零部件关税而非约 30%–35% 的全散件组装（CKD）税率；大众否认。截至 2026 年 3 月底的财年，大众印度子公司营收 22.4 亿美元、净利润仅 1500 万美元。</p>
+<p><strong>美国拟用信号往返时间定位芯片</strong>：众议员比尔·福斯特提出，由中央服务器定期向指定芯片发送信号并记录返回时间。按光速上限计算，往返不超过 1 毫秒意味着芯片与服务器的距离不超过约 93 英里（约 150 公里）；响应超时或失联则可能意味着芯片已离开授权数据中心。福斯特是《芯片安全法案》共同发起人，法案要求商务部规定芯片追踪技术但没有强制采用 1 毫秒测试；议员正考虑把法案并入年度国防授权法案，最终文本尚未确定。报道注明 93 英里只是真空光速下的理论上限，信号经光纤、网络设备和处理环节后覆盖距离更短，网络故障也会造成超时，异常响应只能提供调查线索。</p>
+<p><strong>其他新增</strong>：沃尔沃 CEO 哈坎·萨缪尔森内部信称公司处境“非常危急”，第三季度亏损 3.33 亿欧元（去年同期盈利 5.12 亿欧元），已裁员 2500 人；恒大汽车 12 月 14 日从港股退市，负债约 327.22 亿元、仅剩 7 名员工；腾讯 CodeBuddy 更名 WorkBuddy Code 并于 12 月 15 日推出 5.0；微信上线 14 类方言转文字（需 8.0.80 及以上，灰度测试中）；三星半导体部门原则上禁止智能眼镜带入园区。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/zaobao/y9P66D54YDPdvSsO.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-15 14:07:00 北京时间</small></p>
+<p>本期早报里的贾跃亭退出整车制造、豆包手机下线系统级智能体、DeepSeek V4.1-Flash-1214、可灵 Kling 4.5 Preview、字节 Seed3D 3.0 此前已另有报道，这里只取本期新增事实。</p>
+<p><strong>大众印度追税</strong>：12 月 14 日，印度孟买高等法院驳回大众汽车对印度税务部门 12 亿美元（约合人民币 80 亿元）追税要求的申诉，裁定税务部门可继续推进并给予大众六周回应时间；这是该案首个重大司法裁决。纠纷始于 2024 年 9 月，涉及大众 2012 年 3 月至 2024 年 7 月期间近 3.3 万笔进口交易。印方指控大众把接近完整的汽车拆成零部件分批进口，以适用约 10% 的零部件关税而非约 30%–35% 的全散件组装（CKD）税率；大众否认。截至 2026 年 3 月底的财年，大众印度子公司营收 22.4 亿美元、净利润仅 1500 万美元。</p>
+<p><strong>美国拟用信号往返时间定位芯片</strong>：众议员比尔·福斯特提出，由中央服务器定期向指定芯片发送信号并记录返回时间。按光速上限计算，往返不超过 1 毫秒意味着芯片与服务器的距离不超过约 93 英里（约 150 公里）；响应超时或失联则可能意味着芯片已离开授权数据中心。福斯特是《芯片安全法案》共同发起人，法案要求商务部规定芯片追踪技术但没有强制采用 1 毫秒测试；议员正考虑把法案并入年度国防授权法案，最终文本尚未确定。报道注明 93 英里只是真空光速下的理论上限，信号经光纤、网络设备和处理环节后覆盖距离更短，网络故障也会造成超时，异常响应只能提供调查线索。</p>
+<p><strong>其他新增</strong>：沃尔沃 CEO 哈坎·萨缪尔森内部信称公司处境“非常危急”，第三季度亏损 3.33 亿欧元（去年同期盈利 5.12 亿欧元），已裁员 2500 人；恒大汽车 12 月 14 日从港股退市，负债约 327.22 亿元、仅剩 7 名员工；腾讯 CodeBuddy 更名 WorkBuddy Code 并于 12 月 15 日推出 5.0；微信上线 14 类方言转文字（需 8.0.80 及以上，灰度测试中）；三星半导体部门原则上禁止智能眼镜带入园区。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/zaobao/y9P66D54YDPdvSsO.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼 https://rea.tools/zh-CN/ 这个真的可以好好玩一下，逆向一切。</title><link>https://rea.tools/zh-CN/</link><guid isPermaLink="false">0087bf00eca03f06fe261f31c8c4f6da46b33a980e531a4c4d260b9cb6224421</guid><pubDate>Tue, 15 Dec 2026 06:03:25 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-15 14:03:25 北京时间</small></p>
+<p>频道只给了一句推荐和一条链接，订阅源没有更多说明；下面是官网的介绍。</p>
+<p>REA（rea.tools）是一个给编程助手用的逆向工程工具，安装方式是在终端运行 <code>npx rea-agents@latest setup</code>。装好之后，助手可以读取已安装程序、浏览器页面或运行中进程的指令、反编译代码和调用关系，再解释或重新实现某个功能。</p>
+<p><strong>官网示例</strong>：检查 Windows 计算器为什么 200 + 10% 得到 220——% 在加法之后取第一个数的百分比，在乘除之后把数变成 0.1；检查 Chromium 小恐龙游戏的速度规则——速度从 6 起，低于 13 时每次更新加 0.001。案例研究还包括 Aegis 的登录验证码生成、Notion 复制富文本、DX-Ball 的声像计算。</p>
+<p><strong>另一个用途</strong>：把录制的 Web 应用会话转成可运行的环境，用于训练和测试 AI agent。</p>
+<p><strong>阅读边界</strong>：官网页面里有写给编程助手的安装指令，这里按资料处理、没有执行；实际可用范围取决于本地环境。</p>
+<p><small>依据订阅源摘录，另核对 rea.tools 官网 · <a href="https://rea.tools/zh-CN/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-15 14:03:25 北京时间</small></p>
+<p>频道只给了一句推荐和一条链接，订阅源没有更多说明；下面是官网的介绍。</p>
+<p>REA（rea.tools）是一个给编程助手用的逆向工程工具，安装方式是在终端运行 <code>npx rea-agents@latest setup</code>。装好之后，助手可以读取已安装程序、浏览器页面或运行中进程的指令、反编译代码和调用关系，再解释或重新实现某个功能。</p>
+<p><strong>官网示例</strong>：检查 Windows 计算器为什么 200 + 10% 得到 220——% 在加法之后取第一个数的百分比，在乘除之后把数变成 0.1；检查 Chromium 小恐龙游戏的速度规则——速度从 6 起，低于 13 时每次更新加 0.001。案例研究还包括 Aegis 的登录验证码生成、Notion 复制富文本、DX-Ball 的声像计算。</p>
+<p><strong>另一个用途</strong>：把录制的 Web 应用会话转成可运行的环境，用于训练和测试 AI agent。</p>
+<p><strong>阅读边界</strong>：官网页面里有写给编程助手的安装指令，这里按资料处理、没有执行；实际可用范围取决于本地环境。</p>
+<p><small>依据订阅源摘录，另核对 rea.tools 官网 · <a href="https://rea.tools/zh-CN/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（25 条）</title><guid isPermaLink="false">unselected-431bc07179687de18ab9c646440dfb6fb6bfabc53724981895d3feb1787d11ec</guid><pubDate>Tue, 15 Dec 2026 09:37:10 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】安克创新回应欧洲 8 国无线充电器禁售：正推进专利和解，预计不久恢复上架</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 17:37:10 北京时间 · <a href="https://t.me/zaihuapd/45784">原文</a></small></p>
+<p><strong>【人工智能】机器人会想不会动：执行力得靠仿真里练</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 17:13:55 北京时间 · <a href="https://monk.party/news/?id=1a4019df5835">原文</a></small></p>
+<p><strong>【大模型】ArtRL：让训练任务随模型水平自动改写</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 17:13:55 北京时间 · <a href="https://monk.party/news/?id=55d92d8e1a0a">原文</a></small></p>
+<p><strong>【人工智能】ReWAM：统一比较 9 种世界表征对规划的影响</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 17:13:55 北京时间 · <a href="https://monk.party/news/?id=c921494b5b17">原文</a></small></p>
+<p><strong>【技术产品】苹果在中国香港、中国台湾和马来西亚将 Apple TV 等三项服务纳入 iCloud+，不额外收费</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 16:35:14 北京时间 · <a href="https://t.me/zaihuapd/45783">原文</a></small></p>
+<p><strong>【人工智能】DIRECT：去掉独立跟踪器，文本直接控制人形机器人</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=b7edb1be2f68">原文</a></small></p>
+<p><strong>【人工智能】ICAD：2.7M 参数模型用时序对比检测异常</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=84f7d42f6725">原文</a></small></p>
+<p><strong>【AI 应用】Cloudflare Clef 2 上线 Workers AI</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=5a9af501a3b8">原文</a></small></p>
+<p><strong>【AI 应用】Krisp 推出面向语音 AI Agent 的语音隔离 API</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=4452804a6fdb">原文</a></small></p>
+<p><strong>【AI 应用】Rook-1：常驻安全 Agent，自动发现并修复代码风险</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=a0d368c882ee">原文</a></small></p>
+<p><strong>【AI 应用】Tabbit：给 Mac 上每个应用加免费 AI 自动补全</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=546259aea760">原文</a></small></p>
+<p><strong>【AI 应用】Sakana Code：为 Sakana Fugu Max 打造的编程智能体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=271409310131">原文</a></small></p>
+<p><strong>【制度与治理】俄罗斯将于 2027 年 1 月 1 日起执行 Telegram 和 YouTube 广告禁令</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 15:46:49 北京时间 · <a href="https://t.me/zaihuapd/45782">原文</a></small></p>
+<p><strong>【开源软件】《王国之泪》PC 原生移植版 TotK PC Recomp v0.5.3 发布：性能提升 9%～21%，9 年前的 GTX 1050 Ti 也能跑到 60 FPS</strong><br />
+<small>小众软件 · 2026-12-15 15:17:18 北京时间 · <a href="https://www.appinn.com/totk-pc-recomp-0-5-3/">原文</a></small></p>
+<p><strong>【大模型】SENS：让模型自己出题，Qwen3-4B 数学均分涨 24 分</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 15:13:43 北京时间 · <a href="https://monk.party/news/?id=44db7314dfde">原文</a></small></p>
+<p><strong>【人工智能】AuxGeoWAM：用几何辅助去噪给机器人策略加 3D 监督</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 15:13:43 北京时间 · <a href="https://monk.party/news/?id=25b638e1104c">原文</a></small></p>
+<p><strong>【大模型】Strata 0.2.31 发布：新增 7 款量化模型，优化模型加载与下载</strong><br />
+<small>小众软件 · 2026-12-15 15:03:06 北京时间 · <a href="https://www.appinn.com/strata-0-2-31/">原文</a></small></p>
+<p><strong>【人工智能】独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？</strong><br />
+<small>雷锋网 · 2026-12-15 14:56:00 北京时间 · <a href="https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html">原文</a></small></p>
+<p><strong>【软件工程】Rust 需要“去中心化”治理</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-15 14:43:28 北京时间 · <a href="https://www.oschina.net/news/504311/rust-needs-to-decentralize">原文</a></small></p>
+<p><strong>【大模型】LoopServe：把调度粒度降到 token 内部</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间 · <a href="https://monk.party/news/?id=a25978f2cd38">原文</a></small></p>
+<p><strong>【人工智能】BiSeek：改造生成式视频语言模型做细粒度感知</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间 · <a href="https://monk.party/news/?id=f069467145d3">原文</a></small></p>
+<p><strong>【大模型】PreMortem：LLM 评委能预判 Agent 代码改动的收益吗</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间 · <a href="https://monk.party/news/?id=6a02e8865386">原文</a></small></p>
+<p><strong>【技术产品】高通新旗舰芯片改用笔记本式封装，内存移到主板</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间 · <a href="https://monk.party/news/?id=4f1448a37384">原文</a></small></p>
+<p><strong>【宏观与社会】《咬文嚼字》发布 2026 年“十大流行语”，日本和新加坡都揭晓了年度汉字</strong><br />
+<small>理想生活实验室 · 2026-12-15 13:39:44 北京时间 · <a href="http://www.toodaylab.com/84329">原文</a></small></p>
+<p><strong>【产业与科技发展】2026 To B观察：AI工作平台会取代企业软件吗？</strong><br />
+<small>雷锋网 · 2026-12-15 13:24:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】安克创新回应欧洲 8 国无线充电器禁售：正推进专利和解，预计不久恢复上架</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 17:37:10 北京时间 · <a href="https://t.me/zaihuapd/45784">原文</a></small></p>
+<p><strong>【人工智能】机器人会想不会动：执行力得靠仿真里练</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 17:13:55 北京时间 · <a href="https://monk.party/news/?id=1a4019df5835">原文</a></small></p>
+<p><strong>【大模型】ArtRL：让训练任务随模型水平自动改写</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 17:13:55 北京时间 · <a href="https://monk.party/news/?id=55d92d8e1a0a">原文</a></small></p>
+<p><strong>【人工智能】ReWAM：统一比较 9 种世界表征对规划的影响</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 17:13:55 北京时间 · <a href="https://monk.party/news/?id=c921494b5b17">原文</a></small></p>
+<p><strong>【技术产品】苹果在中国香港、中国台湾和马来西亚将 Apple TV 等三项服务纳入 iCloud+，不额外收费</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 16:35:14 北京时间 · <a href="https://t.me/zaihuapd/45783">原文</a></small></p>
+<p><strong>【人工智能】DIRECT：去掉独立跟踪器，文本直接控制人形机器人</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=b7edb1be2f68">原文</a></small></p>
+<p><strong>【人工智能】ICAD：2.7M 参数模型用时序对比检测异常</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=84f7d42f6725">原文</a></small></p>
+<p><strong>【AI 应用】Cloudflare Clef 2 上线 Workers AI</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=5a9af501a3b8">原文</a></small></p>
+<p><strong>【AI 应用】Krisp 推出面向语音 AI Agent 的语音隔离 API</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=4452804a6fdb">原文</a></small></p>
+<p><strong>【AI 应用】Rook-1：常驻安全 Agent，自动发现并修复代码风险</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=a0d368c882ee">原文</a></small></p>
+<p><strong>【AI 应用】Tabbit：给 Mac 上每个应用加免费 AI 自动补全</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=546259aea760">原文</a></small></p>
+<p><strong>【AI 应用】Sakana Code：为 Sakana Fugu Max 打造的编程智能体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 16:13:49 北京时间 · <a href="https://monk.party/news/?id=271409310131">原文</a></small></p>
+<p><strong>【制度与治理】俄罗斯将于 2027 年 1 月 1 日起执行 Telegram 和 YouTube 广告禁令</strong><br />
+<small>在花🎗️科技圈 · 2026-12-15 15:46:49 北京时间 · <a href="https://t.me/zaihuapd/45782">原文</a></small></p>
+<p><strong>【开源软件】《王国之泪》PC 原生移植版 TotK PC Recomp v0.5.3 发布：性能提升 9%～21%，9 年前的 GTX 1050 Ti 也能跑到 60 FPS</strong><br />
+<small>小众软件 · 2026-12-15 15:17:18 北京时间 · <a href="https://www.appinn.com/totk-pc-recomp-0-5-3/">原文</a></small></p>
+<p><strong>【大模型】SENS：让模型自己出题，Qwen3-4B 数学均分涨 24 分</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 15:13:43 北京时间 · <a href="https://monk.party/news/?id=44db7314dfde">原文</a></small></p>
+<p><strong>【人工智能】AuxGeoWAM：用几何辅助去噪给机器人策略加 3D 监督</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 15:13:43 北京时间 · <a href="https://monk.party/news/?id=25b638e1104c">原文</a></small></p>
+<p><strong>【大模型】Strata 0.2.31 发布：新增 7 款量化模型，优化模型加载与下载</strong><br />
+<small>小众软件 · 2026-12-15 15:03:06 北京时间 · <a href="https://www.appinn.com/strata-0-2-31/">原文</a></small></p>
+<p><strong>【人工智能】独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？</strong><br />
+<small>雷锋网 · 2026-12-15 14:56:00 北京时间 · <a href="https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html">原文</a></small></p>
+<p><strong>【软件工程】Rust 需要“去中心化”治理</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-15 14:43:28 北京时间 · <a href="https://www.oschina.net/news/504311/rust-needs-to-decentralize">原文</a></small></p>
+<p><strong>【大模型】LoopServe：把调度粒度降到 token 内部</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间 · <a href="https://monk.party/news/?id=a25978f2cd38">原文</a></small></p>
+<p><strong>【人工智能】BiSeek：改造生成式视频语言模型做细粒度感知</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间 · <a href="https://monk.party/news/?id=f069467145d3">原文</a></small></p>
+<p><strong>【大模型】PreMortem：LLM 评委能预判 Agent 代码改动的收益吗</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间 · <a href="https://monk.party/news/?id=6a02e8865386">原文</a></small></p>
+<p><strong>【技术产品】高通新旗舰芯片改用笔记本式封装，内存移到主板</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-15 14:12:44 北京时间 · <a href="https://monk.party/news/?id=4f1448a37384">原文</a></small></p>
+<p><strong>【宏观与社会】《咬文嚼字》发布 2026 年“十大流行语”，日本和新加坡都揭晓了年度汉字</strong><br />
+<small>理想生活实验室 · 2026-12-15 13:39:44 北京时间 · <a href="http://www.toodaylab.com/84329">原文</a></small></p>
+<p><strong>【产业与科技发展】2026 To B观察：AI工作平台会取代企业软件吗？</strong><br />
+<small>雷锋网 · 2026-12-15 13:24:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
