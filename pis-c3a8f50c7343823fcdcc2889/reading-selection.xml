@@ -11482,5 +11482,256 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-16 06:13:34 北京时间 · <a href="https://monk.party/news/?id=8aeabebb1087">原文</a></small></p>
 <p><strong>【人工智能】Harbor 成为 Agent 评估常用工具，Manifest 开放 Harbor Hub 并完成 6000 万美元种子轮</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-16 06:13:34 北京时间 · <a href="https://monk.party/news/?id=54640eda3720">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette 1.0a49</title><link>https://simonwillison.net/2026/Dec/16/datasette/</link><guid isPermaLink="false">30f6e8c3513893de8bbb627ee89028f0a5379acd1d628510f96e9252bf103908</guid><pubDate>Wed, 16 Dec 2026 05:30:37 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-16 13:30:37 北京时间</small></p>
+<p>作者 12 月 16 日发布 datasette 1.0a49，三项内容：列提取、全新的 API 浏览器，以及权限检查的追踪与调试。</p>
+<p><strong>列提取</strong>：在表里选中一列或多列，抽出成另一张表并用外键引用；这是作者两天前 Advent 视频演示的功能，本次随版本正式发布。</p>
+<p><strong>API 浏览器</strong>：重做后的 <code>/-/api</code> 可以搜索数据库、表、视图或已保存查询并查看对应接口，也能用 <code>?database=</code>、<code>?table=</code>、<code>?query=</code> 直接链接。</p>
+<p><strong>权限检查</strong>：Datasette 记录最近 200 次权限检查，供有 <code>permissions-debug</code> 权限的用户排查策略。作者指出原先的界面噪声很大，因为一个页面可能跑几十次检查，只为判断是否显示「编辑」按钮。现在核心会把真正拦住用户动作（如更新或删除一行）的检查标记为「已使用」，插件可用新的 <code>request_permission_checks()</code> 钩子对某次请求用到的检查做自定义处理。</p>
+<p>GitHub 发布说明补充：<code>/-/permissions</code> 的 Activity 标签按请求分组显示最近 50 个做过检查的请求，展开可看哪些权限是「已使用」「仅检查」或「被拒绝」。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 发布说明 · <a href="https://simonwillison.net/2026/Dec/16/datasette/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-16 13:30:37 北京时间</small></p>
+<p>作者 12 月 16 日发布 datasette 1.0a49，三项内容：列提取、全新的 API 浏览器，以及权限检查的追踪与调试。</p>
+<p><strong>列提取</strong>：在表里选中一列或多列，抽出成另一张表并用外键引用；这是作者两天前 Advent 视频演示的功能，本次随版本正式发布。</p>
+<p><strong>API 浏览器</strong>：重做后的 <code>/-/api</code> 可以搜索数据库、表、视图或已保存查询并查看对应接口，也能用 <code>?database=</code>、<code>?table=</code>、<code>?query=</code> 直接链接。</p>
+<p><strong>权限检查</strong>：Datasette 记录最近 200 次权限检查，供有 <code>permissions-debug</code> 权限的用户排查策略。作者指出原先的界面噪声很大，因为一个页面可能跑几十次检查，只为判断是否显示「编辑」按钮。现在核心会把真正拦住用户动作（如更新或删除一行）的检查标记为「已使用」，插件可用新的 <code>request_permission_checks()</code> 钩子对某次请求用到的检查做自定义处理。</p>
+<p>GitHub 发布说明补充：<code>/-/permissions</code> 的 Activity 标签按请求分组显示最近 50 个做过检查的请求，展开可看哪些权限是「已使用」「仅检查」或「被拒绝」。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 发布说明 · <a href="https://simonwillison.net/2026/Dec/16/datasette/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】转发 #TestFlight：Quantumult X 1.10.0（978）支持加入 Tailscale 网络</title><link>https://t.me/gebaopiCloud/3821</link><guid isPermaLink="false">300d53bf4665ceb68b49b22daed30f51577853b33dd440b3594b1609d737bd54</guid><pubDate>Wed, 16 Dec 2026 04:50:01 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-16 12:50:01 北京时间</small></p>
+<p>频道转发 Quantumult X News 的 TestFlight 通知：Quantumult X 1.10.0（978）已可在 iOS 上测试。</p>
+<p><strong>Tailscale 支持</strong>：Quantumult X 现在能用内置的、兼容 Tailscale 协议的客户端，把自身作为一台设备加入 tailnet。在设置的 Tailscale 页面（设置—杂项设置—VPN—Tailscale）开启后用 auth key 注册设备，官方控制服务器与自建服务器都支持。</p>
+<p><strong>子网路由与 MagicDNS</strong>：打开「Accept Subnet Routes」后可以访问 tailnet 里其他设备通告的子网；打开 MagicDNS 后可用完整域名（如 <code>my-mac.tail1234.ts.net</code>）访问设备。</p>
+<p><strong>边界</strong>：到 tailnet 设备及其子网的流量在 IP 层直接转发，不经过 Quantumult X 的 TCP 与 UDP 处理，因此过滤、重写与 MitM（中间人解密）都不适用于这部分流量。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3821">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-16 12:50:01 北京时间</small></p>
+<p>频道转发 Quantumult X News 的 TestFlight 通知：Quantumult X 1.10.0（978）已可在 iOS 上测试。</p>
+<p><strong>Tailscale 支持</strong>：Quantumult X 现在能用内置的、兼容 Tailscale 协议的客户端，把自身作为一台设备加入 tailnet。在设置的 Tailscale 页面（设置—杂项设置—VPN—Tailscale）开启后用 auth key 注册设备，官方控制服务器与自建服务器都支持。</p>
+<p><strong>子网路由与 MagicDNS</strong>：打开「Accept Subnet Routes」后可以访问 tailnet 里其他设备通告的子网；打开 MagicDNS 后可用完整域名（如 <code>my-mac.tail1234.ts.net</code>）访问设备。</p>
+<p><strong>边界</strong>：到 tailnet 设备及其子网的流量在 IP 层直接转发，不经过 Quantumult X 的 TCP 与 UDP 处理，因此过滤、重写与 MitM（中间人解密）都不适用于这部分流量。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3821">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】黄仁勋闭门听证会承认更多婚外情</title><link>https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/</link><guid isPermaLink="false">c71c4b079c137872771c0082d18d0643cb9dd4816bf9e821367a0539afd76591</guid><pubDate>Wed, 16 Dec 2026 04:33:07 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-16 12:33:07 北京时间</small></p>
+<p><strong>前情提要</strong></p>
+<p>英伟达 CEO 黄仁勋 12 月 1 日在众议院外交委员会与美中战略竞争特别委员会的闭门质询中承认婚外情并道歉；12 月 2 日公布的质询要点显示，他被反复追问 2023 年以来是否还有其他婚外情时没有直接回答，委员会公布的记录里他多次说「我不认为有」。12 月 3 日他在参议院银行委员会公开作证。这两项此前批次已分别收录。</p>
+<p><strong>本次进展</strong></p>
+<p>《纽约时报》12 月 15 日援引知情人士报道，黄仁勋 12 月 10 日在众议院情报委员会的机密听证会上承认与更多外国公民发生过性关系，其中至少一名在台湾，另有一名外国女性；CNBC 援引三名知情人士称其中一名是斯洛文尼亚籍，此人此前未被报道过。知情人士没有给出这些关系发生的时间范围，只说黄仁勋给人的印象是并非长期关系，他也几乎没有提供细节。</p>
+<p>黄仁勋的发言人 John Rizzo 回应称，黄仁勋在众议院外交委员会关于「2023 年之后没有其他与外国公民的婚外情」的证词是准确的，各次国会证词之间并不矛盾。</p>
+<p>议员正在审视其证词是否前后矛盾、是否涉及作伪证，以及这些关系是否使他更容易受到勒索或外国情报机构影响。路透社同日报道，《华尔街日报》称纽约州总检察长正在调查英伟达董事会与高管对黄仁勋婚外情及其与某客户往来的知情程度。</p>
+<p><strong>接下来看什么</strong></p>
+<p>CNBC 称这一披露可能引发两党议员在持续到 2027 年的调查中追加提问；众议院情报委员会候任主席 Jim Himes 以执行会议为由拒绝置评。后续值得跟踪的是委员会是否公开更多证词、纽约州总检察长调查的结论，以及英伟达董事会层面的处置。</p>
+<p><small>依据订阅源摘录，另核对《纽约时报》、CNBC 与路透社报道 · <a href="https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-16 12:33:07 北京时间</small></p>
+<p><strong>前情提要</strong></p>
+<p>英伟达 CEO 黄仁勋 12 月 1 日在众议院外交委员会与美中战略竞争特别委员会的闭门质询中承认婚外情并道歉；12 月 2 日公布的质询要点显示，他被反复追问 2023 年以来是否还有其他婚外情时没有直接回答，委员会公布的记录里他多次说「我不认为有」。12 月 3 日他在参议院银行委员会公开作证。这两项此前批次已分别收录。</p>
+<p><strong>本次进展</strong></p>
+<p>《纽约时报》12 月 15 日援引知情人士报道，黄仁勋 12 月 10 日在众议院情报委员会的机密听证会上承认与更多外国公民发生过性关系，其中至少一名在台湾，另有一名外国女性；CNBC 援引三名知情人士称其中一名是斯洛文尼亚籍，此人此前未被报道过。知情人士没有给出这些关系发生的时间范围，只说黄仁勋给人的印象是并非长期关系，他也几乎没有提供细节。</p>
+<p>黄仁勋的发言人 John Rizzo 回应称，黄仁勋在众议院外交委员会关于「2023 年之后没有其他与外国公民的婚外情」的证词是准确的，各次国会证词之间并不矛盾。</p>
+<p>议员正在审视其证词是否前后矛盾、是否涉及作伪证，以及这些关系是否使他更容易受到勒索或外国情报机构影响。路透社同日报道，《华尔街日报》称纽约州总检察长正在调查英伟达董事会与高管对黄仁勋婚外情及其与某客户往来的知情程度。</p>
+<p><strong>接下来看什么</strong></p>
+<p>CNBC 称这一披露可能引发两党议员在持续到 2027 年的调查中追加提问；众议院情报委员会候任主席 Jim Himes 以执行会议为由拒绝置评。后续值得跟踪的是委员会是否公开更多证词、纽约州总检察长调查的结论，以及英伟达董事会层面的处置。</p>
+<p><small>依据订阅源摘录，另核对《纽约时报》、CNBC 与路透社报道 · <a href="https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼 https://macos.telegram.org/dictator/#fast</title><link>https://macos.telegram.org/dictator/</link><guid isPermaLink="false">d2e40cdde08c4a7229d7b98963e5c38108f88df87aafdb7c8b6b010bb8165b8f</guid><pubDate>Wed, 16 Dec 2026 04:10:11 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 12:10:11 北京时间</small></p>
+<p>频道只发了一条链接，指向 Telegram 的产品页 Dictator for macOS，订阅源仅有链接没有说明。</p>
+<p>页面自述：这是一个在 Mac 上工作、通过 Telegram 与你对话的 AI 智能体。在任意应用里按住 ⌥ 说话，文字直接落到光标处；也可以在 Telegram 置顶的 AI Assistant 对话里发文字或语音。智能体在自己的 Linux 虚拟机里完成调研、写代码、设提醒、发消息等任务，结果回到聊天里，后台长任务也能回报。</p>
+<p><strong>模型与插件</strong>：可用自己的 ChatGPT 套餐登录，也可接 OpenRouter、Anthropic、OpenAI、xAI，或在本机跑模型；密钥留在 Mac 钥匙串。插件一键连接 Claude Code、Xcode、Notion、Linear 等。</p>
+<p><strong>权限</strong>：Telegram 的每个动作可单独设为允许、询问或从不。</p>
+<p>页面标注支持 Apple 芯片与 macOS 14 及以上，并提供源码入口。</p>
+<p><small>依据订阅源摘录，另核对产品页 · <a href="https://macos.telegram.org/dictator/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 12:10:11 北京时间</small></p>
+<p>频道只发了一条链接，指向 Telegram 的产品页 Dictator for macOS，订阅源仅有链接没有说明。</p>
+<p>页面自述：这是一个在 Mac 上工作、通过 Telegram 与你对话的 AI 智能体。在任意应用里按住 ⌥ 说话，文字直接落到光标处；也可以在 Telegram 置顶的 AI Assistant 对话里发文字或语音。智能体在自己的 Linux 虚拟机里完成调研、写代码、设提醒、发消息等任务，结果回到聊天里，后台长任务也能回报。</p>
+<p><strong>模型与插件</strong>：可用自己的 ChatGPT 套餐登录，也可接 OpenRouter、Anthropic、OpenAI、xAI，或在本机跑模型；密钥留在 Mac 钥匙串。插件一键连接 Claude Code、Xcode、Notion、Linear 等。</p>
+<p><strong>权限</strong>：Telegram 的每个动作可单独设为允许、询问或从不。</p>
+<p>页面标注支持 Apple 芯片与 macOS 14 及以上，并提供源码入口。</p>
+<p><small>依据订阅源摘录，另核对产品页 · <a href="https://macos.telegram.org/dictator/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14</title><link>https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html</link><guid isPermaLink="false">9d8de4eaeaa741ad8fa34c6d5fbf56d9e4d4b23d36dbd58e4df99c88fbd1b0a3</guid><pubDate>Wed, 16 Dec 2026 03:58:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-16 11:58:00 北京时间</small></p>
+<p>雷峰网「算力情报局」第 14 期，汇总近期从业内人士处拿到的算力与芯片供应链消息。以下数字均出自匿名业内人士，未经厂商或官方确认。</p>
+<p><strong>合规卡暂停出货</strong>：国内互联网大厂原计划采购英伟达某款合规卡，数量在 300 万至 800 万张之间，采购既为满足自身算力需求，也可能利用优先拿货优势加价转售；另有至少 3 家大厂计划采购另一款 72GB 专业卡用于推理。两款卡早在一个月前就传出非正式停货消息。</p>
+<p><strong>国产先进产能缺口</strong>：某头部晶圆厂 N+2（等效 7nm）产线是国内目前唯一能规模化量产 AI 芯片的先进制程产线，全年预计产出约 260 万颗，而国产 AI 芯片总需求约 420 万颗，缺口约 160 万颗。产能分配上，某国内大厂占 N+2 的 43%，另一 AI 芯片厂商拿 9%—11%，其余厂商争夺剩余份额。</p>
+<p><strong>某华北模型厂被算力供应商拉黑</strong>：业内人士称该厂迟迟未推出旗舰模型，与此前一款模型调用量大幅下滑有关；该厂尝试与供应商做分润（供应商出算力、部署模型，模型厂找客户、共享调用收益），但双方始终未就保底调用量与分润比例达成一致，因频繁违约已被部分供应商列入黑名单。</p>
+<p><strong>超节点遇冷</strong>：国内芯片公司大力推进超节点，但头部互联网公司兴趣有限——它们本身具备组建大规模集群的能力，不想被芯片厂商的方案绑死，且超节点价格高、投入产出比不理想；目前尚未看到头部互联网公司直接采购国产芯片厂商的整套超节点方案。</p>
+<p><strong>AI Infra 估值与客户选择</strong>：部分 AI Infra 底层软件优化企业被大模型厂商收购后，投资人开始以并购价格作为同类企业估值参照，技术路线相近、同样以被收购为退出路径的创业公司融资估值上涨空间受限。头部 AI Infra 企业向 Token 运营转型后开始挑客户、挑 GPU，倾向大客户与新卡（旧卡人力成本高、新卡 Token 生产效率更高），部分信创或私有云客户的推理优化需求被要求「排队等候」。</p>
+<p><strong>其他</strong>：5090 多卡互联需求有限，SXM 模组化改造的八卡整机去年报价接近 100 万元，同期涡轮卡整机约 40 万至 50 万元，流通很少。沐曦与孚腾资本联手设立 2.02 亿元基金，沐曦为第一大 LP，首笔对外投资投向基于 MRAM 的端侧 LPU 公司寒序科技，同轮还有银河通用。BIS 新规取消晶圆厂自主核验放行路径后，某海外先进制程晶圆厂已展开内部审查；有 GPU 公司改用国内先进制程后，与在售产品出现明显性能差距。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-16 11:58:00 北京时间</small></p>
+<p>雷峰网「算力情报局」第 14 期，汇总近期从业内人士处拿到的算力与芯片供应链消息。以下数字均出自匿名业内人士，未经厂商或官方确认。</p>
+<p><strong>合规卡暂停出货</strong>：国内互联网大厂原计划采购英伟达某款合规卡，数量在 300 万至 800 万张之间，采购既为满足自身算力需求，也可能利用优先拿货优势加价转售；另有至少 3 家大厂计划采购另一款 72GB 专业卡用于推理。两款卡早在一个月前就传出非正式停货消息。</p>
+<p><strong>国产先进产能缺口</strong>：某头部晶圆厂 N+2（等效 7nm）产线是国内目前唯一能规模化量产 AI 芯片的先进制程产线，全年预计产出约 260 万颗，而国产 AI 芯片总需求约 420 万颗，缺口约 160 万颗。产能分配上，某国内大厂占 N+2 的 43%，另一 AI 芯片厂商拿 9%—11%，其余厂商争夺剩余份额。</p>
+<p><strong>某华北模型厂被算力供应商拉黑</strong>：业内人士称该厂迟迟未推出旗舰模型，与此前一款模型调用量大幅下滑有关；该厂尝试与供应商做分润（供应商出算力、部署模型，模型厂找客户、共享调用收益），但双方始终未就保底调用量与分润比例达成一致，因频繁违约已被部分供应商列入黑名单。</p>
+<p><strong>超节点遇冷</strong>：国内芯片公司大力推进超节点，但头部互联网公司兴趣有限——它们本身具备组建大规模集群的能力，不想被芯片厂商的方案绑死，且超节点价格高、投入产出比不理想；目前尚未看到头部互联网公司直接采购国产芯片厂商的整套超节点方案。</p>
+<p><strong>AI Infra 估值与客户选择</strong>：部分 AI Infra 底层软件优化企业被大模型厂商收购后，投资人开始以并购价格作为同类企业估值参照，技术路线相近、同样以被收购为退出路径的创业公司融资估值上涨空间受限。头部 AI Infra 企业向 Token 运营转型后开始挑客户、挑 GPU，倾向大客户与新卡（旧卡人力成本高、新卡 Token 生产效率更高），部分信创或私有云客户的推理优化需求被要求「排队等候」。</p>
+<p><strong>其他</strong>：5090 多卡互联需求有限，SXM 模组化改造的八卡整机去年报价接近 100 万元，同期涡轮卡整机约 40 万至 50 万元，流通很少。沐曦与孚腾资本联手设立 2.02 亿元基金，沐曦为第一大 LP，首笔对外投资投向基于 MRAM 的端侧 LPU 公司寒序科技，同轮还有银河通用。BIS 新规取消晶圆厂自主核验放行路径后，某海外先进制程晶圆厂已展开内部审查；有 GPU 公司改用国内先进制程后，与在售产品出现明显性能差距。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】https://freefall.run/</title><link>https://freefall.run/</link><guid isPermaLink="false">defde258594c9440031588e1e2cb48ce0bfbb37ca16422958428cf6a1c17c045</guid><pubDate>Wed, 16 Dec 2026 03:45:33 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-12-16 11:45:33 北京时间</small></p>
+<p>频道只发了一条链接，指向 Freefall 官网，订阅源仅有链接与一段简介。页面自述这是面向 macOS 的免费开源 AI 智能体：用说的，它就在你的应用里点击、输入和滚动。</p>
+<p><strong>怎么用</strong>：可以直接用语音下指令，也可以先开 Dry-run 预演每一步而不真的点击；Live 模式（预览中）保持一个实时模型同时听和看屏幕，不必每次按住快捷键，按两次 Esc 停止全部操作。模型可选 Claude、GPT、Gemini 或本地模型，不需要套餐，自己付模型用量或用本地模型即可。</p>
+<p><strong>面向谁</strong>：页面把无障碍使用放在最前面——为脊髓损伤、渐冻症、肢体缺失、关节疼痛或使用头控指针的人设计，例如不动手回邮件、只说「下一个标签页」就切换、开口预约日程、填表时先预演；指针容差可设为辅助模式，轻微漂移不算接管。</p>
+<p><strong>与 OpenAI Skydive 的对比</strong>：页面列出的差别是 Skydive 随 ChatGPT Pro（每月 100、200 或 500 美元）或 Business Premium 席位提供，Freefall 免费且开源；仅支持 macOS 14 及以上，Windows 与 Linux 在做；安装包尚未用 Apple Developer ID 签名，首次打开需在系统设置里手动放行。</p>
+<p>页面显示 GitHub 仓库 9,483 星（抓取时）。</p>
+<p><small>依据订阅源摘录，另核对官网 · <a href="https://freefall.run/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-12-16 11:45:33 北京时间</small></p>
+<p>频道只发了一条链接，指向 Freefall 官网，订阅源仅有链接与一段简介。页面自述这是面向 macOS 的免费开源 AI 智能体：用说的，它就在你的应用里点击、输入和滚动。</p>
+<p><strong>怎么用</strong>：可以直接用语音下指令，也可以先开 Dry-run 预演每一步而不真的点击；Live 模式（预览中）保持一个实时模型同时听和看屏幕，不必每次按住快捷键，按两次 Esc 停止全部操作。模型可选 Claude、GPT、Gemini 或本地模型，不需要套餐，自己付模型用量或用本地模型即可。</p>
+<p><strong>面向谁</strong>：页面把无障碍使用放在最前面——为脊髓损伤、渐冻症、肢体缺失、关节疼痛或使用头控指针的人设计，例如不动手回邮件、只说「下一个标签页」就切换、开口预约日程、填表时先预演；指针容差可设为辅助模式，轻微漂移不算接管。</p>
+<p><strong>与 OpenAI Skydive 的对比</strong>：页面列出的差别是 Skydive 随 ChatGPT Pro（每月 100、200 或 500 美元）或 Business Premium 席位提供，Freefall 免费且开源；仅支持 macOS 14 及以上，Windows 与 Linux 在做；安装包尚未用 Apple Developer ID 签名，首次打开需在系统设置里手动放行。</p>
+<p>页面显示 GitHub 仓库 9,483 星（抓取时）。</p>
+<p><small>依据订阅源摘录，另核对官网 · <a href="https://freefall.run/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼</title><link>https://t.me/lover_links/10052</link><guid isPermaLink="false">a7e900e68f7690d89733207ae32f64a156396f358a18ed75e4da82775a4fd806</guid><pubDate>Wed, 16 Dec 2026 03:38:20 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 11:38:20 北京时间</small></p>
+<p>订阅源本轮只返回标题「🖼」和图片入口，没有正文或图片说明，无法判断图片内容。</p>
+<p>仅取得标题，照常列出，供回查。</p>
+<p><small>依据订阅源标题 · <a href="https://t.me/lover_links/10052">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 11:38:20 北京时间</small></p>
+<p>订阅源本轮只返回标题「🖼」和图片入口，没有正文或图片说明，无法判断图片内容。</p>
+<p>仅取得标题，照常列出，供回查。</p>
+<p><small>依据订阅源标题 · <a href="https://t.me/lover_links/10052">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【为也行】↩️ 我有一个大胆的想法💡</title><link>https://tw.theblockbeats.news/flash/383098</link><guid isPermaLink="false">8cdcb8b2137b8df1f2a00bc55240540b7ce24a705606c78ee9c23c9d723e8c10</guid><pubDate>Wed, 16 Dec 2026 03:35:36 GMT</pubDate><description><![CDATA[<p><small>为也行 · 2026-12-16 11:35:36 北京时间</small></p>
+<p>频道转发「动察 Beating AI News」的消息：内容创作者手工川在公众号公开了一组微信打码截图的破解实测。</p>
+<p><strong>做法</strong>：他和多位群友把打满马赛克的 5 条微信消息交给 GPT-6.3 Astra，模型跑脚本不到半小时还原出整段中文对话，连最后一条被糊成方块的「合同金额是 1000 万」也被挖出。运行记录显示，模型先按气泡宽度估字数，调系统字体把常用词重排打码、逐格核对明暗误差，拼出对话并定住「合同金额是……万」，再枚举 1 到 99,999 搭配空格的近 40 万种写法，「1000 万」误差最小胜出。</p>
+<p><strong>加测的三条</strong>：群友另写了 3 条冷门消息打码加测，模型跑了 40 多分钟——第一条猜中开头「你好 我是」但名字无法确定；第二条还原出做空、做多与「20x 杠杆梭哈」等大意，出题人核对称三个交易代码只错一个；第三条因信息太少、色块重合过多，模型主动放弃还原。</p>
+<p><strong>说明</strong>：这不是让被遮住的原始像素重新显现，而是利用画面残留的色彩信息，配合句型建立候选内容再逐一比对来推估文字。快讯提到 2016 年已有安全论文证明马赛克可被逆向，GitHub 上也有针对微信截图的开源项目。</p>
+<p><small>依据订阅源摘录，另核对 BlockBeats 快讯 · <a href="https://tw.theblockbeats.news/flash/383098">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>为也行 · 2026-12-16 11:35:36 北京时间</small></p>
+<p>频道转发「动察 Beating AI News」的消息：内容创作者手工川在公众号公开了一组微信打码截图的破解实测。</p>
+<p><strong>做法</strong>：他和多位群友把打满马赛克的 5 条微信消息交给 GPT-6.3 Astra，模型跑脚本不到半小时还原出整段中文对话，连最后一条被糊成方块的「合同金额是 1000 万」也被挖出。运行记录显示，模型先按气泡宽度估字数，调系统字体把常用词重排打码、逐格核对明暗误差，拼出对话并定住「合同金额是……万」，再枚举 1 到 99,999 搭配空格的近 40 万种写法，「1000 万」误差最小胜出。</p>
+<p><strong>加测的三条</strong>：群友另写了 3 条冷门消息打码加测，模型跑了 40 多分钟——第一条猜中开头「你好 我是」但名字无法确定；第二条还原出做空、做多与「20x 杠杆梭哈」等大意，出题人核对称三个交易代码只错一个；第三条因信息太少、色块重合过多，模型主动放弃还原。</p>
+<p><strong>说明</strong>：这不是让被遮住的原始像素重新显现，而是利用画面残留的色彩信息，配合句型建立候选内容再逐一比对来推估文字。快讯提到 2016 年已有安全论文证明马赛克可被逆向，GitHub 上也有针对微信截图的开源项目。</p>
+<p><small>依据订阅源摘录，另核对 BlockBeats 快讯 · <a href="https://tw.theblockbeats.news/flash/383098">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】我居然在 MiniMax 的 Token Plan 里面调用 DeepSeek V4.1 Flash（1214） 模型。</title><link>https://t.me/lover_links/10051</link><guid isPermaLink="false">c4452316ea4629a015f9935c8b838424ce47ac504922027472f9dc4690ade50c</guid><pubDate>Wed, 16 Dec 2026 03:16:55 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 11:16:55 北京时间</small></p>
+<p>作者称自己在 MiniMax 的 Token Plan 里调用到了 DeepSeek V4.1 Flash（1214）模型。</p>
+<p>订阅源只有这一句，没有说明调用方式、可用额度或是否官方支持；该说法未经独立核验。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10051">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 11:16:55 北京时间</small></p>
+<p>作者称自己在 MiniMax 的 Token Plan 里调用到了 DeepSeek V4.1 Flash（1214）模型。</p>
+<p>订阅源只有这一句，没有说明调用方式、可用额度或是否官方支持；该说法未经独立核验。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10051">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼</title><link>https://t.me/lover_links/10050</link><guid isPermaLink="false">c9198def752a814ad875536b6a829dd2af76a23258d6e6d89d03a2174b15384e</guid><pubDate>Wed, 16 Dec 2026 03:16:10 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 11:16:10 北京时间</small></p>
+<p>订阅源本轮只返回标题「🖼」与图片入口，未提供正文与图片说明，按「仅取得标题」照常列出，供回查。</p>
+<p><small>依据订阅源标题 · <a href="https://t.me/lover_links/10050">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 11:16:10 北京时间</small></p>
+<p>订阅源本轮只返回标题「🖼」与图片入口，未提供正文与图片说明，按「仅取得标题」照常列出，供回查。</p>
+<p><small>依据订阅源标题 · <a href="https://t.me/lover_links/10050">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】DeepSeek V4.1 Flash（1214）三方模型，支持 1M 上下文与图文输入、可开关思考，已在 monk.party 的 monk-coding 分组中上线。</title><link>https://t.me/lover_links/10049</link><guid isPermaLink="false">c928d084de12b5c33f56f6c728ed30a2fbff712f1d5805d221a31f1e1880f123</guid><pubDate>Wed, 16 Dec 2026 03:14:44 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 11:14:44 北京时间</small></p>
+<p>作者称 DeepSeek V4.1 Flash（1214）已作为第三方模型在 monk.party 的 monk-coding 分组上线，支持 1M 上下文与图文输入，可开关思考。</p>
+<p>订阅源只有这一句公告，未提供价格、限流与上下文实际可用长度。模型本身由 DeepSeek 于 12 月 14 日发布，此前批次已单列；本条的新事实是该模型在这家网关上的可用性。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10049">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 11:14:44 北京时间</small></p>
+<p>作者称 DeepSeek V4.1 Flash（1214）已作为第三方模型在 monk.party 的 monk-coding 分组上线，支持 1M 上下文与图文输入，可开关思考。</p>
+<p>订阅源只有这一句公告，未提供价格、限流与上下文实际可用长度。模型本身由 DeepSeek 于 12 月 14 日发布，此前批次已单列；本条的新事实是该模型在这家网关上的可用性。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10049">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼 目前最舒服的方案是：gemini pro（走小米渠道，27 块 3 个月）+ 100 刀 codex 订阅 + 20 刀 devin 订阅（内接 codex 额度）</title><link>https://t.me/lover_links/10048</link><guid isPermaLink="false">4e4b2e7d070ba2891023f9c2594584b6043084fb6a8f03d4368e401d3ff46bd6</guid><pubDate>Wed, 16 Dec 2026 02:59:39 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 10:59:39 北京时间</small></p>
+<p>作者分享自己目前的 AI 订阅组合：Gemini Pro（走小米渠道，27 元 3 个月）、100 美元 Codex 订阅、20 美元 Devin 订阅（内接 Codex 额度）。</p>
+<p>订阅源只有这一句配图说明，没有说明各渠道的稳定性、额度或使用体验；价格与渠道为作者个人说法，未经独立核验。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10048">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 10:59:39 北京时间</small></p>
+<p>作者分享自己目前的 AI 订阅组合：Gemini Pro（走小米渠道，27 元 3 个月）、100 美元 Codex 订阅、20 美元 Devin 订阅（内接 Codex 额度）。</p>
+<p>订阅源只有这一句配图说明，没有说明各渠道的稳定性、额度或使用体验；价格与渠道为作者个人说法，未经独立核验。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10048">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼 哈哈哈哈哈</title><link>https://t.me/lover_links/10047</link><guid isPermaLink="false">a505a15e7b3949fcafb7dafdcd1e29248ab1899aee3fe6d6934db2f872a2370d</guid><pubDate>Wed, 16 Dec 2026 02:56:23 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 10:56:23 北京时间</small></p>
+<p>订阅源只有一张图片与配文「哈哈哈哈哈」，未提供进一步说明，按「仅取得标题」照常列出，供回查。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10047">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-16 10:56:23 北京时间</small></p>
+<p>订阅源只有一张图片与配文「哈哈哈哈哈」，未提供进一步说明，按「仅取得标题」照常列出，供回查。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10047">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【清霜之辰-博客】清霜书签：LLM 自动分类书签，一个自托管网页书签导航</title><link>https://h89.cn/archives/921.html</link><guid isPermaLink="false">02d083542d089693a2e837f5969fabbf77d11c1380a4412cebc47659f3cb21af</guid><pubDate>Wed, 16 Dec 2026 02:46:00 GMT</pubDate><description><![CDATA[<p><small>清霜之辰-博客 · 2026-12-16 10:46:00 北京时间</small></p>
+<p>作者发布自托管书签导航「清霜书签 FrostBook」：导入 Chrome、Edge、Firefox 导出的 HTML 或 JSON，由 LLM 负责分类，人只负责用。12 月 15 日整理成公开仓库，MIT 协议，Docker 单容器可跑。</p>
+<p><strong>产品能力</strong>：导入时先保留原目录结构（分类名取目录栈最后 1 至 2 级拼接，最多 10 个字），只有「未分类」的书签才交给 LLM 分批 20 条处理；导航页支持分组折叠、拖动排序与拼音首字母、全拼、多音字搜索；快速添加只填 URL，后台抓正文补标题、分类和描述；另有回收站、导出、死链检测、邮箱验证码登录与每用户默认 1000 条配额。</p>
+<p><strong>技术选型</strong>：Python 3.13、FastAPI、SQLModel、SQLite、Jinja2，前端无构建步骤；LLM、Embedding 与 Rerank 只认 OpenAI 兼容接口，不绑供应商；后台任务用线程加 ImportJob 表，不引 Redis 或 Celery；缓存是进程内字典加 60 秒 TTL。作者写明这是「够用的最小组合」——一个 FastAPI 进程加一个 SQLite 文件，前面挂 nginx。</p>
+<p><strong>工程规模与验证</strong>：app/ 下 Python 代码 4602 行、241 个 pytest 用例，本机跑一遍 36.96 秒全过。</p>
+<p><strong>语义检索的取舍</strong>：书签的「标题 + URL + 描述」向量化后直接存进 SQLite，本地算余弦相似度；配置 reranker 后变成两阶段（余弦召回前 30 条再精排，失败降级回余弦）。不上向量数据库的理由是量级：每用户上限 1000 条、1024 维一条约 4 KB；本机 i5-1240P 上 1000 条 × 1024 维的解包、余弦与排序 7 次中位数 67.2 毫秒。</p>
+<p><strong>降级与安全边界</strong>：抓正文按 jina reader → httpx 直抓 → 仅凭 URL 让 LLM 判断分类三级降级；LLM 调用只对网络、限流与上游 5xx 重试，最多 4 次，退避 1、2、4 秒。抓正文与死链探测共用一套 SSRF 校验，云 metadata、广播与未指定地址永不请求，私网与回环默认拒绝，重定向手动跟随并逐跳复检；图标代理只对登录用户触发外网抓取。</p>
+<p><strong>作者坦白的缺口与踩过的坑</strong>：SSRF 预校验的 DNS 解析与 httpx 实际建连是两次独立解析，存在 DNS rebinding 间隙，作者在架构文档里记为「接受的风险」，因此不建议直接挂公网当多租户 SaaS。另几个坑是：登录 Cookie 一开始没带 Max-Age，手机浏览器关掉再开就要重新收验证码；搜索状态下拖动排序会把隐藏项的槽位挤乱，后来改成隐藏项钉住、只把可见项的新顺序回填原槽位；生产库防删靠拦截 drop_all 实现。</p>
+<p><strong>不适合谁</strong>：书签上万条、需要多人协作共享，或数据不能交给第三方模型的人。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/921.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>清霜之辰-博客 · 2026-12-16 10:46:00 北京时间</small></p>
+<p>作者发布自托管书签导航「清霜书签 FrostBook」：导入 Chrome、Edge、Firefox 导出的 HTML 或 JSON，由 LLM 负责分类，人只负责用。12 月 15 日整理成公开仓库，MIT 协议，Docker 单容器可跑。</p>
+<p><strong>产品能力</strong>：导入时先保留原目录结构（分类名取目录栈最后 1 至 2 级拼接，最多 10 个字），只有「未分类」的书签才交给 LLM 分批 20 条处理；导航页支持分组折叠、拖动排序与拼音首字母、全拼、多音字搜索；快速添加只填 URL，后台抓正文补标题、分类和描述；另有回收站、导出、死链检测、邮箱验证码登录与每用户默认 1000 条配额。</p>
+<p><strong>技术选型</strong>：Python 3.13、FastAPI、SQLModel、SQLite、Jinja2，前端无构建步骤；LLM、Embedding 与 Rerank 只认 OpenAI 兼容接口，不绑供应商；后台任务用线程加 ImportJob 表，不引 Redis 或 Celery；缓存是进程内字典加 60 秒 TTL。作者写明这是「够用的最小组合」——一个 FastAPI 进程加一个 SQLite 文件，前面挂 nginx。</p>
+<p><strong>工程规模与验证</strong>：app/ 下 Python 代码 4602 行、241 个 pytest 用例，本机跑一遍 36.96 秒全过。</p>
+<p><strong>语义检索的取舍</strong>：书签的「标题 + URL + 描述」向量化后直接存进 SQLite，本地算余弦相似度；配置 reranker 后变成两阶段（余弦召回前 30 条再精排，失败降级回余弦）。不上向量数据库的理由是量级：每用户上限 1000 条、1024 维一条约 4 KB；本机 i5-1240P 上 1000 条 × 1024 维的解包、余弦与排序 7 次中位数 67.2 毫秒。</p>
+<p><strong>降级与安全边界</strong>：抓正文按 jina reader → httpx 直抓 → 仅凭 URL 让 LLM 判断分类三级降级；LLM 调用只对网络、限流与上游 5xx 重试，最多 4 次，退避 1、2、4 秒。抓正文与死链探测共用一套 SSRF 校验，云 metadata、广播与未指定地址永不请求，私网与回环默认拒绝，重定向手动跟随并逐跳复检；图标代理只对登录用户触发外网抓取。</p>
+<p><strong>作者坦白的缺口与踩过的坑</strong>：SSRF 预校验的 DNS 解析与 httpx 实际建连是两次独立解析，存在 DNS rebinding 间隙，作者在架构文档里记为「接受的风险」，因此不建议直接挂公网当多租户 SaaS。另几个坑是：登录 Cookie 一开始没带 Max-Age，手机浏览器关掉再开就要重新收验证码；搜索状态下拖动排序会把隐藏项的槽位挤乱，后来改成隐藏项钉住、只把可见项的新顺序回填原槽位；生产库防删靠拦截 drop_all 实现。</p>
+<p><strong>不适合谁</strong>：书签上万条、需要多人协作共享，或数据不能交给第三方模型的人。</p>
+<p><small>依据订阅源正文 · <a href="https://h89.cn/archives/921.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Claude Code 上线语音对话，动动嘴就能改代码</title><link>https://claude.com/changelog/voice-conversations-in-claude-code</link><guid isPermaLink="false">9656bc6399614ea8524c529935a6becc2237ebb7cf4138f587ba5cec6cce89f5</guid><pubDate>Wed, 16 Dec 2026 02:45:10 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-16 10:45:10 北京时间</small></p>
+<p>Anthropic 12 月 15 日在官方更新日志中宣布，Claude Code 网页版与桌面版已支持与 Claude 进行语音对话。</p>
+<p><strong>怎么用</strong>：在会话里选择「Talk to Claude」开始，Claude Code 会持续保持对话，按指令干活并汇报进展。云端会话与本地会话都可用。</p>
+<p><strong>可用范围</strong>：以 Beta 形式向 Pro、Max、Ultra 与 Team 套餐开放。更新日志没有说明支持的语言，也没有提到命令行版本。</p>
+<p><strong>与已有语音输入的区别</strong>：此前 Claude Code 命令行里的 <code>/voice</code> 是把语音转成文字提示；这次是持续的口头往返，Claude 边做边汇报，并支持云端会话。</p>
+<p>频道帖提到官方演示：Claude 汇报已修好 cart.ts 的优惠券计算、测试全部通过，用户追问确认 API 没变后，又让它提交代码并发起 PR。同一则帖子的前半段是 Claude Code 桌面端自定义主题（11 月中旬已发布），不属本次新事实。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 官方更新日志 · <a href="https://claude.com/changelog/voice-conversations-in-claude-code">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-16 10:45:10 北京时间</small></p>
+<p>Anthropic 12 月 15 日在官方更新日志中宣布，Claude Code 网页版与桌面版已支持与 Claude 进行语音对话。</p>
+<p><strong>怎么用</strong>：在会话里选择「Talk to Claude」开始，Claude Code 会持续保持对话，按指令干活并汇报进展。云端会话与本地会话都可用。</p>
+<p><strong>可用范围</strong>：以 Beta 形式向 Pro、Max、Ultra 与 Team 套餐开放。更新日志没有说明支持的语言，也没有提到命令行版本。</p>
+<p><strong>与已有语音输入的区别</strong>：此前 Claude Code 命令行里的 <code>/voice</code> 是把语音转成文字提示；这次是持续的口头往返，Claude 边做边汇报，并支持云端会话。</p>
+<p>频道帖提到官方演示：Claude 汇报已修好 cart.ts 的优惠券计算、测试全部通过，用户追问确认 API 没变后，又让它提交代码并发起 PR。同一则帖子的前半段是 Claude Code 桌面端自定义主题（11 月中旬已发布），不属本次新事实。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 官方更新日志 · <a href="https://claude.com/changelog/voice-conversations-in-claude-code">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-15：HN 讨论「怎样才不会变笨」，兼谈 Let's Encrypt 的 P-384 证书与 Haiku 月报</title><link>https://hacker-podcast.agi.li/episode/2026-12-15</link><guid isPermaLink="false">a4b7843dde98006716e21cb5c83dbc9ff3d496f63c7b574a4b15fe4987377a2d</guid><pubDate>Wed, 16 Dec 2026 00:41:21 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-16 08:41:21 北京时间</small></p>
+<p>本期播报里的 iOS 零日 hotd0g、GPT-6.3 Astra 的视频与 3D 建模、Loop Engineering 原则、41 条 Lean 证明的独立核查与 openpilot 1.0 此前已另有报道，这里只取尚未覆盖的部分。</p>
+<p><strong>Ask HN：怎样才不会变笨</strong>：一位初级开发者提问，产出暴涨但担心自己只是智能体的人肉代理、日志一扫而过。最高赞回答来自 simonw，只有一句「保持好奇」，他引用 Brad Fitzpatrick 在《Coders at Work》里的说法（往下学一层总有回报）与 Joel Spolsky 的泄漏抽象定律。反对意见认为可交互讲解带来理解不带来技能，技能靠每天在真实场景里练；有人提出「认知负债」，还债时把交互翻转成主动的，八九成时间用来写下自己的理解。社区还分享了主动制造摩擦的做法：不用 AI 写 Advent of Code、先自己用 Rust 解再让模型写一版最易读的实现做对比、让模型只给问题不给答案。一位用户的安排是周一到周四任由 AI 跑，周五不干活，用纸笔把一周重新过一遍。</p>
+<p><strong>从 Let's Encrypt 获取 P-384 证书</strong>：2026 年 12 月 3 日有两份性质不同的公告——Chrome 从 2027 年 3 月 15 日起不再信任使用 ECDSA P-256 密钥的 CA（硬性截止），Let's Encrypt 则要求 ACME 客户端默认申请 384 位证书（没有日期，但现在就能做）。Certbot 5.11.0、acme.sh 3.1.8、lego v5.9.0、instant-acme 0.8.6 起默认已改为 P-384，升级可能就够；Caddy、Traefik、nginx 的 ACME 模块、uacme、cert-manager 仍需手动设置。容易踩的坑是改了设置不等于换了密钥：多数客户端只在订购时读密钥设置，且 Certbot 的 reuse_key、Caddy 的 reuse_private_keys、cert-manager 的 rotationPolicy: Never 会故意沿用旧密钥，完整动作是改设置、强制续期一次、确认每个对外地址都加载了新证书。</p>
+<p><strong>网络边缘必须消失</strong>：作者在连续处理一波 IIS 与 ASP.NET 漏洞后认为，攻击者已把基础攻击自动化、商品化，行动方式从慢速窃贼变成持续暴雨。他用「风险中心」指代系统里即使必要也持续增加风险的组件：面向公众的 VPN 门户、实际并不隔离的 DMZ。他建议用 WireGuard 类覆盖网络，并让身份访问控制取代 VLAN 与子网边界——每类资产、每个服务由身份规则门控，SSH 认证也走 IAM。评论补充零信任可追溯到 Jericho Forum、BeyondCorp 与 2014 年 Ward 的论文，也有人指出原文没讨论纵深防御。</p>
+<p><strong>Haiku 月度报告：手写代码，接受 LLM 发现的 bug</strong>：waddlesplash 在覆盖 hrev60317 到 hrev60523 的报告里提到，越来越多改动来自开发者注意到支持 LLM 的分支里修对或修错的 bug。Haiku 不接受任何 LLM 生成的代码，所有改动都是手写的，但「bug 就是 bug，不管它是怎么被发现的」；边界是 LLM 生成的文本不允许出现在 bug 报告或论坛帖子里。他坦言过去 30 天自己约 300 次提交、11 月与 12 月合计 371 次，主要源于 LLM 发现的 bug，有点跟不上，并判断任何一行代码里的 bug 数量总是有限的，这股洪流终会平息。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-15">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-16 08:41:21 北京时间</small></p>
+<p>本期播报里的 iOS 零日 hotd0g、GPT-6.3 Astra 的视频与 3D 建模、Loop Engineering 原则、41 条 Lean 证明的独立核查与 openpilot 1.0 此前已另有报道，这里只取尚未覆盖的部分。</p>
+<p><strong>Ask HN：怎样才不会变笨</strong>：一位初级开发者提问，产出暴涨但担心自己只是智能体的人肉代理、日志一扫而过。最高赞回答来自 simonw，只有一句「保持好奇」，他引用 Brad Fitzpatrick 在《Coders at Work》里的说法（往下学一层总有回报）与 Joel Spolsky 的泄漏抽象定律。反对意见认为可交互讲解带来理解不带来技能，技能靠每天在真实场景里练；有人提出「认知负债」，还债时把交互翻转成主动的，八九成时间用来写下自己的理解。社区还分享了主动制造摩擦的做法：不用 AI 写 Advent of Code、先自己用 Rust 解再让模型写一版最易读的实现做对比、让模型只给问题不给答案。一位用户的安排是周一到周四任由 AI 跑，周五不干活，用纸笔把一周重新过一遍。</p>
+<p><strong>从 Let's Encrypt 获取 P-384 证书</strong>：2026 年 12 月 3 日有两份性质不同的公告——Chrome 从 2027 年 3 月 15 日起不再信任使用 ECDSA P-256 密钥的 CA（硬性截止），Let's Encrypt 则要求 ACME 客户端默认申请 384 位证书（没有日期，但现在就能做）。Certbot 5.11.0、acme.sh 3.1.8、lego v5.9.0、instant-acme 0.8.6 起默认已改为 P-384，升级可能就够；Caddy、Traefik、nginx 的 ACME 模块、uacme、cert-manager 仍需手动设置。容易踩的坑是改了设置不等于换了密钥：多数客户端只在订购时读密钥设置，且 Certbot 的 reuse_key、Caddy 的 reuse_private_keys、cert-manager 的 rotationPolicy: Never 会故意沿用旧密钥，完整动作是改设置、强制续期一次、确认每个对外地址都加载了新证书。</p>
+<p><strong>网络边缘必须消失</strong>：作者在连续处理一波 IIS 与 ASP.NET 漏洞后认为，攻击者已把基础攻击自动化、商品化，行动方式从慢速窃贼变成持续暴雨。他用「风险中心」指代系统里即使必要也持续增加风险的组件：面向公众的 VPN 门户、实际并不隔离的 DMZ。他建议用 WireGuard 类覆盖网络，并让身份访问控制取代 VLAN 与子网边界——每类资产、每个服务由身份规则门控，SSH 认证也走 IAM。评论补充零信任可追溯到 Jericho Forum、BeyondCorp 与 2014 年 Ward 的论文，也有人指出原文没讨论纵深防御。</p>
+<p><strong>Haiku 月度报告：手写代码，接受 LLM 发现的 bug</strong>：waddlesplash 在覆盖 hrev60317 到 hrev60523 的报告里提到，越来越多改动来自开发者注意到支持 LLM 的分支里修对或修错的 bug。Haiku 不接受任何 LLM 生成的代码，所有改动都是手写的，但「bug 就是 bug，不管它是怎么被发现的」；边界是 LLM 生成的文本不允许出现在 bug 报告或论坛帖子里。他坦言过去 30 天自己约 300 次提交、11 月与 12 月合计 371 次，主要源于 LLM 发现的 bug，有点跟不上，并判断任何一行代码里的 bug 数量总是有限的，这股洪流终会平息。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-15">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（18 条）</title><guid isPermaLink="false">unselected-19028dc288e2e4546cbbf1bdd88ba66760a282907264108d58847bddd939ce0a</guid><pubDate>Wed, 16 Dec 2026 05:27:13 GMT</pubDate><description><![CDATA[<p><strong>【软件工程】禅道开源版 23.0 发布：AI 识别需求规模并自动拆解，工时与需求规模改按人天记录</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 13:27:13 北京时间 · <a href="https://www.oschina.net/news/504324">原文</a></small></p>
+<p><strong>【人工智能】GPT-6.3 Astra 仅凭俯视扫描 20 分钟拼回四份交叉碎纸文件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 13:12:56 北京时间 · <a href="https://monk.party/news/?id=532c9cd43711">原文</a></small></p>
+<p><strong>【人工智能】腾讯 ARC 提出 JiT-World：用 2D 框连接编程智能体与视频模型，按需生成可探索世界</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 13:12:56 北京时间 · <a href="https://monk.party/news/?id=cfa5f4c85216">原文</a></small></p>
+<p><strong>【人工智能】Sage Evolve 1.0 开源：双循环把模型优化与黑盒动态评测结合，35B-A3B 在 RULER 128K 上达 97.8</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 13:12:56 北京时间 · <a href="https://monk.party/news/?id=652e30043148">原文</a></small></p>
+<p><strong>【开源软件】Sculta：1.7MB 开源 3D 建模工具，三次内建模成功率 95.5%，AI 输出 Token 少约 71%</strong><br />
+<small>小众软件 · 2026-12-16 12:34:45 北京时间 · <a href="https://www.appinn.com/sculta/">原文</a></small></p>
+<p><strong>【投资与金融】财报CT 9.0.0 发布：零依赖 Python SDK 与免 Key 远程 MCP，覆盖 5,580+ 家 A 股法定财报硬红线核查</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 12:18:01 北京时间 · <a href="https://www.oschina.net/news/504322">原文</a></small></p>
+<p><strong>【人工智能】Anneal：基于冻结的 Cosmos 3 一次推理同时输出双手 3D 姿态、头部相机轨迹与逐手动作语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=f3b4e4ab96ee">原文</a></small></p>
+<p><strong>【AI 应用】Meta 将 Muse 引入印度，iOS 先行，可连接 Gmail、GitHub 等工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=b4a7dbed6aa8">原文</a></small></p>
+<p><strong>【人工智能】AV-DuplexBench：2×2×2 框架评测全双工音视频助手该改变还是保持行为，覆盖 845 段素材 9 类任务</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=c21225034e70">原文</a></small></p>
+<p><strong>【大模型】InnovatorVL-v2 发布：基于 Qwen3.5-9B 的 9B 多模态模型，科学理解均分较基座高 17.70 分</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=80b37d1f6218">原文</a></small></p>
+<p><strong>【软件工程】FBI 警告 ARTEX 等 AI 攻击工具靠串联低级配置错误入侵，13 小时内在 81 台美国政府服务器植入后门</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=69aa693c4a92">原文</a></small></p>
+<p><strong>【AI 产业】晶泰科技与韩国 JW Holdings 达成五年战略合作，推动 AI 自主实验室在韩商业化</strong><br />
+<small>雷锋网 · 2026-12-16 11:36:00 北京时间 · <a href="https://www.leiphone.com/category/aihealth/x3TWlAFFN70CeDD6.html">原文</a></small></p>
+<p><strong>【AI 产业】百度文心智能体平台 12 月 31 日停止运营，智能体、插件与工作流将无法使用</strong><br />
+<small>在花🎗️科技圈 · 2026-12-16 11:27:48 北京时间 · <a href="https://t.me/zaihuapd/45799">原文</a></small></p>
+<p><strong>【工程实践】用 AST 扫描拦截 Agent 危险调用的边界：别名、导入与运行时执行都会漏过</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 11:12:19 北京时间 · <a href="https://monk.party/news/?id=d346fbe1acbf">原文</a></small></p>
+<p><strong>【人工智能】Voyage AI 发布 ilogs：LLM 无损文本压缩较最佳基线快 26 倍、压缩率高 1.4 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 11:12:19 北京时间 · <a href="https://monk.party/news/?id=1137d186a2f0">原文</a></small></p>
+<p><strong>【思想与认知】少数派：先弄清数据从哪来、到哪去，再谈提示词技巧（首发 11 月 5 日）</strong><br />
+<small>少数派 · 2026-12-16 11:08:23 北京时间 · <a href="https://sspai.com/post/118379">原文</a></small></p>
+<p><strong>【开源软件】Kition 开源：16 个专业编辑器装进一个免费桌面应用，Apache-2.0，可由 Claude Code、Codex 与 Cursor 调用</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 10:24:21 北京时间 · <a href="https://my.oschina.net/u/4545365/blog/19839724">原文</a></small></p>
+<p><strong>【人工智能】假宇宙实验：16 个大模型在 22 个模拟世界推物理规律，Claude Opus 4.7 只解出一半</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 10:13:05 北京时间 · <a href="https://monk.party/news/?id=27b7def14c07">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【软件工程】禅道开源版 23.0 发布：AI 识别需求规模并自动拆解，工时与需求规模改按人天记录</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 13:27:13 北京时间 · <a href="https://www.oschina.net/news/504324">原文</a></small></p>
+<p><strong>【人工智能】GPT-6.3 Astra 仅凭俯视扫描 20 分钟拼回四份交叉碎纸文件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 13:12:56 北京时间 · <a href="https://monk.party/news/?id=532c9cd43711">原文</a></small></p>
+<p><strong>【人工智能】腾讯 ARC 提出 JiT-World：用 2D 框连接编程智能体与视频模型，按需生成可探索世界</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 13:12:56 北京时间 · <a href="https://monk.party/news/?id=cfa5f4c85216">原文</a></small></p>
+<p><strong>【人工智能】Sage Evolve 1.0 开源：双循环把模型优化与黑盒动态评测结合，35B-A3B 在 RULER 128K 上达 97.8</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 13:12:56 北京时间 · <a href="https://monk.party/news/?id=652e30043148">原文</a></small></p>
+<p><strong>【开源软件】Sculta：1.7MB 开源 3D 建模工具，三次内建模成功率 95.5%，AI 输出 Token 少约 71%</strong><br />
+<small>小众软件 · 2026-12-16 12:34:45 北京时间 · <a href="https://www.appinn.com/sculta/">原文</a></small></p>
+<p><strong>【投资与金融】财报CT 9.0.0 发布：零依赖 Python SDK 与免 Key 远程 MCP，覆盖 5,580+ 家 A 股法定财报硬红线核查</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 12:18:01 北京时间 · <a href="https://www.oschina.net/news/504322">原文</a></small></p>
+<p><strong>【人工智能】Anneal：基于冻结的 Cosmos 3 一次推理同时输出双手 3D 姿态、头部相机轨迹与逐手动作语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=f3b4e4ab96ee">原文</a></small></p>
+<p><strong>【AI 应用】Meta 将 Muse 引入印度，iOS 先行，可连接 Gmail、GitHub 等工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=b4a7dbed6aa8">原文</a></small></p>
+<p><strong>【人工智能】AV-DuplexBench：2×2×2 框架评测全双工音视频助手该改变还是保持行为，覆盖 845 段素材 9 类任务</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=c21225034e70">原文</a></small></p>
+<p><strong>【大模型】InnovatorVL-v2 发布：基于 Qwen3.5-9B 的 9B 多模态模型，科学理解均分较基座高 17.70 分</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=80b37d1f6218">原文</a></small></p>
+<p><strong>【软件工程】FBI 警告 ARTEX 等 AI 攻击工具靠串联低级配置错误入侵，13 小时内在 81 台美国政府服务器植入后门</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 12:13:30 北京时间 · <a href="https://monk.party/news/?id=69aa693c4a92">原文</a></small></p>
+<p><strong>【AI 产业】晶泰科技与韩国 JW Holdings 达成五年战略合作，推动 AI 自主实验室在韩商业化</strong><br />
+<small>雷锋网 · 2026-12-16 11:36:00 北京时间 · <a href="https://www.leiphone.com/category/aihealth/x3TWlAFFN70CeDD6.html">原文</a></small></p>
+<p><strong>【AI 产业】百度文心智能体平台 12 月 31 日停止运营，智能体、插件与工作流将无法使用</strong><br />
+<small>在花🎗️科技圈 · 2026-12-16 11:27:48 北京时间 · <a href="https://t.me/zaihuapd/45799">原文</a></small></p>
+<p><strong>【工程实践】用 AST 扫描拦截 Agent 危险调用的边界：别名、导入与运行时执行都会漏过</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 11:12:19 北京时间 · <a href="https://monk.party/news/?id=d346fbe1acbf">原文</a></small></p>
+<p><strong>【人工智能】Voyage AI 发布 ilogs：LLM 无损文本压缩较最佳基线快 26 倍、压缩率高 1.4 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 11:12:19 北京时间 · <a href="https://monk.party/news/?id=1137d186a2f0">原文</a></small></p>
+<p><strong>【思想与认知】少数派：先弄清数据从哪来、到哪去，再谈提示词技巧（首发 11 月 5 日）</strong><br />
+<small>少数派 · 2026-12-16 11:08:23 北京时间 · <a href="https://sspai.com/post/118379">原文</a></small></p>
+<p><strong>【开源软件】Kition 开源：16 个专业编辑器装进一个免费桌面应用，Apache-2.0，可由 Claude Code、Codex 与 Cursor 调用</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 10:24:21 北京时间 · <a href="https://my.oschina.net/u/4545365/blog/19839724">原文</a></small></p>
+<p><strong>【人工智能】假宇宙实验：16 个大模型在 22 个模拟世界推物理规律，Claude Opus 4.7 只解出一半</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 10:13:05 北京时间 · <a href="https://monk.party/news/?id=27b7def14c07">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
