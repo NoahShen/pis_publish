@@ -11733,5 +11733,143 @@
 <small>开源中国社区最新新闻 · 2026-12-16 10:24:21 北京时间 · <a href="https://my.oschina.net/u/4545365/blog/19839724">原文</a></small></p>
 <p><strong>【人工智能】假宇宙实验：16 个大模型在 22 个模拟世界推物理规律，Claude Opus 4.7 只解出一半</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-16 10:13:05 北京时间 · <a href="https://monk.party/news/?id=27b7def14c07">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】英伟达开源表格语言预测模型 Kumo-Labs TLP</title><link>https://www.oschina.net/news/504351</link><guid isPermaLink="false">28f406c5138254a6747e7cd045394cef0d2e41ccdfe5b2442f7a5ec01445024f</guid><pubDate>Wed, 16 Dec 2026 09:56:32 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-16 17:56:32 北京时间</small></p>
+<p>英伟达 12 月 15 日开源表格语言预测模型 Kumo-Labs TLP，权重在 Hugging Face、代码在 GitHub 的 structured-data-models，采用 OpenMDW-1.1 许可，可商用。</p>
+<p><strong>做法</strong>：借鉴视觉语言模型，把表格当作大模型的一种新输入模态——由表格基础模型 Kumo Tabular 读取带标签的行与待预测行，再由 Nemotron 3 Nano 完成推理，中间用一个小型投影器把表格表示压成少量 token。这些 token 在大模型上下文里占的位置固定，不随行数增长；官方计时用的 7.1 万行表格若转成文本需要 2100 万以上 token，约为 Nemotron 3 Nano 26.2 万 token 上下文的 80 倍。</p>
+<p><strong>怎么用</strong>：除表格外，提示词里要写表格说明、每列的名称与备注、待预测行的取值和类别列表，模型输出一个字母，其概率即各类别概率。官方称提供相关文字说明能减少达到准确预测所需的示例行数。</p>
+<p><strong>评测</strong>：在 TabArena、BeyondArena 与 STRABLE 的 31 个数据集上，标注行数很少时 TLP 的二分类 AUROC 比单独的表格基础模型最高高 22%、比单独的语言模型高 12%；表格基础模型需要 64 至 256 行上下文才能追平 TLP 用 2 行的表现；在语言模型仍能运行的最大上下文规模下，TLP 推理快 15 倍。</p>
+<p><strong>边界</strong>：只支持分类任务，最多 10 个类别；必须提供表格与列的文字说明；仅用合成数据预训练（由结构因果模型生成的 WorldSCM，训练 1 万步、超过 100 万条样本）；随表文本仍受底层模型的上下文限制。</p>
+<p><small>依据订阅源摘录，另核对 Hugging Face 官方博客与模型页 · <a href="https://www.oschina.net/news/504351">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-16 17:56:32 北京时间</small></p>
+<p>英伟达 12 月 15 日开源表格语言预测模型 Kumo-Labs TLP，权重在 Hugging Face、代码在 GitHub 的 structured-data-models，采用 OpenMDW-1.1 许可，可商用。</p>
+<p><strong>做法</strong>：借鉴视觉语言模型，把表格当作大模型的一种新输入模态——由表格基础模型 Kumo Tabular 读取带标签的行与待预测行，再由 Nemotron 3 Nano 完成推理，中间用一个小型投影器把表格表示压成少量 token。这些 token 在大模型上下文里占的位置固定，不随行数增长；官方计时用的 7.1 万行表格若转成文本需要 2100 万以上 token，约为 Nemotron 3 Nano 26.2 万 token 上下文的 80 倍。</p>
+<p><strong>怎么用</strong>：除表格外，提示词里要写表格说明、每列的名称与备注、待预测行的取值和类别列表，模型输出一个字母，其概率即各类别概率。官方称提供相关文字说明能减少达到准确预测所需的示例行数。</p>
+<p><strong>评测</strong>：在 TabArena、BeyondArena 与 STRABLE 的 31 个数据集上，标注行数很少时 TLP 的二分类 AUROC 比单独的表格基础模型最高高 22%、比单独的语言模型高 12%；表格基础模型需要 64 至 256 行上下文才能追平 TLP 用 2 行的表现；在语言模型仍能运行的最大上下文规模下，TLP 推理快 15 倍。</p>
+<p><strong>边界</strong>：只支持分类任务，最多 10 个类别；必须提供表格与列的文字说明；仅用合成数据预训练（由结构因果模型生成的 WorldSCM，训练 1 万步、超过 100 万条样本）；随表文本仍受底层模型的上下文限制。</p>
+<p><small>依据订阅源摘录，另核对 Hugging Face 官方博客与模型页 · <a href="https://www.oschina.net/news/504351">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Find Blog👁发现博客】🖼 https://blog-wrapped.liudon.xyz/</title><link>https://blog-wrapped.liudon.xyz/</link><guid isPermaLink="false">945c3cdaa40fd8c22675b9c5405d6301a0b2824545894c832ba037b119e06645</guid><pubDate>Wed, 16 Dec 2026 09:41:14 GMT</pubDate><description><![CDATA[<p><small>Find Blog👁发现博客 · 2026-12-16 17:41:14 北京时间</small></p>
+<p>频道只发了一条链接，指向 Blog Wrapped 2026 博客年度报告，订阅源只有链接和一句「一起来看看你的 2026 年」。</p>
+<p>页面自述：输入独立博客地址或 RSS 链接，即可翻开 2026 年度写作报告，回顾这一年的文章、字数、高频主题与写作节奏，并生成可分享的年度海报。</p>
+<p><small>依据订阅源摘录，另核对官网页面 · <a href="https://blog-wrapped.liudon.xyz/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Find Blog👁发现博客 · 2026-12-16 17:41:14 北京时间</small></p>
+<p>频道只发了一条链接，指向 Blog Wrapped 2026 博客年度报告，订阅源只有链接和一句「一起来看看你的 2026 年」。</p>
+<p>页面自述：输入独立博客地址或 RSS 链接，即可翻开 2026 年度写作报告，回顾这一年的文章、字数、高频主题与写作节奏，并生成可分享的年度海报。</p>
+<p><small>依据订阅源摘录，另核对官网页面 · <a href="https://blog-wrapped.liudon.xyz/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【工程实践】别盲目信任你的 Agent，它会不经意“泄露”大模型 API key</title><link>https://www.oschina.net/news/504345</link><guid isPermaLink="false">4e303d227051ce3c27b111fbacf7320bb235292f148e39c48f6e157a11af2cf1</guid><pubDate>Wed, 16 Dec 2026 08:28:02 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-16 16:28:02 北京时间</small></p>
+<p>博主 Andrei Sviridov 11 月 18 日记录了一次密钥泄露：收到 OpenAI 的异常活动提醒后登录后台，发现账户超出限额、欠款约 40 美元；他只在 100 美元档位，损失不大，但从此不再相信「在本地跑 Agent 很方便」的说法。</p>
+<p><strong>最可能的原因</strong>：他在终端智能体 pi 里通过一个 LLM 路由器访问 DeepSeek；事发约一个月前的一次会话中，模型读取了一个 .env 文件，里面是明文存放、没有硬限额、有效期很长的 OpenAI 密钥。作者的推测是密钥经路由器与上游服务商外泄，但他明确写道「我无法证明这就是真实路径」，这是他在本机历史里找到的唯一暴露点。</p>
+<p><strong>善后</strong>：OpenAI 客服确认了泄露并拒绝退款；作者吊销了本机与所有机器上的 OpenAI 密钥，给组织与每个项目开启硬限额和模型白名单，路由器密钥改为限定服务商白名单、仅零数据留存并设预算。</p>
+<p><strong>加固做法</strong>：密钥只放在 1Password，项目里的 .env 改成只含 op:// 引用的 .env.tpl，运行时用 op run / op inject 注入；SSH 私钥交给 1Password SSH agent，每次使用需 Touch ID；npm 设 min-release-age=7 天并禁止未经批准的安装脚本，pnpm 与 uv 同样设冷却期；MCP 服务器固定版本，用 Claude Code 钩子拦截 curl | sh 与未固定版本的 npx / uvx / pnpm dlx；所有仓库加 gitleaks 预提交钩子并扫过一次历史。</p>
+<p><strong>作者的结论</strong>：别盲目信任你的智能体，否则 40 美元的账单可能变成 4000 美元。</p>
+<p><small>依据订阅源摘录，另核对作者博客原文 · <a href="https://www.oschina.net/news/504345">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-16 16:28:02 北京时间</small></p>
+<p>博主 Andrei Sviridov 11 月 18 日记录了一次密钥泄露：收到 OpenAI 的异常活动提醒后登录后台，发现账户超出限额、欠款约 40 美元；他只在 100 美元档位，损失不大，但从此不再相信「在本地跑 Agent 很方便」的说法。</p>
+<p><strong>最可能的原因</strong>：他在终端智能体 pi 里通过一个 LLM 路由器访问 DeepSeek；事发约一个月前的一次会话中，模型读取了一个 .env 文件，里面是明文存放、没有硬限额、有效期很长的 OpenAI 密钥。作者的推测是密钥经路由器与上游服务商外泄，但他明确写道「我无法证明这就是真实路径」，这是他在本机历史里找到的唯一暴露点。</p>
+<p><strong>善后</strong>：OpenAI 客服确认了泄露并拒绝退款；作者吊销了本机与所有机器上的 OpenAI 密钥，给组织与每个项目开启硬限额和模型白名单，路由器密钥改为限定服务商白名单、仅零数据留存并设预算。</p>
+<p><strong>加固做法</strong>：密钥只放在 1Password，项目里的 .env 改成只含 op:// 引用的 .env.tpl，运行时用 op run / op inject 注入；SSH 私钥交给 1Password SSH agent，每次使用需 Touch ID；npm 设 min-release-age=7 天并禁止未经批准的安装脚本，pnpm 与 uv 同样设冷却期；MCP 服务器固定版本，用 Claude Code 钩子拦截 curl | sh 与未固定版本的 npx / uvx / pnpm dlx；所有仓库加 gitleaks 预提交钩子并扫过一次历史。</p>
+<p><strong>作者的结论</strong>：别盲目信任你的智能体，否则 40 美元的账单可能变成 4000 美元。</p>
+<p><small>依据订阅源摘录，另核对作者博客原文 · <a href="https://www.oschina.net/news/504345">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】Introducing Kotlin Long-Term Security Support</title><link>https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/</link><guid isPermaLink="false">183db23ca78b38e40c44bd8324ac90b1b33d862b7eb0b1f2f78c38eb29655f98</guid><pubDate>Wed, 16 Dec 2026 07:37:43 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-16 15:37:43 北京时间</small></p>
+<p>JetBrains 推出付费订阅服务 Kotlin 长期安全支持（Kotlin LTS）：团队可以留在现有的 Kotlin 技术栈上，包括旧版本与生态库，同时获得针对性的安全修复。</p>
+<p><strong>为什么做</strong>：在复杂系统里升级 Kotlin 很少只是换版本号——有人要连带升级 Gradle 或传递依赖并重测整套系统；有人对关键系统的每次改动都要先过完整的安全审查与回归测试；在支付这类受监管领域，改动已认证的系统可能意味着重新认证。出现漏洞时这些团队仍要修，但不希望修漏洞变成迁移工程。</p>
+<p><strong>订阅提供什么</strong>：通过仅限订阅者的仓库，为团队的技术栈提供定向安全回补，覆盖范围可以包括 Kotlin 本身（编译器与插件、标准库）、kotlinx 库、Ktor、Exposed 与 Compose Multiplatform；具体组件、版本与支持期限与团队协商确定。</p>
+<p><strong>免费与付费的边界</strong>：Kotlin 生态有免费的公开安全支持——JVM 上的 Kotlin 标准库从 Kotlin 2.4 起，每个发布线有 18 个月安全支持窗口；其他组件（库与框架）官方建议跟随最新稳定版以获得最新安全修复。团队能定期升级到受支持版本，就不需要付费订阅。</p>
+<p><strong>交付方式</strong>：安全修复回补到团队正在使用的 Kotlin 版本，以兼容的补丁版本发布，例如针对 Kotlin 2.2.20 的安全更新就是从 2.2.20 到 2.2.21 的常规补丁升级。</p>
+<p><strong>当前状态</strong>：这是新项目，每份订阅目前都单独设立，流程从与团队沟通和一次免费的技术栈评估开始，再按需求给出报价。官方另提供免费的 Kotlin Security Newsletter，汇总最新 Kotlin 版本里的 CVE 修复。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-16 15:37:43 北京时间</small></p>
+<p>JetBrains 推出付费订阅服务 Kotlin 长期安全支持（Kotlin LTS）：团队可以留在现有的 Kotlin 技术栈上，包括旧版本与生态库，同时获得针对性的安全修复。</p>
+<p><strong>为什么做</strong>：在复杂系统里升级 Kotlin 很少只是换版本号——有人要连带升级 Gradle 或传递依赖并重测整套系统；有人对关键系统的每次改动都要先过完整的安全审查与回归测试；在支付这类受监管领域，改动已认证的系统可能意味着重新认证。出现漏洞时这些团队仍要修，但不希望修漏洞变成迁移工程。</p>
+<p><strong>订阅提供什么</strong>：通过仅限订阅者的仓库，为团队的技术栈提供定向安全回补，覆盖范围可以包括 Kotlin 本身（编译器与插件、标准库）、kotlinx 库、Ktor、Exposed 与 Compose Multiplatform；具体组件、版本与支持期限与团队协商确定。</p>
+<p><strong>免费与付费的边界</strong>：Kotlin 生态有免费的公开安全支持——JVM 上的 Kotlin 标准库从 Kotlin 2.4 起，每个发布线有 18 个月安全支持窗口；其他组件（库与框架）官方建议跟随最新稳定版以获得最新安全修复。团队能定期升级到受支持版本，就不需要付费订阅。</p>
+<p><strong>交付方式</strong>：安全修复回补到团队正在使用的 Kotlin 版本，以兼容的补丁版本发布，例如针对 Kotlin 2.2.20 的安全更新就是从 2.2.20 到 2.2.21 的常规补丁升级。</p>
+<p><strong>当前状态</strong>：这是新项目，每份订阅目前都单独设立，流程从与团队沟通和一次免费的技术栈评估开始，再按需求给出报价。官方另提供免费的 Kotlin Security Newsletter，汇总最新 Kotlin 版本里的 CVE 修复。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】OpenAI 首款自研芯片 Jalapeño 能效最高或达英伟达 Vera Rubin NVL72 的 17.1 倍</title><link>https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark</link><guid isPermaLink="false">4719f046859407549b09152fd9ee76619c82f326fed07476952dee6bf0587148</guid><pubDate>Wed, 16 Dec 2026 07:26:07 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-16 15:26:07 北京时间</small></p>
+<p>SemiAnalysis 在其开源基准 InferenceX 上公布 OpenAI 首款自研推理芯片 Jalapeño 的 AgentX 测试结果：在 Meta 开源模型 Muse Spark 1.3/Open 816B、FP4 精度下，Jalapeño 每兆瓦供电约 2210 万 token/秒，P90 端到端延迟 4.36 秒；英伟达 Vera Rubin NVL72 为每兆瓦约 129 万 token/秒，P90 延迟 4.39 秒。SemiAnalysis 页面的标题是「OpenAI Jalapeño：最高可达 Rubin 的 17 倍每瓦性能」。</p>
+<p><strong>口径说明</strong>：这里的「每瓦」是按数据中心供电折算的每兆瓦 token 吞吐，属设施级口径，不是芯片本身的功耗对比；17.1 倍来自两条吞吐—延迟曲线上各取一个点——同一模型、同一精度、P90 延迟都约 4.4 秒。InferenceX 页面标注该曲线为 2026 年 12 月 14 日的结果。</p>
+<p><strong>边界</strong>：结果是 SemiAnalysis 自测并在其网站公布，页面没有 OpenAI 或英伟达的回应；测试只用一个模型、一种精度，不能直接外推到其他工作负载。频道称 Jalapeño 是「OpenAI 首款自研芯片」，未说明制程、量产时间与价格。</p>
+<p><small>依据订阅源摘录，另核对 SemiAnalysis InferenceX 页面 · <a href="https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-16 15:26:07 北京时间</small></p>
+<p>SemiAnalysis 在其开源基准 InferenceX 上公布 OpenAI 首款自研推理芯片 Jalapeño 的 AgentX 测试结果：在 Meta 开源模型 Muse Spark 1.3/Open 816B、FP4 精度下，Jalapeño 每兆瓦供电约 2210 万 token/秒，P90 端到端延迟 4.36 秒；英伟达 Vera Rubin NVL72 为每兆瓦约 129 万 token/秒，P90 延迟 4.39 秒。SemiAnalysis 页面的标题是「OpenAI Jalapeño：最高可达 Rubin 的 17 倍每瓦性能」。</p>
+<p><strong>口径说明</strong>：这里的「每瓦」是按数据中心供电折算的每兆瓦 token 吞吐，属设施级口径，不是芯片本身的功耗对比；17.1 倍来自两条吞吐—延迟曲线上各取一个点——同一模型、同一精度、P90 延迟都约 4.4 秒。InferenceX 页面标注该曲线为 2026 年 12 月 14 日的结果。</p>
+<p><strong>边界</strong>：结果是 SemiAnalysis 自测并在其网站公布，页面没有 OpenAI 或英伟达的回应；测试只用一个模型、一种精度，不能直接外推到其他工作负载。频道称 Jalapeño 是「OpenAI 首款自研芯片」，未说明制程、量产时间与价格。</p>
+<p><small>依据订阅源摘录，另核对 SemiAnalysis InferenceX 页面 · <a href="https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】字节跳动发布视频生成模型 Seedance 2.6</title><link>https://t.me/zaihuapd/45804</link><guid isPermaLink="false">ba406bd962854dbdae3a40685169aa9e366891857bc62a7980dad8630e873c27</guid><pubDate>Wed, 16 Dec 2026 06:28:09 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-16 14:28:09 北京时间</small></p>
+<p>字节跳动旗下火山引擎 12 月 16 日在 2026 火山引擎原动力大会上发布视频生成模型 Seedance 2.6，官方定位为目前能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。</p>
+<p><strong>升级方向</strong>：多模态任务、基础稳定性、专业视频质量与创意发挥四个方向；强化参考、编辑与延长任务能力，改善运动稳定性、指令遵循与内容一致性，并提升剪辑、调度与特效成片效果。</p>
+<p><strong>版本与可用范围</strong>：提供旗舰版与 Flash 版两个版本，API「将于近期上线」——发布当日尚未开放调用，具体日期未公布。</p>
+<p><strong>后续</strong>：火山引擎总裁谭待称 Seedance 3.0 预计在明年春节前后推出；媒体同时报道 Seedance 用户已突破 4000 万，落地广告、制造与影视等领域。</p>
+<p><strong>同帖说明</strong>：频道帖前半段转发的是此前一则 Seedance 2.5 4K 消息（Draft 模式先出 480P 样片、10-bit 色深、仅部分企业客户试用），该部分出自订阅源转述，未另行核对。</p>
+<p><small>依据订阅源摘录，另核对 IT之家、新浪科技与第一电动网报道 · <a href="https://t.me/zaihuapd/45804">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-16 14:28:09 北京时间</small></p>
+<p>字节跳动旗下火山引擎 12 月 16 日在 2026 火山引擎原动力大会上发布视频生成模型 Seedance 2.6，官方定位为目前能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。</p>
+<p><strong>升级方向</strong>：多模态任务、基础稳定性、专业视频质量与创意发挥四个方向；强化参考、编辑与延长任务能力，改善运动稳定性、指令遵循与内容一致性，并提升剪辑、调度与特效成片效果。</p>
+<p><strong>版本与可用范围</strong>：提供旗舰版与 Flash 版两个版本，API「将于近期上线」——发布当日尚未开放调用，具体日期未公布。</p>
+<p><strong>后续</strong>：火山引擎总裁谭待称 Seedance 3.0 预计在明年春节前后推出；媒体同时报道 Seedance 用户已突破 4000 万，落地广告、制造与影视等领域。</p>
+<p><strong>同帖说明</strong>：频道帖前半段转发的是此前一则 Seedance 2.5 4K 消息（Draft 模式先出 480P 样片、10-bit 色深、仅部分企业客户试用），该部分出自订阅源转述，未另行核对。</p>
+<p><small>依据订阅源摘录，另核对 IT之家、新浪科技与第一电动网报道 · <a href="https://t.me/zaihuapd/45804">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】椭圆曲线离散对数达 L[1/2] 时间</title><link>https://github.com/kzoacn/math/blob/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/README.md</link><guid isPermaLink="false">a5bf701fba211437c8d6021ebaec1d2bc8a1c783a0c8dcbb2e3e8faedf65da40</guid><pubDate>Wed, 16 Dec 2026 06:12:53 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-16 14:12:53 北京时间</small></p>
+<p>清华大学的 Kaiyi Zhang 12 月 16 日发布 37 页研究预印本《Elliptic Curve Discrete Logarithms in L[1/2] Time》，声称给出在任意有限域上的椭圆曲线离散对数的确定性经典算法，最坏情况时间界为 L_q[1/2, √12]，并称这是首个公开描述的、针对一般椭圆曲线离散对数问题达到 L[1/2] 时间界的方法。</p>
+<p><strong>两个定理与证据</strong>：定理 1.1 给出某个绝对常数 c&gt;0 下的 L_q[1/2, c] 界，配套的 Lean 4 证明覆盖完整机器；定理 1.2 给出常数 √12 的界，数学证明写在正文第 3—10 节与附录 A，Lean 补充材料只核对了若干明确假设下的具体推论，带这个常数的完整算法没有端到端的 Lean 验证。</p>
+<p><strong>作者自述的来源</strong>：研究目标由 Kaiyi Zhang 设定，OpenAI Codex 在算法设计、数学论证、形式化、实验与写作上贡献很大；预印本主要由 AI 生成，作者写明截至本版本没有任何一部分被人工既核对又理解，欢迎独立审查。</p>
+<p><strong>怎么读</strong>：仓库同时给出证明导读、中文导读与一个可交互的时间界对比页面；七组有限检验只比对选定的代数与数值计算，不构成完整算法的可运行实现。所有时间估计都是渐近的。</p>
+<p><strong>与此前报道的关系</strong>：此前批次报道的是 AI 辅助研究把椭圆曲线安全强度估计从 N/2 降到 N/3、P-256 从约 128 位降到约 85 位；本预印本声称的是一般椭圆曲线离散对数的 L[1/2] 时间界，是不同的结果，目前未经同行评审，渐近界也不等于可运行的破解。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库 README 与发布页 · <a href="https://github.com/kzoacn/math/blob/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/README.md">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-16 14:12:53 北京时间</small></p>
+<p>清华大学的 Kaiyi Zhang 12 月 16 日发布 37 页研究预印本《Elliptic Curve Discrete Logarithms in L[1/2] Time》，声称给出在任意有限域上的椭圆曲线离散对数的确定性经典算法，最坏情况时间界为 L_q[1/2, √12]，并称这是首个公开描述的、针对一般椭圆曲线离散对数问题达到 L[1/2] 时间界的方法。</p>
+<p><strong>两个定理与证据</strong>：定理 1.1 给出某个绝对常数 c&gt;0 下的 L_q[1/2, c] 界，配套的 Lean 4 证明覆盖完整机器；定理 1.2 给出常数 √12 的界，数学证明写在正文第 3—10 节与附录 A，Lean 补充材料只核对了若干明确假设下的具体推论，带这个常数的完整算法没有端到端的 Lean 验证。</p>
+<p><strong>作者自述的来源</strong>：研究目标由 Kaiyi Zhang 设定，OpenAI Codex 在算法设计、数学论证、形式化、实验与写作上贡献很大；预印本主要由 AI 生成，作者写明截至本版本没有任何一部分被人工既核对又理解，欢迎独立审查。</p>
+<p><strong>怎么读</strong>：仓库同时给出证明导读、中文导读与一个可交互的时间界对比页面；七组有限检验只比对选定的代数与数值计算，不构成完整算法的可运行实现。所有时间估计都是渐近的。</p>
+<p><strong>与此前报道的关系</strong>：此前批次报道的是 AI 辅助研究把椭圆曲线安全强度估计从 N/2 降到 N/3、P-256 从约 128 位降到约 85 位；本预印本声称的是一般椭圆曲线离散对数的 L[1/2] 时间界，是不同的结果，目前未经同行评审，渐近界也不等于可运行的破解。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库 README 与发布页 · <a href="https://github.com/kzoacn/math/blob/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/README.md">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（14 条）</title><guid isPermaLink="false">unselected-6c25de530fa6b2b61ff2399cdc6fc86bcfea92a941fd2ddfd9e0e16d234f90b7</guid><pubDate>Wed, 16 Dec 2026 09:13:22 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】TileStream：用编解码器码率决定分块粒度，256 帧前缀首字延迟从 10.50 秒降到 3.51 秒</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 17:13:22 北京时间 · <a href="https://monk.party/news/?id=1cf53a62aab5">原文</a></small></p>
+<p><strong>【制度与治理】“奶龙”权利人声明将起诉“奶蛙”商业化运营方，称相关主体申请近 200 件商标</strong><br />
+<small>在花🎗️科技圈 · 2026-12-16 17:07:34 北京时间 · <a href="https://t.me/zaihuapd/45808">原文</a></small></p>
+<p><strong>【开源软件】Cra 1.0：Arc 12 月 22 日停服前的开源复刻，可一键导入 Arc 侧边栏，74 名贡献者</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 16:13:12 北京时间 · <a href="https://monk.party/news/?id=99b29aee3020">原文</a></small></p>
+<p><strong>【开发工具】Codex 桌面端可在设置里添加自定义模型提供商，官方文档未标注该界面上线日期</strong><br />
+<small>在花🎗️科技圈 · 2026-12-16 16:11:07 北京时间 · <a href="https://t.me/zaihuapd/45806">原文</a></small></p>
+<p><strong>【开源软件】JS 网页全自动翻译 v4.2 配套模型 GLMMT-1.8B 开源，基于腾讯混元 Hy-MT3-1.8B 扩展</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 15:45:50 北京时间 · <a href="https://www.oschina.net/news/504342">原文</a></small></p>
+<p><strong>【工程实践】少数派：有关后量子加密，你值得了解的这些事（会员文章，仅取得标题）</strong><br />
+<small>少数派 · 2026-12-16 15:23:01 北京时间 · <a href="https://sspai.com/prime/story/post-quantum-migration-under-the-hood">原文</a></small></p>
+<p><strong>【人工智能】DRAWAM：让策略对齐动作带来的变化，LIBERO-Plus 成功率 83.7%，较基线高 9.7 个百分点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 15:13:47 北京时间 · <a href="https://monk.party/news/?id=091414cd5822">原文</a></small></p>
+<p><strong>【人工智能】AI Science Navigator：分析 24 个领域 24,349 条科学问题，47.2% 的“待 AI 解决”问题已被其他方法推进</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 15:13:47 北京时间 · <a href="https://monk.party/news/?id=de9ed562e885">原文</a></small></p>
+<p><strong>【开源软件】iPhone Backup for QNAP：不用 iCloud，把 iPhone 无线备份到威联通 NAS</strong><br />
+<small>小众软件 · 2026-12-16 15:05:26 北京时间 · <a href="https://www.appinn.com/iphone-backup-for-qnap/">原文</a></small></p>
+<p><strong>【AI 应用】支付宝就业服务称覆盖 1.8 亿用户，AI 智能体“晓叶”促就业近 1500 万人次</strong><br />
+<small>雷锋网 · 2026-12-16 14:57:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html">原文</a></small></p>
+<p><strong>【技术产品】Undertone：浏览器里用近超声波离线传加密消息，官网标称近距模式约 12 字节/秒、约 1 米</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 14:12:53 北京时间 · <a href="https://monk.party/news/?id=34e4b3aaf7c6">原文</a></small></p>
+<p><strong>【人工智能】EVA：把教育视频合集整理成带图学习报告，考试准确率较无记忆版本高 7.14 个百分点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 14:12:53 北京时间 · <a href="https://monk.party/news/?id=d9faa085cd22">原文</a></small></p>
+<p><strong>【人工智能】灵巧操作分层策略综述：把系统分成任务决策、动作生成与接触执行三层，瓶颈正下沉到接触执行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 14:12:53 北京时间 · <a href="https://monk.party/news/?id=cc28a62b65c2">原文</a></small></p>
+<p><strong>【AI 产业】雷峰早报：深圳某公司全面转型 AI 全员协商解除劳动关系；英伟达放宽账期至一年；OpenAI 首款硬件 2027 年二季度量产</strong><br />
+<small>雷锋网 · 2026-12-16 13:57:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】TileStream：用编解码器码率决定分块粒度，256 帧前缀首字延迟从 10.50 秒降到 3.51 秒</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 17:13:22 北京时间 · <a href="https://monk.party/news/?id=1cf53a62aab5">原文</a></small></p>
+<p><strong>【制度与治理】“奶龙”权利人声明将起诉“奶蛙”商业化运营方，称相关主体申请近 200 件商标</strong><br />
+<small>在花🎗️科技圈 · 2026-12-16 17:07:34 北京时间 · <a href="https://t.me/zaihuapd/45808">原文</a></small></p>
+<p><strong>【开源软件】Cra 1.0：Arc 12 月 22 日停服前的开源复刻，可一键导入 Arc 侧边栏，74 名贡献者</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 16:13:12 北京时间 · <a href="https://monk.party/news/?id=99b29aee3020">原文</a></small></p>
+<p><strong>【开发工具】Codex 桌面端可在设置里添加自定义模型提供商，官方文档未标注该界面上线日期</strong><br />
+<small>在花🎗️科技圈 · 2026-12-16 16:11:07 北京时间 · <a href="https://t.me/zaihuapd/45806">原文</a></small></p>
+<p><strong>【开源软件】JS 网页全自动翻译 v4.2 配套模型 GLMMT-1.8B 开源，基于腾讯混元 Hy-MT3-1.8B 扩展</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 15:45:50 北京时间 · <a href="https://www.oschina.net/news/504342">原文</a></small></p>
+<p><strong>【工程实践】少数派：有关后量子加密，你值得了解的这些事（会员文章，仅取得标题）</strong><br />
+<small>少数派 · 2026-12-16 15:23:01 北京时间 · <a href="https://sspai.com/prime/story/post-quantum-migration-under-the-hood">原文</a></small></p>
+<p><strong>【人工智能】DRAWAM：让策略对齐动作带来的变化，LIBERO-Plus 成功率 83.7%，较基线高 9.7 个百分点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 15:13:47 北京时间 · <a href="https://monk.party/news/?id=091414cd5822">原文</a></small></p>
+<p><strong>【人工智能】AI Science Navigator：分析 24 个领域 24,349 条科学问题，47.2% 的“待 AI 解决”问题已被其他方法推进</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 15:13:47 北京时间 · <a href="https://monk.party/news/?id=de9ed562e885">原文</a></small></p>
+<p><strong>【开源软件】iPhone Backup for QNAP：不用 iCloud，把 iPhone 无线备份到威联通 NAS</strong><br />
+<small>小众软件 · 2026-12-16 15:05:26 北京时间 · <a href="https://www.appinn.com/iphone-backup-for-qnap/">原文</a></small></p>
+<p><strong>【AI 应用】支付宝就业服务称覆盖 1.8 亿用户，AI 智能体“晓叶”促就业近 1500 万人次</strong><br />
+<small>雷锋网 · 2026-12-16 14:57:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html">原文</a></small></p>
+<p><strong>【技术产品】Undertone：浏览器里用近超声波离线传加密消息，官网标称近距模式约 12 字节/秒、约 1 米</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 14:12:53 北京时间 · <a href="https://monk.party/news/?id=34e4b3aaf7c6">原文</a></small></p>
+<p><strong>【人工智能】EVA：把教育视频合集整理成带图学习报告，考试准确率较无记忆版本高 7.14 个百分点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 14:12:53 北京时间 · <a href="https://monk.party/news/?id=d9faa085cd22">原文</a></small></p>
+<p><strong>【人工智能】灵巧操作分层策略综述：把系统分成任务决策、动作生成与接触执行三层，瓶颈正下沉到接触执行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-16 14:12:53 北京时间 · <a href="https://monk.party/news/?id=cc28a62b65c2">原文</a></small></p>
+<p><strong>【AI 产业】雷峰早报：深圳某公司全面转型 AI 全员协商解除劳动关系；英伟达放宽账期至一年；OpenAI 首款硬件 2027 年二季度量产</strong><br />
+<small>雷锋网 · 2026-12-16 13:57:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
