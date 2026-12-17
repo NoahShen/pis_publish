@@ -12173,5 +12173,99 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-16 22:13:43 北京时间 · <a href="https://monk.party/news/?id=c871c7e258dc">原文</a></small></p>
 <p><strong>【软件工程】论文：Unix 动态链接器可与 libc 解耦，作者从零写了通用加载器</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-16 22:13:43 北京时间 · <a href="https://monk.party/news/?id=6e2da97c3f7a">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Google 推出网络安全模型 Gemini Titanium：五组研究人员 48 小时测出 100 多个零日漏洞</title><link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link><guid isPermaLink="false">e6087ff7b7a7ef2b4de350c31b482c3c215057060cd964b908ff55c6ad0b64c6</guid><pubDate>Thu, 17 Dec 2026 01:38:14 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-17 09:38:14 北京时间</small></p>
+<p>Google DeepMind 12 月 16 日发布前沿网络安全模型 Gemini Titanium，称其在网络防御上具备业界领先性能。模型通过 Fairwind Program 新增的「Fairwind Beacon」层级开放，只面向经额外审查的获批伙伴——关键基础设施运营商、盟国政府以及获授权的红队与安全研究机构。</p>
+<p><strong>早期测试</strong>：五组安全研究人员在 48 小时里用 Titanium 发现并报告了 100 多个零日漏洞，正按负责任披露流程处理。Chrome 安全团队用 CodeMender 在 Chromium 代码库上测出 140 个此前未知的漏洞、验证漏洞数量为同类竞品的 5 倍，97% 以上的案例中补丁质量优于其他领先模型；Wiz 的 Red Agent 在一次运行、15 分钟内走通一条此前无人发现的云访问绕过路径（此前 370 多个 agent 小时没有关键发现）；Mandiant 在 9 台机器、37 个漏洞的测试网络上不到两小时拿下全部已知提权路径。</p>
+<p><strong>能力与基准</strong>：Titanium 覆盖漏洞发现、利用验证、渗透测试、打补丁、恶意软件逆向、安全运营与 AI 红队七项能力；SEC-bench Pro 92.2% pass@1，ExploitBench PLUS 63.5% Chrome 任意代码执行，WebExploitBench v1.2 较 Gemini 4 Neon 高 14.6 个百分点，SRE-Bench 99.2%；在 Gray Swan 间接提示注入基准 2.0 的 ASR@15 为 0.3%（Neon 为 2.3%）。</p>
+<p><strong>可用范围与价格</strong>：Fairwind Beacon 伙伴现可通过 API 使用，未来数周接入 CodeMender；更多伙伴、政府机构与关键基础设施方可经 Gemini for business API 逐步获得。定价为每百万输入 token 6 美元、每百万输出 token 30 美元。</p>
+<p><small>依据在花🎗️科技圈摘录，另核对 Google 官方博客 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-17 09:38:14 北京时间</small></p>
+<p>Google DeepMind 12 月 16 日发布前沿网络安全模型 Gemini Titanium，称其在网络防御上具备业界领先性能。模型通过 Fairwind Program 新增的「Fairwind Beacon」层级开放，只面向经额外审查的获批伙伴——关键基础设施运营商、盟国政府以及获授权的红队与安全研究机构。</p>
+<p><strong>早期测试</strong>：五组安全研究人员在 48 小时里用 Titanium 发现并报告了 100 多个零日漏洞，正按负责任披露流程处理。Chrome 安全团队用 CodeMender 在 Chromium 代码库上测出 140 个此前未知的漏洞、验证漏洞数量为同类竞品的 5 倍，97% 以上的案例中补丁质量优于其他领先模型；Wiz 的 Red Agent 在一次运行、15 分钟内走通一条此前无人发现的云访问绕过路径（此前 370 多个 agent 小时没有关键发现）；Mandiant 在 9 台机器、37 个漏洞的测试网络上不到两小时拿下全部已知提权路径。</p>
+<p><strong>能力与基准</strong>：Titanium 覆盖漏洞发现、利用验证、渗透测试、打补丁、恶意软件逆向、安全运营与 AI 红队七项能力；SEC-bench Pro 92.2% pass@1，ExploitBench PLUS 63.5% Chrome 任意代码执行，WebExploitBench v1.2 较 Gemini 4 Neon 高 14.6 个百分点，SRE-Bench 99.2%；在 Gray Swan 间接提示注入基准 2.0 的 ASR@15 为 0.3%（Neon 为 2.3%）。</p>
+<p><strong>可用范围与价格</strong>：Fairwind Beacon 伙伴现可通过 API 使用，未来数周接入 CodeMender；更多伙伴、政府机构与关键基础设施方可经 Gemini for business API 逐步获得。定价为每百万输入 token 6 美元、每百万输出 token 30 美元。</p>
+<p><small>依据在花🎗️科技圈摘录，另核对 Google 官方博客 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Meta 的 Muse 支持生成图片和视频：Muse Video 2 与 Muse Image 2 上线，单条最长 30 秒</title><link>https://research.meta.ai/blog/muse-video2-and-image2</link><guid isPermaLink="false">2a2495d1e4e30fbbe8a587f99150ca1b774eaa2af7d96e2c64e3d11eaeada06d</guid><pubDate>Thu, 17 Dec 2026 01:13:35 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-17 09:13:35 北京时间</small></p>
+<p>Meta 12 月 16 日为消费级智能体 Muse 加入图片和视频生成：CEO 扎克伯格在社交帖文中发布两个由 Meta Superintelligence Labs 开发的新模型 Muse Video 2 与 Muse Image 2。用户在 Muse 应用内用提示词生成图片和视频，并可继续编辑、迭代。</p>
+<p><strong>能力与限制</strong>：Muse Video 2 单条视频最长 30 秒；Meta 称在合适提示下可把多个短片段串成长叙事，用图片、视频或音频作参考可保持角色与场景一致。Meta 将其定位为小企业做广告、创作者做梗图到长叙事视频的「创作工作室」。</p>
+<p><strong>价格与入口</strong>：Muse Video 2 为每秒 0.08 美元（含输入与输出视频），Muse Image 2 为每张 0.01 美元；可在 Muse 内使用，也可通过 Meta Model API 调用。</p>
+<p><small>依据 Monk 摘录，另核对 Meta 官方博客与 TechCrunch 报道 · <a href="https://research.meta.ai/blog/muse-video2-and-image2">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-17 09:13:35 北京时间</small></p>
+<p>Meta 12 月 16 日为消费级智能体 Muse 加入图片和视频生成：CEO 扎克伯格在社交帖文中发布两个由 Meta Superintelligence Labs 开发的新模型 Muse Video 2 与 Muse Image 2。用户在 Muse 应用内用提示词生成图片和视频，并可继续编辑、迭代。</p>
+<p><strong>能力与限制</strong>：Muse Video 2 单条视频最长 30 秒；Meta 称在合适提示下可把多个短片段串成长叙事，用图片、视频或音频作参考可保持角色与场景一致。Meta 将其定位为小企业做广告、创作者做梗图到长叙事视频的「创作工作室」。</p>
+<p><strong>价格与入口</strong>：Muse Video 2 为每秒 0.08 美元（含输入与输出视频），Muse Image 2 为每张 0.01 美元；可在 Muse 内使用，也可通过 Meta Model API 调用。</p>
+<p><small>依据 Monk 摘录，另核对 Meta 官方博客与 TechCrunch 报道 · <a href="https://research.meta.ai/blog/muse-video2-and-image2">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Linux 内核 kTLS 提权漏洞「Dirty Wrap」：影响 2018 年以来内核，PoC 已公开</title><link>https://www.openwall.com/lists/oss-security/2026/12/16/3</link><guid isPermaLink="false">34ad281200c88c10d22d2e1b04f2cdc59d32c3490f1cbc8a26d1cef99a0ffe63</guid><pubDate>Thu, 17 Dec 2026 01:13:35 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-17 09:13:35 北京时间</small></p>
+<p>Linux 内核 kTLS（内核 TLS 模块）的本地提权漏洞 CVE-2026-145930（代号「Dirty Wrap」）12 月 16 日公开：普通用户可通过覆写只读文件的 page cache 拿到 root。研究者 Juan Agustin Niccolini 在 oss-security 披露，漏洞自 v4.20（2018-12-23）引入，在 v7.4-rc6（2026-12-06）修复，稳定分支 6.1.195、6.6.165、6.12.122、6.18.68、7.3.9 已于 2026-12-14 发布修复。</p>
+<p><strong>影响面</strong>：作者称在 6 个主流发行版默认配置上验证成功；在 Ubuntu 22.04、24.04 与 SLES 16.1（AWS）等环境中，容器可打到宿主机 root，至少可容器间横向移动——这些系统会自动加载 tls 模块。回移了漏洞代码的旧内核（如 RHEL 8.10 的 4.18）同样受影响。</p>
+<p><strong>原理与缓解</strong>：kTLS 把 TLS 记录组织成环形内存块（send() 拷贝的缓冲区与 splice() 免拷贝的页），记录游标在边界条件下未校验，复制回绕后把数据写进 splice 进来的只读文件 page cache（如 /bin/su）进而提权；主线 6.5 起可确定性复现。未打补丁前可禁止 tls 模块加载（modprobe.d 写 install tls /bin/false 并卸载），只限制 unprivileged user namespace 不足以阻断。</p>
+<p><small>依据 Monk 摘录，另核对 oss-security 披露原文 · <a href="https://www.openwall.com/lists/oss-security/2026/12/16/3">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-17 09:13:35 北京时间</small></p>
+<p>Linux 内核 kTLS（内核 TLS 模块）的本地提权漏洞 CVE-2026-145930（代号「Dirty Wrap」）12 月 16 日公开：普通用户可通过覆写只读文件的 page cache 拿到 root。研究者 Juan Agustin Niccolini 在 oss-security 披露，漏洞自 v4.20（2018-12-23）引入，在 v7.4-rc6（2026-12-06）修复，稳定分支 6.1.195、6.6.165、6.12.122、6.18.68、7.3.9 已于 2026-12-14 发布修复。</p>
+<p><strong>影响面</strong>：作者称在 6 个主流发行版默认配置上验证成功；在 Ubuntu 22.04、24.04 与 SLES 16.1（AWS）等环境中，容器可打到宿主机 root，至少可容器间横向移动——这些系统会自动加载 tls 模块。回移了漏洞代码的旧内核（如 RHEL 8.10 的 4.18）同样受影响。</p>
+<p><strong>原理与缓解</strong>：kTLS 把 TLS 记录组织成环形内存块（send() 拷贝的缓冲区与 splice() 免拷贝的页），记录游标在边界条件下未校验，复制回绕后把数据写进 splice 进来的只读文件 page cache（如 /bin/su）进而提权；主线 6.5 起可确定性复现。未打补丁前可禁止 tls 模块加载（modprobe.d 写 install tls /bin/false 并卸载），只限制 unprivileged user namespace 不足以阻断。</p>
+<p><small>依据 Monk 摘录，另核对 oss-security 披露原文 · <a href="https://www.openwall.com/lists/oss-security/2026/12/16/3">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】中国科研团队刷新超导转变温度纪录：两项氢基超导成果同期登《自然》</title><link>https://www.nature.com/articles/s41586-026-11438-y</link><guid isPermaLink="false">18c6fb710e48da26283eea1b45cd2722bfc9bff0246980723c5d204ef316cb96</guid><pubDate>Thu, 17 Dec 2026 00:46:53 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-17 08:46:53 北京时间</small></p>
+<p>吉林大学物理学院刘广韬、黄晓丽两个团队在氢基超导上分别独立观测到 270K（约 -3℃）及以上的超导转变，刷新此前的转变温度纪录；两项成果以独立论文形式于北京时间 12 月 17 日同期发表于《自然》。</p>
+<p><strong>两条路线</strong>：刘广韬团队沿马琰铭院士「笼型氢化物」设计思路与刘寒雨教授 2024 年的理论预测，在高压下制备出笼型富氢化合物 LaSc₂H₂₄，在十余组独立样品中重复观测到 270K 以上超导转变，同步辐射 X 射线衍射证实其六方晶体结构与预测一致。黄晓丽团队独立发现立方结构 La-Sc-H 体系在高压下同样实现 270K 及以上超导转变，并以零电阻转变、外加磁场测试和氢氘同位素替换（转变温度下降约 72K）验证氢原子振动的关键作用。</p>
+<p><strong>论文数据</strong>：两篇论文给出的压力区间分别为 195–268 GPa 与 187–272 GPa；起始转变温度均超过 270K，前者最高零电阻临界温度降温 262K、升温 287K（14 个独立样品），后者最高零电阻临界温度约 236K。《自然》同期的 News &amp; Views 称共有三篇独立论文报告了约 0℃ 附近的超导。</p>
+<p><small>依据在花🎗️科技圈摘录，另核对新华社报道与《自然》论文页 · <a href="https://www.nature.com/articles/s41586-026-11438-y">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-17 08:46:53 北京时间</small></p>
+<p>吉林大学物理学院刘广韬、黄晓丽两个团队在氢基超导上分别独立观测到 270K（约 -3℃）及以上的超导转变，刷新此前的转变温度纪录；两项成果以独立论文形式于北京时间 12 月 17 日同期发表于《自然》。</p>
+<p><strong>两条路线</strong>：刘广韬团队沿马琰铭院士「笼型氢化物」设计思路与刘寒雨教授 2024 年的理论预测，在高压下制备出笼型富氢化合物 LaSc₂H₂₄，在十余组独立样品中重复观测到 270K 以上超导转变，同步辐射 X 射线衍射证实其六方晶体结构与预测一致。黄晓丽团队独立发现立方结构 La-Sc-H 体系在高压下同样实现 270K 及以上超导转变，并以零电阻转变、外加磁场测试和氢氘同位素替换（转变温度下降约 72K）验证氢原子振动的关键作用。</p>
+<p><strong>论文数据</strong>：两篇论文给出的压力区间分别为 195–268 GPa 与 187–272 GPa；起始转变温度均超过 270K，前者最高零电阻临界温度降温 262K、升温 287K（14 个独立样品），后者最高零电阻临界温度约 236K。《自然》同期的 News &amp; Views 称共有三篇独立论文报告了约 0℃ 附近的超导。</p>
+<p><small>依据在花🎗️科技圈摘录，另核对新华社报道与《自然》论文页 · <a href="https://www.nature.com/articles/s41586-026-11438-y">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】AIHOT 日报 · 2026-12-17 — Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人</title><link>https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</link><guid isPermaLink="false">d1a7a766e4080af168100852f86752d9eabf0e63611a1cbc1abf06c121a3cd22</guid><pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-17 08:00:00 北京时间</small></p>
+<p>Google 12 月 16 日宣布 Gemini Notebook 的 Audio Overview 新增「Immersive」（沉浸式）格式 beta：在原有 Deep Dive 与 Brief 之外，可加背景音乐与音效，支持最多 10 位主持人、80 多种语言与口音，并可按来源推荐格式或自定义提示词。</p>
+<p><strong>可用范围</strong>：未来数周在网页与移动端向符合条件的消费者、Workspace 与 Education 账号（18 岁及以上）推出；Google Labs 的 Josh Woodward 称 Pro 与 Ultra 订阅用户已可在移动端与网页使用，免费用户未来数周逐步开放。Google 称用户已生成超过 2.5 亿条 Audio Overview。</p>
+<p>本条摘自 AIHOT 日报 2026-12-17：该日报头条 Gemini Live 1 与 Gemini Live Duplex 1 已在此前批次单列，Gemini Titanium 与 Meta Muse Video 2／Muse Image 2 亦在本轮单列，此处只取日报中的新事实。</p>
+<p><small>依据 AIHOT 日报摘录，另核对 Google 官方博客与 9to5Google · <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-17 08:00:00 北京时间</small></p>
+<p>Google 12 月 16 日宣布 Gemini Notebook 的 Audio Overview 新增「Immersive」（沉浸式）格式 beta：在原有 Deep Dive 与 Brief 之外，可加背景音乐与音效，支持最多 10 位主持人、80 多种语言与口音，并可按来源推荐格式或自定义提示词。</p>
+<p><strong>可用范围</strong>：未来数周在网页与移动端向符合条件的消费者、Workspace 与 Education 账号（18 岁及以上）推出；Google Labs 的 Josh Woodward 称 Pro 与 Ultra 订阅用户已可在移动端与网页使用，免费用户未来数周逐步开放。Google 称用户已生成超过 2.5 亿条 Audio Overview。</p>
+<p>本条摘自 AIHOT 日报 2026-12-17：该日报头条 Gemini Live 1 与 Gemini Live Duplex 1 已在此前批次单列，Gemini Titanium 与 Meta Muse Video 2／Muse Image 2 亦在本轮单列，此处只取日报中的新事实。</p>
+<p><small>依据 AIHOT 日报摘录，另核对 Google 官方博客与 9to5Google · <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Datasette Enrichments：接入 Datasette Agent，由 Agent 建议并配置逐行数据转换（Datasette Advent 第 16 天）</title><link>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</link><guid isPermaLink="false">11d4f4e9f52a9552ce4cdd258683897571b2db7e985de7a05c14159d66cfb4e2</guid><pubDate>Wed, 16 Dec 2026 23:54:15 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-17 07:54:15 北京时间</small></p>
+<p>Simon Willison 的 Datasette 降临节日历第 16 天介绍 Datasette Enrichments：对表做逐行变换，例如地理编码或用正则表达式提取数据。</p>
+<p>最新版本加入 Datasette Agent 支持：agent 现在可以为你建议并配置 enrichments，再由你对自己的数据运行。该帖是链接博客，正文链接到当天的演示视频。</p>
+<p><small>依据订阅源摘录，另核对原文 · <a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-17 07:54:15 北京时间</small></p>
+<p>Simon Willison 的 Datasette 降临节日历第 16 天介绍 Datasette Enrichments：对表做逐行变换，例如地理编码或用正则表达式提取数据。</p>
+<p>最新版本加入 Datasette Agent 支持：agent 现在可以为你建议并配置 enrichments，再由你对自己的数据运行。该帖是链接博客，正文链接到当天的演示视频。</p>
+<p><small>依据订阅源摘录，另核对原文 · <a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】xkcd 3338：Internet Friends</title><link>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</link><guid isPermaLink="false">048ff0cec07e54be74de810dc4e1a339c82fe8c0df504212d89db173ddfe36eb</guid><pubDate>Wed, 16 Dec 2026 22:17:40 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-17 06:17:40 北京时间</small></p>
+<p>Simon Willison 推荐 xkcd 第 3338 期《Internet Friends》：「今天的 xkcd 很美，值得花些时间读（这一期很长）」。他给这条链接打了 internet-history、xkcd、ai、generative-ai、llms 标签，经 Lobste.rs 看到；漫画的悬停文字是「Hello, internet friends.」。</p>
+<p><small>依据订阅源摘录，另核对原文 · <a href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-17 06:17:40 北京时间</small></p>
+<p>Simon Willison 推荐 xkcd 第 3338 期《Internet Friends》：「今天的 xkcd 很美，值得花些时间读（这一期很长）」。他给这条链接打了 internet-history、xkcd、ai、generative-ai、llms 标签，经 Lobste.rs 看到；漫画的悬停文字是「Hello, internet friends.」。</p>
+<p><small>依据订阅源摘录，另核对原文 · <a href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（9 条）</title><guid isPermaLink="false">unselected-4745f9187da8828e909d379712600c8264ec6fd669cf80e9fa09365bab18896a</guid><pubDate>Thu, 17 Dec 2026 01:13:35 GMT</pubDate><description><![CDATA[<p><strong>【制度与治理】加拿大 C-22《合法访问法》获御准：要求服务商留存元数据最长 6 个月，警方可无令确认服务关系</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 09:13:35 北京时间 · <a href="https://monk.party/news/?id=3d0c313841b4">原文</a></small></p>
+<p><strong>【软件工程】X.Org Server 26.1 发布：五年来首个大版本，全面转向 Meson 构建</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 09:13:35 北京时间 · <a href="https://monk.party/news/?id=a3c8e9486628">原文</a></small></p>
+<p><strong>【产业与科技发展】SpaceX 拟与博通开发自有 AI 芯片：最早 2028 年中期投产，拟交台积电代工</strong><br />
+<small>在花🎗️科技圈 · 2026-12-17 09:08:14 北京时间 · <a href="https://t.me/zaihuapd/45822">原文</a></small></p>
+<p><strong>【人工智能】IDEdit：按编辑指令决定评测标准，把 4D 信息用作过滤与强化学习奖励</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 08:13:16 北京时间 · <a href="https://monk.party/news/?id=1944a5b6733f">原文</a></small></p>
+<p><strong>【软件工程】Linux 程序加载提速：内核直接应用重定位，12 个程序启动快 2.7–11 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 08:13:16 北京时间 · <a href="https://monk.party/news/?id=f278ee661c1d">原文</a></small></p>
+<p><strong>【人工智能】ArchEval-Bench：15 个架构设计任务评测 6 个编码 agent，会写代码还不会做架构</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 08:13:16 北京时间 · <a href="https://monk.party/news/?id=917cf8471a21">原文</a></small></p>
+<p><strong>【人工智能】RehearseBot：机器人先在物理沙盒彩排再执行，形式化规格换成自然语言掉 20 个点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 07:12:15 北京时间 · <a href="https://monk.party/news/?id=1463146466b9">原文</a></small></p>
+<p><strong>【开发工具】Go Port Forward 2.0.0 发布：完整重构，管理面迁移到 Vue 3 + Tailwind CSS</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 21:41:42 北京时间 · <a href="https://www.oschina.net/news/504357">原文</a></small></p>
+<p><strong>【开发工具】Verre 0.7.3 发布：新增原生会话管理、GPU 语音识别与弱网远程压缩分页</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 21:40:46 北京时间 · <a href="https://www.oschina.net/news/504356">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【制度与治理】加拿大 C-22《合法访问法》获御准：要求服务商留存元数据最长 6 个月，警方可无令确认服务关系</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 09:13:35 北京时间 · <a href="https://monk.party/news/?id=3d0c313841b4">原文</a></small></p>
+<p><strong>【软件工程】X.Org Server 26.1 发布：五年来首个大版本，全面转向 Meson 构建</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 09:13:35 北京时间 · <a href="https://monk.party/news/?id=a3c8e9486628">原文</a></small></p>
+<p><strong>【产业与科技发展】SpaceX 拟与博通开发自有 AI 芯片：最早 2028 年中期投产，拟交台积电代工</strong><br />
+<small>在花🎗️科技圈 · 2026-12-17 09:08:14 北京时间 · <a href="https://t.me/zaihuapd/45822">原文</a></small></p>
+<p><strong>【人工智能】IDEdit：按编辑指令决定评测标准，把 4D 信息用作过滤与强化学习奖励</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 08:13:16 北京时间 · <a href="https://monk.party/news/?id=1944a5b6733f">原文</a></small></p>
+<p><strong>【软件工程】Linux 程序加载提速：内核直接应用重定位，12 个程序启动快 2.7–11 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 08:13:16 北京时间 · <a href="https://monk.party/news/?id=f278ee661c1d">原文</a></small></p>
+<p><strong>【人工智能】ArchEval-Bench：15 个架构设计任务评测 6 个编码 agent，会写代码还不会做架构</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 08:13:16 北京时间 · <a href="https://monk.party/news/?id=917cf8471a21">原文</a></small></p>
+<p><strong>【人工智能】RehearseBot：机器人先在物理沙盒彩排再执行，形式化规格换成自然语言掉 20 个点</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 07:12:15 北京时间 · <a href="https://monk.party/news/?id=1463146466b9">原文</a></small></p>
+<p><strong>【开发工具】Go Port Forward 2.0.0 发布：完整重构，管理面迁移到 Vue 3 + Tailwind CSS</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 21:41:42 北京时间 · <a href="https://www.oschina.net/news/504357">原文</a></small></p>
+<p><strong>【开发工具】Verre 0.7.3 发布：新增原生会话管理、GPU 语音识别与弱网远程压缩分页</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-16 21:40:46 北京时间 · <a href="https://www.oschina.net/news/504356">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
