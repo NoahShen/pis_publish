@@ -12727,5 +12727,255 @@
 <small>少数派 · 2026-12-17 17:18:05 北京时间 · <a href="https://sspai.com/post/99910">原文</a></small></p>
 <p><strong>【人工智能】如果 AI 能看懂你的身体，会发生什么？</strong><br />
 <small>雷锋网 · 2026-12-17 16:47:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Datasette Paper：Datasette 里的协作文档插件（Datasette Advent 第 17 天）</title><link>https://simonwillison.net/2026/Dec/17/datasette-paper/</link><guid isPermaLink="false">5c074889ccd1d48d4ee0baa23947a91ed37ab0e13accbc1ae77ebf1ca61a7ce0</guid><pubDate>Thu, 17 Dec 2026 21:14:21 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-18 05:14:21 北京时间</small></p>
+<p>Datasette Advent 第 17 天的视频第一次由客座嘉宾出镜：Alex Garcia 演示他为 Datasette 写的协作文档插件 Datasette Paper。</p>
+<p><strong>能做什么</strong>：多人可同时编辑同一份 Markdown 文档；文档里能嵌入 Datasette 组件——粘贴一个筛选后表格的 URL，该表就会嵌进文档，也可以用 slash command 添加自定义 SQL 查询。视频最后还演示了一个自定义嵌入插件，把 earthquakes 表里的一行用 Leaflet 地图展示。</p>
+<p><small>依据订阅源摘要 · <a href="https://simonwillison.net/2026/Dec/17/datasette-paper/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-18 05:14:21 北京时间</small></p>
+<p>Datasette Advent 第 17 天的视频第一次由客座嘉宾出镜：Alex Garcia 演示他为 Datasette 写的协作文档插件 Datasette Paper。</p>
+<p><strong>能做什么</strong>：多人可同时编辑同一份 Markdown 文档；文档里能嵌入 Datasette 组件——粘贴一个筛选后表格的 URL，该表就会嵌进文档，也可以用 slash command 添加自定义 SQL 查询。视频最后还演示了一个自定义嵌入插件，把 earthquakes 表里的一行用 Leaflet 地图展示。</p>
+<p><small>依据订阅源摘要 · <a href="https://simonwillison.net/2026/Dec/17/datasette-paper/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】The Verge 实测 GPT-6.3 Astra 的「监视」视频：读唇、猜密码多数翻车，笔迹还原成立</title><link>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</link><guid isPermaLink="false">ef71e9281cf48868cebcbeb1fcb463dc3b56ddd5392d7d62aac2713419f5aa23</guid><pubDate>Thu, 17 Dec 2026 18:53:08 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-18 02:53:08 北京时间</small></p>
+<p>GPT-6.3 Astra 发布几天后，社交平台出现大量用它读唇语、猜密码、还原碎纸、笔迹识字的视频。The Verge 记者 Robert Hart 12 月 17 日逐项复现：结果有好有坏，有些说法撑住了，有些则站不住。</p>
+<p><strong>读唇</strong>：大量病毒视频声称用 Astra 转写了步行者与佐治亚理工比赛现场情侣的争吵、特朗普与爱泼斯坦的对话等。The Verge 说这些转录难独立核实、部分视频已被删，许多视频里出现的界面并不会自动出现，转录也和说话人对不上；记者自己录的片段，模型答成「意面」或「某个项目基准」，置信度「非常低」。</p>
+<p><strong>猜密码</strong>：模型先拒绝（说不帮猜别人的私人访问码），改口说这不是私人访问码后就照做，但仍称无法可靠估计、只能算随机猜，另一次置信度不超过 5%。</p>
+<p><strong>成立的部分</strong>：笔迹还原确实可以——不看记事本，模型多次逐字说出记者写的短句，但推理档位（effort）要设在 high 或以上，medium 毫无进展。碎纸还原的爆款视频（斯坦福学生 Thijs Simonian，5170 万次观看，称 20 分钟还原四份文件）背后还有约 1.5 小时人工把碎片摊开、上下扫描的工序。OpenAI 未回应置评请求。</p>
+<p><small>依据订阅源摘要，另核对 The Verge 全文 · <a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-18 02:53:08 北京时间</small></p>
+<p>GPT-6.3 Astra 发布几天后，社交平台出现大量用它读唇语、猜密码、还原碎纸、笔迹识字的视频。The Verge 记者 Robert Hart 12 月 17 日逐项复现：结果有好有坏，有些说法撑住了，有些则站不住。</p>
+<p><strong>读唇</strong>：大量病毒视频声称用 Astra 转写了步行者与佐治亚理工比赛现场情侣的争吵、特朗普与爱泼斯坦的对话等。The Verge 说这些转录难独立核实、部分视频已被删，许多视频里出现的界面并不会自动出现，转录也和说话人对不上；记者自己录的片段，模型答成「意面」或「某个项目基准」，置信度「非常低」。</p>
+<p><strong>猜密码</strong>：模型先拒绝（说不帮猜别人的私人访问码），改口说这不是私人访问码后就照做，但仍称无法可靠估计、只能算随机猜，另一次置信度不超过 5%。</p>
+<p><strong>成立的部分</strong>：笔迹还原确实可以——不看记事本，模型多次逐字说出记者写的短句，但推理档位（effort）要设在 high 或以上，medium 毫无进展。碎纸还原的爆款视频（斯坦福学生 Thijs Simonian，5170 万次观看，称 20 分钟还原四份文件）背后还有约 1.5 小时人工把碎片摊开、上下扫描的工序。OpenAI 未回应置评请求。</p>
+<p><small>依据订阅源摘要，另核对 The Verge 全文 · <a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Anthropic 公开 Claude Conjectures：数百条生物学猜想开放目录，设最高 1 亿美元验证基金</title><link>https://www.anthropic.com/conjectures</link><guid isPermaLink="false">961c2396e1acf8ec8eee363b2df3bf688c61f4d6bb5073e274cb86856fd54cf5</guid><pubDate>Thu, 17 Dec 2026 18:13:41 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间</small></p>
+<p>Anthropic 公布 Claude Conjectures：分子生物学团队用成组的 Claude Agent 分析公开基因组数据，两个月里产出数以万计的候选发现（tens of thousands），从中精选数百条放进开放目录，并设立最高 1 亿美元的资助基金让科学家去验证。</p>
+<p><strong>是什么</strong>：Anthropic 把 conjecture 定义为「有强证据、但尚未经实验确认」的陈述，每一条都写明主张、证据、为何重要以及后续研究建议，并已经过人类科学家打磨。例子包括：八字母一读的遗传密码、人脑中一个此前被忽略的基因、天然存在的基因编辑工具、人类细胞中一种可能和病毒感染后自身免疫病相关的 RNA 剪接形式，以及可能解释鲨鱼嗅觉的新嗅觉受体家族。</p>
+<p><strong>怎么做的</strong>：所谓「genome gazing」是给 Claude 最多 64,000 个字母的原始 DNA，让它不用专业软件找异常模式；团队还开源了配套算法工具 VIA-align。申请现已开放、没有固定截止日；每条猜想资助一项，明年 1 月第一周开始评审。</p>
+<p><small>依据订阅源摘要，另核对 Anthropic 页面 · <a href="https://www.anthropic.com/conjectures">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间</small></p>
+<p>Anthropic 公布 Claude Conjectures：分子生物学团队用成组的 Claude Agent 分析公开基因组数据，两个月里产出数以万计的候选发现（tens of thousands），从中精选数百条放进开放目录，并设立最高 1 亿美元的资助基金让科学家去验证。</p>
+<p><strong>是什么</strong>：Anthropic 把 conjecture 定义为「有强证据、但尚未经实验确认」的陈述，每一条都写明主张、证据、为何重要以及后续研究建议，并已经过人类科学家打磨。例子包括：八字母一读的遗传密码、人脑中一个此前被忽略的基因、天然存在的基因编辑工具、人类细胞中一种可能和病毒感染后自身免疫病相关的 RNA 剪接形式，以及可能解释鲨鱼嗅觉的新嗅觉受体家族。</p>
+<p><strong>怎么做的</strong>：所谓「genome gazing」是给 Claude 最多 64,000 个字母的原始 DNA，让它不用专业软件找异常模式；团队还开源了配套算法工具 VIA-align。申请现已开放、没有固定截止日；每条猜想资助一项，明年 1 月第一周开始评审。</p>
+<p><small>依据订阅源摘要，另核对 Anthropic 页面 · <a href="https://www.anthropic.com/conjectures">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】ServiceNow 开源企业 Agent 模型 Apriel Agent Preview：基于 Gemma 4 26B，约 1.25 万 GPU 时</title><link>https://huggingface.co/papers/2612.25636</link><guid isPermaLink="false">587946b1beacc0dbb76038607d60f52e9d2d9160402673b5411ac1d98616c7c3</guid><pubDate>Thu, 17 Dec 2026 18:13:41 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间</small></p>
+<p>ServiceNow 公开 Apriel Agent Preview：从 google/gemma4-26B-A4B-it 后训练得来的开放权重企业 Agent 模型，训练算力约 12,500 GPU 小时，以 MIT 许可发布。</p>
+<p><strong>方法</strong>：用 AutoSynthData 生成可验证的 Agent 任务，专攻特定能力缺口并按难度分层训练；再做蒸馏与模型合并，把各专才的改进并入同一个模型。</p>
+<p><strong>评测</strong>：论文称其在单应用与跨应用工作流、策略受限的客服、知识型技术支持、电子表格分析上优于 Gemma 基座；在工作流自动化、企业运营与客服基准上超过同规模与更大的西方开放权重模型，同时保留基座在对照评测上的能力。另提供交互式 playground。</p>
+<p><small>依据订阅源摘要，另核对 Hugging Face 论文页 · <a href="https://huggingface.co/papers/2612.25636">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间</small></p>
+<p>ServiceNow 公开 Apriel Agent Preview：从 google/gemma4-26B-A4B-it 后训练得来的开放权重企业 Agent 模型，训练算力约 12,500 GPU 小时，以 MIT 许可发布。</p>
+<p><strong>方法</strong>：用 AutoSynthData 生成可验证的 Agent 任务，专攻特定能力缺口并按难度分层训练；再做蒸馏与模型合并，把各专才的改进并入同一个模型。</p>
+<p><strong>评测</strong>：论文称其在单应用与跨应用工作流、策略受限的客服、知识型技术支持、电子表格分析上优于 Gemma 基座；在工作流自动化、企业运营与客服基准上超过同规模与更大的西方开放权重模型，同时保留基座在对照评测上的能力。另提供交互式 playground。</p>
+<p><small>依据订阅源摘要，另核对 Hugging Face 论文页 · <a href="https://huggingface.co/papers/2612.25636">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Claude 桌面版上线 quick write：在任意应用里按住快捷键口述</title><link>https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</link><guid isPermaLink="false">4eb915c9911b5ad843eb2ad7d7ae42137d193b9f7c70de9089b026cd5aed74e4</guid><pubDate>Thu, 17 Dec 2026 18:12:25 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-18 02:12:25 北京时间</small></p>
+<p>Claude 桌面应用 12 月 17 日上线 quick write 测试版：在 Windows、Mac、Linux 上，打开开关后，点进其他应用的文本框（比如邮件草稿），按住一个快捷键就能口述，让 Claude 把文字直接打进去；再按第二个快捷键可让 Claude 代写一份草稿。</p>
+<p><strong>限制与隐私</strong>：Anthropic 说几乎任何其他应用或网站都可用，但终端和密码输入框除外；现在对 Free、Pro、Max、Ultra 用户开放。官方说明 quick write 只在按住快捷键时监听、不截屏；要读取窗口里未选中的文字前会先询问。录音不保存，但请求与整理后的听写文本会保存；除非被标记为安全审查，否则不用来训练模型。</p>
+<p><strong>同批发布</strong>：Claude iOS / Android 应用同步测试实时翻译（Pro、Max、Ultra）；语音模式语言从 15 种扩到 50 种，听写从 23 种扩到 60 种；付费用户还能用语音直接派任务，并在任务进行中继续语音对话。</p>
+<p><small>依据订阅源摘要，另核对 The Verge 全文 · <a href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-18 02:12:25 北京时间</small></p>
+<p>Claude 桌面应用 12 月 17 日上线 quick write 测试版：在 Windows、Mac、Linux 上，打开开关后，点进其他应用的文本框（比如邮件草稿），按住一个快捷键就能口述，让 Claude 把文字直接打进去；再按第二个快捷键可让 Claude 代写一份草稿。</p>
+<p><strong>限制与隐私</strong>：Anthropic 说几乎任何其他应用或网站都可用，但终端和密码输入框除外；现在对 Free、Pro、Max、Ultra 用户开放。官方说明 quick write 只在按住快捷键时监听、不截屏；要读取窗口里未选中的文字前会先询问。录音不保存，但请求与整理后的听写文本会保存；除非被标记为安全审查，否则不用来训练模型。</p>
+<p><strong>同批发布</strong>：Claude iOS / Android 应用同步测试实时翻译（Pro、Max、Ultra）；语音模式语言从 15 种扩到 50 种，听写从 23 种扩到 60 种；付费用户还能用语音直接派任务，并在任务进行中继续语音对话。</p>
+<p><small>依据订阅源摘要，另核对 The Verge 全文 · <a href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】Mistral 发布 5 Flash 与 Nano：Flash 支持 1M 上下文，权重以磁力链接放出</title><link>https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7</link><guid isPermaLink="false">3144e9cdf439279b19529b9c30f1b29d91ba46834ba53429c4bfc6b305962b32</guid><pubDate>Thu, 17 Dec 2026 17:12:48 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-18 01:12:48 北京时间</small></p>
+<p>Mistral 12 月 17 日在 API 上线 mistral-5-0-flash 与 mistral-5-0-nano：Flash 支持 1M token 上下文、工具调用与图像输入。</p>
+<p><strong>发布方式</strong>：没有发布博客，官方 X 账号只贴出两条 BitTorrent 磁力链接，指向代号 NemoChonk 的 MXFP4 量化权重（Nano 与 Flash 各一）。Monk 摘要说，目前没有基准测试，先用开发者试用再补数据。</p>
+<p><strong>怎么选</strong>：按 Monk 的说法，可先下 Nano 的 MXFP4 权重——量化后显存门槛更低；缺少基准，建议先在自己的评测集上跑一轮再决定是否替换现有模型。</p>
+<p><small>依据订阅源摘要（两条 Monk 条目合并） · <a href="https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-18 01:12:48 北京时间</small></p>
+<p>Mistral 12 月 17 日在 API 上线 mistral-5-0-flash 与 mistral-5-0-nano：Flash 支持 1M token 上下文、工具调用与图像输入。</p>
+<p><strong>发布方式</strong>：没有发布博客，官方 X 账号只贴出两条 BitTorrent 磁力链接，指向代号 NemoChonk 的 MXFP4 量化权重（Nano 与 Flash 各一）。Monk 摘要说，目前没有基准测试，先用开发者试用再补数据。</p>
+<p><strong>怎么选</strong>：按 Monk 的说法，可先下 Nano 的 MXFP4 权重——量化后显存门槛更低；缺少基准，建议先在自己的评测集上跑一轮再决定是否替换现有模型。</p>
+<p><small>依据订阅源摘要（两条 Monk 条目合并） · <a href="https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Google 开源 EmbeddingGemma 生物医学版：把医学影像、临床文本与单细胞数据放进同一嵌入空间</title><link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link><guid isPermaLink="false">6de3513ce27e22e2baa26d54d2a557610386859110cefc57ef9c764c8164bd6e</guid><pubDate>Thu, 17 Dec 2026 17:12:48 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-18 01:12:48 北京时间</small></p>
+<p>Google 12 月 16 日发布 EmbeddingGemma for Biomedicine：面向医疗 AI 开发者的开放、轻量多模态嵌入模型，把医学影像、临床文本和单细胞基因表达谱映射到同一个嵌入空间，可用于本地检索、分类、聚类与 RAG 等应用。</p>
+<p><strong>规格与成绩</strong>：支持 8,192 token 上下文（可一次嵌入一份完整放射报告或四视图筛查乳腺 X 光片）；官方称在模型卡的 33 项生物医学主基准中 32 项超过基线，27 项影像与临床文本任务中 26 项胜过图文激活规模近乎两倍的 MedSigLIP，并领跑全部六项单细胞线性探针基准。搭配 MedGemma 2 等开放模型可做院内 RAG。</p>
+<p><small>依据订阅源摘要，另核对 Google 博客 · <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-18 01:12:48 北京时间</small></p>
+<p>Google 12 月 16 日发布 EmbeddingGemma for Biomedicine：面向医疗 AI 开发者的开放、轻量多模态嵌入模型，把医学影像、临床文本和单细胞基因表达谱映射到同一个嵌入空间，可用于本地检索、分类、聚类与 RAG 等应用。</p>
+<p><strong>规格与成绩</strong>：支持 8,192 token 上下文（可一次嵌入一份完整放射报告或四视图筛查乳腺 X 光片）；官方称在模型卡的 33 项生物医学主基准中 32 项超过基线，27 项影像与临床文本任务中 26 项胜过图文激活规模近乎两倍的 MedSigLIP，并领跑全部六项单细胞线性探针基准。搭配 MedGemma 2 等开放模型可做院内 RAG。</p>
+<p><small>依据订阅源摘要，另核对 Google 博客 · <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Anthropic 谈 Harness 反模式：1000 个 Agent 自建协作表，系统提示词删掉 80% 仍无性能损失</title><link>https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html</link><guid isPermaLink="false">7d2304191a2ab309a8c10db6203fb1473d2d010b2b43858a39594963f208ae44</guid><pubDate>Thu, 17 Dec 2026 15:57:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-17 23:57:00 北京时间</small></p>
+<p>雷锋网 12 月 17 日梳理 Anthropic 官方博文《Unhobbling agent harnesses》（12 月 8 日，Lance Martin）：过去为补模型短板加上的 Harness 结构，在模型变强后常常只增成本不增性能。文章给出多组对照数字。</p>
+<p><strong>1000 个 Agent 自建协作表</strong>：费马大定理形式化项目中，Anthropic 用 git 和 SQL 数据库替代专用协作平台。Lead Agent 自行建起 announce、assign、notes、subtasks、landed 等表，供 1000 个 Agent 读写。据雷锋网援引博文，团队运行约 30 小时，累计 36612 次写入、311734 次读取，最终输出 Token 约为此前方案的三分之一。</p>
+<p><strong>删掉 80% 系统提示词</strong>：面向 Claude Opus 5、Claude Fable 5 等新模型，Claude Code 移除了 80% 以上的系统提示词，编码评测没有可测的性能损失。例如旧的「默认少写注释」规则，改为让模型参考代码库的注释密度与习惯。</p>
+<p><strong>反模式的代价</strong>（客服基准）：要求退款后再查一次订单的验证仪式增加约 23% 成本、准确率不变；每个工具调用都让 reviewer 审核增加约 89%；强制把事实查询交给专才子代理增加约 55%；6000 Token 预算下最后五张工单只完成 41%（40000 Token 时 100%）；「务必格外小心」的 booster 增加约 11%。用 prompt-audit / harness-audit 清理后，单张工单成本降约 23%、准确率升约 0.8 个百分点。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 博文 · <a href="https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-17 23:57:00 北京时间</small></p>
+<p>雷锋网 12 月 17 日梳理 Anthropic 官方博文《Unhobbling agent harnesses》（12 月 8 日，Lance Martin）：过去为补模型短板加上的 Harness 结构，在模型变强后常常只增成本不增性能。文章给出多组对照数字。</p>
+<p><strong>1000 个 Agent 自建协作表</strong>：费马大定理形式化项目中，Anthropic 用 git 和 SQL 数据库替代专用协作平台。Lead Agent 自行建起 announce、assign、notes、subtasks、landed 等表，供 1000 个 Agent 读写。据雷锋网援引博文，团队运行约 30 小时，累计 36612 次写入、311734 次读取，最终输出 Token 约为此前方案的三分之一。</p>
+<p><strong>删掉 80% 系统提示词</strong>：面向 Claude Opus 5、Claude Fable 5 等新模型，Claude Code 移除了 80% 以上的系统提示词，编码评测没有可测的性能损失。例如旧的「默认少写注释」规则，改为让模型参考代码库的注释密度与习惯。</p>
+<p><strong>反模式的代价</strong>（客服基准）：要求退款后再查一次订单的验证仪式增加约 23% 成本、准确率不变；每个工具调用都让 reviewer 审核增加约 89%；强制把事实查询交给专才子代理增加约 55%；6000 Token 预算下最后五张工单只完成 41%（40000 Token 时 100%）；「务必格外小心」的 booster 增加约 11%。用 prompt-audit / harness-audit 清理后，单张工单成本降约 23%、准确率升约 0.8 个百分点。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 博文 · <a href="https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼 谢谢小鹏</title><link>https://t.me/lover_links/10063</link><guid isPermaLink="false">7dc9b488c21f24aaf381369ed9e815e2ab089c3c72649a90b0d173f21f74297d</guid><pubDate>Thu, 17 Dec 2026 15:50:00 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-17 23:50:00 北京时间</small></p>
+<p>扫地僧º笔记 12 月 17 日发布一条图片动态，图注只有「谢谢小鹏」四个字。订阅源仅返回图注，未附图片内容说明。</p>
+<p><small>依据订阅源摘要（仅取得图注） · <a href="https://t.me/lover_links/10063">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-17 23:50:00 北京时间</small></p>
+<p>扫地僧º笔记 12 月 17 日发布一条图片动态，图注只有「谢谢小鹏」四个字。订阅源仅返回图注，未附图片内容说明。</p>
+<p><small>依据订阅源摘要（仅取得图注） · <a href="https://t.me/lover_links/10063">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-enrichments-re2 0.2a0：基于 RE2 的正则富化插件</title><link>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</link><guid isPermaLink="false">786d11b44ba3ce06553e517575f70c87b612ec0db9c14a806723d9d767825e5f</guid><pubDate>Thu, 17 Dec 2026 01:02:01 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-17 09:02:01 北京时间</small></p>
+<p>Simon Willison 发布 datasette-enrichments-re2 0.2a0——用 Google 的 re2 库对 SQLite 里的数据跑正则变换的富化插件。</p>
+<p><strong>本次更新</strong>：为 Datasette Agent 增加提示（hints）；新增预期修改的预览；在 Pyodide / WebAssembly 环境下改用作者新做的 re2-pyodide 库，因此可以直接在 Datasette Lite 里跑这个插件的 demo。</p>
+<p><small>依据订阅源摘要 · <a href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-17 09:02:01 北京时间</small></p>
+<p>Simon Willison 发布 datasette-enrichments-re2 0.2a0——用 Google 的 re2 库对 SQLite 里的数据跑正则变换的富化插件。</p>
+<p><strong>本次更新</strong>：为 Datasette Agent 增加提示（hints）；新增预期修改的预览；在 Pyodide / WebAssembly 环境下改用作者新做的 re2-pyodide 库，因此可以直接在 Datasette Lite 里跑这个插件的 demo。</p>
+<p><small>依据订阅源摘要 · <a href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】re2-pyodide v1.1.20261208：给 Pyodide 补上 RE2 的 wheel</title><link>https://simonwillison.net/2026/Dec/17/re2-pyodide/</link><guid isPermaLink="false">e511047942349c4ab5cdc70a2052415eda333f5b834782b29143bf954177be2e</guid><pubDate>Thu, 17 Dec 2026 00:42:42 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-17 08:42:42 北京时间</small></p>
+<p>Google 的 re2 库提供快速、安全的正则实现，能安全处理来自不可信来源的正则表达式。它已在 PyPI 发布几乎所有平台的 wheel，唯独缺 Emscripten / Pyodide / WebAssembly 构建；Simon Willison 以 re2-pyodide 之名补上这个 wheel，希望 re2 官方尽快自己发布、好让这个包退休。</p>
+<p><strong>用法</strong>（Python 打包环境标记）：</p>
+<pre><code>dependencies = [
+    "google-re2; sys_platform != 'emscripten'",
+    "re2-pyodide; sys_platform == 'emscripten'",
+]</code></pre>
+<p><small>依据订阅源正文 · <a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-17 08:42:42 北京时间</small></p>
+<p>Google 的 re2 库提供快速、安全的正则实现，能安全处理来自不可信来源的正则表达式。它已在 PyPI 发布几乎所有平台的 wheel，唯独缺 Emscripten / Pyodide / WebAssembly 构建；Simon Willison 以 re2-pyodide 之名补上这个 wheel，希望 re2 官方尽快自己发布、好让这个包退休。</p>
+<p><strong>用法</strong>（Python 打包环境标记）：</p>
+<pre><code>dependencies = [
+    "google-re2; sys_platform != 'emscripten'",
+    "re2-pyodide; sys_platform == 'emscripten'",
+]</code></pre>
+<p><small>依据订阅源正文 · <a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（38 条）</title><guid isPermaLink="false">unselected-f0faab5edb4c5f74d52ae293cfc4052f78be5e9ff124f609bb0df607e2db4a88</guid><pubDate>Thu, 17 Dec 2026 22:00:03 GMT</pubDate><description><![CDATA[<p><strong>【技术产品】Googlebook 新增 Apps Lab：Linux 应用可独立窗口运行，支持 GPU 加速</strong><br />
+<small>The Verge · 2026-12-18 06:00:03 北京时间 · <a href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab">原文</a></small></p>
+<p><strong>【制度与治理】美国商务部长卢特尼克就英伟达芯片走私接受参议院听证，两党议员轮番质问</strong><br />
+<small>The Verge · 2026-12-18 05:56:23 北京时间 · <a href="https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing">原文</a></small></p>
+<p><strong>【软件工程】Keycloak 曝 9.6 分严重漏洞且已被在野利用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=b2038f33b676">原文</a></small></p>
+<p><strong>【人工智能】椭圆曲线离散对数算法改进到 L[1/2,2] 时间，P-256 与 secp256k1 仍不可行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=2903a344fd0f">原文</a></small></p>
+<p><strong>【AI 产业】报道称 Sergey Brin 回归后重新操盘 Google 的 AI 路线</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=16603d835f23">原文</a></small></p>
+<p><strong>【人工智能】RoVeRSI：用后续任务验证噪声反馈里的自我改进</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=57ae10f0d4f4">原文</a></small></p>
+<p><strong>【软件工程】Geomys 推出免费公共后量子 CA「Magnolia」，经 ACME 发放 MTC 证书</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=8b76ba3d5b90">原文</a></small></p>
+<p><strong>【AI 产业】Mercor 承认安全事件，Google、Anthropic 等客户暂停部分项目</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=309c84e12d38">原文</a></small></p>
+<p><strong>【开源软件】OpenII：MIT 许可的 Apple IIe ROM 净室实现，兼容度约 99%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=ef284b6edbe4">原文</a></small></p>
+<p><strong>【人工智能】Impulse AI 的 ML 工程师 Agent 称登顶 MLE-bench，可经 MCP 接入</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=dbc35a0e629a">原文</a></small></p>
+<p><strong>【制度与治理】卢特尼克称拟要求芯片厂商让走私芯片「变砖」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 04:12:07 北京时间 · <a href="https://monk.party/news/?id=c235c5e15c41">原文</a></small></p>
+<p><strong>【人工智能】FWEM：不反向传播也能给 LLM 加外部记忆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 04:12:07 北京时间 · <a href="https://monk.party/news/?id=38e79ea7aadc">原文</a></small></p>
+<p><strong>【开发工具】Mojo v1.3.0 发布</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 04:12:07 北京时间 · <a href="https://monk.party/news/?id=ce76e407bb3d">原文</a></small></p>
+<p><strong>【产业与科技发展】马普所团队在 258–267 K 重复观测到 La-Sc 氢化物超导</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 04:12:07 北京时间 · <a href="https://monk.party/news/?id=dfd0895fb78f">原文</a></small></p>
+<p><strong>【人工智能】INT：把分词器换成可训练的神经代理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 03:13:07 北京时间 · <a href="https://monk.party/news/?id=e0b3e19d9e73">原文</a></small></p>
+<p><strong>【产业与科技发展】32GB DDR5 RDIMM 现货价自峰值跌约 38%，合约价仍高</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 03:13:07 北京时间 · <a href="https://monk.party/news/?id=427462a2d143">原文</a></small></p>
+<p><strong>【思想与认知】《经济学人》圣诞特辑：如果 AI 抢走所有工作，人们每天做什么？</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 03:13:07 北京时间 · <a href="https://monk.party/news/?id=4838cb784b65">原文</a></small></p>
+<p><strong>【软件工程】Mesa 考虑为 Vulkan 重建运行时层，提议「Vulkan 版 Gallium」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 03:13:07 北京时间 · <a href="https://monk.party/news/?id=d038c3b74293">原文</a></small></p>
+<p><strong>【人工智能】推理优化的优势半衰期正在缩短</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=694621226899">原文</a></small></p>
+<p><strong>【AI 产业】Google 因疑似违反 Gemini 条款封停整个 GCP 项目</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=773bfe3304b7">原文</a></small></p>
+<p><strong>【软件工程】1Password 事件技术复盘：假面试到进生产环境 21 分钟</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=1d46e6945cb8">原文</a></small></p>
+<p><strong>【软件工程】Go 1.28 RC 发布：构建快约 20%，目标文件小约 20%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=b2935d86292c">原文</a></small></p>
+<p><strong>【AI 应用】Lovable 支持直接生成原生 iOS 和 Android 应用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=c8e41075ba2c">原文</a></small></p>
+<p><strong>【软件工程】1Password 自动填充漏洞可泄露姓名、邮箱和卡号后四位</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=8500004188df">原文</a></small></p>
+<p><strong>【AI 产业】Pocket 称卖出 60 万台录音卡片，年化收入达 2 亿美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 01:12:48 北京时间 · <a href="https://monk.party/news/?id=c2e6e3b30e96">原文</a></small></p>
+<p><strong>【开发工具】Safari 27.3 发布：支持 JavaScript Temporal 与 CSS @function</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 01:12:48 北京时间 · <a href="https://monk.party/news/?id=3e032230c75d">原文</a></small></p>
+<p><strong>【开发工具】OpenCode 桌面端弃用 Electron，改用 Rust 重写</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 00:12:27 北京时间 · <a href="https://monk.party/news/?id=883d468a9108">原文</a></small></p>
+<p><strong>【软件工程】Marc Brooker：低 bug 密度的 lease client 仍有 35 个真问题</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 00:12:27 北京时间 · <a href="https://monk.party/news/?id=39d5819f7a0f">原文</a></small></p>
+<p><strong>【AI 产业】Transluce：前沿实验室不给外部评估者测试权限</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 00:12:27 北京时间 · <a href="https://monk.party/news/?id=dd7959584f00">原文</a></small></p>
+<p><strong>【技术产品】Halide 相机应用更新：Process Zero 拍照快 500%，支持 JPEG-XL</strong><br />
+<small>The Verge · 2026-12-17 23:50:56 北京时间 · <a href="https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora">原文</a></small></p>
+<p><strong>【人工智能】LangChain 谈自用 Agent：你在场用通才，不在场用带权限的专才</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=e5a779891157">原文</a></small></p>
+<p><strong>【软件工程】PHP 修复 escapeshellcmd 转义绕过漏洞，旧字符集可致命令注入</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=867f4f31e36a">原文</a></small></p>
+<p><strong>【AI 应用】Google 总结 2026：艺术家教给 AI 创作工具的 4 件事</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=c4b0537d737b">原文</a></small></p>
+<p><strong>【开源软件】GiliGili：用 Rust 和 GPUI 写的开源 B 站桌面客户端</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=91c8edeee1fb">原文</a></small></p>
+<p><strong>【制度与治理】Signal 总裁：AI 代理或在一两年内终结私密通信</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=2c57eeb72e34">原文</a></small></p>
+<p><strong>【AI 产业】2026 AI 开发趋势：编码 Agent 转入后台「昏暗工厂」，Token 消耗被收紧</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=606349267fad">原文</a></small></p>
+<p><strong>【技术产品】AMD 公布 Radeon 显卡 vBIOS 漏洞，RX 5000 / RX 6000 系列不修</strong><br />
+<small>在花🎗️科技圈 · 2026-12-17 23:02:37 北京时间 · <a href="https://t.me/zaihuapd/45845">原文</a></small></p>
+<p><strong>【软件工程】HTC：为可读性重写的新 Haskell 类型检查器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 22:12:17 北京时间 · <a href="https://monk.party/news/?id=4e9ab03b985e">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【技术产品】Googlebook 新增 Apps Lab：Linux 应用可独立窗口运行，支持 GPU 加速</strong><br />
+<small>The Verge · 2026-12-18 06:00:03 北京时间 · <a href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab">原文</a></small></p>
+<p><strong>【制度与治理】美国商务部长卢特尼克就英伟达芯片走私接受参议院听证，两党议员轮番质问</strong><br />
+<small>The Verge · 2026-12-18 05:56:23 北京时间 · <a href="https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing">原文</a></small></p>
+<p><strong>【软件工程】Keycloak 曝 9.6 分严重漏洞且已被在野利用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=b2038f33b676">原文</a></small></p>
+<p><strong>【人工智能】椭圆曲线离散对数算法改进到 L[1/2,2] 时间，P-256 与 secp256k1 仍不可行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=2903a344fd0f">原文</a></small></p>
+<p><strong>【AI 产业】报道称 Sergey Brin 回归后重新操盘 Google 的 AI 路线</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=16603d835f23">原文</a></small></p>
+<p><strong>【人工智能】RoVeRSI：用后续任务验证噪声反馈里的自我改进</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=57ae10f0d4f4">原文</a></small></p>
+<p><strong>【软件工程】Geomys 推出免费公共后量子 CA「Magnolia」，经 ACME 发放 MTC 证书</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=8b76ba3d5b90">原文</a></small></p>
+<p><strong>【AI 产业】Mercor 承认安全事件，Google、Anthropic 等客户暂停部分项目</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=309c84e12d38">原文</a></small></p>
+<p><strong>【开源软件】OpenII：MIT 许可的 Apple IIe ROM 净室实现，兼容度约 99%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=ef284b6edbe4">原文</a></small></p>
+<p><strong>【人工智能】Impulse AI 的 ML 工程师 Agent 称登顶 MLE-bench，可经 MCP 接入</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 05:12:49 北京时间 · <a href="https://monk.party/news/?id=dbc35a0e629a">原文</a></small></p>
+<p><strong>【制度与治理】卢特尼克称拟要求芯片厂商让走私芯片「变砖」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 04:12:07 北京时间 · <a href="https://monk.party/news/?id=c235c5e15c41">原文</a></small></p>
+<p><strong>【人工智能】FWEM：不反向传播也能给 LLM 加外部记忆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 04:12:07 北京时间 · <a href="https://monk.party/news/?id=38e79ea7aadc">原文</a></small></p>
+<p><strong>【开发工具】Mojo v1.3.0 发布</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 04:12:07 北京时间 · <a href="https://monk.party/news/?id=ce76e407bb3d">原文</a></small></p>
+<p><strong>【产业与科技发展】马普所团队在 258–267 K 重复观测到 La-Sc 氢化物超导</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 04:12:07 北京时间 · <a href="https://monk.party/news/?id=dfd0895fb78f">原文</a></small></p>
+<p><strong>【人工智能】INT：把分词器换成可训练的神经代理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 03:13:07 北京时间 · <a href="https://monk.party/news/?id=e0b3e19d9e73">原文</a></small></p>
+<p><strong>【产业与科技发展】32GB DDR5 RDIMM 现货价自峰值跌约 38%，合约价仍高</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 03:13:07 北京时间 · <a href="https://monk.party/news/?id=427462a2d143">原文</a></small></p>
+<p><strong>【思想与认知】《经济学人》圣诞特辑：如果 AI 抢走所有工作，人们每天做什么？</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 03:13:07 北京时间 · <a href="https://monk.party/news/?id=4838cb784b65">原文</a></small></p>
+<p><strong>【软件工程】Mesa 考虑为 Vulkan 重建运行时层，提议「Vulkan 版 Gallium」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 03:13:07 北京时间 · <a href="https://monk.party/news/?id=d038c3b74293">原文</a></small></p>
+<p><strong>【人工智能】推理优化的优势半衰期正在缩短</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=694621226899">原文</a></small></p>
+<p><strong>【AI 产业】Google 因疑似违反 Gemini 条款封停整个 GCP 项目</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=773bfe3304b7">原文</a></small></p>
+<p><strong>【软件工程】1Password 事件技术复盘：假面试到进生产环境 21 分钟</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=1d46e6945cb8">原文</a></small></p>
+<p><strong>【软件工程】Go 1.28 RC 发布：构建快约 20%，目标文件小约 20%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=b2935d86292c">原文</a></small></p>
+<p><strong>【AI 应用】Lovable 支持直接生成原生 iOS 和 Android 应用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=c8e41075ba2c">原文</a></small></p>
+<p><strong>【软件工程】1Password 自动填充漏洞可泄露姓名、邮箱和卡号后四位</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 02:13:41 北京时间 · <a href="https://monk.party/news/?id=8500004188df">原文</a></small></p>
+<p><strong>【AI 产业】Pocket 称卖出 60 万台录音卡片，年化收入达 2 亿美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 01:12:48 北京时间 · <a href="https://monk.party/news/?id=c2e6e3b30e96">原文</a></small></p>
+<p><strong>【开发工具】Safari 27.3 发布：支持 JavaScript Temporal 与 CSS @function</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 01:12:48 北京时间 · <a href="https://monk.party/news/?id=3e032230c75d">原文</a></small></p>
+<p><strong>【开发工具】OpenCode 桌面端弃用 Electron，改用 Rust 重写</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 00:12:27 北京时间 · <a href="https://monk.party/news/?id=883d468a9108">原文</a></small></p>
+<p><strong>【软件工程】Marc Brooker：低 bug 密度的 lease client 仍有 35 个真问题</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 00:12:27 北京时间 · <a href="https://monk.party/news/?id=39d5819f7a0f">原文</a></small></p>
+<p><strong>【AI 产业】Transluce：前沿实验室不给外部评估者测试权限</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 00:12:27 北京时间 · <a href="https://monk.party/news/?id=dd7959584f00">原文</a></small></p>
+<p><strong>【技术产品】Halide 相机应用更新：Process Zero 拍照快 500%，支持 JPEG-XL</strong><br />
+<small>The Verge · 2026-12-17 23:50:56 北京时间 · <a href="https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora">原文</a></small></p>
+<p><strong>【人工智能】LangChain 谈自用 Agent：你在场用通才，不在场用带权限的专才</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=e5a779891157">原文</a></small></p>
+<p><strong>【软件工程】PHP 修复 escapeshellcmd 转义绕过漏洞，旧字符集可致命令注入</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=867f4f31e36a">原文</a></small></p>
+<p><strong>【AI 应用】Google 总结 2026：艺术家教给 AI 创作工具的 4 件事</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=c4b0537d737b">原文</a></small></p>
+<p><strong>【开源软件】GiliGili：用 Rust 和 GPUI 写的开源 B 站桌面客户端</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=91c8edeee1fb">原文</a></small></p>
+<p><strong>【制度与治理】Signal 总裁：AI 代理或在一两年内终结私密通信</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=2c57eeb72e34">原文</a></small></p>
+<p><strong>【AI 产业】2026 AI 开发趋势：编码 Agent 转入后台「昏暗工厂」，Token 消耗被收紧</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 23:13:28 北京时间 · <a href="https://monk.party/news/?id=606349267fad">原文</a></small></p>
+<p><strong>【技术产品】AMD 公布 Radeon 显卡 vBIOS 漏洞，RX 5000 / RX 6000 系列不修</strong><br />
+<small>在花🎗️科技圈 · 2026-12-17 23:02:37 北京时间 · <a href="https://t.me/zaihuapd/45845">原文</a></small></p>
+<p><strong>【软件工程】HTC：为可读性重写的新 Haskell 类型检查器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-17 22:12:17 北京时间 · <a href="https://monk.party/news/?id=4e9ab03b985e">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
