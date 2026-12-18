@@ -13406,5 +13406,187 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=a0778b881489">原文</a></small></p>
 <p><strong>【人工智能】Seedance 客户生态亮相 FORCE 大会：WPP 素材制作周期从数周压缩到数小时</strong><br />
 <small>雷锋网 · 2026-12-18 17:23:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Search open data portals and import data into Datasette (Datasette Advent Day 18)</title><link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link><guid isPermaLink="false">d4b6a8b885c7cce459060498b907107eaace9db116e93ffb14ecb21b03c7338b</guid><pubDate>Fri, 18 Dec 2026 21:31:00 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-19 05:31:00 北京时间</small></p>
+<p>Datasette Advent 第 18 天：Simon 发布两个新插件——datasette-import-from-url 提供粘贴 URL 导入 CSV、TSV、JSON 数据到表的界面；datasette-open-data-search 搜索 Socrata 政府开放数据门户，找到数据 URL 后预填导入表单，直接发起导入。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-19 05:31:00 北京时间</small></p>
+<p>Datasette Advent 第 18 天：Simon 发布两个新插件——datasette-import-from-url 提供粘贴 URL 导入 CSV、TSV、JSON 数据到表的界面；datasette-open-data-search 搜索 Socrata 政府开放数据门户，找到数据 URL 后预填导入表单，直接发起导入。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Redis 确认 GitHub 被入侵，APT 签名密钥已轮换</title><link>https://monk.party/news/?id=c226ed6d151d</link><guid isPermaLink="false">0e270e0af693593612abcdd483ce18e6f67d1d3780ced396ff63921ba4828e64</guid><pubDate>Fri, 18 Dec 2026 21:13:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>攻击者用两名工程师被窃的 GitHub 账号，向 Redis 构建流水线注入窃取密钥的 CI 工作流；Redis 已确认 GitHub 被入侵并轮换了 APT 签名密钥。Monk 解读指出：入侵起点是工程师个人账号的仓库写权限而非代码漏洞，能换成短期凭证、把发布密钥挪出 runner 就应尽早处理。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=c226ed6d151d">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>攻击者用两名工程师被窃的 GitHub 账号，向 Redis 构建流水线注入窃取密钥的 CI 工作流；Redis 已确认 GitHub 被入侵并轮换了 APT 签名密钥。Monk 解读指出：入侵起点是工程师个人账号的仓库写权限而非代码漏洞，能换成短期凭证、把发布密钥挪出 runner 就应尽早处理。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=c226ed6d151d">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Cirrus：用自己搜出的题训练搜索 Agent</title><link>https://monk.party/news/?id=272a16f1d33c</link><guid isPermaLink="false">24e3ea531f42ba5a697809d1482d62ccb6de121edbf4a30f1c7c37e6b0481058</guid><pubDate>Fri, 18 Dec 2026 21:13:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>论文提出用策略自身搜索产出任务来合成训练数据，从 Qwen3.5-35B-A3B 训练出 Cirrus-Search-35B。Monk 解读认为：搜索 Agent 的瓶颈不在检索能力，而在有没有足够难的题可练；让模型自己出题、自己筛难度，是把训练数据成本压下来的方向。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=272a16f1d33c">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>论文提出用策略自身搜索产出任务来合成训练数据，从 Qwen3.5-35B-A3B 训练出 Cirrus-Search-35B。Monk 解读认为：搜索 Agent 的瓶颈不在检索能力，而在有没有足够难的题可练；让模型自己出题、自己筛难度，是把训练数据成本压下来的方向。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=272a16f1d33c">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Neel Nanda 从 Google 辞职，称 AI 安全进展追不上</title><link>https://monk.party/news/?id=a112d738e686</link><guid isPermaLink="false">3dcc4836db3c609a08ef6e860ef6e57c42dbb0e59cd72e2206a470dc47d761b0</guid><pubDate>Fri, 18 Dec 2026 21:13:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>负责 Google AI 可解释性团队 3 年的 Neel Nanda 辞职，认为该领域无法及时解决 AI 安全或可解释性问题。Monk 解读提醒：连可解释性团队负责人也承认研究进度追不上模型进度，与其只押注「以后会有人解决对齐」，不如现在就做可验证、可回滚的工程约束。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=a112d738e686">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>负责 Google AI 可解释性团队 3 年的 Neel Nanda 辞职，认为该领域无法及时解决 AI 安全或可解释性问题。Monk 解读提醒：连可解释性团队负责人也承认研究进度追不上模型进度，与其只押注「以后会有人解决对齐」，不如现在就做可验证、可回滚的工程约束。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=a112d738e686">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】chonk.cpp：单张 RTX 3090 跑 95B 模型，107.9 tok/s</title><link>https://monk.party/news/?id=4dd9438ca941</link><guid isPermaLink="false">71f894ae7c1c1fb67e1792b1f71baed0f44987feaa1e6783fd9f16ca6b32d67d</guid><pubDate>Fri, 18 Dec 2026 21:13:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>开源项目 chonk.cpp 让 95B 的 Mistral 5 Nano 在 24GB 显存的 RTX 3090 上达到 107.9 tok/s 生成速度。Monk 解读：24GB 消费级显卡已能跑 95B 模型到可用速度，卡点从显存变成内存和引擎调配；思路是专家权重放内存、GPU 做计算与 prefetch、再用 MTP 投机解码。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=4dd9438ca941">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>开源项目 chonk.cpp 让 95B 的 Mistral 5 Nano 在 24GB 显存的 RTX 3090 上达到 107.9 tok/s 生成速度。Monk 解读：24GB 消费级显卡已能跑 95B 模型到可用速度，卡点从显存变成内存和引擎调配；思路是专家权重放内存、GPU 做计算与 prefetch、再用 MTP 投机解码。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=4dd9438ca941">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】华尔街预测 Anthropic 万亿营收，与自家安全主张相悖</title><link>https://monk.party/news/?id=3b7112032653</link><guid isPermaLink="false">7e2c4a2db8e1433e3f465c4d7e912b0ed01276b133ef2c7a65e14a112ca1a140</guid><pubDate>Fri, 18 Dec 2026 21:13:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>摩根大通与富国银行看多 Anthropic，预计 2031 年年收入超 1 万亿美元，而这与该公司呼吁放缓 AI 发展的立场冲突。Monk 解读：收入预测和「放慢」的说法来自同一条增长循环，这是 Anthropic 目前最大的自相矛盾；若监管或诉讼推进，算力配额与发布前等待期可能成为行业常规流程。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=3b7112032653">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 05:13:29 北京时间</small></p>
+<p>摩根大通与富国银行看多 Anthropic，预计 2031 年年收入超 1 万亿美元，而这与该公司呼吁放缓 AI 发展的立场冲突。Monk 解读：收入预测和「放慢」的说法来自同一条增长循环，这是 Anthropic 目前最大的自相矛盾；若监管或诉讼推进，算力配额与发布前等待期可能成为行业常规流程。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=3b7112032653">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】苹果 Flint 基准：具身流体智能半年失败率降 39 倍</title><link>https://monk.party/news/?id=6c5c4712fcbc</link><guid isPermaLink="false">732c0c6b88c866170004931d7f901313a249a36eaaf63c27373a1b9b7df87b96</guid><pubDate>Fri, 18 Dec 2026 19:13:58 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 03:13:58 北京时间</small></p>
+<p>苹果推出 Flint 基准，含 283 个第一人称视角 3D 物理谜题；前沿模型成功率半年内从 25.6% 升至 98.1%，超过人类平均 92.9%。Monk 解读：半年失败率降到 1/39，视觉推理这一关基本过了，做 agent 的重心应从「看懂环境」移到「长程规划与真实机器人落地」。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=6c5c4712fcbc">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 03:13:58 北京时间</small></p>
+<p>苹果推出 Flint 基准，含 283 个第一人称视角 3D 物理谜题；前沿模型成功率半年内从 25.6% 升至 98.1%，超过人类平均 92.9%。Monk 解读：半年失败率降到 1/39，视觉推理这一关基本过了，做 agent 的重心应从「看懂环境」移到「长程规划与真实机器人落地」。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=6c5c4712fcbc">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开发工具】Git 2.98 发布候选版，为 3.0 铺路</title><link>https://monk.party/news/?id=fd14e17a22ae</link><guid isPermaLink="false">c7be335f037f176c93932c8f89178ce71cca1b53145a163bb8f9e871602babb5</guid><pubDate>Fri, 18 Dec 2026 19:13:58 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 03:13:58 北京时间</small></p>
+<p>Git 2.98.0 第二个 RC 发布，含多项 3.0 准备工作；2.99 将作为 LTS 与 3.0 同步在 2027 年 4 月推出。Monk 建议：多数团队现在不用动，但依赖解析 Git 哈希的工具——钩子、签名校验、CI 里的 SHA 校验——应提前拿 SHA-256 仓库测一遍。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=fd14e17a22ae">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 03:13:58 北京时间</small></p>
+<p>Git 2.98.0 第二个 RC 发布，含多项 3.0 准备工作；2.99 将作为 LTS 与 3.0 同步在 2027 年 4 月推出。Monk 建议：多数团队现在不用动，但依赖解析 Git 哈希的工具——钩子、签名校验、CI 里的 SHA 校验——应提前拿 SHA-256 仓库测一遍。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=fd14e17a22ae">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Databricks 开源 Unity Ontology，争夺上下文层</title><link>https://monk.party/news/?id=b060433a3bc0</link><guid isPermaLink="false">980c9a424648c1f26b053d2823ca7878cf0cc230b14859057e5637bd859abd93</guid><pubDate>Fri, 18 Dec 2026 18:12:36 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 02:12:36 北京时间</small></p>
+<p>Databricks 将 Genie Ontology 更名 Unity Ontology 并开源，同时完成 40 亿美元融资，估值 2360 亿美元。Monk 解读：企业 Agent 的瓶颈已不在模型，而在「它知不知道公司里的事」；Databricks 把上下文层开源，是想成为这一层的标准制定者，做企业 AI 产品的人该盯住 MCP 和本体导入导出格式。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=b060433a3bc0">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 02:12:36 北京时间</small></p>
+<p>Databricks 将 Genie Ontology 更名 Unity Ontology 并开源，同时完成 40 亿美元融资，估值 2360 亿美元。Monk 解读：企业 Agent 的瓶颈已不在模型，而在「它知不知道公司里的事」；Databricks 把上下文层开源，是想成为这一层的标准制定者，做企业 AI 产品的人该盯住 MCP 和本体导入导出格式。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=b060433a3bc0">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】OpenAI 详解 ChatGPT 的 Intelligent UI 怎么造</title><link>https://monk.party/news/?id=d7e1ba763c15</link><guid isPermaLink="false">830e96af6a5d8509730ec37982d8fdd2dd8276a627cea2acd8b63c67cb1463cd</guid><pubDate>Fri, 18 Dec 2026 18:12:36 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 02:12:36 北京时间</small></p>
+<p>ChatGPT 新增响应格式，可按答案生成专属界面，配套服务端编译器、客户端运行时和原生渲染器。Monk 解读：让模型自己决定输出形态，比提前设计几种卡片更能覆盖长尾需求；做产品的人可以借用这个思路，先看看输出协议能不能承载结构化组件。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=d7e1ba763c15">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 02:12:36 北京时间</small></p>
+<p>ChatGPT 新增响应格式，可按答案生成专属界面，配套服务端编译器、客户端运行时和原生渲染器。Monk 解读：让模型自己决定输出形态，比提前设计几种卡片更能覆盖长尾需求；做产品的人可以借用这个思路，先看看输出协议能不能承载结构化组件。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=d7e1ba763c15">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】LiteRT 新增桌面加速后端，Gemma 4 最高快 1.6 倍</title><link>https://monk.party/news/?id=2955448204d9</link><guid isPermaLink="false">edc67114321dceea326dd713148782439aacd7d9d7b8e65e2e9bef3d3a8abc38</guid><pubDate>Fri, 18 Dec 2026 18:12:36 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 02:12:36 北京时间</small></p>
+<p>Google AI Edge 的 LiteRT 接入 NVIDIA、Apple、Intel 的新后端，桌面端跑 Gemma 4 更快更省电。Monk 解读：本地推理的瓶颈正从模型能力转向硬件后端，同一份 LiteRT API 就能吃到三家芯片的加速；做端侧 AI 应用的人现在可以认真考虑把敏感数据和代码生成留在用户机器上，云端只留给重推理。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=2955448204d9">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 02:12:36 北京时间</small></p>
+<p>Google AI Edge 的 LiteRT 接入 NVIDIA、Apple、Intel 的新后端，桌面端跑 Gemma 4 更快更省电。Monk 解读：本地推理的瓶颈正从模型能力转向硬件后端，同一份 LiteRT API 就能吃到三家芯片的加速；做端侧 AI 应用的人现在可以认真考虑把敏感数据和代码生成留在用户机器上，云端只留给重推理。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=2955448204d9">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】DeepSeek 开放 Security 模型 API 申请，要求企业实缴注册资本不低于 1000 万元并缴 10 万元保证金</title><link>https://t.me/zaihuapd/45870</link><guid isPermaLink="false">eb9b6375a4280c4f34a7290b497e217c396945d1593a2e8adb23a3480b0bdf2f</guid><pubDate>Fri, 18 Dec 2026 17:24:26 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 01:24:26 北京时间</small></p>
+<p>DeepSeek 开放 deepseek-flash-security 模型的 API 申请，要求企业实缴注册资本原则上不低于 1000 万元，审核通过后缴纳 10 万元保证金。调用价格与 deepseek-flash 相同，单账号总并发上限 5000。申请须知要求申请方说明如何落实实名制，出现账号外借、转售等违规，DeepSeek 有权扣除保证金或撤销许可，模型思维链已加密。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45870">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 01:24:26 北京时间</small></p>
+<p>DeepSeek 开放 deepseek-flash-security 模型的 API 申请，要求企业实缴注册资本原则上不低于 1000 万元，审核通过后缴纳 10 万元保证金。调用价格与 deepseek-flash 相同，单账号总并发上限 5000。申请须知要求申请方说明如何落实实名制，出现账号外借、转售等违规，DeepSeek 有权扣除保证金或撤销许可，模型思维链已加密。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45870">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Google 发布 Gemini Helium</title><link>https://monk.party/news/?id=fb9ba942e81c</link><guid isPermaLink="false">3074adf8f90458e172c2962a18a991604cf8a320cdc7e19b9c3e6c1a4ea1bc3e</guid><pubDate>Fri, 18 Dec 2026 17:12:56 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 01:12:56 北京时间</small></p>
+<p>Google 推出 Gemini Helium，聚焦高吞吐工作流，以更低延迟和成本完成复杂日常任务。Monk 解读：高吞吐任务的真实收益来自更快完成和更低单位成本，团队可用自身编码流程做 A/B，比较延迟、成本与回退次数，再选择默认思考档位。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=fb9ba942e81c">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 01:12:56 北京时间</small></p>
+<p>Google 推出 Gemini Helium，聚焦高吞吐工作流，以更低延迟和成本完成复杂日常任务。Monk 解读：高吞吐任务的真实收益来自更快完成和更低单位成本，团队可用自身编码流程做 A/B，比较延迟、成本与回退次数，再选择默认思考档位。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=fb9ba942e81c">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【投资与金融】Nvidia 利润率的平滑性应受更多审视</title><link>https://monk.party/news/?id=65edaaa6e9c8</link><guid isPermaLink="false">eee033f158e3b0d6215cfeb364268778985efb5854936e461fb032bb8102a92a</guid><pubDate>Fri, 18 Dec 2026 17:12:56 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 01:12:56 北京时间</small></p>
+<p>WSJ 质疑 Nvidia 利润率的平滑程度，认为其利润表现需要更多审视。Monk 解读：财务曲线过于漂亮时，应追问统计口径、异常项目和成本结构，而不是直接归因于经营能力；当前材料只有标题判断，先补齐财报与计算依据，再评估这一质疑是否成立。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=65edaaa6e9c8">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 01:12:56 北京时间</small></p>
+<p>WSJ 质疑 Nvidia 利润率的平滑程度，认为其利润表现需要更多审视。Monk 解读：财务曲线过于漂亮时，应追问统计口径、异常项目和成本结构，而不是直接归因于经营能力；当前材料只有标题判断，先补齐财报与计算依据，再评估这一质疑是否成立。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=65edaaa6e9c8">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】美团上线 LongCat-2.6-Flash-Preview</title><link>https://t.me/zaihuapd/45869</link><guid isPermaLink="false">a151cd4e7bd2b7d72e0508cdb25de2d1e7c7393e334c89fbb6ef0f6fde8b78d5</guid><pubDate>Fri, 18 Dec 2026 17:04:15 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 01:04:15 北京时间</small></p>
+<p>美团上线 LongCat-2.6-Flash-Preview。频道同时回顾 LongCat 团队此前发布的 LongCat-2.5：1.6 万亿参数原生多模态模型，每 token 激活约 480 亿，在 LongCat-2.0 基础上强化视觉理解与 agentic coding，模型把视觉信号编码为多级离散 token 与文本统一处理，官网已可试用并接入 API，GitHub 与 HuggingFace 版本尚未开放。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45869">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 01:04:15 北京时间</small></p>
+<p>美团上线 LongCat-2.6-Flash-Preview。频道同时回顾 LongCat 团队此前发布的 LongCat-2.5：1.6 万亿参数原生多模态模型，每 token 激活约 480 亿，在 LongCat-2.0 基础上强化视觉理解与 agentic coding，模型把视觉信号编码为多级离散 token 与文本统一处理，官网已可试用并接入 API，GitHub 与 HuggingFace 版本尚未开放。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45869">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Anthropic 在 GitHub 开源 Rust 风格语言 Rattle，目标调试构建比 Rust 快 10 倍</title><link>https://t.me/zaihuapd/45868</link><guid isPermaLink="false">453ffa8b24efe372c874e69d1c817e39b2d57f3e6317cc0dc0e370dfd4616fb2</guid><pubDate>Fri, 18 Dec 2026 16:29:15 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 00:29:15 北京时间</small></p>
+<p>Anthropic 在 GitHub 开源 Rust 风格的依赖类型语言 Rattle，目前为研究预览版，不维护也不接受贡献，代码采用 Apache 2.0 许可证。Rattle 主打端到端验证，可一直验证到目标处理器上运行的可执行字节；项目称目标调试构建比 Rust 快 10 倍，增量模式下从修改到生成二进制不到 100 毫秒。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45868">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 00:29:15 北京时间</small></p>
+<p>Anthropic 在 GitHub 开源 Rust 风格的依赖类型语言 Rattle，目前为研究预览版，不维护也不接受贡献，代码采用 Apache 2.0 许可证。Rattle 主打端到端验证，可一直验证到目标处理器上运行的可执行字节；项目称目标调试构建比 Rust 快 10 倍，增量模式下从修改到生成二进制不到 100 毫秒。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45868">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开源软件】libjpeg-turbo 维护者：AI 让项目未来充满不确定</title><link>https://monk.party/news/?id=7dff58e606bf</link><guid isPermaLink="false">1d9b1723a505f13677877578df16d479f5b7d0a7c0366ac5d21d7806757a7c0a</guid><pubDate>Fri, 18 Dec 2026 16:12:40 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 00:12:40 北京时间</small></p>
+<p>libjpeg-turbo 维护者称 AI 让 bug 报告量增加至少 10 倍，维护者已自掏 300 小时无薪劳动来应对。Monk 解读：写 prompt 就能报漏洞，成本趋近于零，但验证成本全压给了维护者；你依赖的开源库可能正被这种「超级速度报告」淹没，要么出钱赞助，要么在提 issue 前自己先复现一遍。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=7dff58e606bf">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 00:12:40 北京时间</small></p>
+<p>libjpeg-turbo 维护者称 AI 让 bug 报告量增加至少 10 倍，维护者已自掏 300 小时无薪劳动来应对。Monk 解读：写 prompt 就能报漏洞，成本趋近于零，但验证成本全压给了维护者；你依赖的开源库可能正被这种「超级速度报告」淹没，要么出钱赞助，要么在提 issue 前自己先复现一遍。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=7dff58e606bf">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 发布 GPT-Live-1.2，语音模型支持全双工视频</title><link>https://monk.party/news/?id=3aeade938fba</link><guid isPermaLink="false">b06945ac8af7de3a9767cd9027fb4d9bd9cee1ebaa983772587b7f08cdfdb6ba</guid><pubDate>Fri, 18 Dec 2026 16:12:40 GMT</pubDate><description><![CDATA[<p><small>Monk News · 2026-12-19 00:12:40 北京时间</small></p>
+<p>GPT-Live-1.2 支持全双工音频与视频，ChatGPT 可边看边听边说，并同步开放 API。Monk 解读：语音交互的瓶颈是「模型看不到你在做什么」；现在摄像头变成输入，装家具、翻译路牌、填保单这类场景可以直接问。频道转述称 Plus、Pro、Business 和 Enterprise 用户默认使用该模型，Free 和 Go 用户默认使用 GPT-Live-1.2 Quip，ChatGPT 新增 15 种语音、总计 41 种。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=3aeade938fba">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · 2026-12-19 00:12:40 北京时间</small></p>
+<p>GPT-Live-1.2 支持全双工音频与视频，ChatGPT 可边看边听边说，并同步开放 API。Monk 解读：语音交互的瓶颈是「模型看不到你在做什么」；现在摄像头变成输入，装家具、翻译路牌、填保单这类场景可以直接问。频道转述称 Plus、Pro、Business 和 Enterprise 用户默认使用该模型，Free 和 Go 用户默认使用 GPT-Live-1.2 Quip，ChatGPT 新增 15 种语音、总计 41 种。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/news/?id=3aeade938fba">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】月之暗面内部模型 kimi-k3.2-flash 被发现，已部署并由早期测试者测试</title><link>https://t.me/zaihuapd/45865</link><guid isPermaLink="false">7b15b37ed0d5fa9d22e378b213683252efec0f09988ef659991a82119b0cb79b</guid><pubDate>Fri, 18 Dec 2026 15:25:15 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-18 23:25:15 北京时间</small></p>
+<p>月之暗面一款名为 kimi-k3.2-flash 的内部模型被发现，据 X 用户 lyra 称该模型已部署，目前由早期测试者测试，是月之暗面首个 Flash 模型。频道同时回顾《晚点 LatePost》报道：Kimi 近期将发布首款轻量级 Flash 模型，激活参数仅为旗舰 K3.1 Pro（总参数 2.8 万亿、激活 1040 亿）的几分之一，已完成阿里平头哥等国产芯片推理适配，也可在英伟达 H 系列芯片上高效运行。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45865">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-18 23:25:15 北京时间</small></p>
+<p>月之暗面一款名为 kimi-k3.2-flash 的内部模型被发现，据 X 用户 lyra 称该模型已部署，目前由早期测试者测试，是月之暗面首个 Flash 模型。频道同时回顾《晚点 LatePost》报道：Kimi 近期将发布首款轻量级 Flash 模型，激活参数仅为旗舰 K3.1 Pro（总参数 2.8 万亿、激活 1040 亿）的几分之一，已完成阿里平头哥等国产芯片推理适配，也可在英伟达 H 系列芯片上高效运行。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45865">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【極客死亡計劃】活在现实之外的一个我</title><link>https://www.geedea.pro/article/detached-from-reality/</link><guid isPermaLink="false">50c6e6cb9b97f420c50ef3c8b10e6f181bc1df79852a03294a90940d3d7ec217</guid><pubDate>Fri, 18 Dec 2026 15:14:06 GMT</pubDate><description><![CDATA[<p><small>極客死亡計劃 · 2026-12-18 23:14:06 北京时间</small></p>
+<p>作者换新工作后被同事问起生活和爱好，发现自己很难用一两句话讲清楚真实的自己，于是回溯成长经历：初中时让父母买 Jon Duckett 的《HTML and CSS》与《JavaScript and jQuery》两本书，编程启蒙从小学在网上乱捣鼓易语言开始，最熟悉的始终是 Web——高中班级齐唱时，是他通过浏览器控制现场。随笔保留作者对「讲不清自己」的观察与自述。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/article/detached-from-reality/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>極客死亡計劃 · 2026-12-18 23:14:06 北京时间</small></p>
+<p>作者换新工作后被同事问起生活和爱好，发现自己很难用一两句话讲清楚真实的自己，于是回溯成长经历：初中时让父母买 Jon Duckett 的《HTML and CSS》与《JavaScript and jQuery》两本书，编程启蒙从小学在网上乱捣鼓易语言开始，最熟悉的始终是 Web——高中班级齐唱时，是他通过浏览器控制现场。随笔保留作者对「讲不清自己」的观察与自述。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.geedea.pro/article/detached-from-reality/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【JetBrains Kotlin Blog】That App Idea You've Been Putting Off?</title><link>https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/</link><guid isPermaLink="false">54611acf6728d204c32bc7ca9ae7f2a197ccc9a2ece8d8577b7cf43e3f3648e5</guid><pubDate>Fri, 18 Dec 2026 14:50:52 GMT</pubDate><description><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-18 22:50:52 北京时间</small></p>
+<p>假期临近，JetBrains 官方博客鼓励把搁置的应用想法变成现实：借助 AI coding agent、Kotlin Multiplatform 和 Kotlin Toolchain，几分钟内即可跨 iOS 与 Android 落地一个应用。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>JetBrains Kotlin Blog · 2026-12-18 22:50:52 北京时间</small></p>
+<p>假期临近，JetBrains 官方博客鼓励把搁置的应用想法变成现实：借助 AI coding agent、Kotlin Multiplatform 和 Kotlin Toolchain，几分钟内即可跨 iOS 与 Android 落地一个应用。</p>
+<p><small>依据订阅源正文 · <a href="https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】英伟达要求核查下游客户并上报疑似出口管制违规</title><link>https://t.me/zaihuapd/45864</link><guid isPermaLink="false">7e41d8a720fd2117b91b490dafd229996dc053af934d4968df5cf567fdd03458</guid><pubDate>Fri, 18 Dec 2026 14:24:50 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-18 22:24:50 北京时间</small></p>
+<p>英伟达要求租用其芯片的云公司上报疑似出口管制违规，并核查直接客户之外的下游算力使用方，应要求提供核查记录。文件在美国 11 月 19 日生效的限制中国企业远程访问先进 AI 芯片的规则之后提供；黄仁勋 12 月 3 日在参议院作证时称，芯片商几乎不可能知道芯片在数层之后由谁使用。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45864">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-18 22:24:50 北京时间</small></p>
+<p>英伟达要求租用其芯片的云公司上报疑似出口管制违规，并核查直接客户之外的下游算力使用方，应要求提供核查记录。文件在美国 11 月 19 日生效的限制中国企业远程访问先进 AI 芯片的规则之后提供；黄仁勋 12 月 3 日在参议院作证时称，芯片商几乎不可能知道芯片在数层之后由谁使用。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/zaihuapd/45864">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 测量人类对 AI 科研的监督程度</title><link>https://openai.com/index/human-oversight-of-ai-research</link><guid isPermaLink="false">849412f493f096011ca942ddc2a47345e0971a8bf1aa8e57233e599fa1192519</guid><pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-18 19:30:00 北京时间</small></p>
+<p>OpenAI 发文测量研究者对 Codex 科研决策的监督：46% 的关键决策，研究者答错。Monk 解读提醒：让 agent 跑实验很省事，但它做过的设计决策你未必知道；别只验收结果，抽查中间决策，把决策日志当成审稿记录来读。</p>
+<p><small>依据订阅源摘录 · <a href="https://openai.com/index/human-oversight-of-ai-research">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-18 19:30:00 北京时间</small></p>
+<p>OpenAI 发文测量研究者对 Codex 科研决策的监督：46% 的关键决策，研究者答错。Monk 解读提醒：让 agent 跑实验很省事，但它做过的设计决策你未必知道；别只验收结果，抽查中间决策，把决策日志当成审稿记录来读。</p>
+<p><small>依据订阅源摘录 · <a href="https://openai.com/index/human-oversight-of-ai-research">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（17 条）</title><guid isPermaLink="false">unselected-a0756f7dcc49d285083f4b51f746984073fbad1cd50fc397b3a583046633beca</guid><pubDate>Fri, 18 Dec 2026 20:13:21 GMT</pubDate><description><![CDATA[<p><strong>【思想与认知】学术会议超载，同行评审已失效</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 04:13:21 北京时间 · <a href="https://monk.party/news/?id=1834eeeb5a5b">原文</a></small></p>
+<p><strong>【人工智能】Understudy：免训练拦住文生图模型生成受保护 IP</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 04:13:21 北京时间 · <a href="https://monk.party/news/?id=27a9cbe6349b">原文</a></small></p>
+<p><strong>【AI 应用】美国大型零售商下架 AI 聊天机器人玩具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 03:13:58 北京时间 · <a href="https://monk.party/news/?id=056f282c45ab">原文</a></small></p>
+<p><strong>【软件工程】英国税务机构被黑，850 万人数据泄露至今未通知</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 03:13:58 北京时间 · <a href="https://monk.party/news/?id=92642746f4c0">原文</a></small></p>
+<p><strong>【人工智能】自进化多模态模型别信自己的多数投票</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 02:12:36 北京时间 · <a href="https://monk.party/news/?id=d920b52889df">原文</a></small></p>
+<p><strong>【AI 产业】HN 讨论：AI 时代许可证还有什么意义</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 02:12:36 北京时间 · <a href="https://monk.party/news/?id=fddb1fea5de4">原文</a></small></p>
+<p><strong>【产业与科技发展】Zen 6 架构：AMD 仍是内存级并行冠军</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 02:12:36 北京时间 · <a href="https://monk.party/news/?id=5a5ef6e26198">原文</a></small></p>
+<p><strong>【人工智能】A²-JEPA：让世界模型学会动作后果</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 01:12:56 北京时间 · <a href="https://monk.party/news/?id=d5ccfb2a4202">原文</a></small></p>
+<p><strong>【人工智能】OctoPhys：让视频模型分清同时发生的物理事件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 00:12:40 北京时间 · <a href="https://monk.party/news/?id=8467528618be">原文</a></small></p>
+<p><strong>【人工智能】Ageval：面向长时运行 Agent 的可组合评测框架</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 00:12:40 北京时间 · <a href="https://monk.party/news/?id=0eccac5c7559">原文</a></small></p>
+<p><strong>【人工智能】JoDD：用 CRF 头建模离散扩散的联合分布</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 00:12:40 北京时间 · <a href="https://monk.party/news/?id=d81584a9c9ec">原文</a></small></p>
+<p><strong>【软件工程】Contabo 被入侵，33 天后才通知受影响用户</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 00:12:40 北京时间 · <a href="https://monk.party/news/?id=f51189499a1d">原文</a></small></p>
+<p><strong>【技术产品】Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星</strong><br />
+<small>小众软件 · 2026-12-18 23:25:42 北京时间 · <a href="https://www.appinn.com/immich/">原文</a></small></p>
+<p><strong>【AI 产业】Atlassian CEO：Dark Factory 纯属扯淡</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 23:13:42 北京时间 · <a href="https://monk.party/news/?id=8fff96b7d482">原文</a></small></p>
+<p><strong>【AI 应用】在 Wolfram Language 中调用 Apple 基础模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 22:12:24 北京时间 · <a href="https://monk.party/news/?id=e0581570da59">原文</a></small></p>
+<p><strong>【人工智能】ARC-AGI-3D：3D 环境中抽象目标执行基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 22:12:24 北京时间 · <a href="https://monk.party/news/?id=331b4363070d">原文</a></small></p>
+<p><strong>【AI 应用】OpenAI 推出 ChatGPT 营销插件，可生成活动简报与广告视频</strong><br />
+<small>OpenAI News · 2026-12-18 08:00:00 北京时间 · <a href="https://openai.com/index/market-beyond-your-means">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【思想与认知】学术会议超载，同行评审已失效</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 04:13:21 北京时间 · <a href="https://monk.party/news/?id=1834eeeb5a5b">原文</a></small></p>
+<p><strong>【人工智能】Understudy：免训练拦住文生图模型生成受保护 IP</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 04:13:21 北京时间 · <a href="https://monk.party/news/?id=27a9cbe6349b">原文</a></small></p>
+<p><strong>【AI 应用】美国大型零售商下架 AI 聊天机器人玩具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 03:13:58 北京时间 · <a href="https://monk.party/news/?id=056f282c45ab">原文</a></small></p>
+<p><strong>【软件工程】英国税务机构被黑，850 万人数据泄露至今未通知</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 03:13:58 北京时间 · <a href="https://monk.party/news/?id=92642746f4c0">原文</a></small></p>
+<p><strong>【人工智能】自进化多模态模型别信自己的多数投票</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 02:12:36 北京时间 · <a href="https://monk.party/news/?id=d920b52889df">原文</a></small></p>
+<p><strong>【AI 产业】HN 讨论：AI 时代许可证还有什么意义</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 02:12:36 北京时间 · <a href="https://monk.party/news/?id=fddb1fea5de4">原文</a></small></p>
+<p><strong>【产业与科技发展】Zen 6 架构：AMD 仍是内存级并行冠军</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 02:12:36 北京时间 · <a href="https://monk.party/news/?id=5a5ef6e26198">原文</a></small></p>
+<p><strong>【人工智能】A²-JEPA：让世界模型学会动作后果</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 01:12:56 北京时间 · <a href="https://monk.party/news/?id=d5ccfb2a4202">原文</a></small></p>
+<p><strong>【人工智能】OctoPhys：让视频模型分清同时发生的物理事件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 00:12:40 北京时间 · <a href="https://monk.party/news/?id=8467528618be">原文</a></small></p>
+<p><strong>【人工智能】Ageval：面向长时运行 Agent 的可组合评测框架</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 00:12:40 北京时间 · <a href="https://monk.party/news/?id=0eccac5c7559">原文</a></small></p>
+<p><strong>【人工智能】JoDD：用 CRF 头建模离散扩散的联合分布</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 00:12:40 北京时间 · <a href="https://monk.party/news/?id=d81584a9c9ec">原文</a></small></p>
+<p><strong>【软件工程】Contabo 被入侵，33 天后才通知受影响用户</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 00:12:40 北京时间 · <a href="https://monk.party/news/?id=f51189499a1d">原文</a></small></p>
+<p><strong>【技术产品】Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星</strong><br />
+<small>小众软件 · 2026-12-18 23:25:42 北京时间 · <a href="https://www.appinn.com/immich/">原文</a></small></p>
+<p><strong>【AI 产业】Atlassian CEO：Dark Factory 纯属扯淡</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 23:13:42 北京时间 · <a href="https://monk.party/news/?id=8fff96b7d482">原文</a></small></p>
+<p><strong>【AI 应用】在 Wolfram Language 中调用 Apple 基础模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 22:12:24 北京时间 · <a href="https://monk.party/news/?id=e0581570da59">原文</a></small></p>
+<p><strong>【人工智能】ARC-AGI-3D：3D 环境中抽象目标执行基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 22:12:24 北京时间 · <a href="https://monk.party/news/?id=331b4363070d">原文</a></small></p>
+<p><strong>【AI 应用】OpenAI 推出 ChatGPT 营销插件，可生成活动简报与广告视频</strong><br />
+<small>OpenAI News · 2026-12-18 08:00:00 北京时间 · <a href="https://openai.com/index/market-beyond-your-means">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
