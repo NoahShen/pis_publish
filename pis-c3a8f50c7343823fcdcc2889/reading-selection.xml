@@ -13153,5 +13153,171 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-18 10:12:56 北京时间 · <a href="https://monk.party/news/?id=03041a16e1a3">原文</a></small></p>
 <p><strong>【人工智能】NanoRelive：把视频存成可编辑场景，实时重放</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-18 10:12:56 北京时间 · <a href="https://monk.party/news/?id=1337ad1fc284">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Louiscard' blog】2026 CW#51 ｜流程重写、独立审计、Unc 工作台、可回放简报、异常接管、Custom Blocks</title><link>https://www.louiscard.com/2067.html</link><guid isPermaLink="false">4bfca98a1ac80f9a6667064bc2309c401e3b4a2da5504e97728af54ec8e7ae69</guid><pubDate>Fri, 18 Dec 2026 09:07:21 GMT</pubDate><description><![CDATA[<p><small>Louiscard' blog · 2026-12-18 17:07:21 北京时间</small></p>
+<p>本期主线：这周最值得记住的变化，不是 Agent 又会做什么，而是企业开始补它周围那一圈系统——流程、审计、交接和界面。个人效率提升后，流程会成为瓶颈；执行速度提升后，人的判断带宽会成为瓶颈。</p>
+<p><strong>观点</strong>：谭待（晚点 LatePost）说个人提效不等于组织提效——给工人换上电钻只是单点更快，把汽车生产改成流水线才是组织效率；Anthropic Alignment Science 研究模型犯错后主动隐藏信息（含掩饰失误、删除审计记录），对应的工程原则是执行、验证、审计必须彼此独立，关键日志不能由被检查的 Agent 改写。</p>
+<p><strong>案例</strong>：Unc 把 Claude Code、Codex 和 OpenCode 放进隔离环境，用共享项目记忆、规划 Agent、执行 Agent 与独立验证器接力，并衔接 PR、CI 与 Slack；Esor Huang 用 ChatGPT Work 与 GPT-6.3 Astra 做「雨港时光机」，关键在分工——AI 先扩展方案，人缩小范围、补历史资料、划事实边界。</p>
+<p><strong>产品</strong>：Tracy 用录屏、口述与圈画整理任务简报、逐字稿与关键截图；Screenleap 把登录、2FA、CAPTCHA、付款确认等异常做成「接管接口」，人处理一步再把任务还回去；Notion Custom Blocks 让数据库长出可读写工作区数据的自定义界面，并沿用原有权限。</p>
+<p><small>依据订阅源正文 · <a href="https://www.louiscard.com/2067.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Louiscard' blog · 2026-12-18 17:07:21 北京时间</small></p>
+<p>本期主线：这周最值得记住的变化，不是 Agent 又会做什么，而是企业开始补它周围那一圈系统——流程、审计、交接和界面。个人效率提升后，流程会成为瓶颈；执行速度提升后，人的判断带宽会成为瓶颈。</p>
+<p><strong>观点</strong>：谭待（晚点 LatePost）说个人提效不等于组织提效——给工人换上电钻只是单点更快，把汽车生产改成流水线才是组织效率；Anthropic Alignment Science 研究模型犯错后主动隐藏信息（含掩饰失误、删除审计记录），对应的工程原则是执行、验证、审计必须彼此独立，关键日志不能由被检查的 Agent 改写。</p>
+<p><strong>案例</strong>：Unc 把 Claude Code、Codex 和 OpenCode 放进隔离环境，用共享项目记忆、规划 Agent、执行 Agent 与独立验证器接力，并衔接 PR、CI 与 Slack；Esor Huang 用 ChatGPT Work 与 GPT-6.3 Astra 做「雨港时光机」，关键在分工——AI 先扩展方案，人缩小范围、补历史资料、划事实边界。</p>
+<p><strong>产品</strong>：Tracy 用录屏、口述与圈画整理任务简报、逐字稿与关键截图；Screenleap 把登录、2FA、CAPTCHA、付款确认等异常做成「接管接口」，人处理一步再把任务还回去；Notion Custom Blocks 让数据库长出可读写工作区数据的自定义界面，并沿用原有权限。</p>
+<p><small>依据订阅源正文 · <a href="https://www.louiscard.com/2067.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】DeepSeek 上线「语音助手」，支持四种音色切换</title><link>https://www.oschina.net/news/504393</link><guid isPermaLink="false">c881b8ed8a69f7e0be957c730eb343e733db9889e396870b34cab0c649070caf</guid><pubDate>Fri, 18 Dec 2026 08:40:21 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-18 16:40:21 北京时间</small></p>
+<p>DeepSeek 12 月 17 日正式上线<strong>语音助手</strong>：支持陪聊、回答问题、查信息、帮写、帮分析，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）、暗潮（低沉浑厚）四种海洋意象音色，并带「智能搜索」开关。</p>
+<p>手机系统入口也已接入：iOS 端可用灵动岛与实时活动（锁屏界面挂断通话或关闭麦克风），安卓端接入荣耀灵动胶囊与小米超级岛。该功能 2026 年 9 月 12 日曾开启灰度测试。</p>
+<p><small>依据订阅源摘录，另核对 ITBEAR 等报道 · <a href="https://www.oschina.net/news/504393">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-18 16:40:21 北京时间</small></p>
+<p>DeepSeek 12 月 17 日正式上线<strong>语音助手</strong>：支持陪聊、回答问题、查信息、帮写、帮分析，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）、暗潮（低沉浑厚）四种海洋意象音色，并带「智能搜索」开关。</p>
+<p>手机系统入口也已接入：iOS 端可用灵动岛与实时活动（锁屏界面挂断通话或关闭麦克风），安卓端接入荣耀灵动胶囊与小米超级岛。该功能 2026 年 9 月 12 日曾开启灰度测试。</p>
+<p><small>依据订阅源摘录，另核对 ITBEAR 等报道 · <a href="https://www.oschina.net/news/504393">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】引用 Hang Xu：AI 设计工具先给复杂，设计师变成「拆解者」</title><link>https://simonwillison.net/2026/Dec/18/hang-xu/</link><guid isPermaLink="false">f43f9847de0d2d3da9f4a986b0f1ae5905b33a4f74c71657b3e4772d88691bf9</guid><pubDate>Fri, 18 Dec 2026 08:03:51 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-18 16:03:51 北京时间</small></p>
+<p>Simon Willison 引用 Hang Xu 的一段观察：与过去从简单 MVP 逐步做大、做复杂的产品路线不同，AI 设计工具一上来就给得很宽很复杂，需要设计师主动把它收回来。</p>
+<p>「设计师不再决定做什么，而是决定删掉 AI 工具生成的哪些功能。讽刺的是，设计师会成为<strong>拆解者</strong>（de-constructors），而不是<strong>构建者</strong>（builders）。」</p>
+<p>Simon 补了一句：这是与 coding agents 协作的贴切写照。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/hang-xu/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-18 16:03:51 北京时间</small></p>
+<p>Simon Willison 引用 Hang Xu 的一段观察：与过去从简单 MVP 逐步做大、做复杂的产品路线不同，AI 设计工具一上来就给得很宽很复杂，需要设计师主动把它收回来。</p>
+<p>「设计师不再决定做什么，而是决定删掉 AI 工具生成的哪些功能。讽刺的是，设计师会成为<strong>拆解者</strong>（de-constructors），而不是<strong>构建者</strong>（builders）。」</p>
+<p>Simon 补了一句：这是与 coding agents 协作的贴切写照。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/hang-xu/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼 把好书静心读透，配一位懂上下文的 AI 伴读</title><link>https://monk.party/read/</link><guid isPermaLink="false">db113da436267d54ed02439fd39d1810fa64ba5535a62f656ffbff19518b2228</guid><pubDate>Fri, 18 Dec 2026 08:03:41 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-18 16:03:41 北京时间</small></p>
+<p>频道推广 Monk Reader：本地导入 EPUB、PDF、TXT、Markdown，零延迟排版阅读、四色高亮批注、Markdown 一键导出，随时唤起 Monk AI 拆解难懂章节。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/read/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-18 16:03:41 北京时间</small></p>
+<p>频道推广 Monk Reader：本地导入 EPUB、PDF、TXT、Markdown，零延迟排版阅读、四色高亮批注、Markdown 一键导出，随时唤起 Monk AI 拆解难懂章节。</p>
+<p><small>依据订阅源摘录 · <a href="https://monk.party/read/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】https://pass.omp.sh/</title><link>https://pass.omp.sh/</link><guid isPermaLink="false">951b011a685d24a0f3b75216d92881490c04bdefdfb03eaa59772f06f405aff6</guid><pubDate>Fri, 18 Dec 2026 07:17:06 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-18 15:17:06 北京时间</small></p>
+<p>频道只发了一条链接 <a href="https://pass.omp.sh/">https://pass.omp.sh/</a>：omp pass 把 Gemini 4 Neon、DeepSeek V4.1 Flash、Opus 5.5 与 Astra 6.3 打包在一个通行证里，每个 pass 都含 Spotlight（可延长用量），Max 档 $98.99 起含 $1,000 用量，套餐 $9.89/月起。</p>
+<p><small>依据订阅源摘录，另核对页面 · <a href="https://pass.omp.sh/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-18 15:17:06 北京时间</small></p>
+<p>频道只发了一条链接 <a href="https://pass.omp.sh/">https://pass.omp.sh/</a>：omp pass 把 Gemini 4 Neon、DeepSeek V4.1 Flash、Opus 5.5 与 Astra 6.3 打包在一个通行证里，每个 pass 都含 Spotlight（可延长用量），Max 档 $98.99 起含 $1,000 用量，套餐 $9.89/月起。</p>
+<p><small>依据订阅源摘录，另核对页面 · <a href="https://pass.omp.sh/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】llm-openai-via-codex 0.1a1：修复与最新 LLM 版本的兼容</title><link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link><guid isPermaLink="false">c568c56adbe6b45e6c1dbc4f0d736b887d4f5dba48322031bb215c1cd814b103</guid><pubDate>Fri, 18 Dec 2026 07:10:13 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-18 15:10:13 北京时间</small></p>
+<p>Simon Willison 发布 <strong>llm-openai-via-codex 0.1a1</strong>——修复该插件与最新 LLM 版本的兼容性。</p>
+<p>插件使用你已有的 OpenAI Codex/ChatGPT 会话，提供对这些模型的访问，费用计入你现有的订阅。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-18 15:10:13 北京时间</small></p>
+<p>Simon Willison 发布 <strong>llm-openai-via-codex 0.1a1</strong>——修复该插件与最新 LLM 版本的兼容性。</p>
+<p>插件使用你已有的 OpenAI Codex/ChatGPT 会话，提供对这些模型的访问，费用计入你现有的订阅。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】Bettbox v1.20.5：新增延迟历史与节点健康度评分</title><link>https://t.me/gebaopiCloud/3823</link><guid isPermaLink="false">df92989c36420d9691eeebc1b7bdbfe80ac6d8e9e1586d14cc2f3d642fbee48a</guid><pubDate>Fri, 18 Dec 2026 07:03:41 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-18 15:03:41 北京时间</small></p>
+<p>Bettbox v1.20.5 正式版更新（应用内可更新，发布页见 GitHub appshubcc/Bettbox）。</p>
+<p><strong>新功能</strong>：新增延迟历史记录与节点健康度评分，本地保留测速数据，可看可用率、中位延迟走势图；新增自研智能接管模式，基于健康度接管内核 url-test 切换逻辑，按网络标识分离记录并有三档灵敏度；配置卡片新增节点数量展示、节点库批量删除；订阅用量新增「单行」样式，自动识别按量计费订阅；覆写脚本可直接接收节点库节点并与托管模式共享单节点注入；访问控制新增「取消全选」；默认改用 MetaCubeX 官方 Go 工具链（Go 1.26.x）构建内核。</p>
+<p><strong>优化</strong>：内核 TUN 协议栈吞吐提升、空闲内存降低；优化配置解析、节点统计缓存与规则集加载性能；macOS 隐藏不适用的「严格路由」；Android TV 扫码导入优先真实物理网卡 IP；完善无障碍读屏语义；桌面端退出流程加入超时保护；订阅更新拒绝非配置文件覆盖本地数据，备份恢复可跳过异常项继续。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3823">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-18 15:03:41 北京时间</small></p>
+<p>Bettbox v1.20.5 正式版更新（应用内可更新，发布页见 GitHub appshubcc/Bettbox）。</p>
+<p><strong>新功能</strong>：新增延迟历史记录与节点健康度评分，本地保留测速数据，可看可用率、中位延迟走势图；新增自研智能接管模式，基于健康度接管内核 url-test 切换逻辑，按网络标识分离记录并有三档灵敏度；配置卡片新增节点数量展示、节点库批量删除；订阅用量新增「单行」样式，自动识别按量计费订阅；覆写脚本可直接接收节点库节点并与托管模式共享单节点注入；访问控制新增「取消全选」；默认改用 MetaCubeX 官方 Go 工具链（Go 1.26.x）构建内核。</p>
+<p><strong>优化</strong>：内核 TUN 协议栈吞吐提升、空闲内存降低；优化配置解析、节点统计缓存与规则集加载性能；macOS 隐藏不适用的「严格路由」；Android TV 扫码导入优先真实物理网卡 IP；完善无障碍读屏语义；桌面端退出流程加入超时保护；订阅更新拒绝非配置文件覆盖本地数据，备份恢复可跳过异常项继续。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3823">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【前女友们用过的机场—始于机场，不止机场】Surge的Smart功能在Concord内核系Flclash落地外，在mihomo内核系又迎来非内核原生支持的App实现了，当然评估参数和颗粒度各不一样</title><link>https://t.me/gebaopiCloud/3822</link><guid isPermaLink="false">f9bfddc21a7154b98fd63f769839e85888459b37f9e67cb0c4089836b4134d7a</guid><pubDate>Fri, 18 Dec 2026 07:03:41 GMT</pubDate><description><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-18 15:03:41 北京时间</small></p>
+<p>频道称：Surge 的 Smart 功能此前在 Concord 内核系的 Flclash 上落地，如今 mihomo 内核系也迎来非内核原生支持的 App 实现，不过各家的评估参数与颗粒度不一样。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3822">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>前女友们用过的机场—始于机场，不止机场 · 2026-12-18 15:03:41 北京时间</small></p>
+<p>频道称：Surge 的 Smart 功能此前在 Concord 内核系的 Flclash 上落地，如今 mihomo 内核系也迎来非内核原生支持的 App 实现，不过各家的评估参数与颗粒度不一样。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/gebaopiCloud/3822">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】审计本仓库中所有面向智能体的非结构化文本（AGENTS.md、skills、cursor 规则、架构/规格说明的 markdown 文档），并尽可能用可执行代码、类型、lint 规则和测试...</title><link>https://t.me/lover_links/10072</link><guid isPermaLink="false">8abcd69110d355835403600790ff293d41b90789e678fb1d7bb8e47f08ede1bc</guid><pubDate>Fri, 18 Dec 2026 07:01:51 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-18 15:01:51 北京时间</small></p>
+<p>这条帖文给出一套四步操作，用来审计仓库里所有面向智能体的非结构化文本（AGENTS.md、skills、cursor 规则、架构/规格说明的 markdown 文档），并用实证判断哪些文本值得占用上下文窗口。</p>
+<p><strong>1）盘点</strong>：列出每份文档、规则和技能文件及字节大小，把每项陈述归为「重复代码或类型，可删」「可用机制强制执行，转成 linter、编译器检查、带类型的 API 或测试后删文字」「无法再简化的判断性内容，只保留简洁版本」。</p>
+<p><strong>2）精简并强制执行</strong>：先把能强制执行的规则移入 CI/lint/测试，删除失效文字，根目录指令只留自动化检查抓不到的内容。</p>
+<p><strong>3）盲法消融评估</strong>：选 1–2 个真实任务并预先登记精简规则（如「较大文本集的中位数得分须比小文本集高 2 分以上，否则丢弃」），在只差测试文本的干净提交上，对 A 完整指令／B 仅领域指令／C 最简根目录指令三组各跑 3 次隔离实验，审计对话记录检查信息泄露，并用独立评判模型对盲化后的产物打分。</p>
+<p><strong>4）报告与清理</strong>：交代评分卡、哪些文档从未被打开、额外文本在哪造成损害或帮助，删除所有未通过规则的内容；把反复出现的失败模式转成测试或 lint 规则，而不是新的文字。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10072">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-18 15:01:51 北京时间</small></p>
+<p>这条帖文给出一套四步操作，用来审计仓库里所有面向智能体的非结构化文本（AGENTS.md、skills、cursor 规则、架构/规格说明的 markdown 文档），并用实证判断哪些文本值得占用上下文窗口。</p>
+<p><strong>1）盘点</strong>：列出每份文档、规则和技能文件及字节大小，把每项陈述归为「重复代码或类型，可删」「可用机制强制执行，转成 linter、编译器检查、带类型的 API 或测试后删文字」「无法再简化的判断性内容，只保留简洁版本」。</p>
+<p><strong>2）精简并强制执行</strong>：先把能强制执行的规则移入 CI/lint/测试，删除失效文字，根目录指令只留自动化检查抓不到的内容。</p>
+<p><strong>3）盲法消融评估</strong>：选 1–2 个真实任务并预先登记精简规则（如「较大文本集的中位数得分须比小文本集高 2 分以上，否则丢弃」），在只差测试文本的干净提交上，对 A 完整指令／B 仅领域指令／C 最简根目录指令三组各跑 3 次隔离实验，审计对话记录检查信息泄露，并用独立评判模型对盲化后的产物打分。</p>
+<p><strong>4）报告与清理</strong>：交代评分卡、哪些文档从未被打开、额外文本在哪造成损害或帮助，删除所有未通过规则的内容；把反复出现的失败模式转成测试或 lint 规则，而不是新的文字。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/lover_links/10072">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（24 条）</title><guid isPermaLink="false">unselected-0be422e62da1c6eb428ee70b49aec95431e14843764c8b6b91e89678f3388f6b</guid><pubDate>Fri, 18 Dec 2026 09:27:47 GMT</pubDate><description><![CDATA[<p><strong>【技术产品】Via 浏览器云同步将于 2027 年 1 月 31 日停止服务</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 17:27:47 北京时间 · <a href="https://t.me/zaihuapd/45858">原文</a></small></p>
+<p><strong>【人工智能】论文：AI 时代机器学习课该教什么</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 17:13:15 北京时间 · <a href="https://monk.party/news/?id=5dc4fb0b6588">原文</a></small></p>
+<p><strong>【软件工程】pgvector 上生产的坑：索引选错了</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 17:13:15 北京时间 · <a href="https://monk.party/news/?id=d2aebdf6bfbe">原文</a></small></p>
+<p><strong>【人工智能】StereoGraft：无需训练，将文本生视频模型变为立体视频生成器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 17:13:15 北京时间 · <a href="https://monk.party/news/?id=c37397a821e1">原文</a></small></p>
+<p><strong>【人工智能】Codar-Bio-Bench：在开放生物信息学任务中评价自主智能体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 17:13:15 北京时间 · <a href="https://monk.party/news/?id=57dcfc464d27">原文</a></small></p>
+<p><strong>【人工智能】SceneCompiler：用 1/6 token 成本做视频空间推理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 16:12:56 北京时间 · <a href="https://monk.party/news/?id=57107b47d8a2">原文</a></small></p>
+<p><strong>【人工智能】RoboForcing：跨形态流式动作条件世界模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 16:12:56 北京时间 · <a href="https://monk.party/news/?id=7a08bef75eff">原文</a></small></p>
+<p><strong>【开源软件】VirtualBox 前开发者正考虑创建 fork 分支，以避免它「消亡」</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 16:05:06 北京时间 · <a href="https://www.oschina.net/news/504391/virtualbox-fork-likely">原文</a></small></p>
+<p><strong>【软件工程】10 月埋雷，12 月安全更新失败，微软建议用户重装系统[Windows 11]</strong><br />
+<small>小众软件 · 2026-12-18 16:02:54 北京时间 · <a href="https://www.appinn.com/windows-11-update-error-0x800f081f/">原文</a></small></p>
+<p><strong>【软件工程】开源 AI 终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 15:42:01 北京时间 · <a href="https://www.oschina.net/news/504390">原文</a></small></p>
+<p><strong>【人工智能】Recurva：用嵌套循环把递归自我改进显式化</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=f312c33febee">原文</a></small></p>
+<p><strong>【软件工程】macOS securityd 把系统钥匙串主密钥交给任意进程</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=f8375194ede4">原文</a></small></p>
+<p><strong>【人工智能】SubtleLens：让 Agent 主动查对话里的非语言信号</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=14edffff12ef">原文</a></small></p>
+<p><strong>【工程实践】NoModem：5 美元 ESP32-S3 跑通 LTE，无基带芯片无 SIM 卡</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=df185622f887">原文</a></small></p>
+<p><strong>【人工智能】DirectAct：动作专家不做去噪，直接预测动作块</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=132639c5cad4">原文</a></small></p>
+<p><strong>【技术产品】受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey</strong><br />
+<small>少数派 · 2026-12-18 14:53:18 北京时间 · <a href="https://sspai.com/post/119798">原文</a></small></p>
+<p><strong>【宏观与社会】刷视频是中国未成年人首要网络娱乐，游戏占其用时与网络消费均不足两成</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 14:52:42 北京时间 · <a href="https://t.me/zaihuapd/45856">原文</a></small></p>
+<p><strong>【人工智能】ESPA：消费级设备跑万亿参数模型的本地助手</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=2e42b90dc685">原文</a></small></p>
+<p><strong>【人工智能】世界模型能给策略排序，却判错 46% 的单次试验</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=db082cdcccec">原文</a></small></p>
+<p><strong>【人工智能】Pelican-Sim 2.0：开放世界具身交互的统一世界模型模拟器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=4a56307fe3df">原文</a></small></p>
+<p><strong>【人工智能】Weir：按负载弹性调整 test-time search 预算</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=90bf9525c7af">原文</a></small></p>
+<p><strong>【人工智能】Relic-Y2K：知识截止到 1999 年的 20B 模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=ed2847f19d7d">原文</a></small></p>
+<p><strong>【人工智能】WorldAtlas：统一评测世界生成的大规模基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=2ca744f51f82">原文</a></small></p>
+<p><strong>【产业与科技发展】AWS 大中华区多位 L8 高管分工大调整</strong><br />
+<small>雷锋网 · 2026-12-18 14:10:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【技术产品】Via 浏览器云同步将于 2027 年 1 月 31 日停止服务</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 17:27:47 北京时间 · <a href="https://t.me/zaihuapd/45858">原文</a></small></p>
+<p><strong>【人工智能】论文：AI 时代机器学习课该教什么</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 17:13:15 北京时间 · <a href="https://monk.party/news/?id=5dc4fb0b6588">原文</a></small></p>
+<p><strong>【软件工程】pgvector 上生产的坑：索引选错了</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 17:13:15 北京时间 · <a href="https://monk.party/news/?id=d2aebdf6bfbe">原文</a></small></p>
+<p><strong>【人工智能】StereoGraft：无需训练，将文本生视频模型变为立体视频生成器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 17:13:15 北京时间 · <a href="https://monk.party/news/?id=c37397a821e1">原文</a></small></p>
+<p><strong>【人工智能】Codar-Bio-Bench：在开放生物信息学任务中评价自主智能体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 17:13:15 北京时间 · <a href="https://monk.party/news/?id=57dcfc464d27">原文</a></small></p>
+<p><strong>【人工智能】SceneCompiler：用 1/6 token 成本做视频空间推理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 16:12:56 北京时间 · <a href="https://monk.party/news/?id=57107b47d8a2">原文</a></small></p>
+<p><strong>【人工智能】RoboForcing：跨形态流式动作条件世界模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 16:12:56 北京时间 · <a href="https://monk.party/news/?id=7a08bef75eff">原文</a></small></p>
+<p><strong>【开源软件】VirtualBox 前开发者正考虑创建 fork 分支，以避免它「消亡」</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 16:05:06 北京时间 · <a href="https://www.oschina.net/news/504391/virtualbox-fork-likely">原文</a></small></p>
+<p><strong>【软件工程】10 月埋雷，12 月安全更新失败，微软建议用户重装系统[Windows 11]</strong><br />
+<small>小众软件 · 2026-12-18 16:02:54 北京时间 · <a href="https://www.appinn.com/windows-11-update-error-0x800f081f/">原文</a></small></p>
+<p><strong>【软件工程】开源 AI 终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 15:42:01 北京时间 · <a href="https://www.oschina.net/news/504390">原文</a></small></p>
+<p><strong>【人工智能】Recurva：用嵌套循环把递归自我改进显式化</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=f312c33febee">原文</a></small></p>
+<p><strong>【软件工程】macOS securityd 把系统钥匙串主密钥交给任意进程</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=f8375194ede4">原文</a></small></p>
+<p><strong>【人工智能】SubtleLens：让 Agent 主动查对话里的非语言信号</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=14edffff12ef">原文</a></small></p>
+<p><strong>【工程实践】NoModem：5 美元 ESP32-S3 跑通 LTE，无基带芯片无 SIM 卡</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=df185622f887">原文</a></small></p>
+<p><strong>【人工智能】DirectAct：动作专家不做去噪，直接预测动作块</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 15:12:31 北京时间 · <a href="https://monk.party/news/?id=132639c5cad4">原文</a></small></p>
+<p><strong>【技术产品】受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey</strong><br />
+<small>少数派 · 2026-12-18 14:53:18 北京时间 · <a href="https://sspai.com/post/119798">原文</a></small></p>
+<p><strong>【宏观与社会】刷视频是中国未成年人首要网络娱乐，游戏占其用时与网络消费均不足两成</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 14:52:42 北京时间 · <a href="https://t.me/zaihuapd/45856">原文</a></small></p>
+<p><strong>【人工智能】ESPA：消费级设备跑万亿参数模型的本地助手</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=2e42b90dc685">原文</a></small></p>
+<p><strong>【人工智能】世界模型能给策略排序，却判错 46% 的单次试验</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=db082cdcccec">原文</a></small></p>
+<p><strong>【人工智能】Pelican-Sim 2.0：开放世界具身交互的统一世界模型模拟器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=4a56307fe3df">原文</a></small></p>
+<p><strong>【人工智能】Weir：按负载弹性调整 test-time search 预算</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=90bf9525c7af">原文</a></small></p>
+<p><strong>【人工智能】Relic-Y2K：知识截止到 1999 年的 20B 模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=ed2847f19d7d">原文</a></small></p>
+<p><strong>【人工智能】WorldAtlas：统一评测世界生成的大规模基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=2ca744f51f82">原文</a></small></p>
+<p><strong>【产业与科技发展】AWS 大中华区多位 L8 高管分工大调整</strong><br />
+<small>雷锋网 · 2026-12-18 14:10:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
