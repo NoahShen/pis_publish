@@ -13319,5 +13319,92 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-18 14:13:57 北京时间 · <a href="https://monk.party/news/?id=2ca744f51f82">原文</a></small></p>
 <p><strong>【产业与科技发展】AWS 大中华区多位 L8 高管分工大调整</strong><br />
 <small>雷锋网 · 2026-12-18 14:10:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】华为目标 2027 年 AI 芯片出货超 200 万颗，HBM 短缺或成最大变数</title><link>https://t.me/zaihuapd/45859</link><guid isPermaLink="false">5d3ea6d763e95cee0d863022f12416f2aa88d36318896ddf0cc3df7431c24d55</guid><pubDate>Fri, 18 Dec 2026 10:37:12 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-18 18:37:12 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 12 日，华为轮值董事长徐直军在 2026 全球核心供应伙伴大会上称，昇腾芯片 2026 年发货量已突破 100 万颗，未来 5 年有望 10 倍增长，2026 年营收有望首次突破 1 万亿元。</p>
+<p><strong>本次进展</strong>：路透社 12 月 18 日援引三名知情人士报道，华为已向供应商发出规划指引，目标 2027 年出货 AI 芯片超过 200 万颗，约为今年的两倍；知情人士说这只是规划指引，不是确定的交付预测。报道称高带宽内存（HBM，AI 芯片配套的高速内存）短缺可能让目标落空：华为已要求部分客户自备 HBM，并警告部分产品可能改用较旧的 HBM2 或 HBM2E 内存；摩根士丹利估算中国国产 HBM3E 供应 2027 年约可支撑 80 万颗 AI 加速器。</p>
+<p><strong>接下来看什么</strong>：华为能拿到多少 HBM，以及中芯国际等国产制造伙伴的产能与良率，将决定 2027 年实际出货能否接近这一目标。</p>
+<p><small>依据订阅源摘录，另核对路透社报道 · <a href="https://t.me/zaihuapd/45859">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-18 18:37:12 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 12 日，华为轮值董事长徐直军在 2026 全球核心供应伙伴大会上称，昇腾芯片 2026 年发货量已突破 100 万颗，未来 5 年有望 10 倍增长，2026 年营收有望首次突破 1 万亿元。</p>
+<p><strong>本次进展</strong>：路透社 12 月 18 日援引三名知情人士报道，华为已向供应商发出规划指引，目标 2027 年出货 AI 芯片超过 200 万颗，约为今年的两倍；知情人士说这只是规划指引，不是确定的交付预测。报道称高带宽内存（HBM，AI 芯片配套的高速内存）短缺可能让目标落空：华为已要求部分客户自备 HBM，并警告部分产品可能改用较旧的 HBM2 或 HBM2E 内存；摩根士丹利估算中国国产 HBM3E 供应 2027 年约可支撑 80 万颗 AI 加速器。</p>
+<p><strong>接下来看什么</strong>：华为能拿到多少 HBM，以及中芯国际等国产制造伙伴的产能与良率，将决定 2027 年实际出货能否接近这一目标。</p>
+<p><small>依据订阅源摘录，另核对路透社报道 · <a href="https://t.me/zaihuapd/45859">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】对话云图知行张凡：放弃地面采集，用大模型重做全球地图</title><link>https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html</link><guid isPermaLink="false">2249be975c48444496afc80724b894ffb23a16ae30286bbc937fde254bf82ba3</guid><pubDate>Fri, 18 Dec 2026 09:38:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-18 17:38:00 北京时间</small></p>
+<p>雷锋网「世界模型 50 人」专访云图知行创始人张凡：他在 2025 年 7 月离开腾讯，与两位高德时期的老同事创办云图知行，不再依赖大规模地面采集，而是用大模型重新生产全球地图。</p>
+<p><strong>数据</strong>：以卫星影像、航拍影像、浮动车轨迹打底，融合政府与开源组织的数据，以及互联网上带时间戳和地理坐标的照片；张凡称资料获取成本改善约两个数量级。他估计按传统模式做全球范围的数据推理加服务，需要上百亿美元投入。</p>
+<p><strong>模型与质检</strong>：自研空间智能推理计算大模型 MAPTEC-R1 基于 Transformer，针对地理信息优化编码器、Token 序列化与参数压缩；把业务环节发现的错误自动抛标、再标注为强化学习样本，抛标率约十个月从 10% 降到千分之一左右。</p>
+<p><strong>商业化</strong>：产品分基础模型与在线计算、数据服务、开放平台与车机引擎三类；2026 年 Q3 刚开始商业化，东南亚和欧洲的物流客户已有用户从 Google Maps 切换，汽车客户在做 POC；张凡认为 C 端地图可能汇入统一的 AI 入口，B 端则看 CLI 与 Agent 接入。</p>
+<p><small>依据订阅源正文 · <a href="https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-18 17:38:00 北京时间</small></p>
+<p>雷锋网「世界模型 50 人」专访云图知行创始人张凡：他在 2025 年 7 月离开腾讯，与两位高德时期的老同事创办云图知行，不再依赖大规模地面采集，而是用大模型重新生产全球地图。</p>
+<p><strong>数据</strong>：以卫星影像、航拍影像、浮动车轨迹打底，融合政府与开源组织的数据，以及互联网上带时间戳和地理坐标的照片；张凡称资料获取成本改善约两个数量级。他估计按传统模式做全球范围的数据推理加服务，需要上百亿美元投入。</p>
+<p><strong>模型与质检</strong>：自研空间智能推理计算大模型 MAPTEC-R1 基于 Transformer，针对地理信息优化编码器、Token 序列化与参数压缩；把业务环节发现的错误自动抛标、再标注为强化学习样本，抛标率约十个月从 10% 降到千分之一左右。</p>
+<p><strong>商业化</strong>：产品分基础模型与在线计算、数据服务、开放平台与车机引擎三类；2026 年 Q3 刚开始商业化，东南亚和欧洲的物流客户已有用户从 Google Maps 切换，汽车客户在做 POC；张凡认为 C 端地图可能汇入统一的 AI 入口，B 端则看 CLI 与 Agent 接入。</p>
+<p><small>依据订阅源正文 · <a href="https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（17 条）</title><guid isPermaLink="false">unselected-6d6310f4f19fb9809160f632850a190b1b4ef958ce60d18d37c4ffc4b0e6088a</guid><pubDate>Fri, 18 Dec 2026 13:12:21 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】用上下文学习预演修复，判断哪些层能删</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 21:12:21 北京时间 · <a href="https://monk.party/news/?id=d0688ed98256">原文</a></small></p>
+<p><strong>【人工智能】CodeVerifier：测试前先给代码状态打分</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 21:12:21 北京时间 · <a href="https://monk.party/news/?id=1eff93af5179">原文</a></small></p>
+<p><strong>【开源软件】知语言（zhi）首发：全中文系统级编程语言，支持无限自举、裸机与多后端</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 20:24:51 北京时间 · <a href="https://www.oschina.net/news/504397">原文</a></small></p>
+<p><strong>【开发工具】Codex CLI 0.179.0 新增 2026 年度回顾：在 /usage 里看年度使用动画</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 20:10:53 北京时间 · <a href="https://t.me/zaihuapd/45861">原文</a></small></p>
+<p><strong>【技术产品】The Verge 盘点 2026 电视数据采集：LG 智能电视被曝录制并存储信息</strong><br />
+<small>The Verge · 2026-12-18 20:00:00 北京时间 · <a href="https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying">原文</a></small></p>
+<p><strong>【产业与科技发展】TP-Link 美国公司改名 Arqorem，称与中国的 TP-Link Technologies 彻底切割</strong><br />
+<small>The Verge · 2026-12-18 19:55:56 北京时间 · <a href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban">原文</a></small></p>
+<p><strong>【开源软件】MDSS v0.5.0 发布：可带登录态抓取内部后台并自动脱敏，代码输出扩至 7 种前端栈</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 19:48:46 北京时间 · <a href="https://www.oschina.net/news/504396">原文</a></small></p>
+<p><strong>【思想与认知】带 Lean 证明的线性代数教材上线：14 章，免费 PDF 与 EPUB</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 19:12:16 北京时间 · <a href="https://monk.party/news/?id=06b821fee921">原文</a></small></p>
+<p><strong>【产业与科技发展】数据中心用往复式发动机供电，甲烷排放激增</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 19:12:16 北京时间 · <a href="https://monk.party/news/?id=90649308ba4a">原文</a></small></p>
+<p><strong>【AI 产业】雷峰早报：特朗普称支持放松对华芯片管制；劲牌因 AI 每周 4.5 天班、全员年涨薪 6000 元；中兴终端架构调整</strong><br />
+<small>雷锋网 · 2026-12-18 18:48:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html">原文</a></small></p>
+<p><strong>【制度与治理】雷峰网：欧盟拟禁止仅凭 AI 作解雇等决定；梁汝波称字节高性能算力几乎全给大语言模型；三星冻结 DX 部门 600 余名高管年薪</strong><br />
+<small>雷锋网 · 2026-12-18 18:42:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html">原文</a></small></p>
+<p><strong>【开发工具】Fredrin：让 Claude Code／Codex 跑在已有付费订阅上，按 ticket 选模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=887b4f3313e2">原文</a></small></p>
+<p><strong>【人工智能】AutoCV-Bench：46 个应用级任务测试模型能否自主搭建可部署视觉系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=4a6123031230">原文</a></small></p>
+<p><strong>【软件工程】1983 年终端机揭出 systemd 通过 bash 向终端输出含机器信息的 OSC 序列</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=f1f69316bfdb">原文</a></small></p>
+<p><strong>【人工智能】Epoch AI 审核 19 个公开 AI 基准，12 个发现评分器错误等问题</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=1ac17e5a29e6">原文</a></small></p>
+<p><strong>【软件工程】Gleam 八年：作者回顾从语言到创业公司，Stack Overflow 最受喜爱语言排名第二</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=a0778b881489">原文</a></small></p>
+<p><strong>【人工智能】Seedance 客户生态亮相 FORCE 大会：WPP 素材制作周期从数周压缩到数小时</strong><br />
+<small>雷锋网 · 2026-12-18 17:23:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】用上下文学习预演修复，判断哪些层能删</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 21:12:21 北京时间 · <a href="https://monk.party/news/?id=d0688ed98256">原文</a></small></p>
+<p><strong>【人工智能】CodeVerifier：测试前先给代码状态打分</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 21:12:21 北京时间 · <a href="https://monk.party/news/?id=1eff93af5179">原文</a></small></p>
+<p><strong>【开源软件】知语言（zhi）首发：全中文系统级编程语言，支持无限自举、裸机与多后端</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 20:24:51 北京时间 · <a href="https://www.oschina.net/news/504397">原文</a></small></p>
+<p><strong>【开发工具】Codex CLI 0.179.0 新增 2026 年度回顾：在 /usage 里看年度使用动画</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 20:10:53 北京时间 · <a href="https://t.me/zaihuapd/45861">原文</a></small></p>
+<p><strong>【技术产品】The Verge 盘点 2026 电视数据采集：LG 智能电视被曝录制并存储信息</strong><br />
+<small>The Verge · 2026-12-18 20:00:00 北京时间 · <a href="https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying">原文</a></small></p>
+<p><strong>【产业与科技发展】TP-Link 美国公司改名 Arqorem，称与中国的 TP-Link Technologies 彻底切割</strong><br />
+<small>The Verge · 2026-12-18 19:55:56 北京时间 · <a href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban">原文</a></small></p>
+<p><strong>【开源软件】MDSS v0.5.0 发布：可带登录态抓取内部后台并自动脱敏，代码输出扩至 7 种前端栈</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 19:48:46 北京时间 · <a href="https://www.oschina.net/news/504396">原文</a></small></p>
+<p><strong>【思想与认知】带 Lean 证明的线性代数教材上线：14 章，免费 PDF 与 EPUB</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 19:12:16 北京时间 · <a href="https://monk.party/news/?id=06b821fee921">原文</a></small></p>
+<p><strong>【产业与科技发展】数据中心用往复式发动机供电，甲烷排放激增</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 19:12:16 北京时间 · <a href="https://monk.party/news/?id=90649308ba4a">原文</a></small></p>
+<p><strong>【AI 产业】雷峰早报：特朗普称支持放松对华芯片管制；劲牌因 AI 每周 4.5 天班、全员年涨薪 6000 元；中兴终端架构调整</strong><br />
+<small>雷锋网 · 2026-12-18 18:48:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html">原文</a></small></p>
+<p><strong>【制度与治理】雷峰网：欧盟拟禁止仅凭 AI 作解雇等决定；梁汝波称字节高性能算力几乎全给大语言模型；三星冻结 DX 部门 600 余名高管年薪</strong><br />
+<small>雷锋网 · 2026-12-18 18:42:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html">原文</a></small></p>
+<p><strong>【开发工具】Fredrin：让 Claude Code／Codex 跑在已有付费订阅上，按 ticket 选模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=887b4f3313e2">原文</a></small></p>
+<p><strong>【人工智能】AutoCV-Bench：46 个应用级任务测试模型能否自主搭建可部署视觉系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=4a6123031230">原文</a></small></p>
+<p><strong>【软件工程】1983 年终端机揭出 systemd 通过 bash 向终端输出含机器信息的 OSC 序列</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=f1f69316bfdb">原文</a></small></p>
+<p><strong>【人工智能】Epoch AI 审核 19 个公开 AI 基准，12 个发现评分器错误等问题</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=1ac17e5a29e6">原文</a></small></p>
+<p><strong>【软件工程】Gleam 八年：作者回顾从语言到创业公司，Stack Overflow 最受喜爱语言排名第二</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 18:12:46 北京时间 · <a href="https://monk.party/news/?id=a0778b881489">原文</a></small></p>
+<p><strong>【人工智能】Seedance 客户生态亮相 FORCE 大会：WPP 素材制作周期从数周压缩到数小时</strong><br />
+<small>雷锋网 · 2026-12-18 17:23:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
