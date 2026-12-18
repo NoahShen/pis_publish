@@ -13073,5 +13073,85 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-18 06:13:28 北京时间 · <a href="https://monk.party/news/?id=5810c468e360">原文</a></small></p>
 <p><strong>【人工智能】DiME：让生物医学 AI Agent 把经验蒸馏成外部记忆，无需标注答案或更新权重</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-18 06:13:28 北京时间 · <a href="https://monk.party/news/?id=a45089dcf826">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】英伟达开始向云服务商提出新模式：保留美国以外数据中心服务器所有权并分成</title><link>https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers</link><guid isPermaLink="false">6f12941209eca1f0c0cbf1dc04286f572704b1081661ddc7cc72421b314ae344</guid><pubDate>Fri, 18 Dec 2026 05:00:04 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-18 13:00:04 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 10 日，英伟达 CEO 黄仁勋在国会闭门听证时表示，英伟达将保留对供应给海外区域云厂商的 AI 计算机系统的所有权并定期物理巡检，要求云厂商披露最终用户并取得美国商务部许可，以回应芯片走私疑虑。</p>
+<p><strong>本次进展</strong>：彭博社 12 月 17 日援引知情人士报道，英伟达已开始向云服务商提出这一新商业模式的定价条款等细节——英伟达保留美国以外数据中心服务器的所有权，并与云服务商分享收入；希望云厂商多年期承诺使用其最新 Vera Rubin 200 芯片；收入分成比例取决于云服务商向客户收取的价格（通常按租用 GPU 的每小时费用计算）。彭博社的播客摘要称，英伟达提议先收取每小时约 5 美元，超出部分归云服务商。同一帖子还引 The Information 报道称，设备制造商高管称云厂商能买到多少英伟达芯片，由英伟达与戴尔、超微等服务器厂商共同商定，大型订单的最终决定权在英伟达手中。</p>
+<p><strong>接下来看什么</strong>：是否有云厂商接受多年期承诺签约，以及美国商务部许可与出口管制如何适用这套「保留所有权」模式。</p>
+<p><small>依据订阅源摘录，另核对彭博社报道 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers">原文</a> · <a href="https://t.me/zaihuapd/45853">频道原帖</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-18 13:00:04 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月 10 日，英伟达 CEO 黄仁勋在国会闭门听证时表示，英伟达将保留对供应给海外区域云厂商的 AI 计算机系统的所有权并定期物理巡检，要求云厂商披露最终用户并取得美国商务部许可，以回应芯片走私疑虑。</p>
+<p><strong>本次进展</strong>：彭博社 12 月 17 日援引知情人士报道，英伟达已开始向云服务商提出这一新商业模式的定价条款等细节——英伟达保留美国以外数据中心服务器的所有权，并与云服务商分享收入；希望云厂商多年期承诺使用其最新 Vera Rubin 200 芯片；收入分成比例取决于云服务商向客户收取的价格（通常按租用 GPU 的每小时费用计算）。彭博社的播客摘要称，英伟达提议先收取每小时约 5 美元，超出部分归云服务商。同一帖子还引 The Information 报道称，设备制造商高管称云厂商能买到多少英伟达芯片，由英伟达与戴尔、超微等服务器厂商共同商定，大型订单的最终决定权在英伟达手中。</p>
+<p><strong>接下来看什么</strong>：是否有云厂商接受多年期承诺签约，以及美国商务部许可与出口管制如何适用这套「保留所有权」模式。</p>
+<p><small>依据订阅源摘录，另核对彭博社报道 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers">原文</a> · <a href="https://t.me/zaihuapd/45853">频道原帖</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】Meta 的巨型 AI 数据中心正在考验国会的新许可法</title><link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link><guid isPermaLink="false">44fab5dece5c084380e3e107f463d9fe1866e0d8c41c39944f744d4716c7a1bd</guid><pubDate>Fri, 18 Dec 2026 02:01:55 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-18 10:01:55 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月初，特朗普签署《两党美国可负担性与就业法案》（BAAJA），要求大型数据中心承担为其配套的电网基础设施成本，不得转嫁给普通用户；Sierra Club 已向路易斯安那州监管机构提出动议，要求按新法重新审查 Meta 数据中心的供电方案。</p>
+<p><strong>本次进展</strong>：12 月 16 日，路易斯安那州公共服务委员会（LPSC）以 4 比 1 通过 Entergy Louisiana 约 160 亿美元的 Project Evest——含 7 座总容量约 5.3GW 的燃气电厂，为 Meta 在 Richland Parish 的数据中心园区供电——并驳回 Sierra Club 的重启动议。唯一投反对票的委员 Davante Lewis 说，现有证据不支持该委员会的做法符合 BAAJA；Sierra Club 称批准「违法」。其他委员认为 Meta 在 20 年协议中承诺承担基础设施成本，符合 BAAJA。The Verge 指出，加上先前已批的 3 座，10 座电厂将为一个峰值用电达新奥尔良市 4 倍的数据中心供电；Lewis 称这是 BAAJA 生效后首个获批的大型数据中心申请。</p>
+<p><strong>接下来看什么</strong>：Lewis 预计该决定将面临法律挑战，Sierra Club 的反对与后续司法审查值得关注。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文与 Utility Dive 报道 · <a href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-18 10:01:55 北京时间</small></p>
+<p><strong>前情提要</strong>：12 月初，特朗普签署《两党美国可负担性与就业法案》（BAAJA），要求大型数据中心承担为其配套的电网基础设施成本，不得转嫁给普通用户；Sierra Club 已向路易斯安那州监管机构提出动议，要求按新法重新审查 Meta 数据中心的供电方案。</p>
+<p><strong>本次进展</strong>：12 月 16 日，路易斯安那州公共服务委员会（LPSC）以 4 比 1 通过 Entergy Louisiana 约 160 亿美元的 Project Evest——含 7 座总容量约 5.3GW 的燃气电厂，为 Meta 在 Richland Parish 的数据中心园区供电——并驳回 Sierra Club 的重启动议。唯一投反对票的委员 Davante Lewis 说，现有证据不支持该委员会的做法符合 BAAJA；Sierra Club 称批准「违法」。其他委员认为 Meta 在 20 年协议中承诺承担基础设施成本，符合 BAAJA。The Verge 指出，加上先前已批的 3 座，10 座电厂将为一个峰值用电达新奥尔良市 4 倍的数据中心供电；Lewis 称这是 BAAJA 生效后首个获批的大型数据中心申请。</p>
+<p><strong>接下来看什么</strong>：Lewis 预计该决定将面临法律挑战，Sierra Club 的反对与后续司法审查值得关注。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文与 Utility Dive 报道 · <a href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-17：AI 写作的协作成本之争，兼谈 Windscribe 因 C-22 撤出加拿大</title><link>https://hacker-podcast.agi.li/episode/2026-12-17</link><guid isPermaLink="false">def1bea3fb6fbcce18f6662c18ff2ff3251571dc5586ce9e82592da16a61c9c9</guid><pubDate>Fri, 18 Dec 2026 00:41:28 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-18 08:41:28 北京时间</small></p>
+<p>本期播客（12 月 17 日）多数话题已在此前批次覆盖（加拿大 C-22 立法、Linux Dirty Wrap 漏洞、Opus 5.5 拦截华为 GPU 提问、OpenCode 弃用 Electron、xkcd 3338），以下保留三块新内容。</p>
+<p><strong>Windscribe 撤出加拿大</strong>：VPN 服务商 Windscribe 在加拿大运营近 11 年、有 1.15 亿用户；自 2018 年起收到 671 次执法数据请求，每次回答「不保存这些数据」。C-22 生效后政府可强制其留存最长 6 个月元数据且不得告知用户，公司宣布将总部迁出加拿大，新址未公布。</p>
+<p><strong>「我不想要你的 Claude 输出」</strong>：HN 用户 pupppet 发帖抱怨被同事丢来的大段 Claude 生成文本淹没——「能拼出一两句 prompt 不代表你懂什么」；跟帖讨论把 Claude／Codex 接进 Slack 的「agent 同事」、资深工程师替人校验的人肉代理，以及「理解债」（comprehension debt）。</p>
+<p><strong>Google 无预告停用公司的账单邮箱</strong>：一位 HN 用户称公司接收全部账单与订阅通知的 Gmail 被停用，短信验证陷入循环、OAuth 关联账号全部失效、昂贵订阅无法取消；讨论集中在改用自有域名邮箱兜底。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-17">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-18 08:41:28 北京时间</small></p>
+<p>本期播客（12 月 17 日）多数话题已在此前批次覆盖（加拿大 C-22 立法、Linux Dirty Wrap 漏洞、Opus 5.5 拦截华为 GPU 提问、OpenCode 弃用 Electron、xkcd 3338），以下保留三块新内容。</p>
+<p><strong>Windscribe 撤出加拿大</strong>：VPN 服务商 Windscribe 在加拿大运营近 11 年、有 1.15 亿用户；自 2018 年起收到 671 次执法数据请求，每次回答「不保存这些数据」。C-22 生效后政府可强制其留存最长 6 个月元数据且不得告知用户，公司宣布将总部迁出加拿大，新址未公布。</p>
+<p><strong>「我不想要你的 Claude 输出」</strong>：HN 用户 pupppet 发帖抱怨被同事丢来的大段 Claude 生成文本淹没——「能拼出一两句 prompt 不代表你懂什么」；跟帖讨论把 Claude／Codex 接进 Slack 的「agent 同事」、资深工程师替人校验的人肉代理，以及「理解债」（comprehension debt）。</p>
+<p><strong>Google 无预告停用公司的账单邮箱</strong>：一位 HN 用户称公司接收全部账单与订阅通知的 Gmail 被停用，短信验证陷入循环、OAuth 关联账号全部失效、昂贵订阅无法取消；讨论集中在改用自有域名邮箱兜底。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-17">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（13 条）</title><guid isPermaLink="false">unselected-564952872ba19b79fd409abd4f8b26b350d55b4e772033a0564c822a97c9c02e</guid><pubDate>Fri, 18 Dec 2026 05:45:04 GMT</pubDate><description><![CDATA[<p><strong>【制度与治理】荷兰计划 2030 至 2032 年起发行不再标注性别的新版身份证</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 13:45:04 北京时间 · <a href="https://t.me/zaihuapd/45855">原文</a></small></p>
+<p><strong>【软件工程】GCC、Clang 和 Rust 的字符串排序会退化成平方级慢</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 13:14:07 北京时间 · <a href="https://monk.party/news/?id=2f65b8932453">原文</a></small></p>
+<p><strong>【人工智能】PEAR-Go：用更细的奖励信号训练机器人智能体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 13:14:07 北京时间 · <a href="https://monk.party/news/?id=2c6e94035575">原文</a></small></p>
+<p><strong>【制度与治理】工信部要求加快推进人工智能赋能反诈治理，实现涉诈资源智能化监测处置</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 12:20:04 北京时间 · <a href="https://t.me/zaihuapd/45852">原文</a></small></p>
+<p><strong>【人工智能】COOK-E：人机协作长程厨房任务基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 12:13:30 北京时间 · <a href="https://monk.party/news/?id=b4321170094c">原文</a></small></p>
+<p><strong>【人工智能】ARISE：机器人执行前先用 VLM 预演动作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 12:13:30 北京时间 · <a href="https://monk.party/news/?id=af494d0c0b93">原文</a></small></p>
+<p><strong>【人工智能】AI 代理用 Lean 证明 Signal 机器码安全</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 12:13:30 北京时间 · <a href="https://monk.party/news/?id=642e1f0eb1ec">原文</a></small></p>
+<p><strong>【人工智能】REINFORCE-K：异步 RL 加一项 KL 惩罚就稳了</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 12:13:30 北京时间 · <a href="https://monk.party/news/?id=2d8626e98964">原文</a></small></p>
+<p><strong>【AI 应用】ChatGPT 推出 Apple Watch 应用，dots 可在手表上查看消息、发送消息和拨打电话</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 12:10:26 北京时间 · <a href="https://t.me/zaihuapd/45851">原文</a></small></p>
+<p><strong>【软件工程】2026 年，还在用 CMS 建站的开发者有多少拥抱 AI？</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 11:00:00 北京时间 · <a href="https://www.oschina.net/news/504383/survey-finds-92-of-web-developers-now-use-ai">原文</a></small></p>
+<p><strong>【大模型】马斯克称 Grok 4.8 将于下周发布，Grok 4.9 预计 3 至 4 周后推出</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 10:54:52 北京时间 · <a href="https://t.me/zaihuapd/45849">原文</a></small></p>
+<p><strong>【软件工程】有人用 AI 两小时做出窃取 KeePass 和 Bitwarden 密码库的程序</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 10:12:56 北京时间 · <a href="https://monk.party/news/?id=03041a16e1a3">原文</a></small></p>
+<p><strong>【人工智能】NanoRelive：把视频存成可编辑场景，实时重放</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 10:12:56 北京时间 · <a href="https://monk.party/news/?id=1337ad1fc284">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【制度与治理】荷兰计划 2030 至 2032 年起发行不再标注性别的新版身份证</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 13:45:04 北京时间 · <a href="https://t.me/zaihuapd/45855">原文</a></small></p>
+<p><strong>【软件工程】GCC、Clang 和 Rust 的字符串排序会退化成平方级慢</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 13:14:07 北京时间 · <a href="https://monk.party/news/?id=2f65b8932453">原文</a></small></p>
+<p><strong>【人工智能】PEAR-Go：用更细的奖励信号训练机器人智能体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 13:14:07 北京时间 · <a href="https://monk.party/news/?id=2c6e94035575">原文</a></small></p>
+<p><strong>【制度与治理】工信部要求加快推进人工智能赋能反诈治理，实现涉诈资源智能化监测处置</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 12:20:04 北京时间 · <a href="https://t.me/zaihuapd/45852">原文</a></small></p>
+<p><strong>【人工智能】COOK-E：人机协作长程厨房任务基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 12:13:30 北京时间 · <a href="https://monk.party/news/?id=b4321170094c">原文</a></small></p>
+<p><strong>【人工智能】ARISE：机器人执行前先用 VLM 预演动作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 12:13:30 北京时间 · <a href="https://monk.party/news/?id=af494d0c0b93">原文</a></small></p>
+<p><strong>【人工智能】AI 代理用 Lean 证明 Signal 机器码安全</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 12:13:30 北京时间 · <a href="https://monk.party/news/?id=642e1f0eb1ec">原文</a></small></p>
+<p><strong>【人工智能】REINFORCE-K：异步 RL 加一项 KL 惩罚就稳了</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 12:13:30 北京时间 · <a href="https://monk.party/news/?id=2d8626e98964">原文</a></small></p>
+<p><strong>【AI 应用】ChatGPT 推出 Apple Watch 应用，dots 可在手表上查看消息、发送消息和拨打电话</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 12:10:26 北京时间 · <a href="https://t.me/zaihuapd/45851">原文</a></small></p>
+<p><strong>【软件工程】2026 年，还在用 CMS 建站的开发者有多少拥抱 AI？</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 11:00:00 北京时间 · <a href="https://www.oschina.net/news/504383/survey-finds-92-of-web-developers-now-use-ai">原文</a></small></p>
+<p><strong>【大模型】马斯克称 Grok 4.8 将于下周发布，Grok 4.9 预计 3 至 4 周后推出</strong><br />
+<small>在花🎗️科技圈 · 2026-12-18 10:54:52 北京时间 · <a href="https://t.me/zaihuapd/45849">原文</a></small></p>
+<p><strong>【软件工程】有人用 AI 两小时做出窃取 KeePass 和 Bitwarden 密码库的程序</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 10:12:56 北京时间 · <a href="https://monk.party/news/?id=03041a16e1a3">原文</a></small></p>
+<p><strong>【人工智能】NanoRelive：把视频存成可编辑场景，实时重放</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-18 10:12:56 北京时间 · <a href="https://monk.party/news/?id=1337ad1fc284">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
