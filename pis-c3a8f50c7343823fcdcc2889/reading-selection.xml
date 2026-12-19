@@ -13588,5 +13588,114 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-18 22:12:24 北京时间 · <a href="https://monk.party/news/?id=331b4363070d">原文</a></small></p>
 <p><strong>【AI 应用】OpenAI 推出 ChatGPT 营销插件，可生成活动简报与广告视频</strong><br />
 <small>OpenAI News · 2026-12-18 08:00:00 北京时间 · <a href="https://openai.com/index/market-beyond-your-means">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】非常庆幸高中的时候给自己注册了个谷歌邮箱</title><link>https://t.me/weekly_books/2666</link><guid isPermaLink="false">6d49757a334a7c879ca12406605903d85c6f8e45e6d78dc7c792f469f291dde0</guid><pubDate>Sat, 19 Dec 2026 00:54:53 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-12-19 08:54:53 北京时间</small></p>
+<p>作者随笔式短句：庆幸高中时给自己注册了一个谷歌邮箱。订阅源正文只有这一句，没有更多展开，也未见配图说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2666">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-12-19 08:54:53 北京时间</small></p>
+<p>作者随笔式短句：庆幸高中时给自己注册了一个谷歌邮箱。订阅源正文只有这一句，没有更多展开，也未见配图说明。</p>
+<p><small>依据订阅源摘录 · <a href="https://t.me/weekly_books/2666">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】AIHOT 日报 · 2026-12-19 — 新事实：Cogentic 数学证明里程碑；DMA 搜索数据匿名化研究</title><link>https://aihot.news/daily/2026-12-19</link><guid isPermaLink="false">7bb20b9566caf3d110bbff3b8d996eea4d5e485fc3c682f7368b7df1ab3226e0</guid><pubDate>Sat, 19 Dec 2026 00:00:02 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-19 08:00:02 北京时间</small></p>
+<p><strong>前情提要</strong>：日报头条「Google 发布 Gemini Helium」已在此前批次单列；日报中的 OpenAI GPT-Live-1.2、Meta Muse Glimmer 1.5、ChatGPT Intelligent UI、Neel Nanda 辞职，也已在本日更早批次覆盖，本条不重复。</p>
+<p><strong>本次进展一</strong>：Google Research 于 12 月 18 日发布博客，汇总 Gemini 4 系列驱动的多智能体系统 Cogentic 在数论、博弈论与算法经济学、学习理论、组合数学与复杂性理论上的研究里程碑，包括整数分解与离散对数从 L[1/2] 推进到 L[1/3]、近似纳什均衡从 1/3 改进到 1/5、虚拟博弈收敛速度从 T^-1/3 改进到 T^-Θ(1/√N)、所有路径的 Erdős–Hajnal 猜想从 P_5 推进到所有 P_k。相关论文此前已单独发表，结果挂在 google-research 的 cogentic_research_papers 仓库；部分结果经人类专家验证或在 Lean 4 中完成机器形式化检查。</p>
+<p><strong>本次进展二</strong>：同日 Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟 DMA 第 6(11) 条要求 Google 向其他搜索引擎共享搜索数据时所用的匿名化措施。论文（arXiv 2612.02344，12 月 1 日提交）称该方案只抑制了 8.2% 的查询事件，91.8% 的查询文本将按原样共享（年化超过 7000 亿条查询事件、10 万亿条搜索结果、1 万亿次点击），并给出四类攻击面：直接识别性查询、查询与元数据推断、会话化拼接、与外部数据集关联；超过一亿用户面临未受保护的点击数据被与第三方数据集关联的风险。</p>
+<p><strong>接下来看什么</strong>：一是这些数学结果能否通过同行评议与外部复核；二是 Google 无法单方面修改欧盟 7 月决定所规定的匿名化方案，漏洞是否会被转化为监管动作。</p>
+<p><small>依据订阅源摘录，另核对 Google Research 官方博客与 arXiv 论文 · <a href="https://aihot.news/daily/2026-12-19">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-19 08:00:02 北京时间</small></p>
+<p><strong>前情提要</strong>：日报头条「Google 发布 Gemini Helium」已在此前批次单列；日报中的 OpenAI GPT-Live-1.2、Meta Muse Glimmer 1.5、ChatGPT Intelligent UI、Neel Nanda 辞职，也已在本日更早批次覆盖，本条不重复。</p>
+<p><strong>本次进展一</strong>：Google Research 于 12 月 18 日发布博客，汇总 Gemini 4 系列驱动的多智能体系统 Cogentic 在数论、博弈论与算法经济学、学习理论、组合数学与复杂性理论上的研究里程碑，包括整数分解与离散对数从 L[1/2] 推进到 L[1/3]、近似纳什均衡从 1/3 改进到 1/5、虚拟博弈收敛速度从 T^-1/3 改进到 T^-Θ(1/√N)、所有路径的 Erdős–Hajnal 猜想从 P_5 推进到所有 P_k。相关论文此前已单独发表，结果挂在 google-research 的 cogentic_research_papers 仓库；部分结果经人类专家验证或在 Lean 4 中完成机器形式化检查。</p>
+<p><strong>本次进展二</strong>：同日 Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟 DMA 第 6(11) 条要求 Google 向其他搜索引擎共享搜索数据时所用的匿名化措施。论文（arXiv 2612.02344，12 月 1 日提交）称该方案只抑制了 8.2% 的查询事件，91.8% 的查询文本将按原样共享（年化超过 7000 亿条查询事件、10 万亿条搜索结果、1 万亿次点击），并给出四类攻击面：直接识别性查询、查询与元数据推断、会话化拼接、与外部数据集关联；超过一亿用户面临未受保护的点击数据被与第三方数据集关联的风险。</p>
+<p><strong>接下来看什么</strong>：一是这些数学结果能否通过同行评议与外部复核；二是 Google 无法单方面修改欧盟 7 月决定所规定的匿名化方案，漏洞是否会被转化为监管动作。</p>
+<p><small>依据订阅源摘录，另核对 Google Research 官方博客与 arXiv 论文 · <a href="https://aihot.news/daily/2026-12-19">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】ChatGPT 的 Skydive 语音控制现已进入 Windows</title><link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link><guid isPermaLink="false">7eb04f99e26a061842fcf9f26fd115d3c878f48392de153e98410d2032e28914</guid><pubDate>Fri, 18 Dec 2026 23:04:08 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-19 07:04:08 北京时间</small></p>
+<p>OpenAI 本周早些时候在 macOS 上推出 Skydive 语音控制模式，现在该功能已进入 ChatGPT 的 Windows 桌面应用（OpenAI 于 12 月 18 日宣布）。</p>
+<p><strong>可用范围</strong>：功能最初面向 Pro（每月 100 美元起）与 Business Premium 用户；到 1 月 2 日之前，Plus（每月 20 美元）与 Business Standard 用户可以每周免费试用 1 小时，且不占用套餐用量。</p>
+<p>Skydive 用语音控制电脑上正在做的事情，OpenAI 强调它的速度；订阅源正文没有给出具体延迟数字。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-19 07:04:08 北京时间</small></p>
+<p>OpenAI 本周早些时候在 macOS 上推出 Skydive 语音控制模式，现在该功能已进入 ChatGPT 的 Windows 桌面应用（OpenAI 于 12 月 18 日宣布）。</p>
+<p><strong>可用范围</strong>：功能最初面向 Pro（每月 100 美元起）与 Business Premium 用户；到 1 月 2 日之前，Plus（每月 20 美元）与 Business Standard 用户可以每周免费试用 1 小时，且不占用套餐用量。</p>
+<p>Skydive 用语音控制电脑上正在做的事情，OpenAI 强调它的速度；订阅源正文没有给出具体延迟数字。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】FTC 与 DOJ：反向 acquihire 也须通过反垄断审查</title><link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link><guid isPermaLink="false">4393f0ab99a3b1cf0fcdd3ae868457ada4b66e622e018fb762060b99cacbfde0</guid><pubDate>Fri, 18 Dec 2026 22:37:33 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-19 06:37:33 北京时间</small></p>
+<p>12 月 18 日，FTC 与 DOJ 发布关于「反向 acquihire」的政策声明：一家公司同时取得另一家公司的人才和技术时，仍须按反垄断法申报（据 Bloomberg 报道），不申报可能被追究法律责任。</p>
+<p><strong>监管口径</strong>：声明称，这类同时涉及人员与技术的交易属于国会当年为规制「资产收购」而通过 HSR 法案所要针对的对象，交易方不按 HSR 法案申报属于「违法行为」。</p>
+<p><strong>被点名的模式</strong>：微软 2024 年对 Inflection AI 的安排——聘走联合创始人 Mustafa Suleyman（现任 Microsoft AI CEO）与大部分员工，并支付 6.5 亿美元许可其技术。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-19 06:37:33 北京时间</small></p>
+<p>12 月 18 日，FTC 与 DOJ 发布关于「反向 acquihire」的政策声明：一家公司同时取得另一家公司的人才和技术时，仍须按反垄断法申报（据 Bloomberg 报道），不申报可能被追究法律责任。</p>
+<p><strong>监管口径</strong>：声明称，这类同时涉及人员与技术的交易属于国会当年为规制「资产收购」而通过 HSR 法案所要针对的对象，交易方不按 HSR 法案申报属于「违法行为」。</p>
+<p><strong>被点名的模式</strong>：微软 2024 年对 Inflection AI 的安排——聘走联合创始人 Mustafa Suleyman（现任 Microsoft AI CEO）与大部分员工，并支付 6.5 亿美元许可其技术。</p>
+<p><small>依据订阅源正文 · <a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Muse Glimmer 1.5：30B 本地多模态模型</title><link>https://monk.party/news/?id=c0c7f0abf1ca</link><guid isPermaLink="false">facb69fb68cd065f66c52212edd3460dd3fd08dce3ede8e0d5cd8aa9f3ae1324</guid><pubDate>Fri, 18 Dec 2026 22:12:24 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 06:12:24 北京时间</small></p>
+<p>Meta 发布 Muse Glimmer 1.5：300 亿参数稠密多模态模型，开放权重采用 Apache 2.0，可在单张消费级 GPU 或兼容 Mac 上运行；官方研究与模型卡发布日为 12 月 18 日。</p>
+<p><strong>官方基准</strong>：模型卡称其在 agent 与编码上具备同尺寸最佳表现——AA-Briefcase v1.1 Elo 1547（Muse Glimmer 1.0 为 480、Qwen 3.8-27B 为 1391、Qwen4-35B-A3B 为 1485）、DeepSWE v1.1 74.1、Terminal-Bench 4.1-AA 34.9、OSWorld v2.1 32.1、ScreenSpot Pro（含 Python）83.9、VideoMME v2 66.0；同时提供全精度与两种量化权重、DFlash-2 drafters，以及开源本地推理包 muse-inference，支持 llama.cpp、ExecuTorch、vLLM、SGLang 等运行时。</p>
+<p><strong>口径说明</strong>：以上均为 Meta 官方模型卡口径的模型自评，Artificial Analysis 亦将其记为 12 月 18 日发布，尚未见独立第三方复测。</p>
+<p><small>依据订阅源摘录，另核对 Meta 官方模型页与研究博客 · <a href="https://monk.party/news/?id=c0c7f0abf1ca">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 06:12:24 北京时间</small></p>
+<p>Meta 发布 Muse Glimmer 1.5：300 亿参数稠密多模态模型，开放权重采用 Apache 2.0，可在单张消费级 GPU 或兼容 Mac 上运行；官方研究与模型卡发布日为 12 月 18 日。</p>
+<p><strong>官方基准</strong>：模型卡称其在 agent 与编码上具备同尺寸最佳表现——AA-Briefcase v1.1 Elo 1547（Muse Glimmer 1.0 为 480、Qwen 3.8-27B 为 1391、Qwen4-35B-A3B 为 1485）、DeepSWE v1.1 74.1、Terminal-Bench 4.1-AA 34.9、OSWorld v2.1 32.1、ScreenSpot Pro（含 Python）83.9、VideoMME v2 66.0；同时提供全精度与两种量化权重、DFlash-2 drafters，以及开源本地推理包 muse-inference，支持 llama.cpp、ExecuTorch、vLLM、SGLang 等运行时。</p>
+<p><strong>口径说明</strong>：以上均为 Meta 官方模型卡口径的模型自评，Artificial Analysis 亦将其记为 12 月 18 日发布，尚未见独立第三方复测。</p>
+<p><small>依据订阅源摘录，另核对 Meta 官方模型页与研究博客 · <a href="https://monk.party/news/?id=c0c7f0abf1ca">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-import-from-url 0.1a1</title><link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</link><guid isPermaLink="false">b1c737a36af18d67376e44a5c8d0dd05b5f3d51583fdb5f005683e1016ae7830</guid><pubDate>Fri, 18 Dec 2026 19:58:31 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-19 03:58:31 北京时间</small></p>
+<p>Simon 发布 datasette-import-from-url 0.1a1：提供粘贴 CSV、TSV、JSON 数据 URL 并导入到 Datasette 表的界面。这是 Datasette Advent 第 18 天演示的两个新插件之一，另一个是 datasette-open-data-search。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-19 03:58:31 北京时间</small></p>
+<p>Simon 发布 datasette-import-from-url 0.1a1：提供粘贴 CSV、TSV、JSON 数据 URL 并导入到 Datasette 表的界面。这是 Datasette Advent 第 18 天演示的两个新插件之一，另一个是 datasette-open-data-search。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-open-data-search 0.1a0</title><link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</link><guid isPermaLink="false">69a9a7bba611fc0868ac1ae13c1109d292c9bb36941306c50b1de571117d6d46</guid><pubDate>Fri, 18 Dec 2026 19:54:46 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-19 03:54:46 北京时间</small></p>
+<p>Simon 发布 datasette-open-data-search 0.1a0：搜索 Socrata 政府开放数据门户中的数据 URL，并预填导入表单以直接发起导入；这是 Datasette Advent 第 18 天两个新插件之一，可在 Datasette Lite 中直接试玩。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-19 03:54:46 北京时间</small></p>
+<p>Simon 发布 datasette-open-data-search 0.1a0：搜索 Socrata 政府开放数据门户中的数据 URL，并预填导入表单以直接发起导入；这是 Datasette Advent 第 18 天两个新插件之一，可在 Datasette Lite 中直接试玩。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】ijson-pyodide 3.6.0.post1</title><link>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</link><guid isPermaLink="false">36ca957e2b109d972a0db0d27f3eaceb3753a5d7eea13766be33a1634d828363</guid><pubDate>Fri, 18 Dec 2026 17:30:39 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-19 01:30:39 北京时间</small></p>
+<p>Simon 发布 ijson-pyodide 3.6.0.post1：把 ijson 的 YAJL C 后端编译成 WebAssembly/Pyodide wheel。ijson 官方尚未提供 Pyodide 版本，此为过渡方案，作者建议在 pyproject.toml 中按平台条件依赖：sys_platform != 'emscripten' 用 ijson，== 'emscripten' 用 ijson-pyodide。起因是 Datasette 插件开始可以在 Datasette Lite 中运行，他频繁遇到需要 Pyodide wheel 的依赖。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-19 01:30:39 北京时间</small></p>
+<p>Simon 发布 ijson-pyodide 3.6.0.post1：把 ijson 的 YAJL C 后端编译成 WebAssembly/Pyodide wheel。ijson 官方尚未提供 Pyodide 版本，此为过渡方案，作者建议在 pyproject.toml 中按平台条件依赖：sys_platform != 'emscripten' 用 ijson，== 'emscripten' 用 ijson-pyodide。起因是 Datasette 插件开始可以在 Datasette Lite 中运行，他频繁遇到需要 Pyodide wheel 的依赖。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette-unsafe-root-for-all 0.1a0</title><link>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</link><guid isPermaLink="false">9753b26d94b2e58af185ddf3f9018771738eff2a91a80d0b9553a0184a3b9708</guid><pubDate>Fri, 18 Dec 2026 15:33:37 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-18 23:33:37 北京时间</small></p>
+<p>Simon 发布 datasette-unsafe-root-for-all 0.1a0，实现极简：用一个 actor_from_request 钩子为所有请求返回 id 为 root 的会话。作者说明动机是本地开发服务器上测试插件时需要 root 会话，可用 uvx --with datasette-unsafe-root-for-all datasette 运行。</p>
+<p><strong>使用边界</strong>：该插件等同于给全部请求 root 权限，作者只用于本地开发服务器，不适合对外暴露的服务。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-18 23:33:37 北京时间</small></p>
+<p>Simon 发布 datasette-unsafe-root-for-all 0.1a0，实现极简：用一个 actor_from_request 钩子为所有请求返回 id 为 root 的会话。作者说明动机是本地开发服务器上测试插件时需要 root 会话，可用 uvx --with datasette-unsafe-root-for-all datasette 运行。</p>
+<p><strong>使用边界</strong>：该插件等同于给全部请求 root 权限，作者只用于本地开发服务器，不适合对外暴露的服务。</p>
+<p><small>依据订阅源摘录 · <a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 与 Etched 合作：模型 28 小时为新硬件写出推理内核</title><link>https://openai.com/index/faster-inference-with-etched</link><guid isPermaLink="false">f8cca582f1819c6a082879640bcd01e01066f9b337524ede66ddccc432791ee4</guid><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>OpenAI News · 2026-12-18 08:00:00 北京时间</small></p>
+<p>OpenAI 与芯片公司 Etched 合作，公开了「模型仅为新硬件写推理内核」的过程：仅凭 Etched 编程模型与架构文档，模型在 28 小时内写出并优化了 Kimi-K3 Gated MLA 内核，达到 roofline（性能上限）的 97%；官方博客发布日为 12 月 18 日。</p>
+<p><strong>进一步数据</strong>：在人类工程师已优化的 Kimi-K3-2.8T 上，模型用 30 小时把单芯片 prefill 吞吐提升 14.2%；对 DeepSeek-V3.1 671B，decode 性能在并发 C=1、C=16、C=256 下分别提升 27%、49%、116%。</p>
+<p><strong>口径说明</strong>：以上为 OpenAI 与 Etched 口径，Etched 的架构与编程环境并未出现在模型训练数据中；官方称输出与原版余弦相似度大于 0.999、KL 散度不超过 0.015。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 官方博客 · <a href="https://openai.com/index/faster-inference-with-etched">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>OpenAI News · 2026-12-18 08:00:00 北京时间</small></p>
+<p>OpenAI 与芯片公司 Etched 合作，公开了「模型仅为新硬件写推理内核」的过程：仅凭 Etched 编程模型与架构文档，模型在 28 小时内写出并优化了 Kimi-K3 Gated MLA 内核，达到 roofline（性能上限）的 97%；官方博客发布日为 12 月 18 日。</p>
+<p><strong>进一步数据</strong>：在人类工程师已优化的 Kimi-K3-2.8T 上，模型用 30 小时把单芯片 prefill 吞吐提升 14.2%；对 DeepSeek-V3.1 671B，decode 性能在并发 C=1、C=16、C=256 下分别提升 27%、49%、116%。</p>
+<p><strong>口径说明</strong>：以上为 OpenAI 与 Etched 口径，Etched 的架构与编程环境并未出现在模型训练数据中；官方称输出与原版余弦相似度大于 0.999、KL 散度不超过 0.015。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 官方博客 · <a href="https://openai.com/index/faster-inference-with-etched">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（9 条）</title><guid isPermaLink="false">unselected-cbb8ceccc9fb80a7351389ba2501078481d12a0fc3a84f8220e00d84964f8fed</guid><pubDate>Sat, 19 Dec 2026 01:12:08 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】DAWG：用超网络即时生成 Transformer 层</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 09:12:08 北京时间 · <a href="https://monk.party/news/?id=930202488227">原文</a></small></p>
+<p><strong>【人工智能】后门被压住，并未消失：干净提及触发词会提高投毒阈值</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 09:12:08 北京时间 · <a href="https://monk.party/news/?id=cd03932848cd">原文</a></small></p>
+<p><strong>【制度与治理】三部门联合调查组通报「尊界 V800 事件」调查结果：制动踏板结构强度设计存在问题，江淮将依法召回</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 09:10:33 北京时间 · <a href="https://t.me/zaihuapd/45872">原文</a></small></p>
+<p><strong>【软件工程】盲人程序员说：我听到的代码是这样的</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 08:13:48 北京时间 · <a href="https://monk.party/news/?id=5d2209092211">原文</a></small></p>
+<p><strong>【人工智能】单核 CPU 上 0.76 毫秒预测下一个 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 08:13:48 北京时间 · <a href="https://monk.party/news/?id=3089d0aea305">原文</a></small></p>
+<p><strong>【软件工程】LePallas：用 Lean 4 形式化验证 TPU Pallas 内核</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 08:13:48 北京时间 · <a href="https://monk.party/news/?id=82d8145ebaed">原文</a></small></p>
+<p><strong>【制度与治理】EFF 要求 Google 让所有人关掉搜索里的 AI</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 07:13:25 北京时间 · <a href="https://monk.party/news/?id=7df8069ab82b">原文</a></small></p>
+<p><strong>【工程实践】PBS 电视台托管商倒闭，打官司追回 50TB 数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 07:13:25 北京时间 · <a href="https://monk.party/news/?id=d1cc674af69d">原文</a></small></p>
+<p><strong>【软件工程】GL.iNet 修复后仍可无密码加入 WPA2 网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 06:12:24 北京时间 · <a href="https://monk.party/news/?id=147a343cc3cb">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】DAWG：用超网络即时生成 Transformer 层</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 09:12:08 北京时间 · <a href="https://monk.party/news/?id=930202488227">原文</a></small></p>
+<p><strong>【人工智能】后门被压住，并未消失：干净提及触发词会提高投毒阈值</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 09:12:08 北京时间 · <a href="https://monk.party/news/?id=cd03932848cd">原文</a></small></p>
+<p><strong>【制度与治理】三部门联合调查组通报「尊界 V800 事件」调查结果：制动踏板结构强度设计存在问题，江淮将依法召回</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 09:10:33 北京时间 · <a href="https://t.me/zaihuapd/45872">原文</a></small></p>
+<p><strong>【软件工程】盲人程序员说：我听到的代码是这样的</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 08:13:48 北京时间 · <a href="https://monk.party/news/?id=5d2209092211">原文</a></small></p>
+<p><strong>【人工智能】单核 CPU 上 0.76 毫秒预测下一个 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 08:13:48 北京时间 · <a href="https://monk.party/news/?id=3089d0aea305">原文</a></small></p>
+<p><strong>【软件工程】LePallas：用 Lean 4 形式化验证 TPU Pallas 内核</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 08:13:48 北京时间 · <a href="https://monk.party/news/?id=82d8145ebaed">原文</a></small></p>
+<p><strong>【制度与治理】EFF 要求 Google 让所有人关掉搜索里的 AI</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 07:13:25 北京时间 · <a href="https://monk.party/news/?id=7df8069ab82b">原文</a></small></p>
+<p><strong>【工程实践】PBS 电视台托管商倒闭，打官司追回 50TB 数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 07:13:25 北京时间 · <a href="https://monk.party/news/?id=d1cc674af69d">原文</a></small></p>
+<p><strong>【软件工程】GL.iNet 修复后仍可无密码加入 WPA2 网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 06:12:24 北京时间 · <a href="https://monk.party/news/?id=147a343cc3cb">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
