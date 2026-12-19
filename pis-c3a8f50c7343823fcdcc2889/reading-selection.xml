@@ -13917,5 +13917,107 @@
     <item><title>本轮简讯（1 条）</title><guid isPermaLink="false">unselected-9b1745eb15b09034cc5fd0e3d600d503a4933eb72123576bc2275214e46b4794</guid><pubDate>Sat, 19 Dec 2026 12:13:23 GMT</pubDate><description><![CDATA[<p><strong>【思想与认知】City Wiki 能让互联网重新变好玩吗</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-19 20:13:23 北京时间 · <a href="https://monk.party/news/?id=abcc08cba2d1">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【思想与认知】City Wiki 能让互联网重新变好玩吗</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-19 20:13:23 北京时间 · <a href="https://monk.party/news/?id=abcc08cba2d1">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】引用 Maciej Cegłowski：用 AI 写代码的人与只读文本的人之间有一道鸿沟</title><link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link><guid isPermaLink="false">26f0ee0aa365abad9ec40c367cb4a42967ee3759cf6c8a9d563c165262c662c6</guid><pubDate>Sat, 19 Dec 2026 21:53:24 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-20 05:53:24 北京时间</small></p>
+<p>Simon Willison 以引语形式收录 Maciej Cegłowski 在《Notes From Atop the AI Summit》里的一段观察：与会者分成明显两派——工作中用 AI 编码助手的人，和只在文本里接触过 AI 的人。凡是写代码或用 AI 处理过数据的人，都完全相信 AI 是变革性技术；人文与社会科学的参与者则更倾向把 AI 看作「把大规模版权侵权变成糟糕学生作业」的炒作引擎。Cegłowski 说，跨这道 code/text 鸿沟去争论，很难不显得居高临下，或者像个邪教成员。</p>
+<p>这条是引语收录，Simon 没有附加评论。</p>
+<p><small>依据订阅源摘录，另核对原文页面 · <a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-20 05:53:24 北京时间</small></p>
+<p>Simon Willison 以引语形式收录 Maciej Cegłowski 在《Notes From Atop the AI Summit》里的一段观察：与会者分成明显两派——工作中用 AI 编码助手的人，和只在文本里接触过 AI 的人。凡是写代码或用 AI 处理过数据的人，都完全相信 AI 是变革性技术；人文与社会科学的参与者则更倾向把 AI 看作「把大规模版权侵权变成糟糕学生作业」的炒作引擎。Cegłowski 说，跨这道 code/text 鸿沟去争论，很难不显得居高临下，或者像个邪教成员。</p>
+<p>这条是引语收录，Simon 没有附加评论。</p>
+<p><small>依据订阅源摘录，另核对原文页面 · <a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Google 开源 SpannerCG：用代码图把编码 Agent 的 token 用量最多降一半</title><link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link><guid isPermaLink="false">ef95dc7bc8d34c13aa0fd106c0e6c7ae3aac14182bda83a4236a0de25d9d10d4</guid><pubDate>Sat, 19 Dec 2026 18:13:37 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 02:13:37 北京时间</small></p>
+<p>Google Cloud 12 月 18 日发布 SpannerCG，是一个开源的代码图索引器与 MCP 工具。按官方给出的基准，在大型多文件仓库上，编码 Agent 最多减少 50% 的 token 用量、最多减少 65% 的工具调用。</p>
+<p><strong>做法</strong>：在 Spanner 上为仓库构建代码图，通过确定性搜索与图遍历来提供精确的代码导航与影响分析，替代 grep、find 和整文件读取。官方称 Agent 在这类文件搜索上常消耗 40% 到 60% 的对话轮次与 token 预算。</p>
+<p><strong>接入方式</strong>：通过 MCP 原生接入 Claude Code、Google Antigravity 与 OpenAI Codex；源文件完全留在用户自己的环境里，只有图元数据存放在用户的私有 Spanner 实例。索引一次，团队所有开发者都能复用。开发者侧安装 CLI（npm install -g @google-cloud/spannercg）后执行 spannercg connect；个人可用 SpannerOmni Developer edition 试用 90 天。</p>
+<p><small>依据订阅源摘录，另核对 Google Cloud 官方博客 · <a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 02:13:37 北京时间</small></p>
+<p>Google Cloud 12 月 18 日发布 SpannerCG，是一个开源的代码图索引器与 MCP 工具。按官方给出的基准，在大型多文件仓库上，编码 Agent 最多减少 50% 的 token 用量、最多减少 65% 的工具调用。</p>
+<p><strong>做法</strong>：在 Spanner 上为仓库构建代码图，通过确定性搜索与图遍历来提供精确的代码导航与影响分析，替代 grep、find 和整文件读取。官方称 Agent 在这类文件搜索上常消耗 40% 到 60% 的对话轮次与 token 预算。</p>
+<p><strong>接入方式</strong>：通过 MCP 原生接入 Claude Code、Google Antigravity 与 OpenAI Codex；源文件完全留在用户自己的环境里，只有图元数据存放在用户的私有 Spanner 实例。索引一次，团队所有开发者都能复用。开发者侧安装 CLI（npm install -g @google-cloud/spannercg）后执行 spannercg connect；个人可用 SpannerOmni Developer edition 试用 90 天。</p>
+<p><small>依据订阅源摘录，另核对 Google Cloud 官方博客 · <a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Baeldung】Java Weekly 第 676 期：Quarkus 4.0 的升级坑、Spring Boot 4 可观测性与 Netflix 的代理沙箱</title><link>https://feeds.feedblitz.com/~/977334029/0/baeldung</link><guid isPermaLink="false">e7097e2e57f41d5892f93a493a1cb96017bf453b7540a5c4d8544c82c984a924</guid><pubDate>Sat, 19 Dec 2026 17:28:02 GMT</pubDate><description><![CDATA[<p><small>Baeldung · 2026-12-20 01:28:02 北京时间</small></p>
+<p>本期三条主线。</p>
+<p><strong>Quarkus 4.0</strong>：Java 21 基线、Vert.x 5、Hibernate ORM 8，并新增 Quarkus Data。编者特别提示 Jackson 3 的迁移是升级过程中最容易出问题的一环。Quarkus 4.0 已在本刊第 674 期出现过，本期更多是版本与升级清单的更新。</p>
+<p><strong>Spring Boot 4 的可观测性</strong>：实践建议是只选一个 OpenTelemetry starter，自己写的操作用 Micrometer Observations 埋点，并把既有的指标与 trace 当作迁移过程中要逐项核对的契约。</p>
+<p><strong>Netflix 如何隔离、观察与控制 AI 代理</strong>：做法是在代理原本运行的地方做 OS 原生隔离，用一个代理为每个 agent 附加身份而不是发真实凭证，再配集中策略；编者认为最值得看的是推广过程——带 opt-out 机制、并把退出反馈回填到待办清单。</p>
+<p><strong>其他值得翻看</strong>：Netflix 预览终端开发环境 ja（面向 Java 模块、Maven 与 Gradle）、Oracle Jipher 20.1 提供 FIPS 140-3 密码学、Wasmtime Slipstream 让普通 JAR 获得原生 Wasm 速度、Java 25 虚拟线程的 JSON 线程转储调试、Kotlin 长期安全支持。版本清单含 Maven 3.10.3、Hibernate 8.0.0.CR3、Quarkus 4.0.2.1 等。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/977334029/0/baeldung">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Baeldung · 2026-12-20 01:28:02 北京时间</small></p>
+<p>本期三条主线。</p>
+<p><strong>Quarkus 4.0</strong>：Java 21 基线、Vert.x 5、Hibernate ORM 8，并新增 Quarkus Data。编者特别提示 Jackson 3 的迁移是升级过程中最容易出问题的一环。Quarkus 4.0 已在本刊第 674 期出现过，本期更多是版本与升级清单的更新。</p>
+<p><strong>Spring Boot 4 的可观测性</strong>：实践建议是只选一个 OpenTelemetry starter，自己写的操作用 Micrometer Observations 埋点，并把既有的指标与 trace 当作迁移过程中要逐项核对的契约。</p>
+<p><strong>Netflix 如何隔离、观察与控制 AI 代理</strong>：做法是在代理原本运行的地方做 OS 原生隔离，用一个代理为每个 agent 附加身份而不是发真实凭证，再配集中策略；编者认为最值得看的是推广过程——带 opt-out 机制、并把退出反馈回填到待办清单。</p>
+<p><strong>其他值得翻看</strong>：Netflix 预览终端开发环境 ja（面向 Java 模块、Maven 与 Gradle）、Oracle Jipher 20.1 提供 FIPS 140-3 密码学、Wasmtime Slipstream 让普通 JAR 获得原生 Wasm 速度、Java 25 虚拟线程的 JSON 线程转储调试、Kotlin 长期安全支持。版本清单含 Maven 3.10.3、Hibernate 8.0.0.CR3、Quarkus 4.0.2.1 等。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/977334029/0/baeldung">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】monk.party/try：Monk API 在线试用页</title><link>https://t.me/lover_links/10077</link><guid isPermaLink="false">fad3736f54f3715a4f3fe39692179aa5a6c0086c55221f23ed570a238924427c</guid><pubDate>Sat, 19 Dec 2026 15:42:42 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-19 23:42:42 北京时间</small></p>
+<p>该频道 12 月 19 日 23:42 转发了一条链接，订阅源只给出链接本身与站点说明「在线试用 · Monk API：选模型直接对话，一键自检；遇到报错一键提交给自动诊断」。</p>
+<p>已核对链接可正常打开（HTTP 200），确为 Monk 的在线试用入口，属于工具入口分享，没有评测、对比或定价信息。按作者跟读逐篇收入，保留原文入口供回看。</p>
+<p><small>依据订阅源摘录，另核对链接可访问性 · <a href="https://t.me/lover_links/10077">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-19 23:42:42 北京时间</small></p>
+<p>该频道 12 月 19 日 23:42 转发了一条链接，订阅源只给出链接本身与站点说明「在线试用 · Monk API：选模型直接对话，一键自检；遇到报错一键提交给自动诊断」。</p>
+<p>已核对链接可正常打开（HTTP 200），确为 Monk 的在线试用入口，属于工具入口分享，没有评测、对比或定价信息。按作者跟读逐篇收入，保留原文入口供回看。</p>
+<p><small>依据订阅源摘录，另核对链接可访问性 · <a href="https://t.me/lover_links/10077">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开源软件】替代 aria2：开源下载工具 Motrix 2.7.1 收紧外部工具写盘权限，可部署到 NAS</title><link>https://www.appinn.com/motrix-2-7-1/</link><guid isPermaLink="false">ef47dd5da6aaa9410b7afd51da1ed0d1283479e83b9e694c76678ac987f8c43d</guid><pubDate>Sat, 19 Dec 2026 13:53:25 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-19 21:53:25 北京时间</small></p>
+<p>Motrix 在 12 月 15 日发布 2.6.1、12 月 19 日发布 2.7.1，两次都是安全更新。修复内容是收紧外部调用方的写盘边界：限制已配对的外部工具（CLI、AI Agent 等）可以写入的下载目录，在下载开始前检查文件名与保存路径，避免文件被写到指定目录之外，并加强 HTTP 请求头、文件名校验，以及插件调用 FFmpeg 时的沙箱限制。</p>
+<p><strong>升级对象</strong>：需要升级的是接收下载任务的桌面端或服务端，只升级 CLI 无法修复这些问题。用 Node.js 自行部署服务端、且需要多个下载目录的，升级后要通过 MOTRIX_ALLOWED_SAVE_DIRS 明确列出允许访问的目录；暂时无法升级的建议先解除不受信任的设备配对，或关闭外部客户端连接。</p>
+<p><strong>功能变化</strong>：新增独立 Headless Server，支持 Docker 与 Node.js 部署，自带 Web 管理界面，并提供群晖、飞牛套件，界面与客户端基本一致，可以当作 aria2 的替代品使用；内置插件市场，已有自定义规则重命名、下载完成向飞书等推送通知、解析网页媒体资源建任务等插件，并支持调用 yt-dlp 与 FFmpeg；官方 CLI（@motrix/cli）可创建任务、查列表、看进度、连接远程服务端，因此也能交给支持命令行的 AI Agent 操作。此外支持批量添加磁力链接并逐个选择文件、按顺序自动编号重命名、Tracker 列表预览与失败恢复，界面语言 27 种。</p>
+<p><strong>版本与平台</strong>：内置下载引擎为 aria2 1.37.0-motrix.28，Electron 已到 45.8.1；支持 Windows 10 及以上、macOS 13 及以上、Linux（x64、ARM64）、Docker 与群晖 NAS。Windows 安装包与便携版尚未签名，可能触发 SmartScreen 警告，建议从官方渠道下载。</p>
+<p><small>依据订阅源正文（原文即小众软件这篇介绍） · <a href="https://www.appinn.com/motrix-2-7-1/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-19 21:53:25 北京时间</small></p>
+<p>Motrix 在 12 月 15 日发布 2.6.1、12 月 19 日发布 2.7.1，两次都是安全更新。修复内容是收紧外部调用方的写盘边界：限制已配对的外部工具（CLI、AI Agent 等）可以写入的下载目录，在下载开始前检查文件名与保存路径，避免文件被写到指定目录之外，并加强 HTTP 请求头、文件名校验，以及插件调用 FFmpeg 时的沙箱限制。</p>
+<p><strong>升级对象</strong>：需要升级的是接收下载任务的桌面端或服务端，只升级 CLI 无法修复这些问题。用 Node.js 自行部署服务端、且需要多个下载目录的，升级后要通过 MOTRIX_ALLOWED_SAVE_DIRS 明确列出允许访问的目录；暂时无法升级的建议先解除不受信任的设备配对，或关闭外部客户端连接。</p>
+<p><strong>功能变化</strong>：新增独立 Headless Server，支持 Docker 与 Node.js 部署，自带 Web 管理界面，并提供群晖、飞牛套件，界面与客户端基本一致，可以当作 aria2 的替代品使用；内置插件市场，已有自定义规则重命名、下载完成向飞书等推送通知、解析网页媒体资源建任务等插件，并支持调用 yt-dlp 与 FFmpeg；官方 CLI（@motrix/cli）可创建任务、查列表、看进度、连接远程服务端，因此也能交给支持命令行的 AI Agent 操作。此外支持批量添加磁力链接并逐个选择文件、按顺序自动编号重命名、Tracker 列表预览与失败恢复，界面语言 27 种。</p>
+<p><strong>版本与平台</strong>：内置下载引擎为 aria2 1.37.0-motrix.28，Electron 已到 45.8.1；支持 Windows 10 及以上、macOS 13 及以上、Linux（x64、ARM64）、Docker 与群晖 NAS。Windows 安装包与便携版尚未签名，可能触发 SmartScreen 警告，建议从官方渠道下载。</p>
+<p><small>依据订阅源正文（原文即小众软件这篇介绍） · <a href="https://www.appinn.com/motrix-2-7-1/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（14 条）</title><guid isPermaLink="false">unselected-d16c01ba2ef69967a84acf5866d6ee7225aa14c90e6d2828b88c09d7d1d7f2b1</guid><pubDate>Sat, 19 Dec 2026 21:13:14 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】FAA 吹哨人称 AI 空管工具仓促上线，一线管制员困惑沮丧</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 05:13:14 北京时间 · <a href="https://monk.party/news/?id=db3842156396">原文</a></small></p>
+<p><strong>【人工智能】生物医学研究者称 Claude Opus 5.5 开始拒绝处理「类生物」代码</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 03:12:42 北京时间 · <a href="https://monk.party/news/?id=dbac23fc743d">原文</a></small></p>
+<p><strong>【人工智能】DECIDE 基准评测语音 AI 在真实通话中的决策能力</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 03:12:42 北京时间 · <a href="https://monk.party/news/?id=acaf804dd1cb">原文</a></small></p>
+<p><strong>【人工智能】Manifold 开源 Chicane，用可追踪诱饵页面识别 AI 代理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 02:13:37 北京时间 · <a href="https://monk.party/news/?id=2a0b03d4cf0d">原文</a></small></p>
+<p><strong>【软件工程】用 Datalog 实现线性扫描寄存器分配，展示声明式规则的适用边界</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 02:13:37 北京时间 · <a href="https://monk.party/news/?id=741e62b38933">原文</a></small></p>
+<p><strong>【开源软件】MITNC 许可证用 MIT 条款排除 Anthropic，法律效力存疑</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 01:13:11 北京时间 · <a href="https://monk.party/news/?id=d608a5b0482f">原文</a></small></p>
+<p><strong>【软件工程】1Password 因虚假招聘社工攻击入侵，将不再支持企业内 Linux 设备</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 00:12:42 北京时间 · <a href="https://monk.party/news/?id=2ef9210f17f4">原文</a></small></p>
+<p><strong>【人工智能】DangerWorld 可按安全标签生成危险驾驶场景，用于训练与评测</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 23:12:37 北京时间 · <a href="https://monk.party/news/?id=16c98403c84b">原文</a></small></p>
+<p><strong>【人工智能】The Verge 年终复盘：AI 从聊天机器人转向代理，公众反弹同步升级</strong><br />
+<small>The Verge · 2026-12-19 23:00:00 北京时间 · <a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review">原文</a></small></p>
+<p><strong>【产业与科技发展】全球约 2000 万台手机已用翻新内存，2027 年或增至 5000 多万台</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 22:51:06 北京时间 · <a href="https://t.me/zaihuapd/45888">原文</a></small></p>
+<p><strong>【制度与治理】俄罗斯拟限制移动用户境外流量每月 50 GB，并投入 590 亿卢布升级过滤</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 22:17:54 北京时间 · <a href="https://t.me/zaihuapd/45887">原文</a></small></p>
+<p><strong>【人工智能】前员工称 OpenAI 与 Anthropic 把竞争取胜排在安全之前</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 22:12:12 北京时间 · <a href="https://monk.party/news/?id=92c3c7709d0a">原文</a></small></p>
+<p><strong>【产业与科技发展】Rtings 称多家电视固件里出现自家名称，LG 被指涉嫌针对性优化</strong><br />
+<small>The Verge · 2026-12-19 22:00:00 北京时间 · <a href="https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware">原文</a></small></p>
+<p><strong>【产业与科技发展】地平线下一代 HSD 目标城区 MPCI 1200 公里，车端参数扩至 30 亿–50 亿</strong><br />
+<small>雷锋网 · 2026-12-19 21:33:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】FAA 吹哨人称 AI 空管工具仓促上线，一线管制员困惑沮丧</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 05:13:14 北京时间 · <a href="https://monk.party/news/?id=db3842156396">原文</a></small></p>
+<p><strong>【人工智能】生物医学研究者称 Claude Opus 5.5 开始拒绝处理「类生物」代码</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 03:12:42 北京时间 · <a href="https://monk.party/news/?id=dbac23fc743d">原文</a></small></p>
+<p><strong>【人工智能】DECIDE 基准评测语音 AI 在真实通话中的决策能力</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 03:12:42 北京时间 · <a href="https://monk.party/news/?id=acaf804dd1cb">原文</a></small></p>
+<p><strong>【人工智能】Manifold 开源 Chicane，用可追踪诱饵页面识别 AI 代理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 02:13:37 北京时间 · <a href="https://monk.party/news/?id=2a0b03d4cf0d">原文</a></small></p>
+<p><strong>【软件工程】用 Datalog 实现线性扫描寄存器分配，展示声明式规则的适用边界</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 02:13:37 北京时间 · <a href="https://monk.party/news/?id=741e62b38933">原文</a></small></p>
+<p><strong>【开源软件】MITNC 许可证用 MIT 条款排除 Anthropic，法律效力存疑</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 01:13:11 北京时间 · <a href="https://monk.party/news/?id=d608a5b0482f">原文</a></small></p>
+<p><strong>【软件工程】1Password 因虚假招聘社工攻击入侵，将不再支持企业内 Linux 设备</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 00:12:42 北京时间 · <a href="https://monk.party/news/?id=2ef9210f17f4">原文</a></small></p>
+<p><strong>【人工智能】DangerWorld 可按安全标签生成危险驾驶场景，用于训练与评测</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 23:12:37 北京时间 · <a href="https://monk.party/news/?id=16c98403c84b">原文</a></small></p>
+<p><strong>【人工智能】The Verge 年终复盘：AI 从聊天机器人转向代理，公众反弹同步升级</strong><br />
+<small>The Verge · 2026-12-19 23:00:00 北京时间 · <a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review">原文</a></small></p>
+<p><strong>【产业与科技发展】全球约 2000 万台手机已用翻新内存，2027 年或增至 5000 多万台</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 22:51:06 北京时间 · <a href="https://t.me/zaihuapd/45888">原文</a></small></p>
+<p><strong>【制度与治理】俄罗斯拟限制移动用户境外流量每月 50 GB，并投入 590 亿卢布升级过滤</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 22:17:54 北京时间 · <a href="https://t.me/zaihuapd/45887">原文</a></small></p>
+<p><strong>【人工智能】前员工称 OpenAI 与 Anthropic 把竞争取胜排在安全之前</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 22:12:12 北京时间 · <a href="https://monk.party/news/?id=92c3c7709d0a">原文</a></small></p>
+<p><strong>【产业与科技发展】Rtings 称多家电视固件里出现自家名称，LG 被指涉嫌针对性优化</strong><br />
+<small>The Verge · 2026-12-19 22:00:00 北京时间 · <a href="https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware">原文</a></small></p>
+<p><strong>【产业与科技发展】地平线下一代 HSD 目标城区 MPCI 1200 公里，车端参数扩至 30 亿–50 亿</strong><br />
+<small>雷锋网 · 2026-12-19 21:33:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
