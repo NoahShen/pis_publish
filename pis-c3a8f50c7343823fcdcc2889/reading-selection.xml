@@ -13780,5 +13780,87 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-19 13:13:22 北京时间 · <a href="https://monk.party/news/?id=8541db1bcbeb">原文</a></small></p>
 <p><strong>【技术产品】苹果将 iPhone 6s Plus 和 iPhone XS Max 列入过时产品名单</strong><br />
 <small>在花🎗️科技圈 · 2026-12-19 13:03:55 北京时间 · <a href="https://t.me/zaihuapd/45877">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【工程实践】Trigger.dev 把 Firecracker 跑成确定性的</title><link>https://trigger.dev/blog/deterministic-firecracker-vms</link><guid isPermaLink="false">a2b963849245d4e2f20d17635c56688dab0d985e3b10cfc8b79303c9cf9dd406</guid><pubDate>Sat, 19 Dec 2026 08:13:32 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 16:13:32 北京时间</small></p>
+<p>Trigger.dev 把运行在 Firecracker 微虚拟机里的任务测试做成可复现：时间改由虚拟时钟供给，所有随机来源（包括测试主动杀死守护进程的时刻）都来自一个 seed，同一 seed、同一内核与 CPU 型号下重复运行可得到逐字节相同的结果——在他们的五工作负载测试矩阵中，guest 内存快照、串口控制台输出与整棵探索树每次都完全一致。</p>
+<p><strong>实现代价</strong>：他们逐个处理了 43 处非确定性来源，其中宿主时间与宿主随机进入 guest 是大头：RDTSC 需通过 KVM_CAP_RDTSC_EXITING 全部陷入 VMM 由虚拟时钟按固定步长推进，时钟源须声明 TSC 频率而不做 PIT/HPET 校准，设备中断与网络收发的时序按固定虚拟时间注入，熵源与各类随机化开关需按 seed 关掉或固定。文章末尾给出一份逐条的确定性检查清单（时间、中断与设备、熵、内核与调度、快照与恢复、测试框架）。</p>
+<p><strong>实际收获</strong>：DST 在他们的 VM 运行时里找到 2 个普通测试未覆盖的真实 bug。其中一个是守护进程在创建 VM 过程中被 SIGKILL 后，在磁盘上遗留一个 1 GiB 的稀疏 overlay 文件且无人回收；复现窗口窄到 create 请求发出后 110 微秒虚拟时间，默认参数下 52 次运行命中 0 次，把 kill 点瞄准 intent 记录后 6 个 seed 中 5 次命中。</p>
+<p><strong>工具与边界</strong>：方案基于 OpenThesis 的快照—分支探索，加上对 KVM 与 Firecracker 的补丁，均为测试专用、不进生产；他们表示希望把补丁上游。商业方案 Antithesis 因不支持嵌套硬件虚拟化而无法覆盖这一层，作者选择自建。</p>
+<p><small>依据订阅源摘录，另核对 Trigger.dev 官方博客 · <a href="https://trigger.dev/blog/deterministic-firecracker-vms">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 16:13:32 北京时间</small></p>
+<p>Trigger.dev 把运行在 Firecracker 微虚拟机里的任务测试做成可复现：时间改由虚拟时钟供给，所有随机来源（包括测试主动杀死守护进程的时刻）都来自一个 seed，同一 seed、同一内核与 CPU 型号下重复运行可得到逐字节相同的结果——在他们的五工作负载测试矩阵中，guest 内存快照、串口控制台输出与整棵探索树每次都完全一致。</p>
+<p><strong>实现代价</strong>：他们逐个处理了 43 处非确定性来源，其中宿主时间与宿主随机进入 guest 是大头：RDTSC 需通过 KVM_CAP_RDTSC_EXITING 全部陷入 VMM 由虚拟时钟按固定步长推进，时钟源须声明 TSC 频率而不做 PIT/HPET 校准，设备中断与网络收发的时序按固定虚拟时间注入，熵源与各类随机化开关需按 seed 关掉或固定。文章末尾给出一份逐条的确定性检查清单（时间、中断与设备、熵、内核与调度、快照与恢复、测试框架）。</p>
+<p><strong>实际收获</strong>：DST 在他们的 VM 运行时里找到 2 个普通测试未覆盖的真实 bug。其中一个是守护进程在创建 VM 过程中被 SIGKILL 后，在磁盘上遗留一个 1 GiB 的稀疏 overlay 文件且无人回收；复现窗口窄到 create 请求发出后 110 微秒虚拟时间，默认参数下 52 次运行命中 0 次，把 kill 点瞄准 intent 记录后 6 个 seed 中 5 次命中。</p>
+<p><strong>工具与边界</strong>：方案基于 OpenThesis 的快照—分支探索，加上对 KVM 与 Firecracker 的补丁，均为测试专用、不进生产；他们表示希望把补丁上游。商业方案 Antithesis 因不支持嵌套硬件虚拟化而无法覆盖这一层，作者选择自建。</p>
+<p><small>依据订阅源摘录，另核对 Trigger.dev 官方博客 · <a href="https://trigger.dev/blog/deterministic-firecracker-vms">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】HeyGen 推出 Identity Vault，防止个人形象被用来做 AI 数字人</title><link>https://www.heygen.com/identity-vault</link><guid isPermaLink="false">b51e13cc181a79fc339da23fdafacf10abdc4b049b3de60b53848cb12795b48f</guid><pubDate>Sat, 19 Dec 2026 08:13:32 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 16:13:32 北京时间</small></p>
+<p>HeyGen 上线 Identity Vault，用于防止个人肖像被未经授权地做成 AI 数字人。官方产品页与更新公告给出的机制是三步：创建 Personal Avatar 时，需由本人在镜头前录制一段授权视频（朗读短码），平台校验出镜人与素材一致；通过后该肖像进入 Identity Vault，成为此人在 HeyGen 上的身份唯一权威来源；此后任何新上传的照片或视频都会与 Vault 比对，命中受保护身份时上传在生成前即被拦截并提示「该肖像受保护」，团队成员或合作方需经本人授权链接录制授权视频才能创建其数字人。官方称将在数周内推给所有用户。</p>
+<p><strong>边界</strong>：只覆盖已录制授权视频的写实型 Personal Avatar，卡通或风格化头像不在范围内，从未在 HeyGen 创建过数字人的人也不会自动受保护；保护范围限于 HeyGen 平台内部，不覆盖声音；用户仍需通过 Safari 的系统 AutoFill 或 Chrome 扩展使用（扩展默认未开启 Passkey 支持，需在选项中手动打开）。</p>
+<p><strong>口径差异</strong>：官方帮助中心称受验证身份自 2027 年 1 月起开始保护，而产品更新公告称功能已上线并在数周内推给全部用户，两个时间口径并不一致；发布日在 12 月 17 日。</p>
+<p><small>依据订阅源摘录，另核对 HeyGen 官方产品页与更新公告 · <a href="https://www.heygen.com/identity-vault">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 16:13:32 北京时间</small></p>
+<p>HeyGen 上线 Identity Vault，用于防止个人肖像被未经授权地做成 AI 数字人。官方产品页与更新公告给出的机制是三步：创建 Personal Avatar 时，需由本人在镜头前录制一段授权视频（朗读短码），平台校验出镜人与素材一致；通过后该肖像进入 Identity Vault，成为此人在 HeyGen 上的身份唯一权威来源；此后任何新上传的照片或视频都会与 Vault 比对，命中受保护身份时上传在生成前即被拦截并提示「该肖像受保护」，团队成员或合作方需经本人授权链接录制授权视频才能创建其数字人。官方称将在数周内推给所有用户。</p>
+<p><strong>边界</strong>：只覆盖已录制授权视频的写实型 Personal Avatar，卡通或风格化头像不在范围内，从未在 HeyGen 创建过数字人的人也不会自动受保护；保护范围限于 HeyGen 平台内部，不覆盖声音；用户仍需通过 Safari 的系统 AutoFill 或 Chrome 扩展使用（扩展默认未开启 Passkey 支持，需在选项中手动打开）。</p>
+<p><strong>口径差异</strong>：官方帮助中心称受验证身份自 2027 年 1 月起开始保护，而产品更新公告称功能已上线并在数周内推给全部用户，两个时间口径并不一致；发布日在 12 月 17 日。</p>
+<p><small>依据订阅源摘录，另核对 HeyGen 官方产品页与更新公告 · <a href="https://www.heygen.com/identity-vault">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Perplexity 推出面向工程的编码 agent</title><link>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link><guid isPermaLink="false">f9c0ed4aad66ac4c45d90406557bb5163d7cab747df60c1f7d0561953bdb4c69</guid><pubDate>Sat, 19 Dec 2026 08:13:32 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 16:13:32 北京时间</small></p>
+<p>Perplexity 发布面向工程的编码 agent「Perplexity for Engineering」，官方博客日期为 12 月 17 日。</p>
+<p><strong>核心抽象</strong>：所有任务跑在同一个 harness（官方称 Code Mode）上，编码智能体所需的上下文——与智能体的往复对话、代码库知识、重大产品决策——都存放在 harness 里。因此在同一任务的任意两条消息之间，可以切换到另一家供应商的前沿模型而保留任务历史；新模型发布后可在同一任务内迁移并保留已建立的上下文；也可以让两个模型配对，一个写代码、一个做评审。</p>
+<p><strong>运行方式</strong>：可跨本地开发环境、远程机器与云端；工具在指定机器上执行，智能体与任务上下文由云端维护。官方援引 Artificial Analysis Coding Agent Index v2.1 称 Perplexity CLI 以 60.2 分排名第一，并称结果可与该供应商自有工具相当而成本更低。</p>
+<p><strong>可用范围</strong>：Mac 应用与 Perplexity CLI（macOS 与 Linux），面向 Pro 与 Max 套餐。</p>
+<p><strong>边界</strong>：公司未公开模型路由机制，The Register 指出路由是否「有帮助」需用户自行测试；官方帮助文档也说明，跨设备切换会话不会复制文件或运行中的进程。</p>
+<p><small>依据订阅源摘录，另核对 Perplexity 官方博客与 The Register 报道 · <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 16:13:32 北京时间</small></p>
+<p>Perplexity 发布面向工程的编码 agent「Perplexity for Engineering」，官方博客日期为 12 月 17 日。</p>
+<p><strong>核心抽象</strong>：所有任务跑在同一个 harness（官方称 Code Mode）上，编码智能体所需的上下文——与智能体的往复对话、代码库知识、重大产品决策——都存放在 harness 里。因此在同一任务的任意两条消息之间，可以切换到另一家供应商的前沿模型而保留任务历史；新模型发布后可在同一任务内迁移并保留已建立的上下文；也可以让两个模型配对，一个写代码、一个做评审。</p>
+<p><strong>运行方式</strong>：可跨本地开发环境、远程机器与云端；工具在指定机器上执行，智能体与任务上下文由云端维护。官方援引 Artificial Analysis Coding Agent Index v2.1 称 Perplexity CLI 以 60.2 分排名第一，并称结果可与该供应商自有工具相当而成本更低。</p>
+<p><strong>可用范围</strong>：Mac 应用与 Perplexity CLI（macOS 与 Linux），面向 Pro 与 Max 套餐。</p>
+<p><strong>边界</strong>：公司未公开模型路由机制，The Register 指出路由是否「有帮助」需用户自行测试；官方帮助文档也说明，跨设备切换会话不会复制文件或运行中的进程。</p>
+<p><small>依据订阅源摘录，另核对 Perplexity 官方博客与 The Register 报道 · <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】点过「拒绝全部」的网站，42% 仍继续加载追踪器</title><link>https://opendingo.com/research/2026-11-popular-websites</link><guid isPermaLink="false">2f92d470db5c05fd6c3687a843a27018dcde7e8aa718f2059b2bc9eba4159827</guid><pubDate>Sat, 19 Dec 2026 07:13:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 15:13:29 北京时间</small></p>
+<p>OpenDingo 报告 1（数据采集于 2026 年 11–12 月）从欧盟侧访问了 40,215 个网站做追踪检测：13,235 个（32.9%）出现 Cookie 横幅，其中 9,260 个的「拒绝全部」点击被确认生效——在这 9,260 个里，3,877 个（41.9%）在点击后仍加载知名追踪服务，相当于全部站点的 10%。若把较少见的服务也算进来，比例为 54.4%。</p>
+<p><strong>几个可核对的细分数字</strong>：把「用户尚未做出选择时已经加载过」作为分母，HubSpot 有 87% 的站点在点击后再次加载、Microsoft Clarity 79%、TikTok Pixel 79%、LinkedIn Insight 70%、Google Analytics 46%。点击后仍在加载的绝对占比则是 Google Analytics 14.9%、Google 广告服务 15.1%、Meta Pixel 8.2%、Microsoft Clarity 6.6%。另有 19,923 个站点（49.5%）在用户做出任何选择前就已加载知名追踪服务；6.0% 使用浏览器指纹。欧盟及欧洲经济区域名后缀的站点点击后继续追踪的比例为 34.3%，.com 为 43.7%。</p>
+<p><strong>与代码相关的附带发现</strong>：28% 的站点使用了存在已知缺陷的 JavaScript 库，12% 使用了 CISA 已利用漏洞清单中的旧版 jQuery；48% 的站点在报告卡上得 D 或 F。</p>
+<p><strong>方法与边界</strong>：只统计知名追踪或广告服务（如 Google Analytics、Google Ads、Meta Pixel、LinkedIn Insight、Microsoft Clarity），同意页为机器人校验、错误页或区域屏蔽的站点不计入；报告称这是下界，因较少见服务未必在追踪。8 月 12 日的修订版把样本扩到 40,215 个，「拒绝后仍追踪」的比例维持在 42%。</p>
+<p><small>依据订阅源摘录，另核对 OpenDingo 报告原文 · <a href="https://opendingo.com/research/2026-11-popular-websites">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 15:13:29 北京时间</small></p>
+<p>OpenDingo 报告 1（数据采集于 2026 年 11–12 月）从欧盟侧访问了 40,215 个网站做追踪检测：13,235 个（32.9%）出现 Cookie 横幅，其中 9,260 个的「拒绝全部」点击被确认生效——在这 9,260 个里，3,877 个（41.9%）在点击后仍加载知名追踪服务，相当于全部站点的 10%。若把较少见的服务也算进来，比例为 54.4%。</p>
+<p><strong>几个可核对的细分数字</strong>：把「用户尚未做出选择时已经加载过」作为分母，HubSpot 有 87% 的站点在点击后再次加载、Microsoft Clarity 79%、TikTok Pixel 79%、LinkedIn Insight 70%、Google Analytics 46%。点击后仍在加载的绝对占比则是 Google Analytics 14.9%、Google 广告服务 15.1%、Meta Pixel 8.2%、Microsoft Clarity 6.6%。另有 19,923 个站点（49.5%）在用户做出任何选择前就已加载知名追踪服务；6.0% 使用浏览器指纹。欧盟及欧洲经济区域名后缀的站点点击后继续追踪的比例为 34.3%，.com 为 43.7%。</p>
+<p><strong>与代码相关的附带发现</strong>：28% 的站点使用了存在已知缺陷的 JavaScript 库，12% 使用了 CISA 已利用漏洞清单中的旧版 jQuery；48% 的站点在报告卡上得 D 或 F。</p>
+<p><strong>方法与边界</strong>：只统计知名追踪或广告服务（如 Google Analytics、Google Ads、Meta Pixel、LinkedIn Insight、Microsoft Clarity），同意页为机器人校验、错误页或区域屏蔽的站点不计入；报告称这是下界，因较少见服务未必在追踪。8 月 12 日的修订版把样本扩到 40,215 个，「拒绝后仍追踪」的比例维持在 42%。</p>
+<p><small>依据订阅源摘录，另核对 OpenDingo 报告原文 · <a href="https://opendingo.com/research/2026-11-popular-websites">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开源软件】NativeWarden：开源跨平台 Bitwarden 原生桌面客户端</title><link>https://v2ex.com/t/1265858</link><guid isPermaLink="false">a7647cc85b28e56cf64b6f37575c8f5436716211ca7964d78b2e15b2a79ae9cc</guid><pubDate>Sat, 19 Dec 2026 07:13:29 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 15:13:29 北京时间</small></p>
+<p>NativeWarden 是开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 与 SSH Agent。</p>
+<p><strong>技术路线</strong>：不用 Electron 套壳，而是各平台用原生技术栈各写一遍——macOS 用 Swift 与 AppKit，Windows 用 C++ 与 WinUI 3，跨平台共用核心逻辑用 Rust 实现，界面不强求统一而贴合各自设计规范。系统特性接入包括 macOS 的系统级 AutoFill、Touch ID 与 Apple Watch 解锁，Windows 的 Windows Hello 解锁。附带 nw 命令行工具便于接入终端工作流。</p>
+<p><strong>关于浏览器扩展</strong>：扩展本身不解密密码库，只与本地桌面端通信，把解密交给原生客户端；作者自测称启用扩展后页面加载速度与裸浏览器的差距在噪声内，而官方扩展会在一定程度上拖慢加载。</p>
+<p><strong>可用范围与已知限制</strong>：项目地址为 github.com/hronro/nativewarden，Chrome 商店已上架；作者称暂无 iOS 版计划（官方 iOS 应用已是原生应用），Linux 版在计划中。讨论区反馈显示，Windows 版对部分登录表单的自动填充识别仍有问题、Passkey 唤起在扩展默认设置下关闭（需在扩展选项中手动开启），组织与集合的编辑暂不支持。</p>
+<p><small>依据订阅源摘录，另核对 V2EX 原帖与作者答复 · <a href="https://v2ex.com/t/1265858">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 15:13:29 北京时间</small></p>
+<p>NativeWarden 是开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 与 SSH Agent。</p>
+<p><strong>技术路线</strong>：不用 Electron 套壳，而是各平台用原生技术栈各写一遍——macOS 用 Swift 与 AppKit，Windows 用 C++ 与 WinUI 3，跨平台共用核心逻辑用 Rust 实现，界面不强求统一而贴合各自设计规范。系统特性接入包括 macOS 的系统级 AutoFill、Touch ID 与 Apple Watch 解锁，Windows 的 Windows Hello 解锁。附带 nw 命令行工具便于接入终端工作流。</p>
+<p><strong>关于浏览器扩展</strong>：扩展本身不解密密码库，只与本地桌面端通信，把解密交给原生客户端；作者自测称启用扩展后页面加载速度与裸浏览器的差距在噪声内，而官方扩展会在一定程度上拖慢加载。</p>
+<p><strong>可用范围与已知限制</strong>：项目地址为 github.com/hronro/nativewarden，Chrome 商店已上架；作者称暂无 iOS 版计划（官方 iOS 应用已是原生应用），Linux 版在计划中。讨论区反馈显示，Windows 版对部分登录表单的自动填充识别仍有问题、Passkey 唤起在扩展默认设置下关闭（需在扩展选项中手动开启），组织与集合的编辑暂不支持。</p>
+<p><small>依据订阅源摘录，另核对 V2EX 原帖与作者答复 · <a href="https://v2ex.com/t/1265858">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】腾讯 WorkBuddy 内置模型接入阿里 Qwen4-Max，订阅用户优先调用</title><link>https://m.ithome.com/html/1044423.htm</link><guid isPermaLink="false">e63bfe92ed9033a1ddb8c9fc12041b666733d6ad06ba97671a9dd5b40ff9973d</guid><pubDate>Sat, 19 Dec 2026 06:25:29 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 14:25:29 北京时间</small></p>
+<p>腾讯 WorkBuddy 12 月 19 日宣布，内置模型接入阿里最新一代千问大模型 Qwen4-Max。频道转述的要点是：因资源紧张，当前订阅用户优先调用，腾讯称有资源后将逐步面向所有用户开放，界面显示 Qwen4-Max 的消耗速度为 0.53 倍率。</p>
+<p><strong>模型本身的来源与口径</strong>：Qwen4-Max 并非本日发布——阿里官方已于 11 月 16 日发布该模型，官方口径为总参数 2.4 万亿、每 token 激活 710 亿参数、原生视觉能力、100 万 token 上下文窗口，11 月 17 日面向企业侧的说明另提到 3280 亿 N-gram 嵌入参数。本条的新增事实是 WorkBuddy 这一产品侧的接入与优先调用策略，不是模型发布本身。</p>
+<p><strong>边界</strong>：0.53 倍率与「优先向订阅用户开放」来自订阅源转述的界面显示与厂商说法，腾讯未见公开的公告页可核对；「逐步向所有用户开放」尚无时间表。</p>
+<p><small>依据订阅源摘录，另核对 IT之家报道与阿里巴巴官方发布说明 · <a href="https://m.ithome.com/html/1044423.htm">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 14:25:29 北京时间</small></p>
+<p>腾讯 WorkBuddy 12 月 19 日宣布，内置模型接入阿里最新一代千问大模型 Qwen4-Max。频道转述的要点是：因资源紧张，当前订阅用户优先调用，腾讯称有资源后将逐步面向所有用户开放，界面显示 Qwen4-Max 的消耗速度为 0.53 倍率。</p>
+<p><strong>模型本身的来源与口径</strong>：Qwen4-Max 并非本日发布——阿里官方已于 11 月 16 日发布该模型，官方口径为总参数 2.4 万亿、每 token 激活 710 亿参数、原生视觉能力、100 万 token 上下文窗口，11 月 17 日面向企业侧的说明另提到 3280 亿 N-gram 嵌入参数。本条的新增事实是 WorkBuddy 这一产品侧的接入与优先调用策略，不是模型发布本身。</p>
+<p><strong>边界</strong>：0.53 倍率与「优先向订阅用户开放」来自订阅源转述的界面显示与厂商说法，腾讯未见公开的公告页可核对；「逐步向所有用户开放」尚无时间表。</p>
+<p><small>依据订阅源摘录，另核对 IT之家报道与阿里巴巴官方发布说明 · <a href="https://m.ithome.com/html/1044423.htm">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】GitLab.com 开始支持抗量子 SSH 密钥</title><link>https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh</link><guid isPermaLink="false">61614bdef95f6ab82fec9625e14d549050451500db2bc10f277e0aed9ba8b283</guid><pubDate>Sat, 19 Dec 2026 06:12:50 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 14:12:50 北京时间</small></p>
+<p>GitLab.com 官方博客 12 月 18 日宣布支持抗量子 SSH 密钥：一条 SSH 连接里有三处使用公钥密码学，现在三处都可以是后量子的。</p>
+<p><strong>算法与要求</strong>：密钥交换用 mlkem768x25519-sha256，主机密钥与用户密钥用 ssh-mldsa44-ed25519。三者都是混合算法——新的后量子算法（ML-KEM 或 ML-DSA）与一个经典算法配对，攻击者要同时攻破两者。需要 OpenSSH 10.6 或更高版本；OpenSSH 10.0 起默认就已选用 mlkem768x25519-sha256，用户自己的密钥与主机密钥还需几步配置，macOS 自带的 OpenSSH 版本偏旧需自行升级。</p>
+<p><strong>可用范围</strong>：GitLab 19.7 起所有套餐（含 GitLab.com、自建与 Dedicated）都接受 ssh-mldsa44-ed25519 用户密钥，可用于推送拉取、签名提交，群组 SSH CA 密钥需 Premium 及以上；FIPS 模式下不可用。官方博客同时提到，2026 年 12 月美国国家安全局要求各机构列出 SSH 使用位置并迁移出旧算法。</p>
+<p><strong>边界</strong>：迁移动作需要客户端与服务端同时支持该密钥类型，服务端需 gitlab-sshd 19.7+ 或 OpenSSH 10.6+。</p>
+<p><small>依据订阅源摘录，另核对 GitLab 官方博客 · <a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-19 14:12:50 北京时间</small></p>
+<p>GitLab.com 官方博客 12 月 18 日宣布支持抗量子 SSH 密钥：一条 SSH 连接里有三处使用公钥密码学，现在三处都可以是后量子的。</p>
+<p><strong>算法与要求</strong>：密钥交换用 mlkem768x25519-sha256，主机密钥与用户密钥用 ssh-mldsa44-ed25519。三者都是混合算法——新的后量子算法（ML-KEM 或 ML-DSA）与一个经典算法配对，攻击者要同时攻破两者。需要 OpenSSH 10.6 或更高版本；OpenSSH 10.0 起默认就已选用 mlkem768x25519-sha256，用户自己的密钥与主机密钥还需几步配置，macOS 自带的 OpenSSH 版本偏旧需自行升级。</p>
+<p><strong>可用范围</strong>：GitLab 19.7 起所有套餐（含 GitLab.com、自建与 Dedicated）都接受 ssh-mldsa44-ed25519 用户密钥，可用于推送拉取、签名提交，群组 SSH CA 密钥需 Premium 及以上；FIPS 模式下不可用。官方博客同时提到，2026 年 12 月美国国家安全局要求各机构列出 SSH 使用位置并迁移出旧算法。</p>
+<p><strong>边界</strong>：迁移动作需要客户端与服务端同时支持该密钥类型，服务端需 gitlab-sshd 19.7+ 或 OpenSSH 10.6+。</p>
+<p><small>依据订阅源摘录，另核对 GitLab 官方博客 · <a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（2 条）</title><guid isPermaLink="false">unselected-281f56f9fd294126311197bffcaca920c3b018ffd67fb4b6e6dde8ca3d29faa7</guid><pubDate>Sat, 19 Dec 2026 07:45:30 GMT</pubDate><description><![CDATA[<p><strong>【宏观与社会】中国古代寺庙认神指南</strong><br />
+<small>少数派 · 2026-12-19 15:45:30 北京时间 · <a href="https://sspai.com/post/119975">原文</a></small></p>
+<p><strong>【大模型】ChatGPT 明早重置，预祝各位圣诞快乐</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 14:32:18 北京时间 · <a href="https://t.me/zaihuapd/45881">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【宏观与社会】中国古代寺庙认神指南</strong><br />
+<small>少数派 · 2026-12-19 15:45:30 北京时间 · <a href="https://sspai.com/post/119975">原文</a></small></p>
+<p><strong>【大模型】ChatGPT 明早重置，预祝各位圣诞快乐</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 14:32:18 北京时间 · <a href="https://t.me/zaihuapd/45881">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
