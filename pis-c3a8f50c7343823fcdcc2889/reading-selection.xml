@@ -13697,5 +13697,88 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-19 07:13:25 北京时间 · <a href="https://monk.party/news/?id=d1cc674af69d">原文</a></small></p>
 <p><strong>【软件工程】GL.iNet 修复后仍可无密码加入 WPA2 网络</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-19 06:12:24 北京时间 · <a href="https://monk.party/news/?id=147a343cc3cb">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Baeldung】Koog 与 Spring AI 集成上手：在既有模型与数据层之上加智能体运行时</title><link>https://feeds.feedblitz.com/~/977321825/0/baeldung</link><guid isPermaLink="false">4e17e4b561a013f05d6caa628d21dcbcc176b61964af0baa8a3c63533bfb1296</guid><pubDate>Sat, 19 Dec 2026 05:20:26 GMT</pubDate><description><![CDATA[<p><small>Baeldung · 2026-12-19 13:20:26 北京时间</small></p>
+<p>Baeldung 讲解 Koog 0.8.0 的 Spring AI 集成桥：Spring AI 继续负责模型与数据存储（ChatModel、ChatMemoryRepository、VectorStore），Koog 负责智能体运行时与多步编排（类型安全的图、可持久化的 checkpoint、历史压缩），两者通过自动配置的 PromptExecutor 衔接，现有 LLM 供应商与数据库无需更换。</p>
+<p><strong>用法</strong>：需引入 koog-agents-jvm 与 koog-spring-ai-starter-model-chat（均为 0.8.0），另可选 koog-spring-ai-starter-chat-memory 与 koog-spring-ai-starter-vector-store；应用内只有一个 ChatModel bean 时由自动配置创建执行器，存在多个时需用 koog.spring.ai.chat.chat-model-bean-name 指定。默认的线性循环可换成图策略，并支持在中断的图节点处持久化后恢复。</p>
+<p><strong>边界</strong>：作者说明 Spring AI 桥在当前 Koog 版本中仍是 beta 模块，API 可能变化，选版本时应对照官方文档。</p>
+<p><strong>与此前条目的关系</strong>：Koog 已把核心思路转入 Spring AI Agent（见此前单列），本篇是这条迁移路径的官方上手路径说明。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/977321825/0/baeldung">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Baeldung · 2026-12-19 13:20:26 北京时间</small></p>
+<p>Baeldung 讲解 Koog 0.8.0 的 Spring AI 集成桥：Spring AI 继续负责模型与数据存储（ChatModel、ChatMemoryRepository、VectorStore），Koog 负责智能体运行时与多步编排（类型安全的图、可持久化的 checkpoint、历史压缩），两者通过自动配置的 PromptExecutor 衔接，现有 LLM 供应商与数据库无需更换。</p>
+<p><strong>用法</strong>：需引入 koog-agents-jvm 与 koog-spring-ai-starter-model-chat（均为 0.8.0），另可选 koog-spring-ai-starter-chat-memory 与 koog-spring-ai-starter-vector-store；应用内只有一个 ChatModel bean 时由自动配置创建执行器，存在多个时需用 koog.spring.ai.chat.chat-model-bean-name 指定。默认的线性循环可换成图策略，并支持在中断的图节点处持久化后恢复。</p>
+<p><strong>边界</strong>：作者说明 Spring AI 桥在当前 Koog 版本中仍是 beta 模块，API 可能变化，选版本时应对照官方文档。</p>
+<p><strong>与此前条目的关系</strong>：Koog 已把核心思路转入 Spring AI Agent（见此前单列），本篇是这条迁移路径的官方上手路径说明。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/977321825/0/baeldung">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Baeldung】Spring AI Agent 上手：把智能体建模为可测试的类型化图</title><link>https://feeds.feedblitz.com/~/977321828/0/baeldung</link><guid isPermaLink="false">9859b6c23319137f48cb2d9f6bc57669cb608c419c5d43d4ee4b80f4c78f0cc0</guid><pubDate>Sat, 19 Dec 2026 05:16:29 GMT</pubDate><description><![CDATA[<p><small>Baeldung · 2026-12-19 13:16:29 北京时间</small></p>
+<p>Baeldung 实测 Spring AI Agent 这一实验库：依赖为 spring-ai-agent 与 spring-ai-agent-checkpoint（0.8.0），配合 spring-ai-starter-model-openai（2.1.0），示例构建「鲨鱼罐」模拟——创始人路演产品，由一组投资智能体组成评审团给出报价与股权比例，再由主持人智能体叙述结果。</p>
+<p><strong>核心抽象</strong>：Agent 表示接受输入产出输出、可由 LLM 支撑也可协调其他智能体的工作单元；Graph 把多个 Node 串成流程，把一个 Agent 包成 Node 就成为子智能体；示例用 AgentNodes.parallel 组装评审团，并借 checkpoint 依赖支持人在环路中的确认。</p>
+<p><strong>边界</strong>：作者明确提示该库目前为实验性，API 可能变化；示例用 GPT-6 Luna，但模型与供应商对演示不重要。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/977321828/0/baeldung">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Baeldung · 2026-12-19 13:16:29 北京时间</small></p>
+<p>Baeldung 实测 Spring AI Agent 这一实验库：依赖为 spring-ai-agent 与 spring-ai-agent-checkpoint（0.8.0），配合 spring-ai-starter-model-openai（2.1.0），示例构建「鲨鱼罐」模拟——创始人路演产品，由一组投资智能体组成评审团给出报价与股权比例，再由主持人智能体叙述结果。</p>
+<p><strong>核心抽象</strong>：Agent 表示接受输入产出输出、可由 LLM 支撑也可协调其他智能体的工作单元；Graph 把多个 Node 串成流程，把一个 Agent 包成 Node 就成为子智能体；示例用 AgentNodes.parallel 组装评审团，并借 checkpoint 依赖支持人在环路中的确认。</p>
+<p><strong>边界</strong>：作者明确提示该库目前为实验性，API 可能变化；示例用 GPT-6 Luna，但模型与供应商对演示不重要。</p>
+<p><small>依据订阅源正文 · <a href="https://feeds.feedblitz.com/~/977321828/0/baeldung">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开发工具】Grok Build 云端智能体新增 macOS 虚拟机，可在 Xcode 中构建并测试 iOS 应用</title><link>https://grok.com/news/grok-build-adds-mac-vms</link><guid isPermaLink="false">498bebb65be7c07c58cb74de040c337a3cf6e240ccc465440697b77f88899419</guid><pubDate>Sat, 19 Dec 2026 03:34:02 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 11:34:02 北京时间</small></p>
+<p>Grok Build（12 月更名自 Cursor）于 12 月 17 日公告：为云端 Cloud Agents 增加 macOS 虚拟机（beta），并在 Linux 环境加入嵌套虚拟化，使智能体可在 Xcode 中构建 iOS 应用、在模拟器中测试并为 PR 录制演示。</p>
+<p><strong>环境细节</strong>：官方文档说明每个 macOS 智能体跑在独立虚拟机上，系统为 macOS 26 Tahoe（Apple silicon），默认 Xcode 27.2，另提供 Xcode 26.6；预装 Homebrew、Node.js（含 pnpm 与 Yarn）、Python（uv）、Ruby（CocoaPods）、Go、Rust、Java、mise、Git LFS 等，界面 shell 为 bash 而终端标签页为 zsh。iOS 模拟器运行无需 Apple 账号或签名，watchOS、tvOS、visionOS 运行时未预装。Linux 侧可运行完整 Android 模拟器。</p>
+<p><strong>可用范围</strong>：移动端开发对所有用户开放，处于 beta；官方未给出正式可用日期。</p>
+<p><small>依据订阅源摘录，另核对 Grok 官方公告与文档 · <a href="https://grok.com/news/grok-build-adds-mac-vms">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 11:34:02 北京时间</small></p>
+<p>Grok Build（12 月更名自 Cursor）于 12 月 17 日公告：为云端 Cloud Agents 增加 macOS 虚拟机（beta），并在 Linux 环境加入嵌套虚拟化，使智能体可在 Xcode 中构建 iOS 应用、在模拟器中测试并为 PR 录制演示。</p>
+<p><strong>环境细节</strong>：官方文档说明每个 macOS 智能体跑在独立虚拟机上，系统为 macOS 26 Tahoe（Apple silicon），默认 Xcode 27.2，另提供 Xcode 26.6；预装 Homebrew、Node.js（含 pnpm 与 Yarn）、Python（uv）、Ruby（CocoaPods）、Go、Rust、Java、mise、Git LFS 等，界面 shell 为 bash 而终端标签页为 zsh。iOS 模拟器运行无需 Apple 账号或签名，watchOS、tvOS、visionOS 运行时未预装。Linux 侧可运行完整 Android 模拟器。</p>
+<p><strong>可用范围</strong>：移动端开发对所有用户开放，处于 beta；官方未给出正式可用日期。</p>
+<p><small>依据订阅源摘录，另核对 Grok 官方公告与文档 · <a href="https://grok.com/news/grok-build-adds-mac-vms">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Anthropic 宣布从下一代模型起屏蔽 Claude 的大模型预训练研究</title><link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link><guid isPermaLink="false">579a7977aefd7f23a7021d16ebcbdd391128a350b23893a924613ac3ef4b177b</guid><pubDate>Sat, 19 Dec 2026 02:45:55 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 10:45:55 北京时间</small></p>
+<p><strong>前情提要</strong>：Anthropic 推迟下一次主要预训练至少 6 周、测试 14 天等待期、公开支持 60–90 天的立法等待期，已在 12 月上旬批次单列；本条是同一治理线上的新动作，也是公司第一次把限制的具体范围写进公开说明。</p>
+<p><strong>本次进展</strong>：Anthropic 于 12 月 18 日发布《Expanding our safeguards on AI research》（作者 Sam McCandlish）：从下一个 Opus 模型起，屏蔽对大模型预训练数据、分词器、模型架构、优化器与 scaling 的研究，覆盖所有模型尺寸。屏蔽对用户可见，应用内自动回退到较早的 Claude 模型，API 开发者可选择启用。大部分强化学习与内核工作暂不屏蔽，但公司预计后续会增加，可能包括强化学习。</p>
+<p><strong>训练侧调整</strong>：自 Fable 5.2 发布以来，Anthropic 已调整公开模型的训练，目标是让新模型在 LLM 研发能力上的提升速度放缓。这类限制写在模型本身而不是按请求触发，作用是限制模型「知道什么」，而非改变其行为。官方称 Fable 5.2 与未做该调整的版本相比，诚实度 Elo 1,137 对 1,118（不低于），「未说出错误事实」86.7 对 87.3，编码与传统机器学习差异均在噪声范围内；内部研究模型不受此限制。</p>
+<p><strong>另外澄清</strong>：6 月上线的一个防护曾以不可见方式削弱 Claude 的回答，公司承认这一做法是错的并已于 6 月 10 日撤销；如今这类请求会被明确拒绝或回退，并向用户显示提示。</p>
+<p><strong>接下来看什么</strong>：一是 API 侧的选择加入方式与误伤范围，二是限制是否如预告扩展到强化学习。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 官方博客 · <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 10:45:55 北京时间</small></p>
+<p><strong>前情提要</strong>：Anthropic 推迟下一次主要预训练至少 6 周、测试 14 天等待期、公开支持 60–90 天的立法等待期，已在 12 月上旬批次单列；本条是同一治理线上的新动作，也是公司第一次把限制的具体范围写进公开说明。</p>
+<p><strong>本次进展</strong>：Anthropic 于 12 月 18 日发布《Expanding our safeguards on AI research》（作者 Sam McCandlish）：从下一个 Opus 模型起，屏蔽对大模型预训练数据、分词器、模型架构、优化器与 scaling 的研究，覆盖所有模型尺寸。屏蔽对用户可见，应用内自动回退到较早的 Claude 模型，API 开发者可选择启用。大部分强化学习与内核工作暂不屏蔽，但公司预计后续会增加，可能包括强化学习。</p>
+<p><strong>训练侧调整</strong>：自 Fable 5.2 发布以来，Anthropic 已调整公开模型的训练，目标是让新模型在 LLM 研发能力上的提升速度放缓。这类限制写在模型本身而不是按请求触发，作用是限制模型「知道什么」，而非改变其行为。官方称 Fable 5.2 与未做该调整的版本相比，诚实度 Elo 1,137 对 1,118（不低于），「未说出错误事实」86.7 对 87.3，编码与传统机器学习差异均在噪声范围内；内部研究模型不受此限制。</p>
+<p><strong>另外澄清</strong>：6 月上线的一个防护曾以不可见方式削弱 Claude 的回答，公司承认这一做法是错的并已于 6 月 10 日撤销；如今这类请求会被明确拒绝或回退，并向用户显示提示。</p>
+<p><strong>接下来看什么</strong>：一是 API 侧的选择加入方式与误伤范围，二是限制是否如预告扩展到强化学习。</p>
+<p><small>依据订阅源摘录，另核对 Anthropic 官方博客 · <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】地平线技术生态大会：星空 6P 首发量产上车，征程 7P 与 HoloWorld 开源框架发布</title><link>https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html</link><guid isPermaLink="false">100c919e1cd37ad1f52beb33049c25e5926e40e3e1190b755c77aa577d8a914b</guid><pubDate>Sat, 19 Dec 2026 02:09:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-19 10:09:00 北京时间</small></p>
+<p>12 月 18 日地平线 2026 技术生态大会在深圳举行，余凯在主旨演讲中发布面向智能汽车与具身智能的一批技术与产业进展。</p>
+<p><strong>产品与量产</strong>：星空 6P 首发量产搭载奇瑞风云 T9L，后续将落地中国与德国豪华品牌旗舰车型及国内主流新能源车型；单芯片可满足舱驾一体、纯智驾、纯智舱三种用途，舱驾一体方案 DDR 用量减少 30%、单车成本节省约 500 美元，独立智驾方案 DDR 用量减少 25%、单车成本节省约 200 美元。同时发布面向 L4 级自动驾驶的超级计算平台征程 7P、下一代基座模型 HSD，以及面向具身智能的开源模型框架 HoloWorld。</p>
+<p><strong>规模数据</strong>：地平线车规芯片累计出货突破 1700 万套，覆盖超 40 个汽车品牌、近 500 款车型，赋能超 1000 万车主；HSD 携手大众、长城把城区辅助驾驶带入 10 万元级市场，HSD Together 合作车型已开启交付；机器人侧地瓜机器人芯片累计出货突破 1000 万。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-19 10:09:00 北京时间</small></p>
+<p>12 月 18 日地平线 2026 技术生态大会在深圳举行，余凯在主旨演讲中发布面向智能汽车与具身智能的一批技术与产业进展。</p>
+<p><strong>产品与量产</strong>：星空 6P 首发量产搭载奇瑞风云 T9L，后续将落地中国与德国豪华品牌旗舰车型及国内主流新能源车型；单芯片可满足舱驾一体、纯智驾、纯智舱三种用途，舱驾一体方案 DDR 用量减少 30%、单车成本节省约 500 美元，独立智驾方案 DDR 用量减少 25%、单车成本节省约 200 美元。同时发布面向 L4 级自动驾驶的超级计算平台征程 7P、下一代基座模型 HSD，以及面向具身智能的开源模型框架 HoloWorld。</p>
+<p><strong>规模数据</strong>：地平线车规芯片累计出货突破 1700 万套，覆盖超 40 个汽车品牌、近 500 款车型，赋能超 1000 万车主；HSD 携手大众、长城把城区辅助驾驶带入 10 万元级市场，HSD Together 合作车型已开启交付；机器人侧地瓜机器人芯片累计出货突破 1000 万。</p>
+<p><small>依据订阅源摘录 · <a href="https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-18：后量子免费 CA、AI 基准审计与开源版 Skydive</title><link>https://hacker-podcast.agi.li/episode/2026-12-18</link><guid isPermaLink="false">2faaef181c55261623895ba31fc46dba003259fb315010c517cb92569b3ea751</guid><pubDate>Sat, 19 Dec 2026 00:29:33 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-19 08:29:33 北京时间</small></p>
+<p>本期围绕四块展开；Anna's Archive 下线与 Project Panama 的版权争论已在此前批次覆盖，本条不重复。</p>
+<p><strong>Magnolia：欧洲运营的免费后量子 CA</strong>：Geomys 于 12 月 17 日宣布建设公共后量子证书颁发机构 Magnolia，通过 ACME 向全球提供免单独注册的默克尔树证书（MTC），永久免费。它要解决的是后量子证书的体积问题：带证书透明度日志的传统 ML-DSA-44 证书链约 13.3 kB，等效 MTC 可小到 2,300 字节。面向 ACME 客户端与 TLS 栈开发者的实验服务已上线，证书可在 Google Chrome Canary 试用；团队与 Crypto4A 合作，使用其硬件安全模块与后量子证明能力，并计划开发感知透明度日志的有状态签名机制。官方未承诺正式可用日期，表示按天与周推进、先快速上线再加强技术保证。团队成员包括 MTC 规范合著者兼 Go 密码标准库维护者 Filippo Valsorda、ACME 协议合著者与 Rustls 维护者 Daniel McCarney 等。</p>
+<p><strong>AI 基准审计</strong>：Hamel Husain 与 Antaripa Saha 于 12 月 17 日发表《Lies, Damned Lies, and AI Benchmarks》，指出公共基准的问题不只是分数有噪声，还包括评分器拒绝正确答案、隐藏测试覆盖智能体写下的文件、答案键本身有误、智能体可以上网查答案、超时与方差被汇总分数抹平。文中引用的 Epoch AI 审查快照为 19 个基准中 12 个判为 Flawed、7 个通过核验（截至 11 月 27 日），另引 OpenAI 对 138 个常失败任务的审计，称至少 59.4% 的测试拒绝了本应有效的修复。作者的落点是不用第三方榜单分数做采购决定，先花一小时读几条执行轨迹，并围绕自己的任务建产品评测。</p>
+<p><strong>开源版 Skydive 替代</strong>：Dive Makeup v0.5.1 以 100% Go 实现「实时屏幕标注 + 语音操作桌面」，界面跑在自研 MyGo 原生 GPU 框架上、不打包 Electron 或 WebView，常驻内存约 30 MB，Apache-2.0 开源；默认 M1 只读模式，安全矩阵 S01–S32 中 window_close 是不可绕过的硬底线，写入需经独立审批进程并要求滚动到页面底部后 350 ms 武装的鼠标点击确认；整体为七个二进制的多进程隔离，IPC 用 HMAC-SHA256 校验，OpenAI /v1/responses 链路强制 store: false。社区争论集中在「桌面应用是否应直接提供 API/MCP/无障碍接口」与「视觉兜底是否值得逐帧看屏幕」。</p>
+<p><strong>其他</strong>：本期还讨论了用 5 美元 ESP32-S3 在无调制解调器芯片、无 SIM 卡条件下实现 LTE（NoModem），以及 xkcd 第 3338 期《Internet Friends》引出的在线社区三十年变迁讨论。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-18">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-19 08:29:33 北京时间</small></p>
+<p>本期围绕四块展开；Anna's Archive 下线与 Project Panama 的版权争论已在此前批次覆盖，本条不重复。</p>
+<p><strong>Magnolia：欧洲运营的免费后量子 CA</strong>：Geomys 于 12 月 17 日宣布建设公共后量子证书颁发机构 Magnolia，通过 ACME 向全球提供免单独注册的默克尔树证书（MTC），永久免费。它要解决的是后量子证书的体积问题：带证书透明度日志的传统 ML-DSA-44 证书链约 13.3 kB，等效 MTC 可小到 2,300 字节。面向 ACME 客户端与 TLS 栈开发者的实验服务已上线，证书可在 Google Chrome Canary 试用；团队与 Crypto4A 合作，使用其硬件安全模块与后量子证明能力，并计划开发感知透明度日志的有状态签名机制。官方未承诺正式可用日期，表示按天与周推进、先快速上线再加强技术保证。团队成员包括 MTC 规范合著者兼 Go 密码标准库维护者 Filippo Valsorda、ACME 协议合著者与 Rustls 维护者 Daniel McCarney 等。</p>
+<p><strong>AI 基准审计</strong>：Hamel Husain 与 Antaripa Saha 于 12 月 17 日发表《Lies, Damned Lies, and AI Benchmarks》，指出公共基准的问题不只是分数有噪声，还包括评分器拒绝正确答案、隐藏测试覆盖智能体写下的文件、答案键本身有误、智能体可以上网查答案、超时与方差被汇总分数抹平。文中引用的 Epoch AI 审查快照为 19 个基准中 12 个判为 Flawed、7 个通过核验（截至 11 月 27 日），另引 OpenAI 对 138 个常失败任务的审计，称至少 59.4% 的测试拒绝了本应有效的修复。作者的落点是不用第三方榜单分数做采购决定，先花一小时读几条执行轨迹，并围绕自己的任务建产品评测。</p>
+<p><strong>开源版 Skydive 替代</strong>：Dive Makeup v0.5.1 以 100% Go 实现「实时屏幕标注 + 语音操作桌面」，界面跑在自研 MyGo 原生 GPU 框架上、不打包 Electron 或 WebView，常驻内存约 30 MB，Apache-2.0 开源；默认 M1 只读模式，安全矩阵 S01–S32 中 window_close 是不可绕过的硬底线，写入需经独立审批进程并要求滚动到页面底部后 350 ms 武装的鼠标点击确认；整体为七个二进制的多进程隔离，IPC 用 HMAC-SHA256 校验，OpenAI /v1/responses 链路强制 store: false。社区争论集中在「桌面应用是否应直接提供 API/MCP/无障碍接口」与「视觉兜底是否值得逐帧看屏幕」。</p>
+<p><strong>其他</strong>：本期还讨论了用 5 美元 ESP32-S3 在无调制解调器芯片、无 SIM 卡条件下实现 LTE（NoModem），以及 xkcd 第 3338 期《Internet Friends》引出的在线社区三十年变迁讨论。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-18">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（5 条）</title><guid isPermaLink="false">unselected-0e3be98e796d60d64338f18a7f4c441481a9f29bc94981a45c0cd0429dd2336b</guid><pubDate>Sat, 19 Dec 2026 05:44:48 GMT</pubDate><description><![CDATA[<p><strong>【技术产品】完美邮箱宣布将于 2027 年 1 月 18 日停止全部产品与服务</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 13:44:48 北京时间 · <a href="https://t.me/zaihuapd/45879">原文</a></small></p>
+<p><strong>【制度与治理】英伟达董事会致信美国国会称，黄仁勋复职是因为没有明显的接任人选</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 13:34:55 北京时间 · <a href="https://t.me/zaihuapd/45878">原文</a></small></p>
+<p><strong>【人工智能】PixelPrism：高分辨率像素扩散快 7.3 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 13:13:22 北京时间 · <a href="https://monk.party/news/?id=1caddd2ab415">原文</a></small></p>
+<p><strong>【软件工程】独立开发上架：软著、Google Play 与苹果流程对比</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 13:13:22 北京时间 · <a href="https://monk.party/news/?id=8541db1bcbeb">原文</a></small></p>
+<p><strong>【技术产品】苹果将 iPhone 6s Plus 和 iPhone XS Max 列入过时产品名单</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 13:03:55 北京时间 · <a href="https://t.me/zaihuapd/45877">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【技术产品】完美邮箱宣布将于 2027 年 1 月 18 日停止全部产品与服务</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 13:44:48 北京时间 · <a href="https://t.me/zaihuapd/45879">原文</a></small></p>
+<p><strong>【制度与治理】英伟达董事会致信美国国会称，黄仁勋复职是因为没有明显的接任人选</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 13:34:55 北京时间 · <a href="https://t.me/zaihuapd/45878">原文</a></small></p>
+<p><strong>【人工智能】PixelPrism：高分辨率像素扩散快 7.3 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 13:13:22 北京时间 · <a href="https://monk.party/news/?id=1caddd2ab415">原文</a></small></p>
+<p><strong>【软件工程】独立开发上架：软著、Google Play 与苹果流程对比</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 13:13:22 北京时间 · <a href="https://monk.party/news/?id=8541db1bcbeb">原文</a></small></p>
+<p><strong>【技术产品】苹果将 iPhone 6s Plus 和 iPhone XS Max 列入过时产品名单</strong><br />
+<small>在花🎗️科技圈 · 2026-12-19 13:03:55 北京时间 · <a href="https://t.me/zaihuapd/45877">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
