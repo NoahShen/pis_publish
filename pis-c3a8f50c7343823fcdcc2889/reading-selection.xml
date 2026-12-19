@@ -13862,5 +13862,60 @@
 <small>少数派 · 2026-12-19 15:45:30 北京时间 · <a href="https://sspai.com/post/119975">原文</a></small></p>
 <p><strong>【大模型】ChatGPT 明早重置，预祝各位圣诞快乐</strong><br />
 <small>在花🎗️科技圈 · 2026-12-19 14:32:18 北京时间 · <a href="https://t.me/zaihuapd/45881">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【技术产品】微软调整 Windows 驱动认证：2027 年下半年起生产驱动须经 WHCP 签名</title><link>https://techcommunity.microsoft.com/blog/hardware-dev-center/driver-certification-requirements-are-changing-attestation-signing-for-testing-w/4583417</link><guid isPermaLink="false">23b6d5f1dc843c67683d9fb32d17720637e7dea30fdc2a3f82fd009120b10651</guid><pubDate>Sat, 19 Dec 2026 13:16:42 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 21:16:42 北京时间</small></p>
+<p>微软 12 月 18 日在硬件开发中心社区博客宣布调整 Windows 驱动签名要求：自 2027 年下半年起，随零售 Windows 设备交付给客户的正式驱动（production drivers）必须通过硬件实验室套件（HLK）测试，并由 Windows 硬件兼容性计划（WHCP）签名；attestation 签名退回为仅供测试与预发布验证使用。官方说明 attestation 签名原本就是为测试与快速验证设计的快速通道，后来使用范围被明显扩大。</p>
+<p><strong>非即插即用软件驱动的时间表</strong>：微软计划在 2028 年上半年前弃用 attestation 签名用于非即插即用（non-PnP）软件驱动，例如防病毒与安全驱动、文件系统与存储 mini-filter、系统工具驱动；新合作伙伴自 2027 年下半年开始过渡，存量合作伙伴须在 2028 年上半年完成迁移。2027 年下半年起，新合作伙伴默认不再启用 attestation 签名，attestation 签名的驱动按非生产代码处理，大规模测试需借助 Windows Insider Program 等微软认可的渠道。</p>
+<p><strong>边界</strong>：变更只针对新的签名提交，不吊销已签名、已安装的驱动；零售端 Windows 客户端如何强制执行，微软称尚未最终确定。官方也说明这篇博客面向通过硬件开发中心签名的合作伙伴（OEM、IHV、ISV）。</p>
+<p><small>依据订阅源摘录，另核对微软硬件开发中心官方博客 · <a href="https://techcommunity.microsoft.com/blog/hardware-dev-center/driver-certification-requirements-are-changing-attestation-signing-for-testing-w/4583417">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 21:16:42 北京时间</small></p>
+<p>微软 12 月 18 日在硬件开发中心社区博客宣布调整 Windows 驱动签名要求：自 2027 年下半年起，随零售 Windows 设备交付给客户的正式驱动（production drivers）必须通过硬件实验室套件（HLK）测试，并由 Windows 硬件兼容性计划（WHCP）签名；attestation 签名退回为仅供测试与预发布验证使用。官方说明 attestation 签名原本就是为测试与快速验证设计的快速通道，后来使用范围被明显扩大。</p>
+<p><strong>非即插即用软件驱动的时间表</strong>：微软计划在 2028 年上半年前弃用 attestation 签名用于非即插即用（non-PnP）软件驱动，例如防病毒与安全驱动、文件系统与存储 mini-filter、系统工具驱动；新合作伙伴自 2027 年下半年开始过渡，存量合作伙伴须在 2028 年上半年完成迁移。2027 年下半年起，新合作伙伴默认不再启用 attestation 签名，attestation 签名的驱动按非生产代码处理，大规模测试需借助 Windows Insider Program 等微软认可的渠道。</p>
+<p><strong>边界</strong>：变更只针对新的签名提交，不吊销已签名、已安装的驱动；零售端 Windows 客户端如何强制执行，微软称尚未最终确定。官方也说明这篇博客面向通过硬件开发中心签名的合作伙伴（OEM、IHV、ISV）。</p>
+<p><small>依据订阅源摘录，另核对微软硬件开发中心官方博客 · <a href="https://techcommunity.microsoft.com/blog/hardware-dev-center/driver-certification-requirements-are-changing-attestation-signing-for-testing-w/4583417">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【为也行】🖼 🤪😇</title><link>https://t.me/weiyexing/3988</link><guid isPermaLink="false">08e6bb0b49cd1f2009002e8bc9cdeb1e75eb0eca69e0b0c51fb8242f19d8574e</guid><pubDate>Sat, 19 Dec 2026 11:58:13 GMT</pubDate><description><![CDATA[<p><small>为也行 · 2026-12-19 19:58:13 北京时间</small></p>
+<p>该频道 12 月 19 日 19:58 发布一条只含表情符号的消息，订阅源未提供任何文字说明。</p>
+<p>已核对 Telegram 公开页确认这条消息（消息编号 3988）只有一个表情、没有配文，因此本条按「仅取得标题」如实列出并保留原文入口，供回看时在阅读器里直接打开原帖。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/weiyexing/3988">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>为也行 · 2026-12-19 19:58:13 北京时间</small></p>
+<p>该频道 12 月 19 日 19:58 发布一条只含表情符号的消息，订阅源未提供任何文字说明。</p>
+<p>已核对 Telegram 公开页确认这条消息（消息编号 3988）只有一个表情、没有配文，因此本条按「仅取得标题」如实列出并保留原文入口，供回看时在阅读器里直接打开原帖。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/weiyexing/3988">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【家庭与生活】复旦大学团队研制可吞服“面条电池”，5 厘米一条储能 11 毫瓦时</title><link>https://www.science.org/doi/10.1126/science.aec8672</link><guid isPermaLink="false">e24da204036c0a0132a4c58799f305019ba5b1ed634060b0ba6580e37087059b</guid><pubDate>Sat, 19 Dec 2026 11:44:57 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 19:44:57 北京时间</small></p>
+<p>复旦大学彭慧胜、孙雪梅团队提出「以吃供电」的体内供电策略，成果以《Eating battery noodles for in-body power》为题于 12 月 17 日发表在《Science》。这是一种可吞服的柔性锌—金「电池面条」（B-noodle）：锌与金条面对面叠放，外覆明胶与海藻酸盐混合物，用患者胃液作电解质，靠磁性触点与植入设备连接，供电耗尽后自动脱离并随消化道排出。</p>
+<p><strong>关键数据</strong>：直径 1 毫米、长 5 厘米的单根面条每天可输出超过 11 毫瓦时电量，最高可达主要临床植入式电子器件能量需求的 18 倍；按此推算患者每月吞服两次即可。实际在体内只能维持约 24 小时，因此需要按周期吞服，而不是一次吞下长期供电。</p>
+<p><strong>边界</strong>：目前只在啮齿动物与猪身上测试，尚未进入人体临床；小鼠每日服用缩小版面条连续 30 天未见肠、肝、肾损伤与明显菌群变化，但最长试验仅 30 天，而植入设备需工作数年至数十年，设备在肠道内位移、磨损黏膜或影响消化等风险尚未解决；每日一根面条带来的锌摄入量已接近人体安全摄入上限，个体差异需另行研究。</p>
+<p><small>依据订阅源摘录，另核对 Ars Technica 报道与 Science 论文摘要 · <a href="https://www.science.org/doi/10.1126/science.aec8672">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 19:44:57 北京时间</small></p>
+<p>复旦大学彭慧胜、孙雪梅团队提出「以吃供电」的体内供电策略，成果以《Eating battery noodles for in-body power》为题于 12 月 17 日发表在《Science》。这是一种可吞服的柔性锌—金「电池面条」（B-noodle）：锌与金条面对面叠放，外覆明胶与海藻酸盐混合物，用患者胃液作电解质，靠磁性触点与植入设备连接，供电耗尽后自动脱离并随消化道排出。</p>
+<p><strong>关键数据</strong>：直径 1 毫米、长 5 厘米的单根面条每天可输出超过 11 毫瓦时电量，最高可达主要临床植入式电子器件能量需求的 18 倍；按此推算患者每月吞服两次即可。实际在体内只能维持约 24 小时，因此需要按周期吞服，而不是一次吞下长期供电。</p>
+<p><strong>边界</strong>：目前只在啮齿动物与猪身上测试，尚未进入人体临床；小鼠每日服用缩小版面条连续 30 天未见肠、肝、肾损伤与明显菌群变化，但最长试验仅 30 天，而植入设备需工作数年至数十年，设备在肠道内位移、磨损黏膜或影响消化等风险尚未解决；每日一根面条带来的锌摄入量已接近人体安全摄入上限，个体差异需另行研究。</p>
+<p><small>依据订阅源摘录，另核对 Ars Technica 报道与 Science 论文摘要 · <a href="https://www.science.org/doi/10.1126/science.aec8672">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】博客园给 GEO 黑产发文 170 万篇用于污染 AI 搜索 被监管机构罚款 100 万元</title><link>https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0364971.shtml</link><guid isPermaLink="false">fb92b379bc014094e459e3ccf13ddecd996918057e9efc9790b45648126263a7</guid><pubDate>Sat, 19 Dec 2026 10:32:29 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 18:32:29 北京时间</small></p>
+<p>杭州市西湖区市场监督管理局 11 月 12 日对博客园运营主体杭州语源科技有限公司作出行政处罚（处罚文书号 杭西市监处罚〔2026〕502 号），合计罚款 100 万元。认定的事实是：博客园自 2025 年 10 月新增企业付费发帖业务，一年零一个月内发布营销软文 170 多万篇，违法业务收入 500 余万元，服务付费企业客户一千余家；处罚书称平台仅设置阿里云敏感词过滤、无实质真实性审核，不限制 AI 文稿与批量脚本发布，审核体系严重缺位。</p>
+<p><strong>两项违法分别处罚</strong>：一是批量投放虚假与违规软文，污染 AI 语料库、干扰大模型抓取与归纳输出、误导消费者选择；二是明知对方在做虚假宣传与数据投毒，仍提供发布渠道与平台支持，两项各罚 50 万元。</p>
+<p><strong>处置要求与量级</strong>：责令立即停止全部付费发帖违法经营行为、全面清理平台违规营销软文、整改内容审核管理制度。按处罚书折算，日均发布约 4000 多篇，每篇收入不足 3 元。</p>
+<p><strong>口径说明</strong>：处罚作出于 11 月 12 日，本轮是该处罚决定的公开报道，不是当日发生的处罚。</p>
+<p><small>依据订阅源摘录，另核对 TechWeb 报道与处罚文书要点 · <a href="https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0364971.shtml">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 18:32:29 北京时间</small></p>
+<p>杭州市西湖区市场监督管理局 11 月 12 日对博客园运营主体杭州语源科技有限公司作出行政处罚（处罚文书号 杭西市监处罚〔2026〕502 号），合计罚款 100 万元。认定的事实是：博客园自 2025 年 10 月新增企业付费发帖业务，一年零一个月内发布营销软文 170 多万篇，违法业务收入 500 余万元，服务付费企业客户一千余家；处罚书称平台仅设置阿里云敏感词过滤、无实质真实性审核，不限制 AI 文稿与批量脚本发布，审核体系严重缺位。</p>
+<p><strong>两项违法分别处罚</strong>：一是批量投放虚假与违规软文，污染 AI 语料库、干扰大模型抓取与归纳输出、误导消费者选择；二是明知对方在做虚假宣传与数据投毒，仍提供发布渠道与平台支持，两项各罚 50 万元。</p>
+<p><strong>处置要求与量级</strong>：责令立即停止全部付费发帖违法经营行为、全面清理平台违规营销软文、整改内容审核管理制度。按处罚书折算，日均发布约 4000 多篇，每篇收入不足 3 元。</p>
+<p><strong>口径说明</strong>：处罚作出于 11 月 12 日，本轮是该处罚决定的公开报道，不是当日发生的处罚。</p>
+<p><small>依据订阅源摘录，另核对 TechWeb 报道与处罚文书要点 · <a href="https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0364971.shtml">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】🖼</title><link>https://t.me/lover_links/10076</link><guid isPermaLink="false">bd8e323d07a9e41f7ac7c2d9c03ceaa64ea2ccf8499ff659125913543462c17c</guid><pubDate>Sat, 19 Dec 2026 10:31:10 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-19 18:31:10 北京时间</small></p>
+<p>该频道 12 月 19 日 18:31 发布一条纯图片消息，订阅源只返回标题「🖼」，没有文字说明。</p>
+<p>已核对 Telegram 公开页确认这条消息（消息编号 10076）只有图片、没有配文，本条按「仅取得标题」照常列出并保留原文入口。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10076">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-19 18:31:10 北京时间</small></p>
+<p>该频道 12 月 19 日 18:31 发布一条纯图片消息，订阅源只返回标题「🖼」，没有文字说明。</p>
+<p>已核对 Telegram 公开页确认这条消息（消息编号 10076）只有图片、没有配文，本条按「仅取得标题」照常列出并保留原文入口。</p>
+<p><small>依据订阅源摘录（仅取得标题） · <a href="https://t.me/lover_links/10076">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】金融监管总局出台银行保险机构金融消费投诉处理办法，简单投诉须 10 个工作日内解决</title><link>https://www.nfra.gov.cn/nfra/#/cn/itemDetail/915/1283339/0</link><guid isPermaLink="false">b1546e02c1a586dd6f0b5fee5fcbbfa60f0c5ddeec9d1fcc31a1f802e93e79f7</guid><pubDate>Sat, 19 Dec 2026 10:20:56 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 18:20:56 北京时间</small></p>
+<p>国家金融监督管理总局 12 月 18 日修订发布《银行保险机构金融消费投诉处理管理办法》（2026 年第 6 号令，12 月 16 日公布，自 2027 年 4 月 1 日起施行），共六章 53 条，同时废止现行《银行业保险业消费投诉处理管理办法》。</p>
+<p><strong>时限与核查</strong>：事实清楚、争议情况简单的消费投诉，应当自收到投诉之日起 10 个工作日内答复投诉人；情况复杂的，经本机构投诉处理工作分管负责人批准可以延长至 30 日；情况特别复杂或有其他特殊原因的，经上级机构或总行、总公司高级管理人员审批并告知投诉人，可以再延长 30 日。消费者对处理结果不满意，可在 30 天内向上一级机构申请核查，最高可至总行、总公司。</p>
+<p><strong>其他要点</strong>：增设消费纠纷多元化解专章；明确不得简单以消费投诉数量作为考核指标；新增适老助残便利化服务等规定；对滋事扰序、缠访闹访、捏造事实或提供虚假材料的，可提请公安机关依法处置。同帖前半段还转述了市场监管总局自 2026 年 4 月 15 日施行的投诉举报处理办法修订，属更早消息，本条不重复。</p>
+<p><small>依据订阅源摘录，另核对国家金融监督管理总局官网公告 · <a href="https://www.nfra.gov.cn/nfra/#/cn/itemDetail/915/1283339/0">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-19 18:20:56 北京时间</small></p>
+<p>国家金融监督管理总局 12 月 18 日修订发布《银行保险机构金融消费投诉处理管理办法》（2026 年第 6 号令，12 月 16 日公布，自 2027 年 4 月 1 日起施行），共六章 53 条，同时废止现行《银行业保险业消费投诉处理管理办法》。</p>
+<p><strong>时限与核查</strong>：事实清楚、争议情况简单的消费投诉，应当自收到投诉之日起 10 个工作日内答复投诉人；情况复杂的，经本机构投诉处理工作分管负责人批准可以延长至 30 日；情况特别复杂或有其他特殊原因的，经上级机构或总行、总公司高级管理人员审批并告知投诉人，可以再延长 30 日。消费者对处理结果不满意，可在 30 天内向上一级机构申请核查，最高可至总行、总公司。</p>
+<p><strong>其他要点</strong>：增设消费纠纷多元化解专章；明确不得简单以消费投诉数量作为考核指标；新增适老助残便利化服务等规定；对滋事扰序、缠访闹访、捏造事实或提供虚假材料的，可提请公安机关依法处置。同帖前半段还转述了市场监管总局自 2026 年 4 月 15 日施行的投诉举报处理办法修订，属更早消息，本条不重复。</p>
+<p><small>依据订阅源摘录，另核对国家金融监督管理总局官网公告 · <a href="https://www.nfra.gov.cn/nfra/#/cn/itemDetail/915/1283339/0">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（1 条）</title><guid isPermaLink="false">unselected-9b1745eb15b09034cc5fd0e3d600d503a4933eb72123576bc2275214e46b4794</guid><pubDate>Sat, 19 Dec 2026 12:13:23 GMT</pubDate><description><![CDATA[<p><strong>【思想与认知】City Wiki 能让互联网重新变好玩吗</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 20:13:23 北京时间 · <a href="https://monk.party/news/?id=abcc08cba2d1">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【思想与认知】City Wiki 能让互联网重新变好玩吗</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-19 20:13:23 北京时间 · <a href="https://monk.party/news/?id=abcc08cba2d1">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
