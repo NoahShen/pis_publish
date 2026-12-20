@@ -14086,5 +14086,92 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-20 07:12:38 北京时间 · <a href="https://monk.party/news/?id=7bbd39d1de25">原文</a></small></p>
 <p><strong>【人工智能】用 AI 写代码的人和只聊过 AI 的人，看法完全分裂</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-20 06:13:19 北京时间 · <a href="https://monk.party/news/?id=4f6bc478807e">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】搞了个 Muse 邀请码互助池，已有 15000+ 号池</title><link>https://t.me/lover_links/10079</link><guid isPermaLink="false">2b9bc5f8fd1308ee6d37f5c2ff84b23e3fa89abdff675ae55823e737083c9726</guid><pubDate>Sun, 20 Dec 2026 05:55:13 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-20 13:55:13 北京时间</small></p>
+<p>作者把 Muse 邀请码做成互助池：把用不完的邀请码分享进池子，别人领取时你获得 10 亿 Token，新用户注册也能拿到 10 亿 Token。池子地址 muse.monk.party，每次把「被领得最少」的那个码给你，点一下复制；分享进来的码可以试，失效的会自动减少派发。</p>
+<p>这是 12 月 17 日那条邀请分享帖的延续，池子规模已到 15000 多个号；页面另附中英双语的 Muse 注册教程。</p>
+<p><small>依据订阅源正文 · <a href="https://t.me/lover_links/10079">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-20 13:55:13 北京时间</small></p>
+<p>作者把 Muse 邀请码做成互助池：把用不完的邀请码分享进池子，别人领取时你获得 10 亿 Token，新用户注册也能拿到 10 亿 Token。池子地址 muse.monk.party，每次把「被领得最少」的那个码给你，点一下复制；分享进来的码可以试，失效的会自动减少派发。</p>
+<p>这是 12 月 17 日那条邀请分享帖的延续，池子规模已到 15000 多个号；页面另附中英双语的 Muse 注册教程。</p>
+<p><small>依据订阅源正文 · <a href="https://t.me/lover_links/10079">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【宏观与社会】「大家都在用清华、中科大源」：重庆邮电大学开源镜像站面临停摆</title><link>https://www.appinn.com/cqupt-mirror-shutdown-crisis/</link><guid isPermaLink="false">d1ebc3c4d4c216748e0e04423f67d6e81425771334a759bb40e6f04cf34816d1</guid><pubDate>Sun, 20 Dec 2026 04:52:52 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-20 12:52:52 北京时间</small></p>
+<p>重庆邮电大学开源软件镜像站发布求助公告：学校相关部门质疑镜像站的实际价值（「大家都在用清华、中科大源，没听说过用重邮源的」），出口带宽已被限制到 100Mbps；若短期内拿不出有说服力的材料，镜像站可能彻底停摆。维护团队正在征集校内外的真实使用记录、项目与文档中的引用记录等材料。</p>
+<p><strong>100Mbps 意味着什么</strong>：理论上整站出口下载速度只有 12.5MB/s，100 人同时下载时人均约 125KB/s。</p>
+<p><strong>为什么需要高校镜像站</strong>：开源软件可以自由分发，但存储、服务器和带宽都有成本，分布各地的镜像站共同分担这些成本，让用户就近下载，也在单个站点故障时提供冗余。文章提到 2026 年 8 月清华大学 TUNA 镜像站因存储与负载压力移除了 Anaconda、OpenWrt、GitLab EE、Flutter 四个镜像，说明需求集中在少数站点同样撑不住。</p>
+<p>镜像站地址 mirrors.cqupt.edu.cn，反馈入口为公告中的腾讯文档表单。</p>
+<p><small>依据订阅源正文，另核对重邮镜像站公告 · <a href="https://www.appinn.com/cqupt-mirror-shutdown-crisis/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-20 12:52:52 北京时间</small></p>
+<p>重庆邮电大学开源软件镜像站发布求助公告：学校相关部门质疑镜像站的实际价值（「大家都在用清华、中科大源，没听说过用重邮源的」），出口带宽已被限制到 100Mbps；若短期内拿不出有说服力的材料，镜像站可能彻底停摆。维护团队正在征集校内外的真实使用记录、项目与文档中的引用记录等材料。</p>
+<p><strong>100Mbps 意味着什么</strong>：理论上整站出口下载速度只有 12.5MB/s，100 人同时下载时人均约 125KB/s。</p>
+<p><strong>为什么需要高校镜像站</strong>：开源软件可以自由分发，但存储、服务器和带宽都有成本，分布各地的镜像站共同分担这些成本，让用户就近下载，也在单个站点故障时提供冗余。文章提到 2026 年 8 月清华大学 TUNA 镜像站因存储与负载压力移除了 Anaconda、OpenWrt、GitLab EE、Flutter 四个镜像，说明需求集中在少数站点同样撑不住。</p>
+<p>镜像站地址 mirrors.cqupt.edu.cn，反馈入口为公告中的腾讯文档表单。</p>
+<p><small>依据订阅源正文，另核对重邮镜像站公告 · <a href="https://www.appinn.com/cqupt-mirror-shutdown-crisis/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开源软件】Bun 1.5 把 TypeScript 编译成机器码，并内置类型检查、lint 与格式化</title><link>https://bun.com/blog/bun-v1.5</link><guid isPermaLink="false">03132a5e7d5297f6c6be5f1d8e54df915709faf2f0a4251ffa52c82a33de7ed4</guid><pubDate>Sun, 20 Dec 2026 04:48:05 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-20 12:48:05 北京时间</small></p>
+<p>Bun 1.5 于 12 月 18 日发布（团队已隶属 Anthropic）。核心变化是 <code>bun compile</code>：把现有 TypeScript/JavaScript 连同 npm 依赖做前向编译（AOT），产出原生可执行文件，不必再用 Go 或 Rust 重写。</p>
+<p><strong>官方数据</strong>：Express 服务启动从 Bun JIT 的 78ms 降到 22ms（Node.js 26 为 112ms），峰值内存从 88MiB 降到 53MiB；Claude Code 在 v2.1.339 切换到 AOT 后，内存与 CPU 各降约 40%，启动快 20%，二进制小 22%。代价是预热后吞吐比 JIT 慢约 11%，官方称 10% 以内的差异在这台机器上属噪声。</p>
+<p><strong>其他变化</strong>：内置类型检查（bun check）、linter（bun lint）、格式化（bun fmt）；bun test 可直接跑 Vitest 测试；Bun.serve() 支持 HTTP/2 并默认按生产模式运行；bun build --dts 生成 .d.ts，--library 产出可发布包；新内存分配器用 Rust 编写，16 个负载上平均省时 4%、峰值内存省 4%；本轮关闭 1300 多个 issue。破坏性变更包括 Bun.serve() 与 bun build 默认生产模式、bun test 的异步断言需要 await。</p>
+<p><small>依据订阅源摘录，另核对 Bun 官方博客 · <a href="https://bun.com/blog/bun-v1.5">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-20 12:48:05 北京时间</small></p>
+<p>Bun 1.5 于 12 月 18 日发布（团队已隶属 Anthropic）。核心变化是 <code>bun compile</code>：把现有 TypeScript/JavaScript 连同 npm 依赖做前向编译（AOT），产出原生可执行文件，不必再用 Go 或 Rust 重写。</p>
+<p><strong>官方数据</strong>：Express 服务启动从 Bun JIT 的 78ms 降到 22ms（Node.js 26 为 112ms），峰值内存从 88MiB 降到 53MiB；Claude Code 在 v2.1.339 切换到 AOT 后，内存与 CPU 各降约 40%，启动快 20%，二进制小 22%。代价是预热后吞吐比 JIT 慢约 11%，官方称 10% 以内的差异在这台机器上属噪声。</p>
+<p><strong>其他变化</strong>：内置类型检查（bun check）、linter（bun lint）、格式化（bun fmt）；bun test 可直接跑 Vitest 测试；Bun.serve() 支持 HTTP/2 并默认按生产模式运行；bun build --dts 生成 .d.ts，--library 产出可发布包；新内存分配器用 Rust 编写，16 个负载上平均省时 4%、峰值内存省 4%；本轮关闭 1300 多个 issue。破坏性变更包括 Bun.serve() 与 bun build 默认生产模式、bun test 的异步断言需要 await。</p>
+<p><small>依据订阅源摘录，另核对 Bun 官方博客 · <a href="https://bun.com/blog/bun-v1.5">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】苹果招聘 Siri 智能体建模工程师，目标是在设备本地运行的任务型大模型</title><link>https://t.me/zaihuapd/45894</link><guid isPermaLink="false">a3d7b4fc45aa0f07366714cdbd569d5a8a8b48e04cb0e3a150f6fd13c73127bc</guid><pubDate>Sun, 20 Dec 2026 04:23:34 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 12:23:34 北京时间</small></p>
+<p>苹果库比蒂诺 Siri 团队本周发布招聘：机器学习研究工程师（Siri 智能体建模），负责训练能执行任务的大语言模型，并优化速度与效率使其能在设备本地运行。招聘信息没有披露发布时间与功能规划。</p>
+<p><strong>前情</strong>：彭博记者 Mark Gurman 在 Power On 中称，Siri 已在 iOS 27 实现个性化，但仍缺少主动代为操作的能力，苹果可能最早 2027 年让 Siri 朝智能体方向转变。为配合这一方向，iOS 28 首个开发周期把常规的四周编码加四周整合，改为六周编码探索加两周收敛。</p>
+<p><strong>边界</strong>：招聘信息与 Gurman 的报道都属转述，苹果未公布智能体 Siri 的发布时间表；「设备端运行」是岗位描述中的优化目标，不代表已确定的技术方案。</p>
+<p><small>依据订阅源摘录（转述彭博社 Gurman 报道与 9To5Mac） · <a href="https://t.me/zaihuapd/45894">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 12:23:34 北京时间</small></p>
+<p>苹果库比蒂诺 Siri 团队本周发布招聘：机器学习研究工程师（Siri 智能体建模），负责训练能执行任务的大语言模型，并优化速度与效率使其能在设备本地运行。招聘信息没有披露发布时间与功能规划。</p>
+<p><strong>前情</strong>：彭博记者 Mark Gurman 在 Power On 中称，Siri 已在 iOS 27 实现个性化，但仍缺少主动代为操作的能力，苹果可能最早 2027 年让 Siri 朝智能体方向转变。为配合这一方向，iOS 28 首个开发周期把常规的四周编码加四周整合，改为六周编码探索加两周收敛。</p>
+<p><strong>边界</strong>：招聘信息与 Gurman 的报道都属转述，苹果未公布智能体 Siri 的发布时间表；「设备端运行」是岗位描述中的优化目标，不代表已确定的技术方案。</p>
+<p><small>依据订阅源摘录（转述彭博社 Gurman 报道与 9To5Mac） · <a href="https://t.me/zaihuapd/45894">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】AMD Venice SoC 解析：单路内存读取约 1.42 TB/s，为 Turin 的 2.5 倍</title><link>https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</link><guid isPermaLink="false">7317a514afc13393d01ad664f68441ccf2ec495598ec856a30081b448e170d14</guid><pubDate>Sun, 20 Dec 2026 04:13:17 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 12:13:17 北京时间</small></p>
+<p>Chips and Cheese 解析 AMD Venice（Zen 6 服务器）SoC：引入两颗 IO die 和更多 CCD 链路，单路内存读取实测约 1.42 TB/s，为 Turin 的 2.5 倍。</p>
+<p><strong>对选型与性能代码的含义</strong>：按内存受限任务可选 9996，按一致性域可选 NPS1 或 NPS2，代价是约 17 纳秒延迟；CCD 链路数会先于内存容量成为瓶颈，实际带宽取决于链路数，而不是固定的核数与内存容量搭配。</p>
+<p>文章把重点放在这组数字对性能代码的指导上：先确认任务是否内存受限，再决定 NUMA 域划分。</p>
+<p><small>依据订阅源摘录，原文为 Chips and Cheese 的 Venice SoC 分析 · <a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 12:13:17 北京时间</small></p>
+<p>Chips and Cheese 解析 AMD Venice（Zen 6 服务器）SoC：引入两颗 IO die 和更多 CCD 链路，单路内存读取实测约 1.42 TB/s，为 Turin 的 2.5 倍。</p>
+<p><strong>对选型与性能代码的含义</strong>：按内存受限任务可选 9996，按一致性域可选 NPS1 或 NPS2，代价是约 17 纳秒延迟；CCD 链路数会先于内存容量成为瓶颈，实际带宽取决于链路数，而不是固定的核数与内存容量搭配。</p>
+<p>文章把重点放在这组数字对性能代码的指导上：先确认任务是否内存受限，再决定 NUMA 域划分。</p>
+<p><small>依据订阅源摘录，原文为 Chips and Cheese 的 Venice SoC 分析 · <a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-19：Anthropic 研究限制之争与 Wix 域名转移纠纷</title><link>https://hacker-podcast.agi.li/episode/2026-12-19</link><guid isPermaLink="false">5f30342981d4b45ed2e806704b9dc507a3414fe204b2e6c6537bac2eed1874c9</guid><pubDate>Sat, 19 Dec 2026 23:59:29 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-20 07:59:29 北京时间</small></p>
+<p>本期从 Anthropic 收紧公开模型的 LLM 研究能力讲起，延伸到许可证、科研工具与开放模型替代方案；GitLab 后量子 SSH 已在此前批次单列，本条不重复。</p>
+<p><strong>Anthropic 研究限制之争</strong>：争议起点是 Mark Kretschmann 在 X 上称 Anthropic 为「世界上最危险的科学自由威胁之一」——Anthropic 建立在 Transformer 等公开研究之上，却在新一代 Opus 上阻止预训练数据、分词器、架构、优化器与扩展方向的研究，同时承认内部研究模型不受限。该帖获 2.7 万多次点赞、4000 多次转发。支持一方认为生物武器、密码学等双用途风险需要限制；抱怨集中在安全分类器误伤：化学信息学爱好者做疟疾化合物分类被拦截、密码学研究者因条款取消订阅、本地测试被要求先删身份验证。</p>
+<p><strong>Wix 域名转移纠纷</strong>：HN 用户 0-day 把持有多年的 .com 域名转到 Wix，转移完成后 Wix 退款并封锁其唯一账户，要求通过不安全邮件提交身份证与银行卡照片，拒绝提供 EPP code。他引用 ICANN 转移政策 I.A.5：注册商应在持有人首次请求后 5 个日历日内提供 AuthInfo 并解除转移锁。社区建议向 ICANN 合规部门投诉、让原注册商走 Verisign 转移争议，并普遍建议把域名注册与 DNS、托管分开。</p>
+<p><strong>其余</strong>：Rattle 解析器验证、M5 Max 游戏性能。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-19">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-20 07:59:29 北京时间</small></p>
+<p>本期从 Anthropic 收紧公开模型的 LLM 研究能力讲起，延伸到许可证、科研工具与开放模型替代方案；GitLab 后量子 SSH 已在此前批次单列，本条不重复。</p>
+<p><strong>Anthropic 研究限制之争</strong>：争议起点是 Mark Kretschmann 在 X 上称 Anthropic 为「世界上最危险的科学自由威胁之一」——Anthropic 建立在 Transformer 等公开研究之上，却在新一代 Opus 上阻止预训练数据、分词器、架构、优化器与扩展方向的研究，同时承认内部研究模型不受限。该帖获 2.7 万多次点赞、4000 多次转发。支持一方认为生物武器、密码学等双用途风险需要限制；抱怨集中在安全分类器误伤：化学信息学爱好者做疟疾化合物分类被拦截、密码学研究者因条款取消订阅、本地测试被要求先删身份验证。</p>
+<p><strong>Wix 域名转移纠纷</strong>：HN 用户 0-day 把持有多年的 .com 域名转到 Wix，转移完成后 Wix 退款并封锁其唯一账户，要求通过不安全邮件提交身份证与银行卡照片，拒绝提供 EPP code。他引用 ICANN 转移政策 I.A.5：注册商应在持有人首次请求后 5 个日历日内提供 AuthInfo 并解除转移锁。社区建议向 ICANN 合规部门投诉、让原注册商走 Verisign 转移争议，并普遍建议把域名注册与 DNS、托管分开。</p>
+<p><strong>其余</strong>：Rattle 解析器验证、M5 Max 游戏性能。</p>
+<p><small>依据订阅源正文 · <a href="https://hacker-podcast.agi.li/episode/2026-12-19">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（8 条）</title><guid isPermaLink="false">unselected-a03fc5a9e653ed0ee8f80110b387b5ca39bbf5b5a148558d022d4a6d84780e0b</guid><pubDate>Sun, 20 Dec 2026 04:13:17 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】几何分解约束 LLM 潜能推理，难题 Pass@1 最多提升 35.5%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 12:13:17 北京时间 · <a href="https://monk.party/news/?id=f24ae34756dd">原文</a></small></p>
+<p><strong>【软件工程】ESP-DECT：用 5 美元 ESP32-S3 软无线电实现 DECT 基站</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 12:13:17 北京时间 · <a href="https://monk.party/news/?id=a9a8f0b66970">原文</a></small></p>
+<p><strong>【AI 产业】马斯克称 Grok 机器人限额遵循「收入持平或允许训练」原则</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 11:36:09 北京时间 · <a href="https://t.me/zaihuapd/45893">原文</a></small></p>
+<p><strong>【产业与科技发展】地平线余凯：2026 年交付超 500 万颗车规芯片，征程 6M 获超 100 款车型定点</strong><br />
+<small>雷锋网 · 2026-12-20 11:26:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html">原文</a></small></p>
+<p><strong>【开源软件】知语言（zhi）0.1.59 发布，进入 0.1 主线</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-20 09:51:15 北京时间 · <a href="https://www.oschina.net/news/504406">原文</a></small></p>
+<p><strong>【开源软件】Z-BlogPHP 官方 AI 开发技能公测，把文档与源码交给编码 agent</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-19 21:49:37 北京时间 · <a href="https://www.oschina.net/news/504405">原文</a></small></p>
+<p><strong>【开源软件】SonnetDB 5.3.0 发布，支持批写逐点回执与关系表分批迁移</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-19 13:50:58 北京时间 · <a href="https://www.oschina.net/news/504402">原文</a></small></p>
+<p><strong>【开源软件】wlnmp 261218 更新，PHP 8.2/8.3/8.4/8.5 升至安全版本</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 23:11:08 北京时间 · <a href="https://www.oschina.net/news/504398">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】几何分解约束 LLM 潜能推理，难题 Pass@1 最多提升 35.5%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 12:13:17 北京时间 · <a href="https://monk.party/news/?id=f24ae34756dd">原文</a></small></p>
+<p><strong>【软件工程】ESP-DECT：用 5 美元 ESP32-S3 软无线电实现 DECT 基站</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 12:13:17 北京时间 · <a href="https://monk.party/news/?id=a9a8f0b66970">原文</a></small></p>
+<p><strong>【AI 产业】马斯克称 Grok 机器人限额遵循「收入持平或允许训练」原则</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 11:36:09 北京时间 · <a href="https://t.me/zaihuapd/45893">原文</a></small></p>
+<p><strong>【产业与科技发展】地平线余凯：2026 年交付超 500 万颗车规芯片，征程 6M 获超 100 款车型定点</strong><br />
+<small>雷锋网 · 2026-12-20 11:26:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html">原文</a></small></p>
+<p><strong>【开源软件】知语言（zhi）0.1.59 发布，进入 0.1 主线</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-20 09:51:15 北京时间 · <a href="https://www.oschina.net/news/504406">原文</a></small></p>
+<p><strong>【开源软件】Z-BlogPHP 官方 AI 开发技能公测，把文档与源码交给编码 agent</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-19 21:49:37 北京时间 · <a href="https://www.oschina.net/news/504405">原文</a></small></p>
+<p><strong>【开源软件】SonnetDB 5.3.0 发布，支持批写逐点回执与关系表分批迁移</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-19 13:50:58 北京时间 · <a href="https://www.oschina.net/news/504402">原文</a></small></p>
+<p><strong>【开源软件】wlnmp 261218 更新，PHP 8.2/8.3/8.4/8.5 升至安全版本</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-18 23:11:08 北京时间 · <a href="https://www.oschina.net/news/504398">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
