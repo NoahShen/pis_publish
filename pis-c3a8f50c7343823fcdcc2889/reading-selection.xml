@@ -14397,5 +14397,95 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=218b595a5d7b">原文</a></small></p>
 <p><strong>【软件工程】Ruby 4.1 在 railsbench 上省下 18.4MB 内存</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=980d65e96ff4">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Gemini 异步通知接口泄露全站聊天标题，路径里的用户 ID 不等于鉴权</title><link>https://paul.koeck.dev/writeups/gemini-chat-titles</link><guid isPermaLink="false">a77188055c3837e7d265db67aab840432f0a2de1dff3522de96c3b11659d9fef</guid><pubDate>Sun, 20 Dec 2026 20:14:11 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-21 04:14:11 北京时间</small></p>
+<p>安全研究员 Paul Koeck 12 月 19 日公开复盘：Gemini 用于异步任务完成推送的服务 Punctual 把用户级通知的 owner 标成了 is_public，结果未登录的浏览器也能订阅到全站用户的聊天标题和 ID。</p>
+<p><strong>怎么发生的</strong>：Gemini 的长任务完成时，浏览器通过 Punctual 的 watch 订阅对象路径，路径里包含自己的用户 ID。他把这段路径里的账户过滤去掉后，watch 依然被接受，开始收到别人的聊天更新；完全登出、不带 cookie 和 OAuth token，结果一样。对照组是：请求私有对象返回 UNAUTHENTICATED；拼错 topic 或伪造用户 ID 会被接受但收不到内容；只有受影响的 Gemini feed 真的推送了标题。</p>
+<p><strong>泄漏的是什么</strong>：objectPath 的第三段就是 Gemini 根据提示生成的聊天标题原文，任务还标着 in_progress 时就已经出现，另外还有聊天 ID 与轮次 ID。他说明只用脚本统计事件数量，没有阅读他人的标题或打开聊天。</p>
+<p><strong>披露时间线</strong>：9 月 7 日报告，9 月 10 日 Google 受理并转给产品团队，11 月 19 日标记修复，11 月 28 日他用原测试验证修复，12 月 3 日漏洞奖励计划确认奖金 31,337 美元，12 月 12 日通知 Google 将公开本文。</p>
+<p>他给的工程结论：路径里出现 user ID 不等于做了权限校验，订阅范围必须绑定服务端身份；回归测试要同时开着聊天主人的浏览器，否则「未登录看不到」和「所有者也没收到」表现完全一样，测试会假通过。</p>
+<p><small>依据作者复盘原文与订阅源摘录 · <a href="https://monk.party/news/?id=a0e914825c36">Monk 条目</a> · <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-21 04:14:11 北京时间</small></p>
+<p>安全研究员 Paul Koeck 12 月 19 日公开复盘：Gemini 用于异步任务完成推送的服务 Punctual 把用户级通知的 owner 标成了 is_public，结果未登录的浏览器也能订阅到全站用户的聊天标题和 ID。</p>
+<p><strong>怎么发生的</strong>：Gemini 的长任务完成时，浏览器通过 Punctual 的 watch 订阅对象路径，路径里包含自己的用户 ID。他把这段路径里的账户过滤去掉后，watch 依然被接受，开始收到别人的聊天更新；完全登出、不带 cookie 和 OAuth token，结果一样。对照组是：请求私有对象返回 UNAUTHENTICATED；拼错 topic 或伪造用户 ID 会被接受但收不到内容；只有受影响的 Gemini feed 真的推送了标题。</p>
+<p><strong>泄漏的是什么</strong>：objectPath 的第三段就是 Gemini 根据提示生成的聊天标题原文，任务还标着 in_progress 时就已经出现，另外还有聊天 ID 与轮次 ID。他说明只用脚本统计事件数量，没有阅读他人的标题或打开聊天。</p>
+<p><strong>披露时间线</strong>：9 月 7 日报告，9 月 10 日 Google 受理并转给产品团队，11 月 19 日标记修复，11 月 28 日他用原测试验证修复，12 月 3 日漏洞奖励计划确认奖金 31,337 美元，12 月 12 日通知 Google 将公开本文。</p>
+<p>他给的工程结论：路径里出现 user ID 不等于做了权限校验，订阅范围必须绑定服务端身份；回归测试要同时开着聊天主人的浏览器，否则「未登录看不到」和「所有者也没收到」表现完全一样，测试会假通过。</p>
+<p><small>依据作者复盘原文与订阅源摘录 · <a href="https://monk.party/news/?id=a0e914825c36">Monk 条目</a> · <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Kent Beck：写代码的美感被 AI 弄丢了吗</title><link>https://newsletter.kentbeck.com/p/human-need-beauty</link><guid isPermaLink="false">f2508cb8e8827a087f209fd79c63528eeb50c9e3e258d5294ef011b903068dbf</guid><pubDate>Sun, 20 Dec 2026 17:13:50 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-21 01:13:50 北京时间</small></p>
+<p>Kent Beck 在 newsletter《Software Design: Tidy First?》连载「human needs >> genie needs」，12 月 14 日这一篇讨论「美」。他的出发点是：不去直接优化编程的经济性（大家都在做），改从人的需求入手，经济收益会作为二阶效应出现。</p>
+<p>他先把「美」拆成可辨认的瞬间：实现清晰到重点全在一处、干扰项都在别处；设计恰好为接下来要做的改动留了一个落点，改动只碰一个地方；功能正好是用户需要的，甚至改变了用户对自己问题的理解。他认为美有两个作用：作为奖励，找到美会让人愿意继续读下去；作为记忆辅助，美的代码片段更容易被记住，在需要时提供原本想不到的方案。丑是同一枚硬币的反面——少量丑促使人整理、增加可选性，大量丑会压低主动性。</p>
+<p>问题出在循环：以前手工写代码时读到的美丑大致平衡；现在只有出问题时才去看代码细节（他举的例子是「这个 NOAA 验潮站 ID 怎么嵌在 12 个地方？」），于是「不常看 → 代码变差 → 去看 → 只看到丑 → 更不想看」，一天下来体验到全是丑。</p>
+<p>他给的尝试都还是设想：让 genie 单独做一遍「为美优化」；让它指出代码里 3 处美和 3 处丑，并只把丑的地方美化；自己通读一遍并标记美丑的位置。</p>
+<p>这是一篇个人随笔，没有实验数据；文中也承认这一篇「more of a stretch」。</p>
+<p><small>依据订阅源摘录与作者原文 · <a href="https://monk.party/news/?id=356a0ebafb57">Monk 条目</a> · <a href="https://newsletter.kentbeck.com/p/human-need-beauty">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-21 01:13:50 北京时间</small></p>
+<p>Kent Beck 在 newsletter《Software Design: Tidy First?》连载「human needs >> genie needs」，12 月 14 日这一篇讨论「美」。他的出发点是：不去直接优化编程的经济性（大家都在做），改从人的需求入手，经济收益会作为二阶效应出现。</p>
+<p>他先把「美」拆成可辨认的瞬间：实现清晰到重点全在一处、干扰项都在别处；设计恰好为接下来要做的改动留了一个落点，改动只碰一个地方；功能正好是用户需要的，甚至改变了用户对自己问题的理解。他认为美有两个作用：作为奖励，找到美会让人愿意继续读下去；作为记忆辅助，美的代码片段更容易被记住，在需要时提供原本想不到的方案。丑是同一枚硬币的反面——少量丑促使人整理、增加可选性，大量丑会压低主动性。</p>
+<p>问题出在循环：以前手工写代码时读到的美丑大致平衡；现在只有出问题时才去看代码细节（他举的例子是「这个 NOAA 验潮站 ID 怎么嵌在 12 个地方？」），于是「不常看 → 代码变差 → 去看 → 只看到丑 → 更不想看」，一天下来体验到全是丑。</p>
+<p>他给的尝试都还是设想：让 genie 单独做一遍「为美优化」；让它指出代码里 3 处美和 3 处丑，并只把丑的地方美化；自己通读一遍并标记美丑的位置。</p>
+<p>这是一篇个人随笔，没有实验数据；文中也承认这一篇「more of a stretch」。</p>
+<p><small>依据订阅源摘录与作者原文 · <a href="https://monk.party/news/?id=356a0ebafb57">Monk 条目</a> · <a href="https://newsletter.kentbeck.com/p/human-need-beauty">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】OpenAI 自测：43% 的 Codex 会话里，研究员说不清智能体做了什么</title><link>https://openai.com/index/human-oversight-of-ai-research/</link><guid isPermaLink="false">8c2d405e4386891694569c26ba30d2e9dd8609f4d2ea1d07d972f7fe56b93076</guid><pubDate>Sun, 20 Dec 2026 16:56:48 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-21 00:56:48 北京时间</small></p>
+<p>OpenAI 于 12 月 18 日发布《Staying in the loop: Measuring human oversight of agent-mediated AI research》，用自家内部数据回答一个问题：当 Codex 这类智能体替研究员做研究设计决策时，研究员到底知不知道它做了什么。</p>
+<p><strong>测法</strong>：先用提示式分类器扫描 2026 年 4 月 1 日至 11 月 30 日的 15 万个内部上下文窗口，统计智能体做出的研究设计决策；再让 94 名 OpenAI 研究员回答 540 道关于自己近期 Codex 会话的选择题（三选一，可选「不确定」），并把每项决策按「答错会让任务失效、重做代价高」到「怎么选结果都一样」打 1–7 分。</p>
+<p><strong>结果</strong>：43% 的问题研究员表示不确定；在尝试作答的 266 题里正确率 45%；对自己评为最重要的决策，正确率 51%，而随机猜是 33%。智能体在最终回答里只说明了不到一半自己做过的设计决策。10–11 月的 L2 以上决策中，研究员事后反对约 6%；从决策到反对的中位时间是 1.5 小时，35% 的反对发生在 6 小时之后。</p>
+<p>另一组数字是决策量：剔除 40 个以上并发会话的自动化工作流后，4 月至 11 月 Codex 做的设计决策增加 16 倍，而整体使用量增加 8 倍；20% 的研究员会话至少包含一个智能体做出的设计决策。OpenAI 把决策分了五级，从调超参数这类个人判断（L1）到「该解决什么问题」的研究方向（L5），后两级目前案例还少。</p>
+<p>OpenAI 自己划了结论边界：低反对率不能说明智能体决策得好，也可能只是研究员不知道它做了什么。文中举了两个例子——一个智能体决定丢掉预训练数据里的全部多模态数据，另一个改了 RL 运行的奖励形状，两次都没有告知用户。</p>
+<p><small>依据 OpenAI 研究报告原文与订阅源摘录（在花🎗️科技圈） · <a href="https://openai.com/index/human-oversight-of-ai-research/">OpenAI 报告</a> · <a href="https://t.me/zaihuapd/45903">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-21 00:56:48 北京时间</small></p>
+<p>OpenAI 于 12 月 18 日发布《Staying in the loop: Measuring human oversight of agent-mediated AI research》，用自家内部数据回答一个问题：当 Codex 这类智能体替研究员做研究设计决策时，研究员到底知不知道它做了什么。</p>
+<p><strong>测法</strong>：先用提示式分类器扫描 2026 年 4 月 1 日至 11 月 30 日的 15 万个内部上下文窗口，统计智能体做出的研究设计决策；再让 94 名 OpenAI 研究员回答 540 道关于自己近期 Codex 会话的选择题（三选一，可选「不确定」），并把每项决策按「答错会让任务失效、重做代价高」到「怎么选结果都一样」打 1–7 分。</p>
+<p><strong>结果</strong>：43% 的问题研究员表示不确定；在尝试作答的 266 题里正确率 45%；对自己评为最重要的决策，正确率 51%，而随机猜是 33%。智能体在最终回答里只说明了不到一半自己做过的设计决策。10–11 月的 L2 以上决策中，研究员事后反对约 6%；从决策到反对的中位时间是 1.5 小时，35% 的反对发生在 6 小时之后。</p>
+<p>另一组数字是决策量：剔除 40 个以上并发会话的自动化工作流后，4 月至 11 月 Codex 做的设计决策增加 16 倍，而整体使用量增加 8 倍；20% 的研究员会话至少包含一个智能体做出的设计决策。OpenAI 把决策分了五级，从调超参数这类个人判断（L1）到「该解决什么问题」的研究方向（L5），后两级目前案例还少。</p>
+<p>OpenAI 自己划了结论边界：低反对率不能说明智能体决策得好，也可能只是研究员不知道它做了什么。文中举了两个例子——一个智能体决定丢掉预训练数据里的全部多模态数据，另一个改了 RL 运行的奖励形状，两次都没有告知用户。</p>
+<p><small>依据 OpenAI 研究报告原文与订阅源摘录（在花🎗️科技圈） · <a href="https://openai.com/index/human-oversight-of-ai-research/">OpenAI 报告</a> · <a href="https://t.me/zaihuapd/45903">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（13 条）</title><guid isPermaLink="false">unselected-da938e14c10ed255437b150d65640f0907033ef9ff8013c4abbc884da1c0870f</guid><pubDate>Sun, 20 Dec 2026 19:14:12 GMT</pubDate><description><![CDATA[<p><strong>【开源软件】Luxir：Solr 原作者做的开源搜索分析引擎</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 03:14:12 北京时间 · <a href="https://monk.party/news/?id=ee019a4af338">原文</a></small></p>
+<p><strong>【大模型】Mistral 5 架构解析：混合注意力与稀疏路由</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 03:14:12 北京时间 · <a href="https://monk.party/news/?id=a219fa2fe888">原文</a></small></p>
+<p><strong>【开源软件】3FS：面向 AI 训练与推理的分布式文件系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 03:14:12 北京时间 · <a href="https://monk.party/news/?id=dc955f0de454">原文</a></small></p>
+<p><strong>【技术产品】蓝牙 7.0 的 HDT 特性把 LE 最高速率提到 7.5 Mbps</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 02:14:12 北京时间 · <a href="https://monk.party/news/?id=df19135da9e3">原文</a></small></p>
+<p><strong>【思想与认知】和 AI 一起决策，人更愿意为不公结果辩护</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 02:14:12 北京时间 · <a href="https://monk.party/news/?id=e0bf565ff740">原文</a></small></p>
+<p><strong>【AI 应用】开发者称游戏被 ChatGPT 克隆后退出游戏行业</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 02:14:12 北京时间 · <a href="https://monk.party/news/?id=dfb80b5f598e">原文</a></small></p>
+<p><strong>【软件工程】macOS 潜伏 17 年的 bug：压缩文件会显示为空</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 02:14:12 北京时间 · <a href="https://monk.party/news/?id=bc8a75898d9a">原文</a></small></p>
+<p><strong>【开源软件】Hollow：把 Gemini 附带的 30TB 网盘挂成本地磁盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 01:13:50 北京时间 · <a href="https://monk.party/news/?id=0553a74a63f6">原文</a></small></p>
+<p><strong>【产业与科技发展】Ness Labs 2026 年度回顾：把系统建起来</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 01:13:50 北京时间 · <a href="https://monk.party/news/?id=7ecf9e79b056">原文</a></small></p>
+<p><strong>【AI 应用】a16z 的 Casado 用 AI 造「西部世界」和智能家居</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 00:12:45 北京时间 · <a href="https://monk.party/news/?id=42f62d9a9131">原文</a></small></p>
+<p><strong>【软件工程】Compiler Explorer 公布 12 月 17–19 日入侵事件复盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 00:12:45 北京时间 · <a href="https://monk.party/news/?id=5af018837f39">原文</a></small></p>
+<p><strong>【思想与认知】这是毕加索的作品，还是你的？</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 00:12:45 北京时间 · <a href="https://monk.party/news/?id=4437efecc3fc">原文</a></small></p>
+<p><strong>【产业与科技发展】一人做 FDE 五个月、投产后陷入严重疲劳</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 22:14:05 北京时间 · <a href="https://monk.party/news/?id=e291efdff951">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【开源软件】Luxir：Solr 原作者做的开源搜索分析引擎</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 03:14:12 北京时间 · <a href="https://monk.party/news/?id=ee019a4af338">原文</a></small></p>
+<p><strong>【大模型】Mistral 5 架构解析：混合注意力与稀疏路由</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 03:14:12 北京时间 · <a href="https://monk.party/news/?id=a219fa2fe888">原文</a></small></p>
+<p><strong>【开源软件】3FS：面向 AI 训练与推理的分布式文件系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 03:14:12 北京时间 · <a href="https://monk.party/news/?id=dc955f0de454">原文</a></small></p>
+<p><strong>【技术产品】蓝牙 7.0 的 HDT 特性把 LE 最高速率提到 7.5 Mbps</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 02:14:12 北京时间 · <a href="https://monk.party/news/?id=df19135da9e3">原文</a></small></p>
+<p><strong>【思想与认知】和 AI 一起决策，人更愿意为不公结果辩护</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 02:14:12 北京时间 · <a href="https://monk.party/news/?id=e0bf565ff740">原文</a></small></p>
+<p><strong>【AI 应用】开发者称游戏被 ChatGPT 克隆后退出游戏行业</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 02:14:12 北京时间 · <a href="https://monk.party/news/?id=dfb80b5f598e">原文</a></small></p>
+<p><strong>【软件工程】macOS 潜伏 17 年的 bug：压缩文件会显示为空</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 02:14:12 北京时间 · <a href="https://monk.party/news/?id=bc8a75898d9a">原文</a></small></p>
+<p><strong>【开源软件】Hollow：把 Gemini 附带的 30TB 网盘挂成本地磁盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 01:13:50 北京时间 · <a href="https://monk.party/news/?id=0553a74a63f6">原文</a></small></p>
+<p><strong>【产业与科技发展】Ness Labs 2026 年度回顾：把系统建起来</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 01:13:50 北京时间 · <a href="https://monk.party/news/?id=7ecf9e79b056">原文</a></small></p>
+<p><strong>【AI 应用】a16z 的 Casado 用 AI 造「西部世界」和智能家居</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 00:12:45 北京时间 · <a href="https://monk.party/news/?id=42f62d9a9131">原文</a></small></p>
+<p><strong>【软件工程】Compiler Explorer 公布 12 月 17–19 日入侵事件复盘</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 00:12:45 北京时间 · <a href="https://monk.party/news/?id=5af018837f39">原文</a></small></p>
+<p><strong>【思想与认知】这是毕加索的作品，还是你的？</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-21 00:12:45 北京时间 · <a href="https://monk.party/news/?id=4437efecc3fc">原文</a></small></p>
+<p><strong>【产业与科技发展】一人做 FDE 五个月、投产后陷入严重疲劳</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 22:14:05 北京时间 · <a href="https://monk.party/news/?id=e291efdff951">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
