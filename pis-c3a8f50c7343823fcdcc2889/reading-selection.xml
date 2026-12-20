@@ -14173,5 +14173,90 @@
 <small>开源中国社区最新新闻 · 2026-12-19 13:50:58 北京时间 · <a href="https://www.oschina.net/news/504402">原文</a></small></p>
 <p><strong>【开源软件】wlnmp 261218 更新，PHP 8.2/8.3/8.4/8.5 升至安全版本</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-18 23:11:08 北京时间 · <a href="https://www.oschina.net/news/504398">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】最便宜且最快的无审查 DeepSeek v4.1 1214 Flash 模型 – 812 token/s</title><link>https://t.me/lover_links/10080</link><guid isPermaLink="false">beb0e9735597849ae114f212bbe7af165f97f97eb483fd2f7267a1a0f8f5904d</guid><pubDate>Sun, 20 Dec 2026 09:49:20 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-20 17:49:20 北京时间</small></p>
+<p>帖子转发算力平台 Compute Cheap 的模型页：无审查（abliterated）版 DeepSeek V4.1 Flash，基础模型来自 DeepSeek，基于 1214 版本，1M 上下文，支持文本与图片输入，状态为在线可用。</p>
+<p><strong>定价</strong>（页面标注 2026-12-14 核对）：输入 0.0938 美元/百万 token，缓存输入 0.003 美元，输出 0.375 美元；按该模型典型流量结构（95.2% 缓存输入、4.1% 新输入、0.72% 输出）折算的实际成本为 0.0094 美元/百万 token。</p>
+<p>同一页面的横评里，Compute Cheap 的折算成本低于另外五家提供同一无审查模型的供应商：Abliterator 0.026、Boundless 0.028（1017 旧版）、Nodecode 0.033、UncensuredAI 0.042、Silk Compute 0.047 美元/百万 token。「812 token/s」出自频道与 Telegraph 摘要，模型页本身未给速度口径。</p>
+<p><small>依据订阅源正文（Telegraph 摘要），另核对 compute.cheap 模型页 · <a href="https://t.me/lover_links/10080">原文</a> · <a href="https://compute.cheap/models/deepseek-v4-1-flash">模型页</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-20 17:49:20 北京时间</small></p>
+<p>帖子转发算力平台 Compute Cheap 的模型页：无审查（abliterated）版 DeepSeek V4.1 Flash，基础模型来自 DeepSeek，基于 1214 版本，1M 上下文，支持文本与图片输入，状态为在线可用。</p>
+<p><strong>定价</strong>（页面标注 2026-12-14 核对）：输入 0.0938 美元/百万 token，缓存输入 0.003 美元，输出 0.375 美元；按该模型典型流量结构（95.2% 缓存输入、4.1% 新输入、0.72% 输出）折算的实际成本为 0.0094 美元/百万 token。</p>
+<p>同一页面的横评里，Compute Cheap 的折算成本低于另外五家提供同一无审查模型的供应商：Abliterator 0.026、Boundless 0.028（1017 旧版）、Nodecode 0.033、UncensuredAI 0.042、Silk Compute 0.047 美元/百万 token。「812 token/s」出自频道与 Telegraph 摘要，模型页本身未给速度口径。</p>
+<p><small>依据订阅源正文（Telegraph 摘要），另核对 compute.cheap 模型页 · <a href="https://t.me/lover_links/10080">原文</a> · <a href="https://compute.cheap/models/deepseek-v4-1-flash">模型页</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】TypeScript 7.1 内置插件系统 Content Mapper</title><link>https://colinhacks.com/essays/typescript-content-mappers</link><guid isPermaLink="false">0615813028a1bc2f03cec7e0336cdebd7c00104c1f27175b46010fabafa3f74d</guid><pubDate>Sun, 20 Dec 2026 09:12:22 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 17:12:22 北京时间</small></p>
+<p>TypeScript 7.1 在编译器里加入 Content Mapper API，把 .ts 之外的文件纳入类型系统：可以直接 import .sql、.toml、.vue 等文件并拿到完整类型签名，例如从 ./get_author.sql 导入的查询带出参数与返回行类型，从 ./config.toml 导入的配置带出字面量类型。</p>
+<p>作者 Colin McDonnell 在 12 月 11 日的文章里称这是「真正的第一方插件系统」：改动 .sql、.toml 或 .vue 后保存，导入它的 .ts 文件立刻拿到新类型，不需要生成 .d.ts，也不需要后台 watcher。此前十年生态只能用 codegen、LSP 和各种包装层绕开这个限制。</p>
+<p>对做工具链的人，意义在于自定义文件格式、DSL、组件系统与查询语言可以直接接进 tsc 和编辑器；TypeScript 7.1 已发布（npm install -D typescript）。</p>
+<p><small>依据订阅源摘录，另核对 Colin McDonnell 原文 · <a href="https://colinhacks.com/essays/typescript-content-mappers">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 17:12:22 北京时间</small></p>
+<p>TypeScript 7.1 在编译器里加入 Content Mapper API，把 .ts 之外的文件纳入类型系统：可以直接 import .sql、.toml、.vue 等文件并拿到完整类型签名，例如从 ./get_author.sql 导入的查询带出参数与返回行类型，从 ./config.toml 导入的配置带出字面量类型。</p>
+<p>作者 Colin McDonnell 在 12 月 11 日的文章里称这是「真正的第一方插件系统」：改动 .sql、.toml 或 .vue 后保存，导入它的 .ts 文件立刻拿到新类型，不需要生成 .d.ts，也不需要后台 watcher。此前十年生态只能用 codegen、LSP 和各种包装层绕开这个限制。</p>
+<p>对做工具链的人，意义在于自定义文件格式、DSL、组件系统与查询语言可以直接接进 tsc 和编辑器；TypeScript 7.1 已发布（npm install -D typescript）。</p>
+<p><small>依据订阅源摘录，另核对 Colin McDonnell 原文 · <a href="https://colinhacks.com/essays/typescript-content-mappers">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】向量搜索扩容：加副本让 p99 减半，分片没用</title><link>https://philipychen.com/writing/replicate-vs-shard</link><guid isPermaLink="false">85013e2fa55bc9cd6518c52095a86ef222b4bcbc9eb8917a736488fa4ce2e359</guid><pubDate>Sun, 20 Dec 2026 09:12:22 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 17:12:22 北京时间</small></p>
+<p>作者用 Milvus 3.0.5 在 100 万向量上做对照：单机 p99 19.55 毫秒，加一台机器做分片（2×50 万）反而升到 20.17 毫秒，加一台机器做完整副本（2×100 万）降到 9.10 毫秒。吞吐上，分片只从 1,800 提到 1,900 QPS，完整副本到 4,000 QPS。</p>
+<p><strong>混合负载下的反转</strong>：在 1,440 QPS、5% 昂贵查询的场景里，单机普通查询 p99 25.65 毫秒、分片 22.65 毫秒、双副本 10.42 毫秒（比分片低 54%）；昂贵查询分别为 30.08、25.87、14.97 毫秒（低 42%），双副本的单次搜索 CPU 也少三分之一。原因是一次分片查询要等最慢的节点，各节点 0.6% 的超时概率叠加后约 1.2%，p99 被放大。</p>
+<p><strong>代价</strong>：每个副本都要在内存里放一份完整索引，对千万级以上的高维向量不划算；副本也不提升写入吞吐，因为每个副本都要吸收更新。OpenSearch 上复现了同样的反转。</p>
+<p><small>依据订阅源摘录，另核对作者原文与基准仓库 · <a href="https://philipychen.com/writing/replicate-vs-shard">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 17:12:22 北京时间</small></p>
+<p>作者用 Milvus 3.0.5 在 100 万向量上做对照：单机 p99 19.55 毫秒，加一台机器做分片（2×50 万）反而升到 20.17 毫秒，加一台机器做完整副本（2×100 万）降到 9.10 毫秒。吞吐上，分片只从 1,800 提到 1,900 QPS，完整副本到 4,000 QPS。</p>
+<p><strong>混合负载下的反转</strong>：在 1,440 QPS、5% 昂贵查询的场景里，单机普通查询 p99 25.65 毫秒、分片 22.65 毫秒、双副本 10.42 毫秒（比分片低 54%）；昂贵查询分别为 30.08、25.87、14.97 毫秒（低 42%），双副本的单次搜索 CPU 也少三分之一。原因是一次分片查询要等最慢的节点，各节点 0.6% 的超时概率叠加后约 1.2%，p99 被放大。</p>
+<p><strong>代价</strong>：每个副本都要在内存里放一份完整索引，对千万级以上的高维向量不划算；副本也不提升写入吞吐，因为每个副本都要吸收更新。OpenSearch 上复现了同样的反转。</p>
+<p><small>依据订阅源摘录，另核对作者原文与基准仓库 · <a href="https://philipychen.com/writing/replicate-vs-shard">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】高通确认缩减全球员工规模，知情人士称涉及约 7% 员工</title><link>https://t.me/zaihuapd/45898</link><guid isPermaLink="false">895761bef0ebaea16e2f00302e520346b07044bb2f22eca6a394ff6a73b84a59</guid><pubDate>Sun, 20 Dec 2026 09:08:04 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 17:08:04 北京时间</small></p>
+<p>高通 12 月 18 日确认正在缩减全球员工规模，没有公布裁员人数与涉及部门。知情人士称，调整将持续到 2027 年 2 月，涉及约 7% 员工；美国媒体此前披露，高通将在加州削减 517 个岗位。高通上季手机芯片收入同比下降 26%，为 51.37 亿美元。</p>
+<p>同一频道帖的前一条（据新浪科技）还提到，英特尔计划裁员超过 21,000 人、幅度超过 20%，作为新任 CEO Lip-Bu Tan 精简管理、重建工程驱动文化的一部分；截至 2024 年底英特尔有 10.89 万名员工。</p>
+<p>两则消息都来自频道转述：高通未披露人数与部门，英特尔为「知情人士」口径。</p>
+<p><small>依据订阅源摘录（转述新浪财经、新浪科技） · <a href="https://t.me/zaihuapd/45898">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 17:08:04 北京时间</small></p>
+<p>高通 12 月 18 日确认正在缩减全球员工规模，没有公布裁员人数与涉及部门。知情人士称，调整将持续到 2027 年 2 月，涉及约 7% 员工；美国媒体此前披露，高通将在加州削减 517 个岗位。高通上季手机芯片收入同比下降 26%，为 51.37 亿美元。</p>
+<p>同一频道帖的前一条（据新浪科技）还提到，英特尔计划裁员超过 21,000 人、幅度超过 20%，作为新任 CEO Lip-Bu Tan 精简管理、重建工程驱动文化的一部分；截至 2024 年底英特尔有 10.89 万名员工。</p>
+<p>两则消息都来自频道转述：高通未披露人数与部门，英特尔为「知情人士」口径。</p>
+<p><small>依据订阅源摘录（转述新浪财经、新浪科技） · <a href="https://t.me/zaihuapd/45898">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下 15 亿美元融资，登顶具身「纯大脑」</title><link>https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html</link><guid isPermaLink="false">0da12f7b442c3554598ac1d865c379ab60f547955175a85de82c61e6ef35edc1</guid><pubDate>Sun, 20 Dec 2026 05:01:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-20 13:01:00 北京时间</small></p>
+<p>Physical Intelligence（PI）12 月 16 日发布新一代机器人基础模型 π₁，雷锋网的长文把它放在「通用大模型开始控制机器人」的背景下复盘。前情是 12 月 14 日 OpenAI 发布 Skydive，不到 48 小时就被工业机器人公司 Tutor Intelligence 用网页控制面板接上机械臂，零样本完成位移与夹爪操作。</p>
+<p><strong>新指标与对照</strong>：π₁ 引入「物理任务时间跨度」，指任务进度达到 50% 所对应的时长，按熟练人类遥操作同一台机器人计。π₀.₇ 为 39 秒，π₁ 拉到 6 分 53 秒，约 10 倍；从 π₀.₅ 的 8 秒算起约 50 倍。同一套测试里 GPT-6.2 Astra 为 32 秒、Fable 5.2 为 20 秒。π₁ 的多模态理解主干只有 80 亿参数，规划能力与 GPT-6.2 Astra、Gemini 4 Carbon 相近。</p>
+<p><strong>训练范式的改变</strong>：π₁ 采用「动作原生预训练」，动作与语言、图像、视频并列为原生模态一起进入预训练，而不是在视觉语言模型后接一个动作输出头；主干从现成视觉语言模型换成阿里 Qwen3-8B 纯语言模型，视觉、视频与动作能力在后续联合训练中获得。PI 的视觉特征探测实验里，自训编码器对机器人夹爪状态的识别准确率为 95%，Qwen3-VL 为 69%。架构上还有任务级（1–2 秒）与运动级（约 250 毫秒）双层异步推理、视频生成与动作生成联合学习、基于价值函数的强化学习。</p>
+<p><strong>质疑与边界</strong>：Unite.AI 认为演示「含水量不低」——线束、五金、咖啡三项专业流程需先在目标环境采集工作流数据，家庭任务用的是任务族级适配数据；同一批演示成熟度差异大，五金套件分装能连续跑 5 小时，线束装配的任务进度只有一半左右；跨本体两台真机 90% 以上的任务进度对应的是相对简单的操作。评测指令按时长分四档，最短档（8–30 秒）有 49% 能在训练集找到语义相近指令，30–60 秒档 21%，1–2.5 分钟档 3%。π₁ 只通过 API beta 提供，不开放权重。</p>
+<p><strong>商业与路线</strong>：据《福布斯》，PI 完成 15 亿美元新一轮融资，估值 206 亿美元，由现有投资方 Avenir 与 Lux Capital 领投。PI 的控制变量实验显示，把主干换成同尺寸 Qwen3-VL 并套用同样的动作训练配方，长程任务进度从 78.7 降到 58.8，每小时成功数从 9.8 降到 3.4；但该实验未对齐算力，也未回答动作数据的增益能否靠更多视频或更好的空间推理获得。</p>
+<p><small>依据订阅源正文 · <a href="https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-20 13:01:00 北京时间</small></p>
+<p>Physical Intelligence（PI）12 月 16 日发布新一代机器人基础模型 π₁，雷锋网的长文把它放在「通用大模型开始控制机器人」的背景下复盘。前情是 12 月 14 日 OpenAI 发布 Skydive，不到 48 小时就被工业机器人公司 Tutor Intelligence 用网页控制面板接上机械臂，零样本完成位移与夹爪操作。</p>
+<p><strong>新指标与对照</strong>：π₁ 引入「物理任务时间跨度」，指任务进度达到 50% 所对应的时长，按熟练人类遥操作同一台机器人计。π₀.₇ 为 39 秒，π₁ 拉到 6 分 53 秒，约 10 倍；从 π₀.₅ 的 8 秒算起约 50 倍。同一套测试里 GPT-6.2 Astra 为 32 秒、Fable 5.2 为 20 秒。π₁ 的多模态理解主干只有 80 亿参数，规划能力与 GPT-6.2 Astra、Gemini 4 Carbon 相近。</p>
+<p><strong>训练范式的改变</strong>：π₁ 采用「动作原生预训练」，动作与语言、图像、视频并列为原生模态一起进入预训练，而不是在视觉语言模型后接一个动作输出头；主干从现成视觉语言模型换成阿里 Qwen3-8B 纯语言模型，视觉、视频与动作能力在后续联合训练中获得。PI 的视觉特征探测实验里，自训编码器对机器人夹爪状态的识别准确率为 95%，Qwen3-VL 为 69%。架构上还有任务级（1–2 秒）与运动级（约 250 毫秒）双层异步推理、视频生成与动作生成联合学习、基于价值函数的强化学习。</p>
+<p><strong>质疑与边界</strong>：Unite.AI 认为演示「含水量不低」——线束、五金、咖啡三项专业流程需先在目标环境采集工作流数据，家庭任务用的是任务族级适配数据；同一批演示成熟度差异大，五金套件分装能连续跑 5 小时，线束装配的任务进度只有一半左右；跨本体两台真机 90% 以上的任务进度对应的是相对简单的操作。评测指令按时长分四档，最短档（8–30 秒）有 49% 能在训练集找到语义相近指令，30–60 秒档 21%，1–2.5 分钟档 3%。π₁ 只通过 API beta 提供，不开放权重。</p>
+<p><strong>商业与路线</strong>：据《福布斯》，PI 完成 15 亿美元新一轮融资，估值 206 亿美元，由现有投资方 Avenir 与 Lux Capital 领投。PI 的控制变量实验显示，把主干换成同尺寸 Qwen3-VL 并套用同样的动作训练配方，长程任务进度从 78.7 降到 58.8，每小时成功数从 9.8 降到 3.4；但该实验未对齐算力，也未回答动作数据的增益能否靠更多视频或更好的空间推理获得。</p>
+<p><small>依据订阅源正文 · <a href="https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【构建我的被动收入】我的交易系统 v9B</title><link>https://www.bmpi.dev/self/my-trading-system-v9b/</link><guid isPermaLink="false">b47591d95c8f09a55af984a1e622920bcb62bbca2c3cf8b4f22dc218e0e1f080</guid><pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>构建我的被动收入 · 2026-12-20 08:00:00 北京时间</small></p>
+<p>作者 11 月 2 日给美股账户加了一笔半导体 ETF（SMH），第二天开盘前自己写的程序发邮件要求清仓——规则没错，前一天那笔本就不该买。他从 2016 年用 VBA 做的「飞机仪表盘」写到今天的 v9B，十年。</p>
+<p><strong>回放结果（截至 12 月 18 日，模拟）</strong>：按 v9B 规则回放收益 +47.74%，期间最大回撤 38.02%；同样八只 ETF 年初按目标比例买入并持有不动为 -3.70%。作者明确说明两条曲线都是模拟：v9B 框架 6 月才定、季度减仓规则 8 月才定，回放里影响最大的 7 月初减仓用的是 8 月才确定的规则；实盘没赚到这么多，这套系统还没有经过一个完整年度的实盘验证。</p>
+<p><strong>配置</strong>：核心趋势层 50%（QQQM 25%、SMH 15%、IBIT 10%，月频看 200 日均线）、杠杆趋势层 40%（TQQQ 20%、SOXL 20%，日频进出、季度只减不补）、加密杠杆层 10%（BITX 5%、ETHU 3%、SOLT 2%，BTC 200 日均线加吊灯止损 30,2），闲钱放短期美债 ETF（SGOV）。</p>
+<p><strong>SOXL 的账</strong>：年初复权价 42 美元，6 月 22 日涨到 300.57 美元，12 月 15 日跌到 30.14 美元；到 12 月 18 日比年初只涨 7.79%，却在模拟账户里贡献 +51.39 个百分点，超过整个账户的收益。4 月 1 日按规则从 23.64% 减到 20%（约 50 美元），7 月 1 日再从 47.12% 减到 20%。只跳过 4 月减仓收益 58.76%，两次都不减 15.80%，基准 47.74%。</p>
+<p><strong>反事实</strong>：把 SOXL 从配置里删掉、其余七只照旧，全年只赚 3.26%，不如全买 SGOV 的 3.63%。另两组对照：QQQ 用 200 日均线在 2021–2026 把最大回撤从 46.87% 降到 21.69%，年化 16.35%；TQQQ 在 2010–2026 年化 26.69%，最大回撤 56.76%。</p>
+<p><small>依据订阅源正文，另核对博客全文 · <a href="https://www.bmpi.dev/self/my-trading-system-v9b/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>构建我的被动收入 · 2026-12-20 08:00:00 北京时间</small></p>
+<p>作者 11 月 2 日给美股账户加了一笔半导体 ETF（SMH），第二天开盘前自己写的程序发邮件要求清仓——规则没错，前一天那笔本就不该买。他从 2016 年用 VBA 做的「飞机仪表盘」写到今天的 v9B，十年。</p>
+<p><strong>回放结果（截至 12 月 18 日，模拟）</strong>：按 v9B 规则回放收益 +47.74%，期间最大回撤 38.02%；同样八只 ETF 年初按目标比例买入并持有不动为 -3.70%。作者明确说明两条曲线都是模拟：v9B 框架 6 月才定、季度减仓规则 8 月才定，回放里影响最大的 7 月初减仓用的是 8 月才确定的规则；实盘没赚到这么多，这套系统还没有经过一个完整年度的实盘验证。</p>
+<p><strong>配置</strong>：核心趋势层 50%（QQQM 25%、SMH 15%、IBIT 10%，月频看 200 日均线）、杠杆趋势层 40%（TQQQ 20%、SOXL 20%，日频进出、季度只减不补）、加密杠杆层 10%（BITX 5%、ETHU 3%、SOLT 2%，BTC 200 日均线加吊灯止损 30,2），闲钱放短期美债 ETF（SGOV）。</p>
+<p><strong>SOXL 的账</strong>：年初复权价 42 美元，6 月 22 日涨到 300.57 美元，12 月 15 日跌到 30.14 美元；到 12 月 18 日比年初只涨 7.79%，却在模拟账户里贡献 +51.39 个百分点，超过整个账户的收益。4 月 1 日按规则从 23.64% 减到 20%（约 50 美元），7 月 1 日再从 47.12% 减到 20%。只跳过 4 月减仓收益 58.76%，两次都不减 15.80%，基准 47.74%。</p>
+<p><strong>反事实</strong>：把 SOXL 从配置里删掉、其余七只照旧，全年只赚 3.26%，不如全买 SGOV 的 3.63%。另两组对照：QQQ 用 200 日均线在 2021–2026 把最大回撤从 46.87% 降到 21.69%，年化 16.35%；TQQQ 在 2010–2026 年化 26.69%，最大回撤 56.76%。</p>
+<p><small>依据订阅源正文，另核对博客全文 · <a href="https://www.bmpi.dev/self/my-trading-system-v9b/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（6 条）</title><guid isPermaLink="false">unselected-883452173c8006e71629ba76b947f81cc32ffb1a9203167aaf67577815050ee7</guid><pubDate>Sun, 20 Dec 2026 08:13:18 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】PhyState：从 RGB 直接预测带物理约束的 4D 未来</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 16:13:18 北京时间 · <a href="https://monk.party/news/?id=c2336d5db549">原文</a></small></p>
+<p><strong>【人工智能】AMoMo：把「未来」当作查询来预测运动</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 16:13:18 北京时间 · <a href="https://monk.party/news/?id=24e12215ee29">原文</a></small></p>
+<p><strong>【产业与科技发展】魅族前高管李楠称烧几万美元 Token 就能写出鸿蒙系统</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 15:22:17 北京时间 · <a href="https://t.me/zaihuapd/45897">原文</a></small></p>
+<p><strong>【宏观与社会】美国对华 AI 芯片管制被指失灵反噬：没拖慢中国，美国的 AI 领先也没保住</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 15:08:14 北京时间 · <a href="https://t.me/zaihuapd/45896">原文</a></small></p>
+<p><strong>【AI 应用】XXL-AI v2.1.0 发布｜多模态支持、性能增强、工具整合与 Token 压缩</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-20 14:34:32 北京时间 · <a href="https://www.oschina.net/news/504409">原文</a></small></p>
+<p><strong>【AI 产业】英伟达 AI 账号发视频称限制研究令其困惑，强调开源必不可少</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 14:23:11 北京时间 · <a href="https://t.me/zaihuapd/45895">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】PhyState：从 RGB 直接预测带物理约束的 4D 未来</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 16:13:18 北京时间 · <a href="https://monk.party/news/?id=c2336d5db549">原文</a></small></p>
+<p><strong>【人工智能】AMoMo：把「未来」当作查询来预测运动</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 16:13:18 北京时间 · <a href="https://monk.party/news/?id=24e12215ee29">原文</a></small></p>
+<p><strong>【产业与科技发展】魅族前高管李楠称烧几万美元 Token 就能写出鸿蒙系统</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 15:22:17 北京时间 · <a href="https://t.me/zaihuapd/45897">原文</a></small></p>
+<p><strong>【宏观与社会】美国对华 AI 芯片管制被指失灵反噬：没拖慢中国，美国的 AI 领先也没保住</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 15:08:14 北京时间 · <a href="https://t.me/zaihuapd/45896">原文</a></small></p>
+<p><strong>【AI 应用】XXL-AI v2.1.0 发布｜多模态支持、性能增强、工具整合与 Token 压缩</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-20 14:34:32 北京时间 · <a href="https://www.oschina.net/news/504409">原文</a></small></p>
+<p><strong>【AI 产业】英伟达 AI 账号发视频称限制研究令其困惑，强调开源必不可少</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 14:23:11 北京时间 · <a href="https://t.me/zaihuapd/45895">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
