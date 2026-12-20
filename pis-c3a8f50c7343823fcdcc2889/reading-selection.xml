@@ -14258,5 +14258,144 @@
 <small>开源中国社区最新新闻 · 2026-12-20 14:34:32 北京时间 · <a href="https://www.oschina.net/news/504409">原文</a></small></p>
 <p><strong>【AI 产业】英伟达 AI 账号发视频称限制研究令其困惑，强调开源必不可少</strong><br />
 <small>在花🎗️科技圈 · 2026-12-20 14:23:11 北京时间 · <a href="https://t.me/zaihuapd/45895">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】💧 #小众软件：多所高校开通国际学术资源访问通道</title><link>https://t.me/lover_links/10082</link><guid isPermaLink="false">8438dcf8a238724a48594c0b697340dbea192073b911ea7518a5f44185284a0f</guid><pubDate>Sun, 20 Dec 2026 13:59:18 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-20 21:59:18 北京时间</small></p>
+<p>作者转发小众软件的文章：自 2026 年 5、6 月起陆续有高校发布《关于开通国际学术资源访问专用通道的通知》，白名单除 Google、Gmail、维基百科、YouTube 外，还涵盖 GitHub、Hugging Face 等科研与开发平台。</p>
+<p>访问方式有明确边界：师生需在校园网（教育网）环境完成实名认证，经统一入口 scholar.edu.cn 进入，并下载专用浏览器（部分高校支持夸克）；该入口普通公网无法访问，只能访问白名单内站点，DNS 走加密解析 doh.scholar.work。</p>
+<p>作者在另一频道（小声读书）同日也转述了同一消息；本文正文按小众软件原文核对，未采信社媒「支持 ChatGPT 与 Claude」的说法（原文写的是访问 Claude 时依旧出问题）。</p>
+<p><small>依据订阅源正文（小众软件全文） · <a href="https://t.me/lover_links/10082">原文</a> · <a href="https://www.appinn.com/cn-universities-allow-google-wikipedia-youtube/">小众软件</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-20 21:59:18 北京时间</small></p>
+<p>作者转发小众软件的文章：自 2026 年 5、6 月起陆续有高校发布《关于开通国际学术资源访问专用通道的通知》，白名单除 Google、Gmail、维基百科、YouTube 外，还涵盖 GitHub、Hugging Face 等科研与开发平台。</p>
+<p>访问方式有明确边界：师生需在校园网（教育网）环境完成实名认证，经统一入口 scholar.edu.cn 进入，并下载专用浏览器（部分高校支持夸克）；该入口普通公网无法访问，只能访问白名单内站点，DNS 走加密解析 doh.scholar.work。</p>
+<p>作者在另一频道（小声读书）同日也转述了同一消息；本文正文按小众软件原文核对，未采信社媒「支持 ChatGPT 与 Claude」的说法（原文写的是访问 Claude 时依旧出问题）。</p>
+<p><small>依据订阅源正文（小众软件全文） · <a href="https://t.me/lover_links/10082">原文</a> · <a href="https://www.appinn.com/cn-universities-allow-google-wikipedia-youtube/">小众软件</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】c6 0.9.0 发布：C99 后端补齐到完整语言面，59 个 C 文件自举出 c6c</title><link>https://github.com/c6lang/c6/releases/tag/v0.9.0</link><guid isPermaLink="false">f29f01b2556f55a30df0b428a902b09e03864b3e01fc2c5a9cca10150c798b23</guid><pubDate>Sun, 20 Dec 2026 13:41:43 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-20 21:41:43 北京时间</small></p>
+<p>12 月 20 日，带语言扩展的自举 C 编译器 c6 发布 0.9.0（GitHub Release）。这一版把基于 std AST 的 public C99 后端从「覆盖常用扩展的子集」补齐到完整的 c6 语言面，并首次用这个 public C99 后端多文件自举出 c6c 自己。</p>
+<p>发布说明列出补齐的能力：GC 托管引用（weak/own/shared/move/drop 与运行时插桩）、线程 spawn/thread 句柄、捕获式闭包全族、泛型单态化、async/await/co/task 状态机与运行期，以及 try/catch、foreach 迭代器与类型推断。自举用 59 个 C 文件（4,138,030 B）发射，stage3 与 stage2 二进制相同（2,103,664 B，sha256 c112c391…395d），门禁 c6c99selfhost 单跑 211 秒。</p>
+<p>同时把 import 重做为声明-only 模块导入：默认只带声明、无实现体，重复与环只展开一次，可执行文件自动补模块 TU，多 .o 链接无重复定义；标准库新增 RSA / ECDSA / X.509 / WebPKI 离线验签。</p>
+<p>可核对的新事实是：自举从 59 个 C 文件出发、后端不再是裁剪过的子集、模块语义与安全库是这一版新增的能力；订阅源只给出发布说明摘要，未做编译复现，正确性宣传按发布方口径保留。</p>
+<p><small>依据订阅源摘录（开源中国），另核对 GitHub Release v0.9.0 · <a href="https://www.oschina.net/news/504413">原文</a> · <a href="https://github.com/c6lang/c6/releases/tag/v0.9.0">Release</a></small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-20 21:41:43 北京时间</small></p>
+<p>12 月 20 日，带语言扩展的自举 C 编译器 c6 发布 0.9.0（GitHub Release）。这一版把基于 std AST 的 public C99 后端从「覆盖常用扩展的子集」补齐到完整的 c6 语言面，并首次用这个 public C99 后端多文件自举出 c6c 自己。</p>
+<p>发布说明列出补齐的能力：GC 托管引用（weak/own/shared/move/drop 与运行时插桩）、线程 spawn/thread 句柄、捕获式闭包全族、泛型单态化、async/await/co/task 状态机与运行期，以及 try/catch、foreach 迭代器与类型推断。自举用 59 个 C 文件（4,138,030 B）发射，stage3 与 stage2 二进制相同（2,103,664 B，sha256 c112c391…395d），门禁 c6c99selfhost 单跑 211 秒。</p>
+<p>同时把 import 重做为声明-only 模块导入：默认只带声明、无实现体，重复与环只展开一次，可执行文件自动补模块 TU，多 .o 链接无重复定义；标准库新增 RSA / ECDSA / X.509 / WebPKI 离线验签。</p>
+<p>可核对的新事实是：自举从 59 个 C 文件出发、后端不再是裁剪过的子集、模块语义与安全库是这一版新增的能力；订阅源只给出发布说明摘要，未做编译复现，正确性宣传按发布方口径保留。</p>
+<p><small>依据订阅源摘录（开源中国），另核对 GitHub Release v0.9.0 · <a href="https://www.oschina.net/news/504413">原文</a> · <a href="https://github.com/c6lang/c6/releases/tag/v0.9.0">Release</a></small></p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】反 Claude 复仇者联盟，算我一个！</title><link>https://t.me/weekly_books/2668</link><guid isPermaLink="false">405cea5a2bc0674adb68e977e7239a4ac81a6498941cdcf5101bcaccf0b4aa5c</guid><pubDate>Sun, 20 Dec 2026 11:59:20 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-12-20 19:59:20 北京时间</small></p>
+<p>前情：12 月 18 日 Anthropic 宣布，从下一代 Opus 起限制用户用 Claude 做大语言模型预训练研究，理由仍是 AI Safety，自家内部研究模型不受限制。</p>
+<p>本次进展：GitHub 上出现 MITNC-1.0（MIT + NO CLAUDE License）——除 Anthropic 外所有人可自由使用代码；作者称短短一天已有不少仓库采用，图灵奖得主杨立昆在 X 上喊出「Time to DeClaude」，X 上掀起去 Claude 化运动。作者自述已被封两个 Claude Pro 账号，目前工作主要跑在谷歌反重力上。</p>
+<p>作者给的商业判断：据 Anthropic 招股书，今年前三季度 79% 的收入来自按用量计费的业务，若开发者大规模迁移，「就有意思了」；并提到「ANT 的多头该留意止盈」。这一段是作者个人投资观点，不是可核验事实。</p>
+<p>帖子后半段给出可直接投给 Codex / Antigravity / WorkBuddy 的提示词，用来给项目集成 MITNC-1.0 并配置 robots.txt 限制 Anthropic 爬虫；作者保留「我 100% 支持开源」的立场。</p>
+<p><small>依据订阅源正文（Telegram 帖文） · <a href="https://t.me/weekly_books/2668">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-12-20 19:59:20 北京时间</small></p>
+<p>前情：12 月 18 日 Anthropic 宣布，从下一代 Opus 起限制用户用 Claude 做大语言模型预训练研究，理由仍是 AI Safety，自家内部研究模型不受限制。</p>
+<p>本次进展：GitHub 上出现 MITNC-1.0（MIT + NO CLAUDE License）——除 Anthropic 外所有人可自由使用代码；作者称短短一天已有不少仓库采用，图灵奖得主杨立昆在 X 上喊出「Time to DeClaude」，X 上掀起去 Claude 化运动。作者自述已被封两个 Claude Pro 账号，目前工作主要跑在谷歌反重力上。</p>
+<p>作者给的商业判断：据 Anthropic 招股书，今年前三季度 79% 的收入来自按用量计费的业务，若开发者大规模迁移，「就有意思了」；并提到「ANT 的多头该留意止盈」。这一段是作者个人投资观点，不是可核验事实。</p>
+<p>帖子后半段给出可直接投给 Codex / Antigravity / WorkBuddy 的提示词，用来给项目集成 MITNC-1.0 并配置 robots.txt 限制 Anthropic 爬虫；作者保留「我 100% 支持开源」的立场。</p>
+<p><small>依据订阅源正文（Telegram 帖文） · <a href="https://t.me/weekly_books/2668">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 称已解决又一个千禧年数学难题</title><link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link><guid isPermaLink="false">f3c4ec5cec11f69c74664f62ff5ea1704d385552501d2f74f35efac0118b8723</guid><pubDate>Sun, 20 Dec 2026 11:59:15 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-20 19:59:15 北京时间</small></p>
+<p>OpenAI 科学家 Dan Roberts 在 X 上发文，称公司对在线数学结果仓库做了「千禧年更新」（millennial update），声称找到了 Birch and Swinnerton-Dyer 猜想的解。该猜想是七大千禧年难题之一。</p>
+<p>The Verge 的表述保留了证据边界：如果经得起验证，这会加入 OpenAI 近年来一系列颠覆数学领域的成果；目前只有 OpenAI 单方声明，未见同行评议或数学界确认。</p>
+<p>订阅源为截断摘要，正文未给证明细节与验证状态，需以仓库与后续评议为准。</p>
+<p><small>依据订阅源正文（The Verge） · <a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-20 19:59:15 北京时间</small></p>
+<p>OpenAI 科学家 Dan Roberts 在 X 上发文，称公司对在线数学结果仓库做了「千禧年更新」（millennial update），声称找到了 Birch and Swinnerton-Dyer 猜想的解。该猜想是七大千禧年难题之一。</p>
+<p>The Verge 的表述保留了证据边界：如果经得起验证，这会加入 OpenAI 近年来一系列颠覆数学领域的成果；目前只有 OpenAI 单方声明，未见同行评议或数学界确认。</p>
+<p>订阅源为截断摘要，正文未给证明细节与验证状态，需以仓库与后续评议为准。</p>
+<p><small>依据订阅源正文（The Verge） · <a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】谷歌工程师回应 Gemini 命名争议，称将改进命名逻辑</title><link>https://t.me/zaihuapd/45902</link><guid isPermaLink="false">f0a93e288d43d81e8ba92552aad15c97114c6ed43b0aa676a1285087c95045b0</guid><pubDate>Sun, 20 Dec 2026 11:48:04 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 19:48:04 北京时间</small></p>
+<p>帖文前半段是 Google 发布 Gemini Helium 的消息：主打高吞吐量工作负载、并行子智能体与复杂多步骤任务；Google 称在默认思考设置下 Helium 达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%，内部实时编程测试中中等思考模式成本预计降低 20% 至 30%。定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，支持 100 万 token 上下文。</p>
+<p>后半段是回应命名争议：DeepMind 工程师 Philipp Schmid 说明当前定位——Helium 用于日常智能体任务与聊天，Neon 面向编程与复杂工作，Carbon 侧重长时间深入调试，Titanium 通过 Fairwind 提供前沿网络安全能力。针对开发者反映化学元素命名难以判断强弱与成本，他透露团队已在简化名称（如去掉 Gemini Helium 中的「4」），调整会更快变得易懂。</p>
+<p>Helium 的定价、上下文与「输出 token 减少逾 40%」均为 Google 口径；帖文转述发布消息，未给官方公告链接。</p>
+<p><small>依据订阅源摘录（转述 Google 发布与 philschmid 帖文） · <a href="https://t.me/zaihuapd/45902">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 19:48:04 北京时间</small></p>
+<p>帖文前半段是 Google 发布 Gemini Helium 的消息：主打高吞吐量工作负载、并行子智能体与复杂多步骤任务；Google 称在默认思考设置下 Helium 达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%，内部实时编程测试中中等思考模式成本预计降低 20% 至 30%。定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，支持 100 万 token 上下文。</p>
+<p>后半段是回应命名争议：DeepMind 工程师 Philipp Schmid 说明当前定位——Helium 用于日常智能体任务与聊天，Neon 面向编程与复杂工作，Carbon 侧重长时间深入调试，Titanium 通过 Fairwind 提供前沿网络安全能力。针对开发者反映化学元素命名难以判断强弱与成本，他透露团队已在简化名称（如去掉 Gemini Helium 中的「4」），调整会更快变得易懂。</p>
+<p>Helium 的定价、上下文与「输出 token 减少逾 40%」均为 Google 口径；帖文转述发布消息，未给官方公告链接。</p>
+<p><small>依据订阅源摘录（转述 Google 发布与 philschmid 帖文） · <a href="https://t.me/zaihuapd/45902">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】对话补天石白宇利：从 Momenta、蔚来到具身智能的十年 AI Infra 之路</title><link>https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html</link><guid isPermaLink="false">37587a4231564e48f0d2f06e29c301e5b6c4e978fd2c55de56e0f98315d450a9</guid><pubDate>Sun, 20 Dec 2026 11:38:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-20 19:38:00 北京时间</small></p>
+<p>雷锋网《新智驾·PHYAI》10 月在上海与补天石创始人白宇利做了三小时访谈。白宇利的路径：2016 年以远程顾问参与 Momenta 筹备、9 月全职加入做 AI Infra，2020 年 8 月加盟蔚来任人工智能平台负责人、2023 年 3 月起兼云端工程部负责人，2025 年离开后创办补天石。</p>
+<p><strong>可核对的工程细节</strong>：Momenta 早期目标是先采 100 万公里再扩到 1000 万公里；2016 年要采 5 亿帧真实道路图像，按每 10 秒一帧相当于近 140 万小时行驶数据。采集设备先选用行车记录仪，最初十几个司机手动交卡，后引入有 Uber 运营经验的同事于旭，把出租车调度模式拓展到租赁与出租车渠道，高峰时几千辆出租车同时采集，9 个月采完 5 亿帧。</p>
+<p><strong>平台化取舍</strong>：高精地图、L4、前装量产、后装四条业务线共用一套数据、算力、训练与评测平台，没有各建一套；白宇利的判断是业务方向和算法会迭代，底下的工程体系可以复用。</p>
+<p><strong>补天石的定位</strong>：不做机器人本体、不做基础模型，围绕真实世界数据与模型后训练，建设可供不同企业复用的训练与部署基础设施；他把具身智能的数据难题类比为十年前自动驾驶的处境。</p>
+<p><small>依据订阅源正文（访谈实录节选） · <a href="https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-20 19:38:00 北京时间</small></p>
+<p>雷锋网《新智驾·PHYAI》10 月在上海与补天石创始人白宇利做了三小时访谈。白宇利的路径：2016 年以远程顾问参与 Momenta 筹备、9 月全职加入做 AI Infra，2020 年 8 月加盟蔚来任人工智能平台负责人、2023 年 3 月起兼云端工程部负责人，2025 年离开后创办补天石。</p>
+<p><strong>可核对的工程细节</strong>：Momenta 早期目标是先采 100 万公里再扩到 1000 万公里；2016 年要采 5 亿帧真实道路图像，按每 10 秒一帧相当于近 140 万小时行驶数据。采集设备先选用行车记录仪，最初十几个司机手动交卡，后引入有 Uber 运营经验的同事于旭，把出租车调度模式拓展到租赁与出租车渠道，高峰时几千辆出租车同时采集，9 个月采完 5 亿帧。</p>
+<p><strong>平台化取舍</strong>：高精地图、L4、前装量产、后装四条业务线共用一套数据、算力、训练与评测平台，没有各建一套；白宇利的判断是业务方向和算法会迭代，底下的工程体系可以复用。</p>
+<p><strong>补天石的定位</strong>：不做机器人本体、不做基础模型，围绕真实世界数据与模型后训练，建设可供不同企业复用的训练与部署基础设施；他把具身智能的数据难题类比为十年前自动驾驶的处境。</p>
+<p><small>依据订阅源正文（访谈实录节选） · <a href="https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Emby 字幕转换接口曝未授权参数注入，可致远程代码执行</title><link>https://t.me/zaihuapd/45901</link><guid isPermaLink="false">d3941112a38f9a33263373c62c0d0b3b8d60532be10affbff6e97ad55ef6aaf9</guid><pubDate>Sun, 20 Dec 2026 11:18:04 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 19:18:04 北京时间</small></p>
+<p>GitHub 安全通告披露 Emby Server 的未授权字幕转换接口存在参数注入：攻击者可向 ffmpeg 传特制参数，进一步影响内置 AC-4 解码器，造成堆越界写，实现任意文件写入或控制流劫持。</p>
+<p>通告称在 Emby Server 4.10.2.0 上已验证无凭据的确定性利用链：可创建或截断服务用户可写路径下的文件，再通过重置配置进入启动向导取得管理员权限，最终以服务用户身份执行代码。受影响范围是任何可访问 HTTP 端口的部署。</p>
+<p>以上为通告口径，未做本地复现；受影响版本与修复进展需以通告与官方更新为准。</p>
+<p><small>依据订阅源摘录（GitHub Security Advisory） · <a href="https://t.me/zaihuapd/45901">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 19:18:04 北京时间</small></p>
+<p>GitHub 安全通告披露 Emby Server 的未授权字幕转换接口存在参数注入：攻击者可向 ffmpeg 传特制参数，进一步影响内置 AC-4 解码器，造成堆越界写，实现任意文件写入或控制流劫持。</p>
+<p>通告称在 Emby Server 4.10.2.0 上已验证无凭据的确定性利用链：可创建或截断服务用户可写路径下的文件，再通过重置配置进入启动向导取得管理员权限，最终以服务用户身份执行代码。受影响范围是任何可访问 HTTP 端口的部署。</p>
+<p>以上为通告口径，未做本地复现；受影响版本与修复进展需以通告与官方更新为准。</p>
+<p><small>依据订阅源摘录（GitHub Security Advisory） · <a href="https://t.me/zaihuapd/45901">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】1Password 自动填充信息泄露漏洞：升级后仍需手动关闭一项设置</title><link>https://www.appinn.com/1password-autofill-leak/</link><guid isPermaLink="false">05db708cc0db58192425b011b339dca20a89186e4941637100456047880f9587</guid><pubDate>Sun, 20 Dec 2026 09:09:13 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-20 17:09:13 北京时间</small></p>
+<p>12 月 17 日，安全研究机构 Terra Security 公开名为 1Leak 的 1Password 浏览器扩展漏洞：恶意网页可在用户无察觉的情况下获取姓名、电子邮件地址以及银行卡号前四位与后四位，不包括密码。</p>
+<p><strong>原理</strong>：网页无法直接读取自动填充菜单内容，但可以感知菜单高度变化。用户输入时 1Password 会筛选匹配条目，菜单高度随之改变，研究者据此逐步推断保险库中的信息。测试环境里 15 秒能拿到三张银行卡的部分卡号，不到 30 秒能拿到一个完整邮箱；全程可在隐藏输入框中进行，无需点击或确认，前提是访问恶意网页且 1Password 处于解锁状态。</p>
+<p><strong>修复状态</strong>：研究者 10 月已通过 HackerOne 报告。12 月 1 日修复部分卡号泄露（8.12.48.25），12 月 15 日修复姓名泄露（8.12.50.20）并新增关闭选项，但该选项默认开启——按研究者说法，1Password 为便利性保留了功能与风险。</p>
+<p><strong>用户动作</strong>：升级到最新版后，进入「设置 → 自动填充与保存 → 建议」，关闭「在自动填充建议中显示电子邮件和用户名」。</p>
+<p><small>依据订阅源正文（小众软件） · <a href="https://www.appinn.com/1password-autofill-leak/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-20 17:09:13 北京时间</small></p>
+<p>12 月 17 日，安全研究机构 Terra Security 公开名为 1Leak 的 1Password 浏览器扩展漏洞：恶意网页可在用户无察觉的情况下获取姓名、电子邮件地址以及银行卡号前四位与后四位，不包括密码。</p>
+<p><strong>原理</strong>：网页无法直接读取自动填充菜单内容，但可以感知菜单高度变化。用户输入时 1Password 会筛选匹配条目，菜单高度随之改变，研究者据此逐步推断保险库中的信息。测试环境里 15 秒能拿到三张银行卡的部分卡号，不到 30 秒能拿到一个完整邮箱；全程可在隐藏输入框中进行，无需点击或确认，前提是访问恶意网页且 1Password 处于解锁状态。</p>
+<p><strong>修复状态</strong>：研究者 10 月已通过 HackerOne 报告。12 月 1 日修复部分卡号泄露（8.12.48.25），12 月 15 日修复姓名泄露（8.12.50.20）并新增关闭选项，但该选项默认开启——按研究者说法，1Password 为便利性保留了功能与风险。</p>
+<p><strong>用户动作</strong>：升级到最新版后，进入「设置 → 自动填充与保存 → 建议」，关闭「在自动填充建议中显示电子邮件和用户名」。</p>
+<p><small>依据订阅源正文（小众软件） · <a href="https://www.appinn.com/1password-autofill-leak/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（15 条）</title><guid isPermaLink="false">unselected-15b10930a7022407ffefd1d22f0e8ed033824cee6435c7b8133b555c020dc661</guid><pubDate>Sun, 20 Dec 2026 14:00:00 GMT</pubDate><description><![CDATA[<p><strong>【技术产品】Sonos Ace 耳机黑色版降价 120 美元至 229 美元</strong><br />
+<small>The Verge · 2026-12-20 22:00:00 北京时间 · <a href="https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale">原文</a></small></p>
+<p><strong>【软件工程】用 nftables 规则屏蔽 Anthropic 已公布的爬虫网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 21:14:11 北京时间 · <a href="https://monk.party/news/?id=293a93e68933">原文</a></small></p>
+<p><strong>【宏观与社会】美国行政令停拨电动车充电站资金，被指进一步固化汽车依赖</strong><br />
+<small>The Verge · 2026-12-20 21:00:00 北京时间 · <a href="https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit">原文</a></small></p>
+<p><strong>【软件工程】Cloudflare 封堵试图规避浏览器指纹的访问者</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 20:13:08 北京时间 · <a href="https://monk.party/news/?id=fb54b814ab50">原文</a></small></p>
+<p><strong>【大模型】V2EX 用户称 Codex 重置后 GPT-6.3 Astra 变差</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 20:13:08 北京时间 · <a href="https://monk.party/news/?id=dc7d3de2b107">原文</a></small></p>
+<p><strong>【开源软件】开源小相机集成 LiDAR 与 SLAM，面向无人机与机器人</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 20:13:08 北京时间 · <a href="https://monk.party/news/?id=41ab887a041c">原文</a></small></p>
+<p><strong>【人工智能】有了 ChatGPT，我们还需要背东西吗</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 19:14:05 北京时间 · <a href="https://monk.party/news/?id=e12789285a7c">原文</a></small></p>
+<p><strong>【人工智能】Google 确认大量搜索结果需登录账号</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 19:14:05 北京时间 · <a href="https://monk.party/news/?id=d4b2a640e17e">原文</a></small></p>
+<p><strong>【软件工程】Canvas Browser：用无限画布取代标签页的实验性浏览器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 19:14:05 北京时间 · <a href="https://monk.party/news/?id=d8bb5bc31996">原文</a></small></p>
+<p><strong>【产业与科技发展】北京首个 AI 安全产业园在朝阳开园，360 任链主企业</strong><br />
+<small>雷锋网 · 2026-12-20 19:12:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html">原文</a></small></p>
+<p><strong>【产业与科技发展】多家手机厂商评估推出带/不带充电器双版本以降本</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 18:38:14 北京时间 · <a href="https://t.me/zaihuapd/45900">原文</a></small></p>
+<p><strong>【AI 应用】Hue：用模拟 Gmail、Slack 环境测试 AI agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=20991dbfcd28">原文</a></small></p>
+<p><strong>【人工智能】AI 爬虫压垮档案馆网站，研究者被迫预约线下查阅</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=08370e2544ea">原文</a></small></p>
+<p><strong>【开源软件】Supergif：按压缩成本选色的 Rust GIF 编码器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=218b595a5d7b">原文</a></small></p>
+<p><strong>【软件工程】Ruby 4.1 在 railsbench 上省下 18.4MB 内存</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=980d65e96ff4">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【技术产品】Sonos Ace 耳机黑色版降价 120 美元至 229 美元</strong><br />
+<small>The Verge · 2026-12-20 22:00:00 北京时间 · <a href="https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale">原文</a></small></p>
+<p><strong>【软件工程】用 nftables 规则屏蔽 Anthropic 已公布的爬虫网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 21:14:11 北京时间 · <a href="https://monk.party/news/?id=293a93e68933">原文</a></small></p>
+<p><strong>【宏观与社会】美国行政令停拨电动车充电站资金，被指进一步固化汽车依赖</strong><br />
+<small>The Verge · 2026-12-20 21:00:00 北京时间 · <a href="https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit">原文</a></small></p>
+<p><strong>【软件工程】Cloudflare 封堵试图规避浏览器指纹的访问者</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 20:13:08 北京时间 · <a href="https://monk.party/news/?id=fb54b814ab50">原文</a></small></p>
+<p><strong>【大模型】V2EX 用户称 Codex 重置后 GPT-6.3 Astra 变差</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 20:13:08 北京时间 · <a href="https://monk.party/news/?id=dc7d3de2b107">原文</a></small></p>
+<p><strong>【开源软件】开源小相机集成 LiDAR 与 SLAM，面向无人机与机器人</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 20:13:08 北京时间 · <a href="https://monk.party/news/?id=41ab887a041c">原文</a></small></p>
+<p><strong>【人工智能】有了 ChatGPT，我们还需要背东西吗</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 19:14:05 北京时间 · <a href="https://monk.party/news/?id=e12789285a7c">原文</a></small></p>
+<p><strong>【人工智能】Google 确认大量搜索结果需登录账号</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 19:14:05 北京时间 · <a href="https://monk.party/news/?id=d4b2a640e17e">原文</a></small></p>
+<p><strong>【软件工程】Canvas Browser：用无限画布取代标签页的实验性浏览器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 19:14:05 北京时间 · <a href="https://monk.party/news/?id=d8bb5bc31996">原文</a></small></p>
+<p><strong>【产业与科技发展】北京首个 AI 安全产业园在朝阳开园，360 任链主企业</strong><br />
+<small>雷锋网 · 2026-12-20 19:12:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html">原文</a></small></p>
+<p><strong>【产业与科技发展】多家手机厂商评估推出带/不带充电器双版本以降本</strong><br />
+<small>在花🎗️科技圈 · 2026-12-20 18:38:14 北京时间 · <a href="https://t.me/zaihuapd/45900">原文</a></small></p>
+<p><strong>【AI 应用】Hue：用模拟 Gmail、Slack 环境测试 AI agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=20991dbfcd28">原文</a></small></p>
+<p><strong>【人工智能】AI 爬虫压垮档案馆网站，研究者被迫预约线下查阅</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=08370e2544ea">原文</a></small></p>
+<p><strong>【开源软件】Supergif：按压缩成本选色的 Rust GIF 编码器</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=218b595a5d7b">原文</a></small></p>
+<p><strong>【软件工程】Ruby 4.1 在 railsbench 上省下 18.4MB 内存</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 18:13:27 北京时间 · <a href="https://monk.party/news/?id=980d65e96ff4">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
