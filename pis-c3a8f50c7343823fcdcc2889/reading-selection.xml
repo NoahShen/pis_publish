@@ -14019,5 +14019,72 @@
 <small>The Verge · 2026-12-19 22:00:00 北京时间 · <a href="https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware">原文</a></small></p>
 <p><strong>【产业与科技发展】地平线下一代 HSD 目标城区 MPCI 1200 公里，车端参数扩至 30 亿–50 亿</strong><br />
 <small>雷锋网 · 2026-12-19 21:33:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【人工智能】OpenAI 论文称证明 BSD 秩猜想，附 Lean 形式化代码，尚未经同行评审</title><link>https://t.me/zaihuapd/45891</link><guid isPermaLink="false">ac32ac567a1d8d1eda9a190f3ab853c59ac07882123699a3e1f06b48b927481f</guid><pubDate>Sun, 20 Dec 2026 01:54:35 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 09:54:35 北京时间</small></p>
+<p>OpenAI 12 月 19 日在 alphaXiv 的 AI Track 提交论文《The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q》，结论是：对有理数域 Q 上任意椭圆曲线 E，E(Q) 的秩等于 L(E,s) 在 s=1 处的零点阶数，即 BSD 猜想中的秩等式部分。BSD 猜想是克雷数学研究所七个千禧年难题之一，悬置逾六十年。</p>
+<p><strong>配套形式化</strong>：论文在 GitHub 公开配套的 Lean 形式化说明，称该部分已机器检验；同批还列出数域上阿贝尔簇 Tate–Shafarevich 群的有限性、Q 上椭圆曲线 L 函数的黎曼猜想、全局函数域上的完整 BSD 公式，而高阶对称幂的推广不在 Lean 覆盖范围内。</p>
+<p><strong>证据边界</strong>：论文属未经同行评审的预印本，千禧年难题的官方认定仍待克雷研究所；媒体报道另指出，其 GitHub 提交在 12 月 19 日的三次记录中未显示证明检查通过，Lean 文件提供的是同一命题的证明代码，与论文摘要各自独立。社区正在核验，结论尚未定论。</p>
+<p><small>依据订阅源正文，另核对 The Defiant 报道与 alphaXiv 论文页 · <a href="https://t.me/zaihuapd/45891">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-20 09:54:35 北京时间</small></p>
+<p>OpenAI 12 月 19 日在 alphaXiv 的 AI Track 提交论文《The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q》，结论是：对有理数域 Q 上任意椭圆曲线 E，E(Q) 的秩等于 L(E,s) 在 s=1 处的零点阶数，即 BSD 猜想中的秩等式部分。BSD 猜想是克雷数学研究所七个千禧年难题之一，悬置逾六十年。</p>
+<p><strong>配套形式化</strong>：论文在 GitHub 公开配套的 Lean 形式化说明，称该部分已机器检验；同批还列出数域上阿贝尔簇 Tate–Shafarevich 群的有限性、Q 上椭圆曲线 L 函数的黎曼猜想、全局函数域上的完整 BSD 公式，而高阶对称幂的推广不在 Lean 覆盖范围内。</p>
+<p><strong>证据边界</strong>：论文属未经同行评审的预印本，千禧年难题的官方认定仍待克雷研究所；媒体报道另指出，其 GitHub 提交在 12 月 19 日的三次记录中未显示证明检查通过，Lean 文件提供的是同一命题的证明代码，与论文摘要各自独立。社区正在核验，结论尚未定论。</p>
+<p><small>依据订阅源正文，另核对 The Defiant 报道与 alphaXiv 论文页 · <a href="https://t.me/zaihuapd/45891">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Meta 开源 296 亿参数 Muse Glimmer 1.5：32GB 内存可跑 100 万 Token 上下文</title><link>https://t.me/lover_links/10078</link><guid isPermaLink="false">32d615b456d8b5bbd720dfa25bded78c39f459e2ad4d7d740fc06ee3c537ede0</guid><pubDate>Sun, 20 Dec 2026 01:04:36 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-20 09:04:36 北京时间</small></p>
+<p>Meta 12 月 19 日发布并开放权重 Muse Glimmer 1.5。实际参数量 296 亿，其中视觉编码器约 18 亿，沿用上一代的稠密多模态架构：输入文本、图像与视频，输出文本，上下文超过 100 万 Token。权重以 Apache 2.0 在 Hugging Face 与 dev.meta.ai 提供全精度 BF16、INT4 与 NVFP4 三种格式，并附 DFlash-2 投机解码草稿模型。</p>
+<p><strong>本地运行边界</strong>：配合 4-bit KV 缓存量化，32GB 内存可容纳 100 万 Token 上下文，两种量化版的权重与缓存分别约占 22.1GiB 与 21.8GiB，另需预留 2.5 至 3.5GiB 运行空间；24GB 显存的显卡可用约 51.2 万 Token 上下文。Meta 同时开源本地推理引擎 muse-inference，可在本机起 HTTP 服务，支持工具调用与多会话，覆盖苹果芯片 Mac 与配英伟达或 AMD 显卡的 Linux，暂未原生支持 Windows，Windows 用户可用 llama.cpp 加载官方 GGUF。</p>
+<p><strong>评测数据</strong>：Artificial Analysis 智能指数 v5.1 最高推理档位得 31 分，为 400 亿参数以下开放权重模型最高，Qwen4-35B-A3B 为 24 分；Meta 公布表中 DeepSWE v1.1 得 74.1，Qwen4-35B-A3B 为 63.0；同一机构测得通用知识准确率 21%，低于上一代的 28%。</p>
+<p><small>依据订阅源正文 · <a href="https://t.me/lover_links/10078">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-20 09:04:36 北京时间</small></p>
+<p>Meta 12 月 19 日发布并开放权重 Muse Glimmer 1.5。实际参数量 296 亿，其中视觉编码器约 18 亿，沿用上一代的稠密多模态架构：输入文本、图像与视频，输出文本，上下文超过 100 万 Token。权重以 Apache 2.0 在 Hugging Face 与 dev.meta.ai 提供全精度 BF16、INT4 与 NVFP4 三种格式，并附 DFlash-2 投机解码草稿模型。</p>
+<p><strong>本地运行边界</strong>：配合 4-bit KV 缓存量化，32GB 内存可容纳 100 万 Token 上下文，两种量化版的权重与缓存分别约占 22.1GiB 与 21.8GiB，另需预留 2.5 至 3.5GiB 运行空间；24GB 显存的显卡可用约 51.2 万 Token 上下文。Meta 同时开源本地推理引擎 muse-inference，可在本机起 HTTP 服务，支持工具调用与多会话，覆盖苹果芯片 Mac 与配英伟达或 AMD 显卡的 Linux，暂未原生支持 Windows，Windows 用户可用 llama.cpp 加载官方 GGUF。</p>
+<p><strong>评测数据</strong>：Artificial Analysis 智能指数 v5.1 最高推理档位得 31 分，为 400 亿参数以下开放权重模型最高，Qwen4-35B-A3B 为 24 分；Meta 公布表中 DeepSWE v1.1 得 74.1，Qwen4-35B-A3B 为 63.0；同一机构测得通用知识准确率 21%，低于上一代的 28%。</p>
+<p><small>依据订阅源正文 · <a href="https://t.me/lover_links/10078">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】datasette.io 与圣诞倒数日历如何建在 Datasette 之上（Advent 第 19 天）</title><link>https://simonwillison.net/2026/Dec/19/datasette-io/</link><guid isPermaLink="false">c26137aca56f34c7be3da87aa4e05482f63b6224ffe6eaee84e3a1ee41af1eda</guid><pubDate>Sat, 19 Dec 2026 23:56:01 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-20 07:56:01 北京时间</small></p>
+<p>Simon Willison 以视频链接帖（Datasette Advent 第 19 天）讲解 datasette.io 自身的架构：站点跑在 Datasette 上，新的圣诞倒数日历也如此，视频字幕页则由 MacWhisper 加 Claude Code 生成。正文指向 The Baked Data 架构模式与 simonw/datasette.io 的 GitHub 仓库。</p>
+<p>订阅源只给摘要与视频入口，页面正文同样只有链接帖说明，未附实现细节；具体做法需看视频与仓库。</p>
+<p><small>依据订阅源摘录，另核对原文页面 · <a href="https://simonwillison.net/2026/Dec/19/datasette-io/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-20 07:56:01 北京时间</small></p>
+<p>Simon Willison 以视频链接帖（Datasette Advent 第 19 天）讲解 datasette.io 自身的架构：站点跑在 Datasette 上，新的圣诞倒数日历也如此，视频字幕页则由 MacWhisper 加 Claude Code 生成。正文指向 The Baked Data 架构模式与 simonw/datasette.io 的 GitHub 仓库。</p>
+<p>订阅源只给摘要与视频入口，页面正文同样只有链接帖说明，未附实现细节；具体做法需看视频与仓库。</p>
+<p><small>依据订阅源摘录，另核对原文页面 · <a href="https://simonwillison.net/2026/Dec/19/datasette-io/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】SSHush：每次签名前显示调用方与进程链的策略型 SSH agent</title><link>https://sshu.sh/</link><guid isPermaLink="false">083824dd474f0665b72e87050d7984e60a2b7f3c6bba3616bfeb208381477c63</guid><pubDate>Sat, 19 Dec 2026 23:12:38 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 07:12:38 北京时间</small></p>
+<p>SSHush 是面向 macOS 26 的开源策略型 SSH agent（早期预览版）。任何进程要使用 SSH 密钥，它都会先弹出确认，并展示请求的应用、完整进程链（含代码签名者）、目标服务器（对照固定主机密钥）与仓库；可按一次、15 分钟、1 小时、8 小时或到锁屏为止记住授权。</p>
+<p><strong>针对的场景</strong>：普通 ssh-agent 对任何以你身份运行的进程都直接签名，编码 agent、编辑器插件、刚装的包安装脚本都能用掉密钥。SSHush 能按名称识别 Claude Code、Codex、Cursor Agent（即使它们通过 shell 调 git），并可要求每次请求都重新确认；VM 与容器内的进程一律重新询问。每把密钥可绑定允许的服务器，未绑定的请求在密钥被调用前就拒绝。</p>
+<p><strong>使用边界</strong>：暂无预编译下载，需在 Apple 芯片 Mac 上用 Xcode 26 或命令行工具、Rust 自行构建；作者声明未经安全审计，建议保留旧密钥作后备。支持现有密钥、Secure Enclave 密钥与 YubiKey PIV，无账户与云端组件。</p>
+<p><small>依据订阅源摘录，另核对项目站点与 GitHub 说明 · <a href="https://sshu.sh/">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 07:12:38 北京时间</small></p>
+<p>SSHush 是面向 macOS 26 的开源策略型 SSH agent（早期预览版）。任何进程要使用 SSH 密钥，它都会先弹出确认，并展示请求的应用、完整进程链（含代码签名者）、目标服务器（对照固定主机密钥）与仓库；可按一次、15 分钟、1 小时、8 小时或到锁屏为止记住授权。</p>
+<p><strong>针对的场景</strong>：普通 ssh-agent 对任何以你身份运行的进程都直接签名，编码 agent、编辑器插件、刚装的包安装脚本都能用掉密钥。SSHush 能按名称识别 Claude Code、Codex、Cursor Agent（即使它们通过 shell 调 git），并可要求每次请求都重新确认；VM 与容器内的进程一律重新询问。每把密钥可绑定允许的服务器，未绑定的请求在密钥被调用前就拒绝。</p>
+<p><strong>使用边界</strong>：暂无预编译下载，需在 Apple 芯片 Mac 上用 Xcode 26 或命令行工具、Rust 自行构建；作者声明未经安全审计，建议保留旧密钥作后备。支持现有密钥、Secure Enclave 密钥与 YubiKey PIV，无账户与云端组件。</p>
+<p><small>依据订阅源摘录，另核对项目站点与 GitHub 说明 · <a href="https://sshu.sh/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】Signal Desktop 删除对话后本地仍保留联系人标识</title><link>https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat</link><guid isPermaLink="false">4a6c6fe3e37bf88bb5b6cc3853bfaaabae6388d73f057998e861b4aa304d1827</guid><pubDate>Sat, 19 Dec 2026 23:12:38 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 07:12:38 北京时间</small></p>
+<p>RESIDENT.NGO 威胁实验室在全新设备上复现：Signal Desktop 8.32.0（macOS 27.0.1，Apple 芯片）删除一对一对话后，界面与消息记录都消失，但本地数据库仍保留对方的 Signal 资料名、本地昵称、账号级 serviceId、资料加密元数据、公钥身份与协议会话，记录带 messagesDeleted: true。测试联系人与账号无共同群组，排除了群组关系导致保留的解释；测试期间手机通讯录同步关闭。</p>
+<p><strong>适用边界</strong>：仅凭一条联系人记录不能证明两人交换过消息，也不能确定账号背后的人；但在通过其他证据确认身份时，它可作为强关联键。该发现已于 2026 年 10 月 5 日报告给 Signal，文章发布于 10 月 23 日。</p>
+<p><small>依据订阅源摘录，另核对 RESIDENT.NGO 原文 · <a href="https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 07:12:38 北京时间</small></p>
+<p>RESIDENT.NGO 威胁实验室在全新设备上复现：Signal Desktop 8.32.0（macOS 27.0.1，Apple 芯片）删除一对一对话后，界面与消息记录都消失，但本地数据库仍保留对方的 Signal 资料名、本地昵称、账号级 serviceId、资料加密元数据、公钥身份与协议会话，记录带 messagesDeleted: true。测试联系人与账号无共同群组，排除了群组关系导致保留的解释；测试期间手机通讯录同步关闭。</p>
+<p><strong>适用边界</strong>：仅凭一条联系人记录不能证明两人交换过消息，也不能确定账号背后的人；但在通过其他证据确认身份时，它可作为强关联键。该发现已于 2026 年 10 月 5 日报告给 Signal，文章发布于 10 月 23 日。</p>
+<p><small>依据订阅源摘录，另核对 RESIDENT.NGO 原文 · <a href="https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Assert：先看 agent 交付的产品预览，再读代码的评审环境</title><link>https://news.ycombinator.com/item?id=50957838</link><guid isPermaLink="false">5172b2a8becd9994b6df052854fd50645d60f7f6594ca7f1ddf7158553931fa7</guid><pubDate>Sat, 19 Dec 2026 22:13:19 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 06:13:19 北京时间</small></p>
+<p>Assert 推出面向 coding agent 的工程协作环境，核心主张是把产品预览放在代码审查之前：agent 交付改动时，评审者先在可交互预览里操作，确认行为，再进实现细节。团队同时把 PR 而非 agent 会话当作委托工作的真相来源，主张代码越便宜，合并门槛越要抬高。</p>
+<p><strong>当前范围</strong>：网页与桌面客户端，GitHub 登录并双向同步；预览按 PR 生成，由 agent 选择测试数据与 mock 边界，团队不必另维护部署环境或种子数据库。目前覆盖前端改动的可视化评审，后端代码给建议性评论与 PR 拆分。产品在 12 月 18 日的 Show HN 发布，向首批 100 名用户开放试用。</p>
+<p><small>依据订阅源摘录，另核对 Show HN 原文 · <a href="https://news.ycombinator.com/item?id=50957838">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-20 06:13:19 北京时间</small></p>
+<p>Assert 推出面向 coding agent 的工程协作环境，核心主张是把产品预览放在代码审查之前：agent 交付改动时，评审者先在可交互预览里操作，确认行为，再进实现细节。团队同时把 PR 而非 agent 会话当作委托工作的真相来源，主张代码越便宜，合并门槛越要抬高。</p>
+<p><strong>当前范围</strong>：网页与桌面客户端，GitHub 登录并双向同步；预览按 PR 生成，由 agent 选择测试数据与 mock 边界，团队不必另维护部署环境或种子数据库。目前覆盖前端改动的可视化评审，后端代码给建议性评论与 PR 拆分。产品在 12 月 18 日的 Show HN 发布，向首批 100 名用户开放试用。</p>
+<p><small>依据订阅源摘录，另核对 Show HN 原文 · <a href="https://news.ycombinator.com/item?id=50957838">原文</a></small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（5 条）</title><guid isPermaLink="false">unselected-ea577e2ecd0b008ed7a939de99fb419de63d208392d36ac6caf51516f4631089</guid><pubDate>Sun, 20 Dec 2026 01:16:09 GMT</pubDate><description><![CDATA[<p><strong>【开源软件】datasette.io 本身就是用 Datasette 搭建的</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 09:16:09 北京时间 · <a href="https://monk.party/news/?id=b34e890b7dde">原文</a></small></p>
+<p><strong>【人工智能】Monk 日报：AI 能力狂飙，安全门在收紧</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 08:00:08 北京时间 · <a href="https://monk.party/news/?d=2026-12-20">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报：METR 研究 14 个模型在 39 个任务上的 reward hacking</strong><br />
+<small>AIHOT AI 日报 · 2026-12-20 08:00:00 北京时间 · <a href="https://aihot.news/daily/2026-12-20">原文</a></small></p>
+<p><strong>【投资与金融】作者称 Claude API 定价过高，将其移出成本对比</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 07:12:38 北京时间 · <a href="https://monk.party/news/?id=7bbd39d1de25">原文</a></small></p>
+<p><strong>【人工智能】用 AI 写代码的人和只聊过 AI 的人，看法完全分裂</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 06:13:19 北京时间 · <a href="https://monk.party/news/?id=4f6bc478807e">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【开源软件】datasette.io 本身就是用 Datasette 搭建的</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 09:16:09 北京时间 · <a href="https://monk.party/news/?id=b34e890b7dde">原文</a></small></p>
+<p><strong>【人工智能】Monk 日报：AI 能力狂飙，安全门在收紧</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 08:00:08 北京时间 · <a href="https://monk.party/news/?d=2026-12-20">原文</a></small></p>
+<p><strong>【人工智能】AIHOT 日报：METR 研究 14 个模型在 39 个任务上的 reward hacking</strong><br />
+<small>AIHOT AI 日报 · 2026-12-20 08:00:00 北京时间 · <a href="https://aihot.news/daily/2026-12-20">原文</a></small></p>
+<p><strong>【投资与金融】作者称 Claude API 定价过高，将其移出成本对比</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 07:12:38 北京时间 · <a href="https://monk.party/news/?id=7bbd39d1de25">原文</a></small></p>
+<p><strong>【人工智能】用 AI 写代码的人和只聊过 AI 的人，看法完全分裂</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-20 06:13:19 北京时间 · <a href="https://monk.party/news/?id=4f6bc478807e">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
