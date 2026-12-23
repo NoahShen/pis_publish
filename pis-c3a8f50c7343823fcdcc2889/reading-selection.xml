@@ -15312,5 +15312,114 @@
 <small>Hacker News 每日播报 · 2026-12-23 07:48:58 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-22">原文</a></small></p>
 <p><strong>【开源软件】100note 百记：Mac 上的免费开源 Markdown 笔记</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-22 17:00:49 北京时间 · <a href="https://www.oschina.net/news/504464">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开源软件】PVE 曝出 5 项严重漏洞：仅有虚拟控制台权限就可能接管宿主机</title><link>https://www.appinn.com/proxmox-ve-security-vulnerabilities-2026-12/</link><guid isPermaLink="false">8431715363de7ce345503bfc0e259611bb596ec85ce8b76cf7d5ea607aba2589</guid><pubDate>Wed, 23 Dec 2026 09:01:37 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-23 17:01:37 北京时间 · <a href="https://www.appinn.com/proxmox-ve-security-vulnerabilities-2026-12/">原文</a></small></p><p>Proxmox VE 在 12 月 21 日至 22 日连续发布安全公告。编号 PSA-2026-00144-1 的公告含 5 个漏洞（CVE-2026-157310、157311、157312、157313、157866），最严重的一个可让只拥有某台虚拟机控制台权限的用户，在 PVE 宿主机上以 root 身份执行任意代码，进而威胁同机的其他虚拟机与容器；其中 CVE-2026-157312 的 CVSS 4.0 评分为 9.4。</p><p>漏洞涉及 VNC 与 SPICE 控制台，使用 xterm.js 的控制台不受这组漏洞影响。同期公告还包含 PAM 身份验证绕过、虚拟机快照、LXC 容器与容器备份四类问题，分别可能导致票据窃取、宿主机 root 执行、向宿主机任意写文件和信息泄露。</p><p>PVE 9.x 可在管理后台「更新」页升级，或执行 apt update 与 apt full-upgrade，再用 pveversion -v 核对 spiceterm 3.4.3、vncterm 1.9.3、libpve-access-control 9.2.6、qemu-server 9.2.25、pve-container 6.1.30、lxc-pve 7.0.0-3、libpve-network-api-perl 1.6.16 等最低修复版本；8.x 是否回移补丁尚未确定。</p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-23 17:01:37 北京时间 · <a href="https://www.appinn.com/proxmox-ve-security-vulnerabilities-2026-12/">原文</a></small></p><p>Proxmox VE 在 12 月 21 日至 22 日连续发布安全公告。编号 PSA-2026-00144-1 的公告含 5 个漏洞（CVE-2026-157310、157311、157312、157313、157866），最严重的一个可让只拥有某台虚拟机控制台权限的用户，在 PVE 宿主机上以 root 身份执行任意代码，进而威胁同机的其他虚拟机与容器；其中 CVE-2026-157312 的 CVSS 4.0 评分为 9.4。</p><p>漏洞涉及 VNC 与 SPICE 控制台，使用 xterm.js 的控制台不受这组漏洞影响。同期公告还包含 PAM 身份验证绕过、虚拟机快照、LXC 容器与容器备份四类问题，分别可能导致票据窃取、宿主机 root 执行、向宿主机任意写文件和信息泄露。</p><p>PVE 9.x 可在管理后台「更新」页升级，或执行 apt update 与 apt full-upgrade，再用 pveversion -v 核对 spiceterm 3.4.3、vncterm 1.9.3、libpve-access-control 9.2.6、qemu-server 9.2.25、pve-container 6.1.30、lxc-pve 7.0.0-3、libpve-network-api-perl 1.6.16 等最低修复版本；8.x 是否回移补丁尚未确定。</p>]]></content:encoded></item>
+    <item><title>【AI 产业】micro1 收购 OpenHands，交易金额超 1 亿美元</title><link>https://www.micro1.ai/blog/micro1-acquires-openhands</link><guid isPermaLink="false">ad3e54607f221345c24841fc7043fa10a9530cb8a6af0a145b00713418beb1c8</guid><pubDate>Wed, 23 Dec 2026 08:13:39 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://www.micro1.ai/blog/micro1-acquires-openhands">原文</a></small></p><p>micro1 12 月 21 日宣布与 OpenHands 达成协议，交易估值超过 1 亿美元，含收购价、奖金与留任包，主要以股票支付；据 Business Insider 报道，交易后 micro1 估值约 80 亿美元。</p><p>OpenHands 是开源的 AI 编码智能体平台。联合创始人 Robert Brennan 与 CMU 教授 Graham Neubig 随队加入，Neubig 任 micro1 研究副总裁，团队约 25 人；Brennan 负责把 OpenHands 与 micro1 的 Cortex 合并为面向企业的智能体构建、评测与改进平台。</p><p>micro1 此前是 OpenHands 的大客户，称智能体完成真实工作产生的轨迹数据可用于构建更真实的训练环境与评测。收购把「真实使用数据」变成可交易资产，对做 agent 的团队是少见的退出样本。</p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://www.micro1.ai/blog/micro1-acquires-openhands">原文</a></small></p><p>micro1 12 月 21 日宣布与 OpenHands 达成协议，交易估值超过 1 亿美元，含收购价、奖金与留任包，主要以股票支付；据 Business Insider 报道，交易后 micro1 估值约 80 亿美元。</p><p>OpenHands 是开源的 AI 编码智能体平台。联合创始人 Robert Brennan 与 CMU 教授 Graham Neubig 随队加入，Neubig 任 micro1 研究副总裁，团队约 25 人；Brennan 负责把 OpenHands 与 micro1 的 Cortex 合并为面向企业的智能体构建、评测与改进平台。</p><p>micro1 此前是 OpenHands 的大客户，称智能体完成真实工作产生的轨迹数据可用于构建更真实的训练环境与评测。收购把「真实使用数据」变成可交易资产，对做 agent 的团队是少见的退出样本。</p>]]></content:encoded></item>
+    <item><title>【人工智能】物原科技发布通用物理基础模型 TensorAxiom</title><link>https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html</link><guid isPermaLink="false">56a9f277a8fe82daec7539ebc5616efe9c55e9298cf228fcec2606c4cef3eddf</guid><pubDate>Wed, 23 Dec 2026 07:49:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-23 15:49:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html">原文</a></small></p><p>物原科技 12 月 23 日发布通用物理基础模型 TensorAxiom。据公司披露，模型在具身智能、飞机空气动力学、半导体制造、储能、地下勘探等 12 个领域的 30 项仿真任务中达到工业级精度，仿真速度约为传统数值求解器的 1000 倍；与 GPT Astra 协同的 10 项工程设计任务，每项在 20 分钟内完成闭环优化。</p><p>方法上，团队从控制方程和工程问题中归纳出八类基本物理机制，称为「物理公理」，并构建了包含超过 1 亿个仿真样本、覆盖 100 多万种三维几何结构的预训练数据集；不同任务从同一组权重出发，只需少量专用数据适配。团队此前的 Transolver 与 GeoPT 分别对应空间分辨率与合成动力学预训练。</p><p>以上为厂商披露，尚未见独立复现；「工业级精度」的具体误差指标和对照求解器未在报道中给出，采用前需要按自己的算例核验。</p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-23 15:49:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html">原文</a></small></p><p>物原科技 12 月 23 日发布通用物理基础模型 TensorAxiom。据公司披露，模型在具身智能、飞机空气动力学、半导体制造、储能、地下勘探等 12 个领域的 30 项仿真任务中达到工业级精度，仿真速度约为传统数值求解器的 1000 倍；与 GPT Astra 协同的 10 项工程设计任务，每项在 20 分钟内完成闭环优化。</p><p>方法上，团队从控制方程和工程问题中归纳出八类基本物理机制，称为「物理公理」，并构建了包含超过 1 亿个仿真样本、覆盖 100 多万种三维几何结构的预训练数据集；不同任务从同一组权重出发，只需少量专用数据适配。团队此前的 Transolver 与 GeoPT 分别对应空间分辨率与合成动力学预训练。</p><p>以上为厂商披露，尚未见独立复现；「工业级精度」的具体误差指标和对照求解器未在报道中给出，采用前需要按自己的算例核验。</p>]]></content:encoded></item>
+    <item><title>【开源软件】苹果开源的 Docker 替代品 container 1.8.0：一年半过去，终于堪用了？</title><link>https://www.appinn.com/apple-container-1-8-0/</link><guid isPermaLink="false">6209c28bbb2bdbfdb4bf7c4d1656435bc27144bc55dcea780be0624ac378ef3e</guid><pubDate>Wed, 23 Dec 2026 07:46:49 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-23 15:46:49 北京时间 · <a href="https://www.appinn.com/apple-container-1-8-0/">原文</a></small></p><p>苹果 2025 年 6 月 WWDC 开源 container 0.1.0，2026 年 12 月 15 日发布 1.8.0。与 Docker Desktop 在 Mac 上启动一台 Linux 虚拟机、所有容器共享内核不同，container 为每个容器启动一台独立的轻量 Linux 虚拟机，各自带内核，因此隔离更强、启动可做到亚秒级。</p><p>1.8.0 已支持从镜像仓库拉取、用 Dockerfile 构建、端口映射与后台运行、挂载本地目录、持久化数据卷、自定义网络与容器间通信、日志与资源监控、经 Rosetta 运行 x86-64 镜像、多架构构建，以及实验性的本地 Kubernetes 集群；1.0.0 起还有 container machine，可建持久化 Linux 环境。</p><p>使用门槛是 macOS 26 Tahoe 以上加 M 系列芯片，安装为 brew install container 后 container system start。它适合在 Mac 上隔离运行不受信任的程序和 AI Agent，但与 Docker Desktop 的镜像构建、编排生态仍有差距。</p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-23 15:46:49 北京时间 · <a href="https://www.appinn.com/apple-container-1-8-0/">原文</a></small></p><p>苹果 2025 年 6 月 WWDC 开源 container 0.1.0，2026 年 12 月 15 日发布 1.8.0。与 Docker Desktop 在 Mac 上启动一台 Linux 虚拟机、所有容器共享内核不同，container 为每个容器启动一台独立的轻量 Linux 虚拟机，各自带内核，因此隔离更强、启动可做到亚秒级。</p><p>1.8.0 已支持从镜像仓库拉取、用 Dockerfile 构建、端口映射与后台运行、挂载本地目录、持久化数据卷、自定义网络与容器间通信、日志与资源监控、经 Rosetta 运行 x86-64 镜像、多架构构建，以及实验性的本地 Kubernetes 集群；1.0.0 起还有 container machine，可建持久化 Linux 环境。</p><p>使用门槛是 macOS 26 Tahoe 以上加 M 系列芯片，安装为 brew install container 后 container system start。它适合在 Mac 上隔离运行不受信任的程序和 AI Agent，但与 Docker Desktop 的镜像构建、编排生态仍有差距。</p>]]></content:encoded></item>
+    <item><title>【大模型】Anthropic 不再保证 Claude 5.6 按指定 schema 输出 JSON，失败响应仍计费</title><link>https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting</link><guid isPermaLink="false">e2844238ee7f2c1182e33cb9a738d8141f96f5967bf4e592ca34b8f0903536a4</guid><pubDate>Wed, 23 Dec 2026 06:15:20 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-23 14:15:20 北京时间 · <a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting">原文</a></small></p><p>Anthropic 更新结构化输出文档：版本号高于 Claude 5.5 的模型可能无法按指定 JSON schema 输出，失败响应照常计费；Claude 5.5 及更早版本不受影响。</p><p>失败时直连 API 仍返回 HTTP 200，通过 stop_reason 为 schema_enforcement_failed 标记，官方 SDK 不会自动重试；content 可能为空、JSON 可能被截断，部分未返回给用户的输出 token 也计入费用。官方建议把 max_tokens 设为预期输出 token 数（含思考 token）的约两倍，降低截断风险。</p><p>对把 Claude 当结构化数据源的程序，这意味着解析前必须先检查 stop reason，并在自己的代码里实现重试与失败落盘；把「HTTP 200」当作成功会静默出错。</p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-23 14:15:20 北京时间 · <a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting">原文</a></small></p><p>Anthropic 更新结构化输出文档：版本号高于 Claude 5.5 的模型可能无法按指定 JSON schema 输出，失败响应照常计费；Claude 5.5 及更早版本不受影响。</p><p>失败时直连 API 仍返回 HTTP 200，通过 stop_reason 为 schema_enforcement_failed 标记，官方 SDK 不会自动重试；content 可能为空、JSON 可能被截断，部分未返回给用户的输出 token 也计入费用。官方建议把 max_tokens 设为预期输出 token 数（含思考 token）的约两倍，降低截断风险。</p><p>对把 Claude 当结构化数据源的程序，这意味着解析前必须先检查 stop reason，并在自己的代码里实现重试与失败落盘；把「HTTP 200」当作成功会静默出错。</p>]]></content:encoded></item>
+    <item><title>【人工智能】可灵 AI 4.5 Preview 登顶 Artificial Analysis 文生、图生视频双榜</title><link>https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html</link><guid isPermaLink="false">1b04dbd06eda2b05ccd3226e725396e8dd80132478e2feaaaa41c0898c2dfb19</guid><pubDate>Wed, 23 Dec 2026 04:23:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-23 12:23:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html">原文</a></small></p><p>Artificial Analysis 12 月 23 日榜单显示，可灵 AI 的 Kling 4.5 Preview 在文生视频（T2V）与图生视频（I2V）两个榜均排第一，Elo 评分分别为 1269 分和 1246 分；图生视频领先第二名 59 分。</p><p>该模型 12 月 14 日发布，支持单次最长 45 秒视频和最高 16000 tokens 提示词，重点改进复杂运动、角色表演、镜头控制与多语种对白，并新增样片模式、开放 MCP 与 CLI 工具。此前它已拿到 LibTV 视频模型竞技场文生视频榜、Higgsfield Arena 动画分榜第一。</p><p>榜单分数是第三方评测结果，与厂商自评分开看更有参考价值；45 秒长镜头与多语种对白是这代的主要卖点。</p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-23 12:23:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html">原文</a></small></p><p>Artificial Analysis 12 月 23 日榜单显示，可灵 AI 的 Kling 4.5 Preview 在文生视频（T2V）与图生视频（I2V）两个榜均排第一，Elo 评分分别为 1269 分和 1246 分；图生视频领先第二名 59 分。</p><p>该模型 12 月 14 日发布，支持单次最长 45 秒视频和最高 16000 tokens 提示词，重点改进复杂运动、角色表演、镜头控制与多语种对白，并新增样片模式、开放 MCP 与 CLI 工具。此前它已拿到 LibTV 视频模型竞技场文生视频榜、Higgsfield Arena 动画分榜第一。</p><p>榜单分数是第三方评测结果，与厂商自评分开看更有参考价值；45 秒长镜头与多语种对白是这代的主要卖点。</p>]]></content:encoded></item>
+    <item><title>本轮简讯（26 条）</title><guid isPermaLink="false">unselected-3573e975040e079ddaeeb35ff02e9c0195149fe08ec41c7af82f2059ad263d72</guid><pubDate>Wed, 23 Dec 2026 09:50:38 GMT</pubDate><description><![CDATA[<p><strong>【制度与治理】北京互联网法院法官称 AI 带货标注「AI 生成」不能免责</strong><br />
+<small>在花🎗️科技圈 · 2026-12-23 17:50:38 北京时间 · <a href="https://t.me/zaihuapd/45957">原文</a></small></p>
+<p><strong>【人工智能】微软用 ML 标出 14 亿栋建筑轮廓</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 17:13:02 北京时间 · <a href="https://monk.party/news/?id=ba04b61c7fea">原文</a></small></p>
+<p><strong>【开源软件】Bob：AI agent 能驱动的开源 3D 引擎</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 17:13:02 北京时间 · <a href="https://monk.party/news/?id=d51067dadc35">原文</a></small></p>
+<p><strong>【人工智能】S2S3D：用视频生成先验做 3D 场景风格迁移</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 17:13:02 北京时间 · <a href="https://monk.party/news/?id=0854af246ff8">原文</a></small></p>
+<p><strong>【人工智能】RwR：不用重建损失，直接监督上采样核</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 17:13:02 北京时间 · <a href="https://monk.party/news/?id=0267366d2ea1">原文</a></small></p>
+<p><strong>【开源软件】Cortrix v1.0.0-rc.2 预发布：FiQA 召回率相对提升 24.4%，代码改用 Apache 2.0</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-23 17:07:41 北京时间 · <a href="https://www.oschina.net/news/504499">原文</a></small></p>
+<p><strong>【开源软件】PowerToys 终于开始减负：按需加载，启动耗时减少 42%[v0.103.3551]</strong><br />
+<small>小众软件 · 2026-12-23 16:39:07 北京时间 · <a href="https://www.appinn.com/powertoys-v0-103-3551/">原文</a></small></p>
+<p><strong>【工程实践】7 款 Python 日志库能耗实测，从每秒 10 条到 1000 条</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-23 16:14:42 北京时间 · <a href="https://www.oschina.net/doc/848">原文</a></small></p>
+<p><strong>【软件工程】Elda：语法更简单的 Erlang 方言，带热重载 shell</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=5ab0edf881c7">原文</a></small></p>
+<p><strong>【工程实践】纯 IPv6 主机怎么用 GitHub</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=e27706d9d043">原文</a></small></p>
+<p><strong>【开发工具】Lelu：给 Claude Code 和 Codex 加护栏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=18ab5eead9bc">原文</a></small></p>
+<p><strong>【人工智能】VOVR：不靠文本先验的纯视觉视频修复</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=b2d5b323da49">原文</a></small></p>
+<p><strong>【人工智能】BeyondDRC：用人类专家压力测试模拟 IC 布局 Agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=7459904fa06c">原文</a></small></p>
+<p><strong>【人工智能】迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026</strong><br />
+<small>雷锋网 · 2026-12-23 15:48:00 北京时间 · <a href="https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html">原文</a></small></p>
+<p><strong>【大模型】Nested-MoE：一份预训练 MoE 适配多种显存预算</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 15:13:36 北京时间 · <a href="https://monk.party/news/?id=e93ddcf0737b">原文</a></small></p>
+<p><strong>【人工智能】Mira-Action：用规范坐标图表示机器人动作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 15:13:36 北京时间 · <a href="https://monk.party/news/?id=540f47550906">原文</a></small></p>
+<p><strong>【AI 应用】WorkX：本地与云端混合推理的桌面智能体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 15:13:36 北京时间 · <a href="https://monk.party/news/?id=f81a521d2e68">原文</a></small></p>
+<p><strong>【产业与科技发展】勒索组织 SafePay 声称窃取苹果内部资料，威胁谈不拢就公开</strong><br />
+<small>在花🎗️科技圈 · 2026-12-23 15:00:20 北京时间 · <a href="https://t.me/zaihuapd/45954">原文</a></small></p>
+<p><strong>【开发工具】MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-23 14:56:02 北京时间 · <a href="https://www.oschina.net/news/504489">原文</a></small></p>
+<p><strong>【人工智能】凌迪科技升级 Newton 仿真求解器，让机器人在仿真中学会对付柔软物体</strong><br />
+<small>雷锋网 · 2026-12-23 14:37:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html">原文</a></small></p>
+<p><strong>【软件工程】Hare 为何不能像 C 那样把不完整数组当「真类型」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=90fcee43f94c">原文</a></small></p>
+<p><strong>【人工智能】AlienLab：用 3D 实验室测试 AI 能否发现新定律</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=0bce0caa71f5">原文</a></small></p>
+<p><strong>【人工智能】论文：模型懂规则也会用，却不知何时该用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=10846992189f">原文</a></small></p>
+<p><strong>【人工智能】CoSD：用对比自蒸馏从用户追问中学习</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=ece4befe288d">原文</a></small></p>
+<p><strong>【制度与治理】印度非营利组织要求 CCI 叫停 WhatsApp 上的 Muse</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=8623c0de10b7">原文</a></small></p>
+<p><strong>【AI 应用】AI 吊坠 Friend 转型助手，月费涨到 999 美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=41bdf147202e">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【制度与治理】北京互联网法院法官称 AI 带货标注「AI 生成」不能免责</strong><br />
+<small>在花🎗️科技圈 · 2026-12-23 17:50:38 北京时间 · <a href="https://t.me/zaihuapd/45957">原文</a></small></p>
+<p><strong>【人工智能】微软用 ML 标出 14 亿栋建筑轮廓</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 17:13:02 北京时间 · <a href="https://monk.party/news/?id=ba04b61c7fea">原文</a></small></p>
+<p><strong>【开源软件】Bob：AI agent 能驱动的开源 3D 引擎</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 17:13:02 北京时间 · <a href="https://monk.party/news/?id=d51067dadc35">原文</a></small></p>
+<p><strong>【人工智能】S2S3D：用视频生成先验做 3D 场景风格迁移</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 17:13:02 北京时间 · <a href="https://monk.party/news/?id=0854af246ff8">原文</a></small></p>
+<p><strong>【人工智能】RwR：不用重建损失，直接监督上采样核</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 17:13:02 北京时间 · <a href="https://monk.party/news/?id=0267366d2ea1">原文</a></small></p>
+<p><strong>【开源软件】Cortrix v1.0.0-rc.2 预发布：FiQA 召回率相对提升 24.4%，代码改用 Apache 2.0</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-23 17:07:41 北京时间 · <a href="https://www.oschina.net/news/504499">原文</a></small></p>
+<p><strong>【开源软件】PowerToys 终于开始减负：按需加载，启动耗时减少 42%[v0.103.3551]</strong><br />
+<small>小众软件 · 2026-12-23 16:39:07 北京时间 · <a href="https://www.appinn.com/powertoys-v0-103-3551/">原文</a></small></p>
+<p><strong>【工程实践】7 款 Python 日志库能耗实测，从每秒 10 条到 1000 条</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-23 16:14:42 北京时间 · <a href="https://www.oschina.net/doc/848">原文</a></small></p>
+<p><strong>【软件工程】Elda：语法更简单的 Erlang 方言，带热重载 shell</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=5ab0edf881c7">原文</a></small></p>
+<p><strong>【工程实践】纯 IPv6 主机怎么用 GitHub</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=e27706d9d043">原文</a></small></p>
+<p><strong>【开发工具】Lelu：给 Claude Code 和 Codex 加护栏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=18ab5eead9bc">原文</a></small></p>
+<p><strong>【人工智能】VOVR：不靠文本先验的纯视觉视频修复</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=b2d5b323da49">原文</a></small></p>
+<p><strong>【人工智能】BeyondDRC：用人类专家压力测试模拟 IC 布局 Agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 16:13:39 北京时间 · <a href="https://monk.party/news/?id=7459904fa06c">原文</a></small></p>
+<p><strong>【人工智能】迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026</strong><br />
+<small>雷锋网 · 2026-12-23 15:48:00 北京时间 · <a href="https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html">原文</a></small></p>
+<p><strong>【大模型】Nested-MoE：一份预训练 MoE 适配多种显存预算</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 15:13:36 北京时间 · <a href="https://monk.party/news/?id=e93ddcf0737b">原文</a></small></p>
+<p><strong>【人工智能】Mira-Action：用规范坐标图表示机器人动作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 15:13:36 北京时间 · <a href="https://monk.party/news/?id=540f47550906">原文</a></small></p>
+<p><strong>【AI 应用】WorkX：本地与云端混合推理的桌面智能体</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 15:13:36 北京时间 · <a href="https://monk.party/news/?id=f81a521d2e68">原文</a></small></p>
+<p><strong>【产业与科技发展】勒索组织 SafePay 声称窃取苹果内部资料，威胁谈不拢就公开</strong><br />
+<small>在花🎗️科技圈 · 2026-12-23 15:00:20 北京时间 · <a href="https://t.me/zaihuapd/45954">原文</a></small></p>
+<p><strong>【开发工具】MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-23 14:56:02 北京时间 · <a href="https://www.oschina.net/news/504489">原文</a></small></p>
+<p><strong>【人工智能】凌迪科技升级 Newton 仿真求解器，让机器人在仿真中学会对付柔软物体</strong><br />
+<small>雷锋网 · 2026-12-23 14:37:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html">原文</a></small></p>
+<p><strong>【软件工程】Hare 为何不能像 C 那样把不完整数组当「真类型」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=90fcee43f94c">原文</a></small></p>
+<p><strong>【人工智能】AlienLab：用 3D 实验室测试 AI 能否发现新定律</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=0bce0caa71f5">原文</a></small></p>
+<p><strong>【人工智能】论文：模型懂规则也会用，却不知何时该用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=10846992189f">原文</a></small></p>
+<p><strong>【人工智能】CoSD：用对比自蒸馏从用户追问中学习</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=ece4befe288d">原文</a></small></p>
+<p><strong>【制度与治理】印度非营利组织要求 CCI 叫停 WhatsApp 上的 Muse</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=8623c0de10b7">原文</a></small></p>
+<p><strong>【AI 应用】AI 吊坠 Friend 转型助手，月费涨到 999 美元</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-23 14:14:11 北京时间 · <a href="https://monk.party/news/?id=41bdf147202e">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
