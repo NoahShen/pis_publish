@@ -15743,5 +15743,108 @@
 <small>雷锋网 · 2026-12-24 09:17:00 北京时间 · <a href="https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html">原文</a></small></p>
 <p><strong>【人工智能】Hacker Podcast：用户称 Claude 拒绝留下推理过程，Cloudflare 删去「不训练 LLM」承诺</strong><br />
 <small>Hacker News 每日播报 · 2026-12-24 07:49:41 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-23">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】腾讯旗下顶级 AI 部门「优图实验室」进行组织调整</title><link>https://www.oschina.net/news/504522</link><guid isPermaLink="false">51f462e03a25857829746db82b99d547836419ab092f8ee4ca96753b90b1958d</guid><pubDate>Thu, 24 Dec 2026 09:49:56 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-24 17:49:56 北京时间 · <a href="https://www.oschina.net/news/504522">原文</a></small></p><p>12 月 24 日，多方媒体报道腾讯调整优图实验室业务，撤销该组织，相关业务整合进腾讯云与智慧产业事业群（CSG）的其他部门。</p><p>腾讯给记者的官方回应与「撤销」的说法有细微差别：大模型技术快速发展，对 AI 研发效率和业务经营提出了新的要求，优图实验室将进行组织调整，相关研究和业务将融入业务组织体系。</p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-24 17:49:56 北京时间 · <a href="https://www.oschina.net/news/504522">原文</a></small></p><p>12 月 24 日，多方媒体报道腾讯调整优图实验室业务，撤销该组织，相关业务整合进腾讯云与智慧产业事业群（CSG）的其他部门。</p><p>腾讯给记者的官方回应与「撤销」的说法有细微差别：大模型技术快速发展，对 AI 研发效率和业务经营提出了新的要求，优图实验室将进行组织调整，相关研究和业务将融入业务组织体系。</p>]]></content:encoded></item>
+    <item><title>【开发工具】Claude Code Projects 现支持项目间互相发消息</title><link>https://t.me/zaihuapd/45981</link><guid isPermaLink="false">6180adbd522ca91e30c975ec7722c81bf970ad022754bc1d700dace8ead4c182</guid><pubDate>Thu, 24 Dec 2026 09:31:25 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-24 17:31:25 北京时间 · <a href="https://t.me/zaihuapd/45981">原文</a></small></p><p>Claude Code Projects 现已支持项目间互相发消息。每个项目拥有独立上下文，用户有需求时可直接让 Claude 向另一个项目发送消息，并将结果带回当前对话。</p><p>该功能面向 Pro、Max 和 Ultra 用户开放。</p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-24 17:31:25 北京时间 · <a href="https://t.me/zaihuapd/45981">原文</a></small></p><p>Claude Code Projects 现已支持项目间互相发消息。每个项目拥有独立上下文，用户有需求时可直接让 Claude 向另一个项目发送消息，并将结果带回当前对话。</p><p>该功能面向 Pro、Max 和 Ultra 用户开放。</p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】反重力真的是好用的</title><link>https://t.me/lover_links/10097</link><guid isPermaLink="false">1ef476659f708379d9c495bf5d722e7ad00d0991ba294db18121a29c5c0a5c46</guid><pubDate>Thu, 24 Dec 2026 09:24:30 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-24 17:24:30 北京时间 · <a href="https://t.me/lover_links/10097">原文</a></small></p><p>扫地僧º笔记发帖仅一句「反重力真的是好用的」，未附说明、图片或链接，订阅源只提供这一句话，无更多上下文可核对。</p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-24 17:24:30 北京时间 · <a href="https://t.me/lover_links/10097">原文</a></small></p><p>扫地僧º笔记发帖仅一句「反重力真的是好用的」，未附说明、图片或链接，订阅源只提供这一句话，无更多上下文可核对。</p>]]></content:encoded></item>
+    <item><title>【大模型】腾讯混元发布并开源 Hy4.1 flash，日常办公与电脑操作能力提升</title><link>https://t.me/zaihuapd/45978</link><guid isPermaLink="false">bc41ef2a0f6ea6cc41d6ffb055f1007bbfdfe241821507bc97c5b368cc7f0c57</guid><pubDate>Thu, 24 Dec 2026 07:34:32 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-24 15:34:32 北京时间 · <a href="https://t.me/zaihuapd/45978">原文</a></small></p><p>12 月 24 日，腾讯 Hy 团队发布 Hy4.1 flash，主打混元系列迄今最高性价比，重点补强日常办公、前端开发和电脑操作三类能力；同批发布 Hy4.1 flash-INT4 量化版，权重已在 Hugging Face 开源。</p><p><strong>规格与评测</strong><br />总参数 2200 亿、每个 token 激活 120 亿，支持图文输入与 100 万 token 上下文。OSWorld 2.1 任务成功率 74.9%，较 Hy4 flash 提升 6.8 个百分点。</p><p><strong>定价</strong><br />与 Hy4 flash 持平；旗舰 Hy4 同步更新，减少过度思考、更省 token，价格不变。</p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-24 15:34:32 北京时间 · <a href="https://t.me/zaihuapd/45978">原文</a></small></p><p>12 月 24 日，腾讯 Hy 团队发布 Hy4.1 flash，主打混元系列迄今最高性价比，重点补强日常办公、前端开发和电脑操作三类能力；同批发布 Hy4.1 flash-INT4 量化版，权重已在 Hugging Face 开源。</p><p><strong>规格与评测</strong><br />总参数 2200 亿、每个 token 激活 120 亿，支持图文输入与 100 万 token 上下文。OSWorld 2.1 任务成功率 74.9%，较 Hy4 flash 提升 6.8 个百分点。</p><p><strong>定价</strong><br />与 Hy4 flash 持平；旗舰 Hy4 同步更新，减少过度思考、更省 token，价格不变。</p>]]></content:encoded></item>
+    <item><title>【大模型】Neutrino-2：26B 推理模型压到 4.8 GB，无风扇笔记本可跑</title><link>https://fermionresearch.com/research/neutrino-2</link><guid isPermaLink="false">6c00c0651efefbbd8a1c194ac16bedf22d76c7cf99b7906ec3dd8f08c4b4a84e</guid><pubDate>Thu, 24 Dec 2026 07:14:08 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://fermionresearch.com/research/neutrino-2">原文</a></small></p><p>Fermion Research 12 月 23 日发布 Neutrino-2：基于 Thinking Machines Lab 的 Inkling-2-Mini，26.4B 参数的循环推理模型，权重压到 4.8 GB，是 16 位版本的 1/11。</p><p>官方称在九项推理、数学、编程与工具使用基准上保留官方发布版 98.8% 的准确率，MATH-500 持平，HumanEval+、BFCL、MGSM 更高；11,689 条评测提示未出现重复循环。</p><p>速度：无风扇 16 GB M5 MacBook Air 上最高 102.1 tok/s（单步最高 150），单张 H100 上 2,073 tok/s；配合 Fermion-KV，131K 上下文占 6.3 GB 内存。许可证 Apache-2.0。</p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://fermionresearch.com/research/neutrino-2">原文</a></small></p><p>Fermion Research 12 月 23 日发布 Neutrino-2：基于 Thinking Machines Lab 的 Inkling-2-Mini，26.4B 参数的循环推理模型，权重压到 4.8 GB，是 16 位版本的 1/11。</p><p>官方称在九项推理、数学、编程与工具使用基准上保留官方发布版 98.8% 的准确率，MATH-500 持平，HumanEval+、BFCL、MGSM 更高；11,689 条评测提示未出现重复循环。</p><p>速度：无风扇 16 GB M5 MacBook Air 上最高 102.1 tok/s（单步最高 150），单张 H100 上 2,073 tok/s；配合 Fermion-KV，131K 上下文占 6.3 GB 内存。许可证 Apache-2.0。</p>]]></content:encoded></item>
+    <item><title>【AI 应用】OpenAI 将于 2027 年 1 月 15 日停止对 Intel Mac 版 ChatGPT 和 Codex 的官方支持</title><link>https://t.me/zaihuapd/45977</link><guid isPermaLink="false">c9cd53074dc7b6e73656e35205b5af71a58d95ecb61295fa35b74110328ff34e</guid><pubDate>Thu, 24 Dec 2026 07:00:17 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-24 15:00:17 北京时间 · <a href="https://t.me/zaihuapd/45977">原文</a></small></p><p>OpenAI 宣布，2027 年 1 月 15 日起停止对 Intel 芯片 Mac 上的 ChatGPT 桌面应用、Codex CLI 和 Codex IDE 扩展的官方支持。</p><p>现有安装不会被禁用；此后 OpenAI 仍可能发布更新版本，但不再保证兼容性，也不提供修复。使用 Apple 芯片 Mac 却运行 Intel 版应用的用户，可改装原生版本。</p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-24 15:00:17 北京时间 · <a href="https://t.me/zaihuapd/45977">原文</a></small></p><p>OpenAI 宣布，2027 年 1 月 15 日起停止对 Intel 芯片 Mac 上的 ChatGPT 桌面应用、Codex CLI 和 Codex IDE 扩展的官方支持。</p><p>现有安装不会被禁用；此后 OpenAI 仍可能发布更新版本，但不再保证兼容性，也不提供修复。使用 Apple 芯片 Mac 却运行 Intel 版应用的用户，可改装原生版本。</p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】Muse 助力，由于 Muse 风控现在仅剩库存，随时拉闸</title><link>https://t.me/lover_links/10096</link><guid isPermaLink="false">6e020674e4ed93df033070d33f5106db3f35ec16a5155d6b00ea30cc41522a78</guid><pubDate>Thu, 24 Dec 2026 06:16:29 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-24 14:16:29 北京时间 · <a href="https://t.me/lover_links/10096">原文</a></small></p><p>扫地僧º笔记发帖：Muse 助力因 Muse 风控，目前仅剩库存，随时可能停止。</p><p>帖内附 Monk 宇宙 Muse 邀请助力链接，称单次 +10 亿 Token、1–2 分钟到账，不需要账号密码，失败自动退次。</p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-24 14:16:29 北京时间 · <a href="https://t.me/lover_links/10096">原文</a></small></p><p>扫地僧º笔记发帖：Muse 助力因 Muse 风控，目前仅剩库存，随时可能停止。</p><p>帖内附 Monk 宇宙 Muse 邀请助力链接，称单次 +10 亿 Token、1–2 分钟到账，不需要账号密码，失败自动退次。</p>]]></content:encoded></item>
+    <item><title>【人工智能】南京大学易子立：从编辑像素到推演世界，给陪伴几十年的 AI 装上记忆 | GAIR 2026</title><link>https://www.leiphone.com/category/ai/ZlG7YmumP5KYO0zx.html</link><guid isPermaLink="false">0fd3452b266cc2d8f86f3ed64df23c1608906aca55601987919335b891f2c079</guid><pubDate>Thu, 24 Dec 2026 06:11:00 GMT</pubDate><description><![CDATA[<p><small>雷锋网 · 2026-12-24 14:11:00 北京时间 · <a href="https://www.leiphone.com/category/ai/ZlG7YmumP5KYO0zx.html">原文</a></small></p><p>12 月 19 日下午，南京大学智能科学与技术学院副教授易子立在第 9 届 GAIR 全球人工智能与机器人大会世界模型分论坛做「从编辑像素到推演世界」演讲，讲他从视频编辑走向具身智能的几条线。</p><p><strong>视频编辑</strong><br />与中国移动九天实验室合作只拿到 40 张 H100，在万象底座上微调，把只认文字的指令编码器换成可同时读文字和图片的多模态大模型；建了上百万条「源视频—指令—编辑后视频」三元组，筛 40 万条微调，三类指标提升：视频质量 1.45%、文本匹配 22.62%、编辑前后一致性 32.64%，仍落后可灵 O1。换装工作 TripVVT 公开 10,031 组真实场景三元组，升级版画面质量指标再降 38%、四方法盲评首选率 79.4%。</p><p><strong>世界模型</strong><br />他不认同纯视频世界模型，2024 年底转向「求解器 + 代码」路线：PhysLayer 先用视觉模型估深度、分割与材质重量，再交给传统物理引擎模拟；另一条是让大模型按 Genesis 文档写可模拟的 3D 场景代码，代码要在物理引擎里真跑并用编译器查逻辑，多智能体框架在自建测试集上比现有方法高 31.4%。</p><p><strong>长时记忆</strong><br />跨月度第一视角数据集 EgoMonth：20 名志愿者连续拍摄，累计 300 多小时，最长一位 120 天，覆盖 14 类任务三个层级；当时最强的 Gemini 2.5 Pro 只有 71.8%，人类 94.2%，差 22.4 个百分点。配套方法 LTE 把长视频压成语言轨迹、稀疏三维锚点与视觉锚帧，24 小时视频峰值压缩比 26 倍，单次查询 1 秒内，整条流水线比视频大模型基线快 230 倍。</p><p><strong>落地</strong><br />农田监测、商业清扫车、景区三维导航、乒乓球机器人；桌宠产品 METEER 2025 年 1 月量产、卖了近 4000 台，金麟车载娱乐机器人 2025 年 9 月量产、近 1 万台。</p>]]></description><content:encoded><![CDATA[<p><small>雷锋网 · 2026-12-24 14:11:00 北京时间 · <a href="https://www.leiphone.com/category/ai/ZlG7YmumP5KYO0zx.html">原文</a></small></p><p>12 月 19 日下午，南京大学智能科学与技术学院副教授易子立在第 9 届 GAIR 全球人工智能与机器人大会世界模型分论坛做「从编辑像素到推演世界」演讲，讲他从视频编辑走向具身智能的几条线。</p><p><strong>视频编辑</strong><br />与中国移动九天实验室合作只拿到 40 张 H100，在万象底座上微调，把只认文字的指令编码器换成可同时读文字和图片的多模态大模型；建了上百万条「源视频—指令—编辑后视频」三元组，筛 40 万条微调，三类指标提升：视频质量 1.45%、文本匹配 22.62%、编辑前后一致性 32.64%，仍落后可灵 O1。换装工作 TripVVT 公开 10,031 组真实场景三元组，升级版画面质量指标再降 38%、四方法盲评首选率 79.4%。</p><p><strong>世界模型</strong><br />他不认同纯视频世界模型，2024 年底转向「求解器 + 代码」路线：PhysLayer 先用视觉模型估深度、分割与材质重量，再交给传统物理引擎模拟；另一条是让大模型按 Genesis 文档写可模拟的 3D 场景代码，代码要在物理引擎里真跑并用编译器查逻辑，多智能体框架在自建测试集上比现有方法高 31.4%。</p><p><strong>长时记忆</strong><br />跨月度第一视角数据集 EgoMonth：20 名志愿者连续拍摄，累计 300 多小时，最长一位 120 天，覆盖 14 类任务三个层级；当时最强的 Gemini 2.5 Pro 只有 71.8%，人类 94.2%，差 22.4 个百分点。配套方法 LTE 把长视频压成语言轨迹、稀疏三维锚点与视觉锚帧，24 小时视频峰值压缩比 26 倍，单次查询 1 秒内，整条流水线比视频大模型基线快 230 倍。</p><p><strong>落地</strong><br />农田监测、商业清扫车、景区三维导航、乒乓球机器人；桌宠产品 METEER 2025 年 1 月量产、卖了近 4000 台，金麟车载娱乐机器人 2025 年 9 月量产、近 1 万台。</p>]]></content:encoded></item>
+    <item><title>本轮简讯（24 条）</title><guid isPermaLink="false">unselected-fad8121336a7adc408762108d580ea14e5fb1824aad88bd7c2318856025929d7</guid><pubDate>Thu, 24 Dec 2026 09:12:44 GMT</pubDate><description><![CDATA[<p><strong>【软件工程】Martin Fowler：AI 时代，能力比经验更值钱</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 17:12:44 北京时间 · <a href="https://monk.party/news/?id=83de79c27156">原文</a></small></p>
+<p><strong>【人工智能】WebsiteBench：AI 靠浏览网页重建整站，最高仅 26.1%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 17:12:44 北京时间 · <a href="https://monk.party/news/?id=bafb9f67477b">原文</a></small></p>
+<p><strong>【人工智能】AI 会写代码，但它知道哪些代码该删吗？</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-24 17:01:50 北京时间 · <a href="https://www.oschina.net/doc/855">原文</a></small></p>
+<p><strong>【开发工具】BatteryHub：把无线外设电量百分比放到任务栏和游戏画面</strong><br />
+<small>小众软件 · 2026-12-24 16:48:00 北京时间 · <a href="https://www.appinn.com/batteryhub/">原文</a></small></p>
+<p><strong>【AI 应用】ChatGPT 安卓应用代码显示，长按电源键或可唤起 Dot 语音对话</strong><br />
+<small>在花🎗️科技圈 · 2026-12-24 16:20:19 北京时间 · <a href="https://t.me/zaihuapd/45979">原文</a></small></p>
+<p><strong>【软件工程】拆成多累加器的点积快 11.7 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 16:12:26 北京时间 · <a href="https://monk.party/news/?id=b7a021483c3a">原文</a></small></p>
+<p><strong>【人工智能】三实验室曝光智能体越权事件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 16:12:26 北京时间 · <a href="https://monk.party/news/?id=28d6296fcf06">原文</a></small></p>
+<p><strong>【AI 应用】Roblox Build：用一句话描述就能在手机上生成游戏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 16:12:26 北京时间 · <a href="https://monk.party/news/?id=fa72fb5abf24">原文</a></small></p>
+<p><strong>【软件工程】Claude Code 负责人：我们正在步入「软件奇点」时代</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-24 15:50:43 北京时间 · <a href="https://www.oschina.net/news/504519/boris-cherny-software-singularity">原文</a></small></p>
+<p><strong>【人工智能】JevBot：机器人智能体每轮生成零 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=7672bfbc0bbf">原文</a></small></p>
+<p><strong>【思想与认知】数百篇论文用「42」等种子随机生成数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=248827a19488">原文</a></small></p>
+<p><strong>【人工智能】See2Work：120 个真实视觉工作场景的 Agent 基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=62e1938a51d8">原文</a></small></p>
+<p><strong>【思想与认知】量子计算：在量子优势到来前都没用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=a6f69417c50b">原文</a></small></p>
+<p><strong>【人工智能】OneFlow：单次前向并行去噪，加速机器人流策略</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=2018b9ac7cd9">原文</a></small></p>
+<p><strong>【产业与科技发展】独家丨智加科技研发 L2 级智驾轻卡，可应用城区道路</strong><br />
+<small>雷锋网 · 2026-12-24 14:43:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html">原文</a></small></p>
+<p><strong>【产业与科技发展】AI 跑了 200 亿英里「假路」，为什么「真路」反而更值钱？</strong><br />
+<small>雷锋网 · 2026-12-24 14:34:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html">原文</a></small></p>
+<p><strong>【人工智能】世界模型走进具身：训模型、造数据，还是省 Token？| GAIR 2026</strong><br />
+<small>雷锋网 · 2026-12-24 14:15:00 北京时间 · <a href="https://www.leiphone.com/category/ai/QwqyD3b0eQaX2ugO.html">原文</a></small></p>
+<p><strong>【大模型】OpenAI 禁止 Codex 通过代码创作音乐</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=8d4483d5f38e">原文</a></small></p>
+<p><strong>【人工智能】MemAP：让 Agent 用可执行程序运行经验记忆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=d776b157e8cc">原文</a></small></p>
+<p><strong>【人工智能】ZPressor++：面向可扩展前馈 NVS 的自适应瓶颈压缩</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=92a6fdbf6f67">原文</a></small></p>
+<p><strong>【人工智能】SegScale：用 LLM 自回归逐点描医学图像边界</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=0393293f8784">原文</a></small></p>
+<p><strong>【软件工程】用 intent 标记追回 AI 生成代码里的意图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=ea3da701b829">原文</a></small></p>
+<p><strong>【AI 应用】灵光 PayTI 消费人格测试走红，底稿是多年消费记录</strong><br />
+<small>雷锋网 · 2026-12-24 12:37:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/l2KvqGTUbAJs729K.html">原文</a></small></p>
+<p><strong>【产业与科技发展】专利维权还是流量生意？雷鸟 CEO 质疑同行恶劣营销</strong><br />
+<small>雷锋网 · 2026-12-24 12:14:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/L3DnJeN8q0KbjPhJ.html">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【软件工程】Martin Fowler：AI 时代，能力比经验更值钱</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 17:12:44 北京时间 · <a href="https://monk.party/news/?id=83de79c27156">原文</a></small></p>
+<p><strong>【人工智能】WebsiteBench：AI 靠浏览网页重建整站，最高仅 26.1%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 17:12:44 北京时间 · <a href="https://monk.party/news/?id=bafb9f67477b">原文</a></small></p>
+<p><strong>【人工智能】AI 会写代码，但它知道哪些代码该删吗？</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-24 17:01:50 北京时间 · <a href="https://www.oschina.net/doc/855">原文</a></small></p>
+<p><strong>【开发工具】BatteryHub：把无线外设电量百分比放到任务栏和游戏画面</strong><br />
+<small>小众软件 · 2026-12-24 16:48:00 北京时间 · <a href="https://www.appinn.com/batteryhub/">原文</a></small></p>
+<p><strong>【AI 应用】ChatGPT 安卓应用代码显示，长按电源键或可唤起 Dot 语音对话</strong><br />
+<small>在花🎗️科技圈 · 2026-12-24 16:20:19 北京时间 · <a href="https://t.me/zaihuapd/45979">原文</a></small></p>
+<p><strong>【软件工程】拆成多累加器的点积快 11.7 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 16:12:26 北京时间 · <a href="https://monk.party/news/?id=b7a021483c3a">原文</a></small></p>
+<p><strong>【人工智能】三实验室曝光智能体越权事件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 16:12:26 北京时间 · <a href="https://monk.party/news/?id=28d6296fcf06">原文</a></small></p>
+<p><strong>【AI 应用】Roblox Build：用一句话描述就能在手机上生成游戏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 16:12:26 北京时间 · <a href="https://monk.party/news/?id=fa72fb5abf24">原文</a></small></p>
+<p><strong>【软件工程】Claude Code 负责人：我们正在步入「软件奇点」时代</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-24 15:50:43 北京时间 · <a href="https://www.oschina.net/news/504519/boris-cherny-software-singularity">原文</a></small></p>
+<p><strong>【人工智能】JevBot：机器人智能体每轮生成零 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=7672bfbc0bbf">原文</a></small></p>
+<p><strong>【思想与认知】数百篇论文用「42」等种子随机生成数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=248827a19488">原文</a></small></p>
+<p><strong>【人工智能】See2Work：120 个真实视觉工作场景的 Agent 基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=62e1938a51d8">原文</a></small></p>
+<p><strong>【思想与认知】量子计算：在量子优势到来前都没用</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=a6f69417c50b">原文</a></small></p>
+<p><strong>【人工智能】OneFlow：单次前向并行去噪，加速机器人流策略</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 15:14:08 北京时间 · <a href="https://monk.party/news/?id=2018b9ac7cd9">原文</a></small></p>
+<p><strong>【产业与科技发展】独家丨智加科技研发 L2 级智驾轻卡，可应用城区道路</strong><br />
+<small>雷锋网 · 2026-12-24 14:43:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html">原文</a></small></p>
+<p><strong>【产业与科技发展】AI 跑了 200 亿英里「假路」，为什么「真路」反而更值钱？</strong><br />
+<small>雷锋网 · 2026-12-24 14:34:00 北京时间 · <a href="https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html">原文</a></small></p>
+<p><strong>【人工智能】世界模型走进具身：训模型、造数据，还是省 Token？| GAIR 2026</strong><br />
+<small>雷锋网 · 2026-12-24 14:15:00 北京时间 · <a href="https://www.leiphone.com/category/ai/QwqyD3b0eQaX2ugO.html">原文</a></small></p>
+<p><strong>【大模型】OpenAI 禁止 Codex 通过代码创作音乐</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=8d4483d5f38e">原文</a></small></p>
+<p><strong>【人工智能】MemAP：让 Agent 用可执行程序运行经验记忆</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=d776b157e8cc">原文</a></small></p>
+<p><strong>【人工智能】ZPressor++：面向可扩展前馈 NVS 的自适应瓶颈压缩</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=92a6fdbf6f67">原文</a></small></p>
+<p><strong>【人工智能】SegScale：用 LLM 自回归逐点描医学图像边界</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=0393293f8784">原文</a></small></p>
+<p><strong>【软件工程】用 intent 标记追回 AI 生成代码里的意图</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-24 14:13:17 北京时间 · <a href="https://monk.party/news/?id=ea3da701b829">原文</a></small></p>
+<p><strong>【AI 应用】灵光 PayTI 消费人格测试走红，底稿是多年消费记录</strong><br />
+<small>雷锋网 · 2026-12-24 12:37:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/l2KvqGTUbAJs729K.html">原文</a></small></p>
+<p><strong>【产业与科技发展】专利维权还是流量生意？雷鸟 CEO 质疑同行恶劣营销</strong><br />
+<small>雷锋网 · 2026-12-24 12:14:00 北京时间 · <a href="https://www.leiphone.com/category/industrynews/L3DnJeN8q0KbjPhJ.html">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
