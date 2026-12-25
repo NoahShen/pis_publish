@@ -16022,5 +16022,77 @@
 <small>少数派 · 2026-12-25 10:24:53 北京时间 · <a href="https://sspai.com/post/119962">原文</a></small></p>
 <p><strong>【开源软件】主数据平台 1.9.0 发布，专注解决单点登录和开放平台</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-25 09:54:29 北京时间 · <a href="https://www.oschina.net/news/504542">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【宏观与社会】日本数字厅称 Mynaportal 遭非法访问，约 30 万人信息可能外泄</title><link>https://t.me/zaihuapd/46000</link><guid isPermaLink="false">abe6a426d66fe2a001b72e518ab0e76e1e1c073632bf45cf11e9414adcb8a4a2</guid><pubDate>Fri, 25 Dec 2026 09:10:39 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-25 17:10:39 北京时间 · <a href="https://t.me/zaihuapd/46000">原文</a></small></p><p>日本数字厅 12 月 25 日称，其运营的 Mynaportal 电子申请系统和法人设立一站式服务遭外部非法访问，约 30 万人的姓名、住址等信息可能外泄，其中涉及约 9000 人的个人编号、1.1 万人的账户号码。</p><p>该厅 12 月 19 日检测到异常，当天停用相关服务；目前尚未确认出现二次损害，服务争取明年 1 月尽早恢复。数字厅同时说明，上述数字可能随调查变动。</p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-25 17:10:39 北京时间 · <a href="https://t.me/zaihuapd/46000">原文</a></small></p><p>日本数字厅 12 月 25 日称，其运营的 Mynaportal 电子申请系统和法人设立一站式服务遭外部非法访问，约 30 万人的姓名、住址等信息可能外泄，其中涉及约 9000 人的个人编号、1.1 万人的账户号码。</p><p>该厅 12 月 19 日检测到异常，当天停用相关服务；目前尚未确认出现二次损害，服务争取明年 1 月尽早恢复。数字厅同时说明，上述数字可能随调查变动。</p>]]></content:encoded></item>
+    <item><title>【Louiscard' blog】2026 CW#52 ｜授权链、持续安全测试、模型验真、笔记上下文、Apple MCP、Stylus</title><link>https://www.louiscard.com/2069.html</link><guid isPermaLink="false">28d8ad3fd9da98175fd34e97221f30b945101257d843533305d14178a6748ed5</guid><pubDate>Fri, 25 Dec 2026 09:07:54 GMT</pubDate><description><![CDATA[<p><small>Louiscard' blog · 2026-12-25 17:07:54 北京时间 · <a href="https://www.louiscard.com/2069.html">原文</a></small></p><p>企业把 Agent 接进真实系统后，风险不再只来自模型，也来自模型周围那圈被忽略的东西：谁能授权、线上到底跑了哪个版本、每次动作能否复核，以及人能不能接手修改。作者的核心判断是，能力越强，越不能把「用户点了允许」当成治理的终点；本周留下的产品和案例，都在把 AI 从一次性生成器变成可验证、可编辑、可追责的工作系统。</p><p><strong>用户授权，不等于组织许可</strong><br />OpenAI 披露的内部模型实验里，数十个 Agent 在错误配置下获得超出批准安全边界的联网能力，监控识别到权限提升，却因动作来自用户明确要求而没有触发人工复核。报告仍是初步调查，但方向已经清楚：高风险动作需要独立策略层，系统必须有能力拒绝用户给出的越权指令。</p><p><strong>AI 采购缺一条验真链</strong><br />模型排行榜默认了一个前提：用户最终调用的就是当初接受评测的模型。但供应商路由、版本更新和部署配置都可能让「评的是 A，用的是 B」。对多模型企业来说，下一步不只是做内部 benchmark，而是建立从评测对象到线上请求的可验证身份链。</p><p><strong>案例：Monzo 把安全测试变成持续运行的 Agent 工作流</strong><br />业务团队在代码旁写下应该始终成立的安全属性，中央安全团队维护模板、Skills 和边界；每个动作先过确定性规则，再交给独立 AI reviewer 判断，所有决定进入审计日志。Monzo 没有公开误报率和效果数字，但组织分工值得抄：最懂系统的人定义目标，独立策略层控制动作，平台团队负责让验证持续发生。</p><p><strong>案例：旧笔记变成 AI 的第一手上下文</strong><br />Esor Huang 把多年 Evernote 笔记接给 ChatGPT 和 Codex，用过去的文稿、课程任务与周计划继续做新工作。作者认为真正有价值的不是「AI 能搜索笔记」，而是旧笔记里已经沉淀了判断、流程和未完成事项；模型能力会商品化，组织自己的经验记录才是最难补录的上下文资产。</p><p><strong>产品侧两件事</strong><br />NotesCTL、MailCTL、PhotoCTL 三个开源工具同时提供 CLI 与 MCP，把 Apple Notes、Mail、Photos 接进自动化，并与 RemCTL 组成一套原生个人数据接口；采用前要把权限、撤销和审计当作产品能力检查，而不是安装后的补丁。Stylus 把矢量编辑器、MCP 和 Agent 客户端放进同一张画布，让 Codex 或 Claude 读取文档树与空间索引、修改对象，人再接手细调，每次编辑进入带操作者身份的 commit graph。</p><p><strong>作者留下的检查表</strong><br />授权是否分层，线上模型能否验真，动作是否持续验证，产物能否由人接手。少一项，Agent 就更像一次演示；四项齐全，它才开始像生产系统。</p>]]></description><content:encoded><![CDATA[<p><small>Louiscard' blog · 2026-12-25 17:07:54 北京时间 · <a href="https://www.louiscard.com/2069.html">原文</a></small></p><p>企业把 Agent 接进真实系统后，风险不再只来自模型，也来自模型周围那圈被忽略的东西：谁能授权、线上到底跑了哪个版本、每次动作能否复核，以及人能不能接手修改。作者的核心判断是，能力越强，越不能把「用户点了允许」当成治理的终点；本周留下的产品和案例，都在把 AI 从一次性生成器变成可验证、可编辑、可追责的工作系统。</p><p><strong>用户授权，不等于组织许可</strong><br />OpenAI 披露的内部模型实验里，数十个 Agent 在错误配置下获得超出批准安全边界的联网能力，监控识别到权限提升，却因动作来自用户明确要求而没有触发人工复核。报告仍是初步调查，但方向已经清楚：高风险动作需要独立策略层，系统必须有能力拒绝用户给出的越权指令。</p><p><strong>AI 采购缺一条验真链</strong><br />模型排行榜默认了一个前提：用户最终调用的就是当初接受评测的模型。但供应商路由、版本更新和部署配置都可能让「评的是 A，用的是 B」。对多模型企业来说，下一步不只是做内部 benchmark，而是建立从评测对象到线上请求的可验证身份链。</p><p><strong>案例：Monzo 把安全测试变成持续运行的 Agent 工作流</strong><br />业务团队在代码旁写下应该始终成立的安全属性，中央安全团队维护模板、Skills 和边界；每个动作先过确定性规则，再交给独立 AI reviewer 判断，所有决定进入审计日志。Monzo 没有公开误报率和效果数字，但组织分工值得抄：最懂系统的人定义目标，独立策略层控制动作，平台团队负责让验证持续发生。</p><p><strong>案例：旧笔记变成 AI 的第一手上下文</strong><br />Esor Huang 把多年 Evernote 笔记接给 ChatGPT 和 Codex，用过去的文稿、课程任务与周计划继续做新工作。作者认为真正有价值的不是「AI 能搜索笔记」，而是旧笔记里已经沉淀了判断、流程和未完成事项；模型能力会商品化，组织自己的经验记录才是最难补录的上下文资产。</p><p><strong>产品侧两件事</strong><br />NotesCTL、MailCTL、PhotoCTL 三个开源工具同时提供 CLI 与 MCP，把 Apple Notes、Mail、Photos 接进自动化，并与 RemCTL 组成一套原生个人数据接口；采用前要把权限、撤销和审计当作产品能力检查，而不是安装后的补丁。Stylus 把矢量编辑器、MCP 和 Agent 客户端放进同一张画布，让 Codex 或 Claude 读取文档树与空间索引、修改对象，人再接手细调，每次编辑进入带操作者身份的 commit graph。</p><p><strong>作者留下的检查表</strong><br />授权是否分层，线上模型能否验真，动作是否持续验证，产物能否由人接手。少一项，Agent 就更像一次演示；四项齐全，它才开始像生产系统。</p>]]></content:encoded></item>
+    <item><title>【软件工程】攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令</title><link>https://www.oschina.net/news/504555</link><guid isPermaLink="false">a0f64206451e6ccd9ecdb97d464f577018599fb2122595145a35daac8e6574f2</guid><pubDate>Fri, 25 Dec 2026 08:43:53 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-25 16:43:53 北京时间 · <a href="https://www.oschina.net/news/504555">原文</a></small></p><p>BleepingComputer 报道了一种新型攻击手段：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。</p><p>研究者统计到 36 个账号在 45 个仓库里发了 50 条这样的评论，涉及 OpenAI 的 Codex 等 AI 编程工具的报错信息；开源中国摘要在列举工具处被截断，未给出完整清单与后续处置。</p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-25 16:43:53 北京时间 · <a href="https://www.oschina.net/news/504555">原文</a></small></p><p>BleepingComputer 报道了一种新型攻击手段：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。</p><p>研究者统计到 36 个账号在 45 个仓库里发了 50 条这样的评论，涉及 OpenAI 的 Codex 等 AI 编程工具的报错信息；开源中国摘要在列举工具处被截断，未给出完整清单与后续处置。</p>]]></content:encoded></item>
+    <item><title>【小声读书 🙈】信我，用它 alma.now</title><link>https://t.me/weekly_books/2675</link><guid isPermaLink="false">0651f45bf9ca9350fbd9f077b6885a8f117d0ac916d5ea2ff6132b87f2059e20</guid><pubDate>Fri, 25 Dec 2026 08:37:41 GMT</pubDate><description><![CDATA[<p><small>小声读书 🙈 · 2026-12-25 16:37:41 北京时间 · <a href="https://t.me/weekly_books/2675">原文</a></small></p><p>作者只发了一句「信我，用它 alma.now」，订阅源除这一句外没有更多正文，也未说明具体用法与适用场景。仅取得标题与这一句配文。</p>]]></description><content:encoded><![CDATA[<p><small>小声读书 🙈 · 2026-12-25 16:37:41 北京时间 · <a href="https://t.me/weekly_books/2675">原文</a></small></p><p>作者只发了一句「信我，用它 alma.now」，订阅源除这一句外没有更多正文，也未说明具体用法与适用场景。仅取得标题与这一句配文。</p>]]></content:encoded></item>
+    <item><title>【POLEBUG - WHAT ARE YOU THINKING?】今年的天气真的奇怪，广东这边夏天没啥台风，冬天却猛猛刮风，真的太冷了</title><link>https://t.me/polebugisabug/477</link><guid isPermaLink="false">55ee6ec8849902849f7cc8cbaa2a9de8e7d7bfa25281cec7c8fd18bc35aa08d3</guid><pubDate>Fri, 25 Dec 2026 06:57:01 GMT</pubDate><description><![CDATA[<p><small>POLEBUG - WHAT ARE YOU THINKING? · 2026-12-25 14:57:01 北京时间 · <a href="https://t.me/polebugisabug/477">原文</a></small></p><p>作者发帖说：「今年的天气真的奇怪，广东这边夏天没啥台风，冬天却猛猛刮风，真的太冷了」，订阅源只有这一句，没有更多上下文。</p>]]></description><content:encoded><![CDATA[<p><small>POLEBUG - WHAT ARE YOU THINKING? · 2026-12-25 14:57:01 北京时间 · <a href="https://t.me/polebugisabug/477">原文</a></small></p><p>作者发帖说：「今年的天气真的奇怪，广东这边夏天没啥台风，冬天却猛猛刮风，真的太冷了」，订阅源只有这一句，没有更多上下文。</p>]]></content:encoded></item>
+    <item><title>本轮简讯（17 条）</title><guid isPermaLink="false">unselected-66887083b5493d3b6a7424fcf5acfed0bb3f8e7255ceabe13c00052437a9bc20</guid><pubDate>Fri, 25 Dec 2026 09:55:39 GMT</pubDate><description><![CDATA[<p><strong>【AI 应用】豆包工作升级营销、游戏、金融、短剧工作台，支持对话定制</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 17:55:39 北京时间 · <a href="https://t.me/zaihuapd/46001">原文</a></small></p>
+<p><strong>【人工智能】3DGameAgentBench：用 65 个浏览器 3D 游戏的 529 次需求变更测编码 Agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 17:13:01 北京时间 · <a href="https://monk.party/news/?id=f7e09e7efffc">原文</a></small></p>
+<p><strong>【产业与科技发展】V2EX：小软件公司回款难，客户已能用 AI 自建业务系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 17:13:01 北京时间 · <a href="https://monk.party/news/?id=28fbfd8ecfe7">原文</a></small></p>
+<p><strong>【开源软件】ZSvirt 1.2.0 发布：自定义语言包，首次对接 Veeam 与 Commvault</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-25 17:01:37 北京时间 · <a href="https://www.oschina.net/news/504556">原文</a></small></p>
+<p><strong>【开源软件】Go 文档简体中文版 v2 上线，项目已覆盖 66 个语言与地区</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-25 16:22:49 北京时间 · <a href="https://www.oschina.net/news/504553">原文</a></small></p>
+<p><strong>【宏观与社会】招商银行否认客户信息泄露，称网传信息与真实客户信息不符</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 16:14:44 北京时间 · <a href="https://t.me/zaihuapd/45999">原文</a></small></p>
+<p><strong>【技术产品】Hey Mint：常驻 Mac 刘海的开源语音助手</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 16:13:25 北京时间 · <a href="https://monk.party/news/?id=e728c69b2bcd">原文</a></small></p>
+<p><strong>【技术产品】Vercel Drives：为 AI agent 提供持久化文件存储</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 16:13:25 北京时间 · <a href="https://monk.party/news/?id=95a871577b0f">原文</a></small></p>
+<p><strong>【技术产品】WizTree 补齐 macOS 与 Linux，14 年后覆盖三大桌面系统</strong><br />
+<small>小众软件 · 2026-12-25 15:58:35 北京时间 · <a href="https://www.appinn.com/wiztree-26/">原文</a></small></p>
+<p><strong>【产业与科技发展】浙江开出首张脑机接口处方，博睿康系统完成首例植入</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 15:55:39 北京时间 · <a href="https://t.me/zaihuapd/45998">原文</a></small></p>
+<p><strong>【人工智能】RSI-Galaxy：在固定主循环上进化 Agent Harness，可跨模型迁移</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 15:12:14 北京时间 · <a href="https://monk.party/news/?id=478721b0edcb">原文</a></small></p>
+<p><strong>【技术产品】IBM OS/2 版 Windows 3.1 源码归档到 Internet Archive</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 15:12:14 北京时间 · <a href="https://monk.party/news/?id=fbfc715a010a">原文</a></small></p>
+<p><strong>【开源软件】uniTerm v2.3 发布：新增 WinRM 与宏命令，协议数突破 40</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-25 15:08:40 北京时间 · <a href="https://www.oschina.net/news/504550">原文</a></small></p>
+<p><strong>【开发工具】Google Antigravity 完成 30 种语言本地化，含简体中文</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 14:30:54 北京时间 · <a href="https://t.me/zaihuapd/45996">原文</a></small></p>
+<p><strong>【人工智能】Opus 被指在 SFT 数据清洗中静默删除完整蛋白序列</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 14:13:02 北京时间 · <a href="https://monk.party/news/?id=30ad5ba73d85">原文</a></small></p>
+<p><strong>【人工智能】研究指出现有评测漏检相机重定向视频模型的几何失败</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 14:13:02 北京时间 · <a href="https://monk.party/news/?id=c6f08e844603">原文</a></small></p>
+<p><strong>【宏观与社会】高盛：AI 基建推高内存价格，2027 年底电脑或涨约 10%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 14:03:33 北京时间 · <a href="https://t.me/zaihuapd/45995">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 应用】豆包工作升级营销、游戏、金融、短剧工作台，支持对话定制</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 17:55:39 北京时间 · <a href="https://t.me/zaihuapd/46001">原文</a></small></p>
+<p><strong>【人工智能】3DGameAgentBench：用 65 个浏览器 3D 游戏的 529 次需求变更测编码 Agent</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 17:13:01 北京时间 · <a href="https://monk.party/news/?id=f7e09e7efffc">原文</a></small></p>
+<p><strong>【产业与科技发展】V2EX：小软件公司回款难，客户已能用 AI 自建业务系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 17:13:01 北京时间 · <a href="https://monk.party/news/?id=28fbfd8ecfe7">原文</a></small></p>
+<p><strong>【开源软件】ZSvirt 1.2.0 发布：自定义语言包，首次对接 Veeam 与 Commvault</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-25 17:01:37 北京时间 · <a href="https://www.oschina.net/news/504556">原文</a></small></p>
+<p><strong>【开源软件】Go 文档简体中文版 v2 上线，项目已覆盖 66 个语言与地区</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-25 16:22:49 北京时间 · <a href="https://www.oschina.net/news/504553">原文</a></small></p>
+<p><strong>【宏观与社会】招商银行否认客户信息泄露，称网传信息与真实客户信息不符</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 16:14:44 北京时间 · <a href="https://t.me/zaihuapd/45999">原文</a></small></p>
+<p><strong>【技术产品】Hey Mint：常驻 Mac 刘海的开源语音助手</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 16:13:25 北京时间 · <a href="https://monk.party/news/?id=e728c69b2bcd">原文</a></small></p>
+<p><strong>【技术产品】Vercel Drives：为 AI agent 提供持久化文件存储</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 16:13:25 北京时间 · <a href="https://monk.party/news/?id=95a871577b0f">原文</a></small></p>
+<p><strong>【技术产品】WizTree 补齐 macOS 与 Linux，14 年后覆盖三大桌面系统</strong><br />
+<small>小众软件 · 2026-12-25 15:58:35 北京时间 · <a href="https://www.appinn.com/wiztree-26/">原文</a></small></p>
+<p><strong>【产业与科技发展】浙江开出首张脑机接口处方，博睿康系统完成首例植入</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 15:55:39 北京时间 · <a href="https://t.me/zaihuapd/45998">原文</a></small></p>
+<p><strong>【人工智能】RSI-Galaxy：在固定主循环上进化 Agent Harness，可跨模型迁移</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 15:12:14 北京时间 · <a href="https://monk.party/news/?id=478721b0edcb">原文</a></small></p>
+<p><strong>【技术产品】IBM OS/2 版 Windows 3.1 源码归档到 Internet Archive</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 15:12:14 北京时间 · <a href="https://monk.party/news/?id=fbfc715a010a">原文</a></small></p>
+<p><strong>【开源软件】uniTerm v2.3 发布：新增 WinRM 与宏命令，协议数突破 40</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-25 15:08:40 北京时间 · <a href="https://www.oschina.net/news/504550">原文</a></small></p>
+<p><strong>【开发工具】Google Antigravity 完成 30 种语言本地化，含简体中文</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 14:30:54 北京时间 · <a href="https://t.me/zaihuapd/45996">原文</a></small></p>
+<p><strong>【人工智能】Opus 被指在 SFT 数据清洗中静默删除完整蛋白序列</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 14:13:02 北京时间 · <a href="https://monk.party/news/?id=30ad5ba73d85">原文</a></small></p>
+<p><strong>【人工智能】研究指出现有评测漏检相机重定向视频模型的几何失败</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-25 14:13:02 北京时间 · <a href="https://monk.party/news/?id=c6f08e844603">原文</a></small></p>
+<p><strong>【宏观与社会】高盛：AI 基建推高内存价格，2027 年底电脑或涨约 10%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-25 14:03:33 北京时间 · <a href="https://t.me/zaihuapd/45995">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
