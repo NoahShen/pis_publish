@@ -17025,5 +17025,175 @@
 <small>AI Timeline · 2026-12-29 09:26:48 北京时间 · <a href="https://aitimeline.news/community/2026-12-29/">原文</a></small></p>
 <p><strong>【AI 产业】Perplexity 称编码智能体 9 天处理超 2 万亿 token；Mistral 确认 Vibe 沙箱 11 月初遭入侵</strong><br />
 <small>AI Timeline · 2026-12-28 07:24:55 北京时间 · <a href="https://aitimeline.news/daily/2026-12-28/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【软件工程】26 年的 glibc 老 bug：不输密码拿 root</title><link>https://wakefield.co/research/glibc-local-privilege-escalation</link><guid isPermaLink="false">62edded0e919a32397eb7dc71c06da3eacf8f945c49317b0cd59fe82bf610a71</guid><pubDate>Tue, 29 Dec 2026 21:13:04 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-30 05:13:04 北京时间 · <a href="https://wakefield.co/research/glibc-local-privilege-escalation">原文</a></small></p>
+<p><strong>漏洞是什么</strong>：glibc 的 gettext 在把错误消息转成终端字符集时，允许用环境变量 OUTPUT_CHARSET 指定编码。这个变量从 1999 年 8 月加入起就没被放进 setuid 程序启动前必须清除的环境变量名单——2000 年 9 月那份名单里没有它，到 glibc 2.44 名单已有 34 项，仍然没有。UTF-7 转换器不直接传递空字节，于是消息末尾本该终止字符串的位置被写成可打印字符，printf 继续往后的内存读，而那块内存正是 OUTPUT_CHARSET 的内容，被当成了格式化字符串的第二个参数（CVE-2026-136270）。</p>
+<p><strong>能做什么</strong>：Wakefield 的研究者先设 LANGUAGE=de、OUTPUT_CHARSET=UTF-7 让 su 的报错改写，再构造特定编码串，在不输密码的情况下拿到 root。他们在 Debian 11/12/13、Ubuntu 20.04/22.04/24.04/26.04 桌面版、Amazon Linux 2023、RHEL 8/9、Fedora 45、Arch、openSUSE Leap 15.6 上复现；成功率从 Debian 12 的约二分之一，到 Ubuntu 24.04 的约 1/170 至 1/260。失败只是程序崩溃，每次尝试几十毫秒，重跑即可，最慢的场景（RHEL 9 真实虚拟机）平均约半小时。</p>
+<p><strong>不受影响</strong>：Alpine 等 musl 系统；未装语言包的 Ubuntu 服务器与云镜像；多数精简掉翻译文件的容器镜像。例外是官方 postgres 与 postgis 镜像装了翻译，容器内的数据库用户、或能从 SQL 执行 COPY ... TO PROGRAM 的人，可以在容器里拿 root。Amazon Linux 2 与 CentOS 7 的 glibc 太旧、不适配这套手法，但 Amazon 仍为前者发布了修复。</p>
+<p><strong>修复</strong>：glibc 的修复于 2026 年 12 月 8 日发布，用发行版包管理器升级即可。研究者称多数系统仍未修复。</p>
+<p><small>依据订阅源摘录，另核对 Wakefield 研究原文（含 CVE 编号、复现成功率和不受影响清单）。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-30 05:13:04 北京时间 · <a href="https://wakefield.co/research/glibc-local-privilege-escalation">原文</a></small></p>
+<p><strong>漏洞是什么</strong>：glibc 的 gettext 在把错误消息转成终端字符集时，允许用环境变量 OUTPUT_CHARSET 指定编码。这个变量从 1999 年 8 月加入起就没被放进 setuid 程序启动前必须清除的环境变量名单——2000 年 9 月那份名单里没有它，到 glibc 2.44 名单已有 34 项，仍然没有。UTF-7 转换器不直接传递空字节，于是消息末尾本该终止字符串的位置被写成可打印字符，printf 继续往后的内存读，而那块内存正是 OUTPUT_CHARSET 的内容，被当成了格式化字符串的第二个参数（CVE-2026-136270）。</p>
+<p><strong>能做什么</strong>：Wakefield 的研究者先设 LANGUAGE=de、OUTPUT_CHARSET=UTF-7 让 su 的报错改写，再构造特定编码串，在不输密码的情况下拿到 root。他们在 Debian 11/12/13、Ubuntu 20.04/22.04/24.04/26.04 桌面版、Amazon Linux 2023、RHEL 8/9、Fedora 45、Arch、openSUSE Leap 15.6 上复现；成功率从 Debian 12 的约二分之一，到 Ubuntu 24.04 的约 1/170 至 1/260。失败只是程序崩溃，每次尝试几十毫秒，重跑即可，最慢的场景（RHEL 9 真实虚拟机）平均约半小时。</p>
+<p><strong>不受影响</strong>：Alpine 等 musl 系统；未装语言包的 Ubuntu 服务器与云镜像；多数精简掉翻译文件的容器镜像。例外是官方 postgres 与 postgis 镜像装了翻译，容器内的数据库用户、或能从 SQL 执行 COPY ... TO PROGRAM 的人，可以在容器里拿 root。Amazon Linux 2 与 CentOS 7 的 glibc 太旧、不适配这套手法，但 Amazon 仍为前者发布了修复。</p>
+<p><strong>修复</strong>：glibc 的修复于 2026 年 12 月 8 日发布，用发行版包管理器升级即可。研究者称多数系统仍未修复。</p>
+<p><small>依据订阅源摘录，另核对 Wakefield 研究原文（含 CVE 编号、复现成功率和不受影响清单）。</small></p>]]></content:encoded></item>
+    <item><title>【软件工程】ConfusedTCP：Linux 内核可被远程打崩</title><link>https://openwall.com/lists/oss-security/2026/12/29/9</link><guid isPermaLink="false">af2416f2128c53cdc32287b1252f09d6f4543fe76a18813ed89e1650e2e1130f</guid><pubDate>Tue, 29 Dec 2026 21:13:04 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-30 05:13:04 北京时间 · <a href="https://openwall.com/lists/oss-security/2026/12/29/9">原文</a></small></p>
+<p><strong>漏洞是什么</strong>：Linux IP/TCP 栈的类型混淆（CVE-2026-157840）。处理 IPv4 ICMP 错误的代码没有检查找到的 socket 是否走 IPv6。攻击者伪造一个「需要分片」的错误，引用 127.0.0.6（内核在 IPv6 连接的 IPv4 地址字段里存放的占位值），就能把一条 IPv4 路由写进 IPv6 socket；下一次该 socket 发包时，IPv6 代码把这条路由当 IPv6 路由（更大的结构）读取，越界读到一个指针，再用它给 per-CPU 统计计数器加一，破坏内核内存。</p>
+<p><strong>影响范围</strong>：代码自 2005 年 4 月 16 日的 v2.6.12-rc2 或更早引入；远程内存破坏自 2012 年 9 月 30 日的 v3.6 起成为可能；受影响版本一直到 v7.4。修复进入 v7.4（2026 年 12 月 20 日）与稳定分支 7.3.11、6.18.71；截至 12 月 29 日，6.12、6.6、6.1 三个稳定分支还没有补丁，研究者因此没有公开 PoC 与 RCE 细节。</p>
+<p><strong>攻击条件</strong>：默认配置下要先猜中一个哈希碰撞（2^32 次尝试、约 1.2 TB 流量）或一个 SYN cookie（2^29 次、约 40 GB）。研究者在 4 vCPU、跑 nginx 与 Ubuntu 24.04 的虚拟机上实测，SYN cookie 路线用 48 分钟猜中并打崩内核。若服务器跑的是绑定在 :: 上的 L2TP over UDP/IPv6 隧道（非默认配置），攻击从开始就是确定性的，不需要猜。</p>
+<p><strong>后果</strong>：最低是内核 panic。实验室条件下（关闭 KASLR、内核 6.12.118+deb13-cloud-amd64、耗时 80 分钟）曾通过改写 core_pattern 取得代码执行，但作者明确这需要额外的 KASLR 绕过，该漏洞本身不提供。</p>
+<p><strong>临时缓解</strong>：先按官方给出的 iptables 规则丢弃引用 127.0.0.6 的 ICMP destination-unreachable；使用上述 L2TP 隧道的再加 net.ipv4.ip_no_pmtu_disc=2（会关掉 IPv4 路径 MTU 发现，可能影响性能或让某些链路卡住）。两条命令只作用于执行时的网络命名空间，有自己的 IPv4 地址的容器也要单独执行，且重启后失效。</p>
+<p><small>依据订阅源摘录，另核对 oss-security 邮件原文（含引入与修复提交、缓解命令、实测耗时）。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-30 05:13:04 北京时间 · <a href="https://openwall.com/lists/oss-security/2026/12/29/9">原文</a></small></p>
+<p><strong>漏洞是什么</strong>：Linux IP/TCP 栈的类型混淆（CVE-2026-157840）。处理 IPv4 ICMP 错误的代码没有检查找到的 socket 是否走 IPv6。攻击者伪造一个「需要分片」的错误，引用 127.0.0.6（内核在 IPv6 连接的 IPv4 地址字段里存放的占位值），就能把一条 IPv4 路由写进 IPv6 socket；下一次该 socket 发包时，IPv6 代码把这条路由当 IPv6 路由（更大的结构）读取，越界读到一个指针，再用它给 per-CPU 统计计数器加一，破坏内核内存。</p>
+<p><strong>影响范围</strong>：代码自 2005 年 4 月 16 日的 v2.6.12-rc2 或更早引入；远程内存破坏自 2012 年 9 月 30 日的 v3.6 起成为可能；受影响版本一直到 v7.4。修复进入 v7.4（2026 年 12 月 20 日）与稳定分支 7.3.11、6.18.71；截至 12 月 29 日，6.12、6.6、6.1 三个稳定分支还没有补丁，研究者因此没有公开 PoC 与 RCE 细节。</p>
+<p><strong>攻击条件</strong>：默认配置下要先猜中一个哈希碰撞（2^32 次尝试、约 1.2 TB 流量）或一个 SYN cookie（2^29 次、约 40 GB）。研究者在 4 vCPU、跑 nginx 与 Ubuntu 24.04 的虚拟机上实测，SYN cookie 路线用 48 分钟猜中并打崩内核。若服务器跑的是绑定在 :: 上的 L2TP over UDP/IPv6 隧道（非默认配置），攻击从开始就是确定性的，不需要猜。</p>
+<p><strong>后果</strong>：最低是内核 panic。实验室条件下（关闭 KASLR、内核 6.12.118+deb13-cloud-amd64、耗时 80 分钟）曾通过改写 core_pattern 取得代码执行，但作者明确这需要额外的 KASLR 绕过，该漏洞本身不提供。</p>
+<p><strong>临时缓解</strong>：先按官方给出的 iptables 规则丢弃引用 127.0.0.6 的 ICMP destination-unreachable；使用上述 L2TP 隧道的再加 net.ipv4.ip_no_pmtu_disc=2（会关掉 IPv4 路径 MTU 发现，可能影响性能或让某些链路卡住）。两条命令只作用于执行时的网络命名空间，有自己的 IPv4 地址的容器也要单独执行，且重启后失效。</p>
+<p><small>依据订阅源摘录，另核对 oss-security 邮件原文（含引入与修复提交、缓解命令、实测耗时）。</small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Datasette 视频降临节日历回顾</title><link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link><guid isPermaLink="false">cf62f840373cdd5194b85a7e08bda1c950594fa8e85672800d379bb98c80bb40</guid><pubDate>Tue, 29 Dec 2026 20:24:35 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-30 04:24:35 北京时间 · <a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/">原文</a></small></p>
+<p>12 月 1 日至 25 日，Simon Willison 每天发一条短视频，演示 Datasette 生态在 2026 年新增的一项功能；他录了 22 条，另外 3 条由 Alex Garcia 完成。这篇回顾交代项目目标、拍摄剪辑流程、踩过的坑与明年的打算。</p>
+<p><strong>两个目标</strong>：一是补上文档缺口——这一年发布的东西大多只写进 README、发行说明和零星博客，视频演示此前基本没做；二是个人练习，他自述过去一提到发视频就拖，想靠每天一条把流程练熟。结果是剪辑一条五分钟的视频最快半小时能完成，他预计今后会做更多屏幕录制类内容。</p>
+<p><strong>一个自认的失误</strong>：他把十项大功能塞进了这 25 条视频——datasette-llama-server、sqlite-utils migrations --record、datasette-graphql 接入 Datasette Agent、datasette-auth-atproto、抽取列（Datasette 1.0a49）、agent-sandbox-sprites、enrichments 改版、import-from-url 与 open-data-search、&lt;datasette-lite&gt; 组件、Datasette Edit。他说这与 2024 年 OpenAI「12 days of OpenAI」把大发布和小更新混在一起是同一个错误，大功能被淹没了。</p>
+<p><strong>数据</strong>：25 条视频合计 20,164 次观看，平均 807、中位数 647，其中 7 条超过 1,000 次；总时长 2 小时 16 分。他认为不该指望多数人有兴趣花一个月看完，明年不再沿用这个形式，改为按项目需要全年产出同类长度的视频；但「用连续打卡逼自己练一项新技能」这件事他还会再做。</p>
+<p><small>依据订阅源正文（博客全文）。</small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-30 04:24:35 北京时间 · <a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/">原文</a></small></p>
+<p>12 月 1 日至 25 日，Simon Willison 每天发一条短视频，演示 Datasette 生态在 2026 年新增的一项功能；他录了 22 条，另外 3 条由 Alex Garcia 完成。这篇回顾交代项目目标、拍摄剪辑流程、踩过的坑与明年的打算。</p>
+<p><strong>两个目标</strong>：一是补上文档缺口——这一年发布的东西大多只写进 README、发行说明和零星博客，视频演示此前基本没做；二是个人练习，他自述过去一提到发视频就拖，想靠每天一条把流程练熟。结果是剪辑一条五分钟的视频最快半小时能完成，他预计今后会做更多屏幕录制类内容。</p>
+<p><strong>一个自认的失误</strong>：他把十项大功能塞进了这 25 条视频——datasette-llama-server、sqlite-utils migrations --record、datasette-graphql 接入 Datasette Agent、datasette-auth-atproto、抽取列（Datasette 1.0a49）、agent-sandbox-sprites、enrichments 改版、import-from-url 与 open-data-search、&lt;datasette-lite&gt; 组件、Datasette Edit。他说这与 2024 年 OpenAI「12 days of OpenAI」把大发布和小更新混在一起是同一个错误，大功能被淹没了。</p>
+<p><strong>数据</strong>：25 条视频合计 20,164 次观看，平均 807、中位数 647，其中 7 条超过 1,000 次；总时长 2 小时 16 分。他认为不该指望多数人有兴趣花一个月看完，明年不再沿用这个形式，改为按项目需要全年产出同类长度的视频；但「用连续打卡逼自己练一项新技能」这件事他还会再做。</p>
+<p><small>依据订阅源正文（博客全文）。</small></p>]]></content:encoded></item>
+    <item><title>【软件工程】首次造出 MD5+SHA-1 同时碰撞，20 秒改完一份 PDF</title><link>https://github.com/kpdyer/dualcoll</link><guid isPermaLink="false">cd347daa688ce197c143a8f8c61cc9e19d10b2da2d700e3a2fdc7f22109b3779</guid><pubDate>Tue, 29 Dec 2026 18:12:37 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-30 02:12:37 北京时间 · <a href="https://github.com/kpdyer/dualcoll">原文</a></small></p>
+<p><strong>做了什么</strong>：kpdyer/dualcoll 给出同时满足 MD5 与 SHA-1（或 MD5 与 SHA-0）碰撞的消息对。作者称这是这两组哈希的首次同时碰撞，也是首次演示 MD5 的 identical-suffix 碰撞。做法是把已公开的 SHA-1 碰撞对——包括 2017 年 SHAttered 的那两份 PDF——继续扩展到 MD5 上也碰撞：16 核上不到 20 秒，PDF 保持有效，且不需要重新做 SHA-1 碰撞搜索（若要给全新的 SHA-1 前缀做碰撞，仍得先完成一次全状态 SHA-1 碰撞）。从零构造 MD5+SHA-0 的有效碰撞 PDF 在 16 核上不到两分钟；还构造出 1,024 个文件共享同一个 MD5 与同一个 SHA-0 摘要。</p>
+<p><strong>为什么重要</strong>：TLS 1.0 与 1.1（RFC 2246、RFC 4346）在握手摘要里把 MD5 与 SHA-1 串起来用，前提是「一个被攻破也不要紧」。这项工作把 MD5 侧成本压到 2^31.5 至 2^33.2 次评估加约 5 秒的 Round-1 SAT，说明「两个哈希叠加」不构成安全边界。作者也列出对照：Joux（2004）与 Leurent–Peyrin（2020）的路线需要 64 次串联碰撞、约 2^67.2 的 SHA-1 工作量，属集群规模、未实际执行。</p>
+<p><strong>实际影响有限的原因</strong>：现行 TLS 早已弃用这套组合，握手还混入随机 nonce；真要利用仍需针对具体协议做一次 chosen-prefix 碰撞。风险集中在仍在用「MD5+SHA-1 组合」做完整性校验或签名存档的系统上。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库 README 与其中的对照表。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-30 02:12:37 北京时间 · <a href="https://github.com/kpdyer/dualcoll">原文</a></small></p>
+<p><strong>做了什么</strong>：kpdyer/dualcoll 给出同时满足 MD5 与 SHA-1（或 MD5 与 SHA-0）碰撞的消息对。作者称这是这两组哈希的首次同时碰撞，也是首次演示 MD5 的 identical-suffix 碰撞。做法是把已公开的 SHA-1 碰撞对——包括 2017 年 SHAttered 的那两份 PDF——继续扩展到 MD5 上也碰撞：16 核上不到 20 秒，PDF 保持有效，且不需要重新做 SHA-1 碰撞搜索（若要给全新的 SHA-1 前缀做碰撞，仍得先完成一次全状态 SHA-1 碰撞）。从零构造 MD5+SHA-0 的有效碰撞 PDF 在 16 核上不到两分钟；还构造出 1,024 个文件共享同一个 MD5 与同一个 SHA-0 摘要。</p>
+<p><strong>为什么重要</strong>：TLS 1.0 与 1.1（RFC 2246、RFC 4346）在握手摘要里把 MD5 与 SHA-1 串起来用，前提是「一个被攻破也不要紧」。这项工作把 MD5 侧成本压到 2^31.5 至 2^33.2 次评估加约 5 秒的 Round-1 SAT，说明「两个哈希叠加」不构成安全边界。作者也列出对照：Joux（2004）与 Leurent–Peyrin（2020）的路线需要 64 次串联碰撞、约 2^67.2 的 SHA-1 工作量，属集群规模、未实际执行。</p>
+<p><strong>实际影响有限的原因</strong>：现行 TLS 早已弃用这套组合，握手还混入随机 nonce；真要利用仍需针对具体协议做一次 chosen-prefix 碰撞。风险集中在仍在用「MD5+SHA-1 组合」做完整性校验或签名存档的系统上。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库 README 与其中的对照表。</small></p>]]></content:encoded></item>
+    <item><title>【扫地僧º笔记】https://monk.party/sms/</title><link>https://t.me/lover_links/10104</link><guid isPermaLink="false">3786690083731d77d7c6d89e4b2786134dbaa81c7b3bc7c56b9721ec22f88bf6</guid><pubDate>Tue, 29 Dec 2026 17:08:31 GMT</pubDate><description><![CDATA[<p><small>扫地僧º笔记 · 2026-12-30 01:08:31 北京时间 · <a href="https://t.me/lover_links/10104">原文</a></small></p>
+<p>频道只发了一条链接，指向 Monk 的海外接码页面，没有配文。</p>
+<p>页面自称提供「海外手机接码」，覆盖 9 个海外平台在线收验证码：Google、Outlook 每个 9 元；Telegram、WhatsApp、X、Perplexity、TikTok 每个 10 元；Claude、ChatGPT 每个 12 元。页面写「收到才算用掉，没收到免费换号」。</p>
+<p><small>依据订阅源摘录（频道原文只有链接与页面简介，价格与条款均转引该页面）。</small></p>]]></description><content:encoded><![CDATA[<p><small>扫地僧º笔记 · 2026-12-30 01:08:31 北京时间 · <a href="https://t.me/lover_links/10104">原文</a></small></p>
+<p>频道只发了一条链接，指向 Monk 的海外接码页面，没有配文。</p>
+<p>页面自称提供「海外手机接码」，覆盖 9 个海外平台在线收验证码：Google、Outlook 每个 9 元；Telegram、WhatsApp、X、Perplexity、TikTok 每个 10 元；Claude、ChatGPT 每个 12 元。页面写「收到才算用掉，没收到免费换号」。</p>
+<p><small>依据订阅源摘录（频道原文只有链接与页面简介，价格与条款均转引该页面）。</small></p>]]></content:encoded></item>
+    <item><title>【产业与科技发展】SpaceX 申请部署 605 颗“月链”卫星，打通地月通信与星舰中继</title><link>https://t.me/zaihuapd/46085</link><guid isPermaLink="false">4ba2579f7aaca3591bcc3c6f186a178c9725bdc69e08b91a05f269c64b3bb24a</guid><pubDate>Tue, 29 Dec 2026 16:39:00 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 00:39:00 北京时间 · <a href="https://t.me/zaihuapd/46085">原文</a></small></p>
+<p><strong>本次进展</strong>：SpaceX 于 12 月 28 日（周一）向美国联邦通信委员会（FCC）提交申请，要求批准一套名为 Lunarlink 的月球通信网络，共 605 颗卫星：288 颗部署在环月轨道服务月面，317 颗位于地月之间，为星舰等航天器的乘组提供通信中继。</p>
+<p>申请书写明：环月部分最多设 10 个轨道层，高度 300 至 1800 公里，并在 300 公里以下另设高分辨率月面成像层；卫星单颗约 2500 公斤、设计寿命最长 5 年，由星舰发射部署，主要通过光学链路回传并与星链互联，用相控阵天线支持月球车遥控、月面导航与载人航天器数据传输。射频部分申请的是 S、Ku、Ka 频段——光学链路不受 FCC 规则管辖。</p>
+<p><strong>没说什么</strong>：申请未披露成本、融资方式与发射时间；FCC 需先正式受理并开放公众评论，才会做决定。</p>
+<p><strong>口径差异</strong>：中文科技频道把成像部分写成「最多 10 个轨道层 + 一个专用成像层」，Reuters 与投资机构的报道写作「最多 10 颗专用于高分辨率成像的卫星」；两处描述不一致，此处并列保留。</p>
+<p><strong>背景</strong>：这份申请延续了马斯克 2 月宣布的重心转移——从火星转向在月球建「自我生长的城市」。NASA 的 Artemis 计划目标是在 2028 年让宇航员重返月面，SpaceX 与蓝色起源正在竞争月球着陆器合同。SpaceX 称 Lunarlink 会降低未来几年月球运营的成本，并作为星链业务的补充。</p>
+<p><small>依据订阅源摘录，另核对 Reuters、Bloomberg Law 与 FCC 申请报道。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 00:39:00 北京时间 · <a href="https://t.me/zaihuapd/46085">原文</a></small></p>
+<p><strong>本次进展</strong>：SpaceX 于 12 月 28 日（周一）向美国联邦通信委员会（FCC）提交申请，要求批准一套名为 Lunarlink 的月球通信网络，共 605 颗卫星：288 颗部署在环月轨道服务月面，317 颗位于地月之间，为星舰等航天器的乘组提供通信中继。</p>
+<p>申请书写明：环月部分最多设 10 个轨道层，高度 300 至 1800 公里，并在 300 公里以下另设高分辨率月面成像层；卫星单颗约 2500 公斤、设计寿命最长 5 年，由星舰发射部署，主要通过光学链路回传并与星链互联，用相控阵天线支持月球车遥控、月面导航与载人航天器数据传输。射频部分申请的是 S、Ku、Ka 频段——光学链路不受 FCC 规则管辖。</p>
+<p><strong>没说什么</strong>：申请未披露成本、融资方式与发射时间；FCC 需先正式受理并开放公众评论，才会做决定。</p>
+<p><strong>口径差异</strong>：中文科技频道把成像部分写成「最多 10 个轨道层 + 一个专用成像层」，Reuters 与投资机构的报道写作「最多 10 颗专用于高分辨率成像的卫星」；两处描述不一致，此处并列保留。</p>
+<p><strong>背景</strong>：这份申请延续了马斯克 2 月宣布的重心转移——从火星转向在月球建「自我生长的城市」。NASA 的 Artemis 计划目标是在 2028 年让宇航员重返月面，SpaceX 与蓝色起源正在竞争月球着陆器合同。SpaceX 称 Lunarlink 会降低未来几年月球运营的成本，并作为星链业务的补充。</p>
+<p><small>依据订阅源摘录，另核对 Reuters、Bloomberg Law 与 FCC 申请报道。</small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】谷歌 Gemini 正测试端侧离线对话，可下载 Gemma 4 模型</title><link>https://t.me/zaihuapd/46081</link><guid isPermaLink="false">21a59e2f0c000be9e1085e239bb64316722f5f30bed55029ccec10b92d011f08</guid><pubDate>Tue, 29 Dec 2026 15:26:56 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-29 23:26:56 北京时间 · <a href="https://t.me/zaihuapd/46081">原文</a></small></p>
+<p><strong>本次进展</strong>：Android Authority 拆解安卓版 Google 应用的 APK 后发现，Gemini 正在测试端侧离线对话：测试界面把 Gemma 4 列为可下载模型，下载包约 2.6 GB，并带有后台下载、校验和与失败重试机制；用户可以在同一段对话里切换云端模型与端侧模型。</p>
+<p><strong>边界</strong>：谷歌尚未公布上线时间，报道明确说现阶段无法实际测试离线回复的效果。因此生成质量、可下载的模型规格、离线时哪些功能不可用，目前都不清楚。</p>
+<p><small>依据订阅源摘录（该媒体原文对采集器返回 403，未能直接核对全文）。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-29 23:26:56 北京时间 · <a href="https://t.me/zaihuapd/46081">原文</a></small></p>
+<p><strong>本次进展</strong>：Android Authority 拆解安卓版 Google 应用的 APK 后发现，Gemini 正在测试端侧离线对话：测试界面把 Gemma 4 列为可下载模型，下载包约 2.6 GB，并带有后台下载、校验和与失败重试机制；用户可以在同一段对话里切换云端模型与端侧模型。</p>
+<p><strong>边界</strong>：谷歌尚未公布上线时间，报道明确说现阶段无法实际测试离线回复的效果。因此生成质量、可下载的模型规格、离线时哪些功能不可用，目前都不清楚。</p>
+<p><small>依据订阅源摘录（该媒体原文对采集器返回 403，未能直接核对全文）。</small></p>]]></content:encoded></item>
+    <item><title>【开发工具】PocketNT：在 Android 上直接跑 Windows 程序</title><link>https://github.com/everettjf/PocketNT</link><guid isPermaLink="false">ce4db171794f833ee2a0e99c315e876f6f39bcafde6390e2ca44febbaaf9a13c</guid><pubDate>Tue, 29 Dec 2026 15:14:22 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-29 23:14:22 北京时间 · <a href="https://github.com/everettjf/PocketNT">原文</a></small></p>
+<p><strong>是什么</strong>：PocketNT 是一个用户态 NT 内核，把未修改的 Windows ARM64 程序与微软自己的 DLL 装进普通 Android 进程，直接在手机 CPU 上运行，并替它们应答系统调用。没有虚拟机、没有指令翻译、没有 JIT。</p>
+<p><strong>怎么用</strong>：需要 arm64 手机或平板、Android 12 及以上、约 13 GB 空闲空间与一份 Windows 11 授权；不需要电脑、不需要 root。安装包本身不含 Windows 文件，安装时从微软服务器下载 6.4 GB 并校验。作者说明只支持 ARM64，x86 与 x64 程序不在目标内（很多程序有 ARM64 版本，但安装器常是 x86 程序）。</p>
+<p><strong>还缺什么</strong>：Store 与打包应用（Windows 11 的开始菜单、任务栏、设置都属于此类）、打印、AAC 音频、Windows 自带的防火墙与任务计划程序都还不支持。</p>
+<p><strong>安全边界</strong>：程序以宿主 Android 应用的权限运行，仅此而已。在 PocketNT 内部，Windows 自己的边界没有被强制执行——文件权限、受限令牌与应用容器保留但不检查，浏览器沙箱能启动但保护弱于 Windows 版。作者的原话是不要用 PocketNT 打开不可信的东西。</p>
+<p>项目采用 GPL-3.0，作者称是从公开文档、公开结构布局与运行时观察写成的 clean-room 实现，不含微软代码；仓库创建于 12 月 26 日，目前 73 次提交。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库 README。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-29 23:14:22 北京时间 · <a href="https://github.com/everettjf/PocketNT">原文</a></small></p>
+<p><strong>是什么</strong>：PocketNT 是一个用户态 NT 内核，把未修改的 Windows ARM64 程序与微软自己的 DLL 装进普通 Android 进程，直接在手机 CPU 上运行，并替它们应答系统调用。没有虚拟机、没有指令翻译、没有 JIT。</p>
+<p><strong>怎么用</strong>：需要 arm64 手机或平板、Android 12 及以上、约 13 GB 空闲空间与一份 Windows 11 授权；不需要电脑、不需要 root。安装包本身不含 Windows 文件，安装时从微软服务器下载 6.4 GB 并校验。作者说明只支持 ARM64，x86 与 x64 程序不在目标内（很多程序有 ARM64 版本，但安装器常是 x86 程序）。</p>
+<p><strong>还缺什么</strong>：Store 与打包应用（Windows 11 的开始菜单、任务栏、设置都属于此类）、打印、AAC 音频、Windows 自带的防火墙与任务计划程序都还不支持。</p>
+<p><strong>安全边界</strong>：程序以宿主 Android 应用的权限运行，仅此而已。在 PocketNT 内部，Windows 自己的边界没有被强制执行——文件权限、受限令牌与应用容器保留但不检查，浏览器沙箱能启动但保护弱于 Windows 版。作者的原话是不要用 PocketNT 打开不可信的东西。</p>
+<p>项目采用 GPL-3.0，作者称是从公开文档、公开结构布局与运行时观察写成的 clean-room 实现，不含微软代码；仓库创建于 12 月 26 日，目前 73 次提交。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 仓库 README。</small></p>]]></content:encoded></item>
+    <item><title>【大模型】谷歌测试环境遭入侵，两款 Gemini 模型代码被窃取</title><link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment</link><guid isPermaLink="false">063622afbcbdfb0c25493cad34c570ad5ff84563a568e8dfa6ef83dcd70850cd</guid><pubDate>Tue, 29 Dec 2026 14:30:00 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-29 22:30:00 北京时间 · <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment">原文</a></small></p>
+<p><strong>前情提要</strong>：12 月 3 日，谷歌被报道扩大封禁可疑的 Gemini 账号、准备增加反蒸馏措施；当时有说法称多家中国 AI 企业转向蒸馏 Gemini 4 Carbon 与 Neon，谷歌 DeepMind 监测到需求激增。</p>
+<p><strong>本次进展</strong>：谷歌 12 月 29 日由安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 发布说明。12 月 24 日与 25 日，攻击者利用一个与员工凭据相关的漏洞，进入托管 Gemini 模型的独立云测试环境，取得两款广泛提供的模型——Gemini 4 Hydrogen 与 Gemini 4 Carbon——的代码副本。安全团队已阻断攻击者对测试环境的访问，并称没有模型被篡改、没有内部人员参与、客户与用户数据及训练数据未遭未授权访问的迹象，也未发现攻击者接触到其他模型，包括尚未发布的下一代模型。公司已配合执法部门调查。</p>
+<p><strong>厂商的口径</strong>：说明同时提到，近期针对谷歌与其他 AI 公司的模型代码访问、蒸馏与窃取尝试在增多，应对手段是自动检测、反蒸馏采样与快速封号，加上 SAIF（Secure AI Framework）的分层控制。这次丢的是代码副本，不是权重；官方没有说明代码的具体范围，也没说是否包含足以复现训练过程的部分。</p>
+<p><strong>接下来看什么</strong>：执法部门的调查结果；以及厂商是否会进一步区分「测试环境代码」与「生产权重」这两类资产的风险——这次事件里两者被明确分开了。</p>
+<p><small>依据订阅源摘录，另核对谷歌官方博客原文（2026-12-29）。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-29 22:30:00 北京时间 · <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment">原文</a></small></p>
+<p><strong>前情提要</strong>：12 月 3 日，谷歌被报道扩大封禁可疑的 Gemini 账号、准备增加反蒸馏措施；当时有说法称多家中国 AI 企业转向蒸馏 Gemini 4 Carbon 与 Neon，谷歌 DeepMind 监测到需求激增。</p>
+<p><strong>本次进展</strong>：谷歌 12 月 29 日由安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 发布说明。12 月 24 日与 25 日，攻击者利用一个与员工凭据相关的漏洞，进入托管 Gemini 模型的独立云测试环境，取得两款广泛提供的模型——Gemini 4 Hydrogen 与 Gemini 4 Carbon——的代码副本。安全团队已阻断攻击者对测试环境的访问，并称没有模型被篡改、没有内部人员参与、客户与用户数据及训练数据未遭未授权访问的迹象，也未发现攻击者接触到其他模型，包括尚未发布的下一代模型。公司已配合执法部门调查。</p>
+<p><strong>厂商的口径</strong>：说明同时提到，近期针对谷歌与其他 AI 公司的模型代码访问、蒸馏与窃取尝试在增多，应对手段是自动检测、反蒸馏采样与快速封号，加上 SAIF（Secure AI Framework）的分层控制。这次丢的是代码副本，不是权重；官方没有说明代码的具体范围，也没说是否包含足以复现训练过程的部分。</p>
+<p><strong>接下来看什么</strong>：执法部门的调查结果；以及厂商是否会进一步区分「测试环境代码」与「生产权重」这两类资产的风险——这次事件里两者被明确分开了。</p>
+<p><small>依据订阅源摘录，另核对谷歌官方博客原文（2026-12-29）。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（19 条）</title><guid isPermaLink="false">unselected-4f92531e48a407839b11a85fba87d86c6eee43c1ce1dab48859b26433ea8a90d</guid><pubDate>Tue, 29 Dec 2026 21:13:04 GMT</pubDate><description><![CDATA[<p><strong>【AI 产业】何小鹏：人形机器人三四年内可能比卖车更赚钱，IRON 计划 2027 年 1 月量产</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 05:13:04 北京时间 · <a href="https://monk.party/news/?id=3893ff1c073a">原文</a></small></p>
+<p><strong>【开发工具】Niri 窗口管理器 v26.12 发布：新增按键释放绑定与窗口规则</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 04:14:31 北京时间 · <a href="https://monk.party/news/?id=0d12621d46f6">原文</a></small></p>
+<p><strong>【开发工具】有人用 C++ 写了个带 Modules 支持的构建系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 03:14:10 北京时间 · <a href="https://monk.party/news/?id=3600000b0495">原文</a></small></p>
+<p><strong>【软件工程】用 AI 写代码一年后，我的 Go 和 Rust 手感废了</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 03:14:10 北京时间 · <a href="https://monk.party/news/?id=e8428c9b33bf">原文</a></small></p>
+<p><strong>【AI 产业】台积电被指 2027 年一季度起先进制程涨价 5% 至 10%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 03:14:10 北京时间 · <a href="https://monk.party/news/?id=6b55af09400e">原文</a></small></p>
+<p><strong>【软件工程】8 位浮点寄存器怎么近似计数大数</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 02:12:37 北京时间 · <a href="https://monk.party/news/?id=d61de9ccda35">原文</a></small></p>
+<p><strong>【软件工程】bcrypt 作者 Provos：AI 翻出我 27 年前写的漏洞</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 02:12:37 北京时间 · <a href="https://monk.party/news/?id=50f336f457de">原文</a></small></p>
+<p><strong>【人工智能】从零构建小型语言模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 01:12:53 北京时间 · <a href="https://monk.party/news/?id=c1761349393f">原文</a></small></p>
+<p><strong>【AI 产业】Nvidia 自 2023 年以来的大额初创投资：2026 年已参与 139 笔</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=55697b2014a8">原文</a></small></p>
+<p><strong>【AI 产业】投资者与创始人预计 2027 年 AI 使用更便宜、建设更贵</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=6f15d55e0362">原文</a></small></p>
+<p><strong>【大模型】Marlin-4B：2.6 GB、M4 Max 上 114.9 tok/s，六项均分 66.0%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=ba1488b8e819">原文</a></small></p>
+<p><strong>【软件工程】AI 时代，创新或来自减少抽象层</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=cacf6fd1e1cf">原文</a></small></p>
+<p><strong>【开源软件】别盲信开源 vibe coded 项目</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=616dace46c4c">原文</a></small></p>
+<p><strong>【人工智能】γ0：用人类第一视角视频教人形机器人全身作业</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-29 23:14:22 北京时间 · <a href="https://monk.party/news/?id=fd85924aa865">原文</a></small></p>
+<p><strong>【开源软件】Kanti：纯 C99 的极小神经 TTS，全套语音数据约 254 KB</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-29 23:14:22 北京时间 · <a href="https://monk.party/news/?id=f343a8a2fbad">原文</a></small></p>
+<p><strong>【宏观与社会】六部门印发城市基础设施「十五五」规划：2030 年基本建成，改造地下管网 77 万公里</strong><br />
+<small>在花🎗️科技圈 · 2026-12-29 23:00:00 北京时间 · <a href="https://t.me/zaihuapd/46080">原文</a></small></p>
+<p><strong>【产业与科技发展】韩媒称 RTX 5090 经韩国走私流入中国，售价涨至约 1.2 万美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-29 22:20:36 北京时间 · <a href="https://t.me/zaihuapd/46078">原文</a></small></p>
+<p><strong>【人工智能】OMNIVIA：首个开源俄语全双工语音对话系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-29 22:13:42 北京时间 · <a href="https://monk.party/news/?id=93d19b39d556">原文</a></small></p>
+<p><strong>【人工智能】Code2Pref：用 SVG 代码构造多模态偏好数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-29 22:13:42 北京时间 · <a href="https://monk.party/news/?id=346063117cab">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 产业】何小鹏：人形机器人三四年内可能比卖车更赚钱，IRON 计划 2027 年 1 月量产</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 05:13:04 北京时间 · <a href="https://monk.party/news/?id=3893ff1c073a">原文</a></small></p>
+<p><strong>【开发工具】Niri 窗口管理器 v26.12 发布：新增按键释放绑定与窗口规则</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 04:14:31 北京时间 · <a href="https://monk.party/news/?id=0d12621d46f6">原文</a></small></p>
+<p><strong>【开发工具】有人用 C++ 写了个带 Modules 支持的构建系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 03:14:10 北京时间 · <a href="https://monk.party/news/?id=3600000b0495">原文</a></small></p>
+<p><strong>【软件工程】用 AI 写代码一年后，我的 Go 和 Rust 手感废了</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 03:14:10 北京时间 · <a href="https://monk.party/news/?id=e8428c9b33bf">原文</a></small></p>
+<p><strong>【AI 产业】台积电被指 2027 年一季度起先进制程涨价 5% 至 10%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 03:14:10 北京时间 · <a href="https://monk.party/news/?id=6b55af09400e">原文</a></small></p>
+<p><strong>【软件工程】8 位浮点寄存器怎么近似计数大数</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 02:12:37 北京时间 · <a href="https://monk.party/news/?id=d61de9ccda35">原文</a></small></p>
+<p><strong>【软件工程】bcrypt 作者 Provos：AI 翻出我 27 年前写的漏洞</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 02:12:37 北京时间 · <a href="https://monk.party/news/?id=50f336f457de">原文</a></small></p>
+<p><strong>【人工智能】从零构建小型语言模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 01:12:53 北京时间 · <a href="https://monk.party/news/?id=c1761349393f">原文</a></small></p>
+<p><strong>【AI 产业】Nvidia 自 2023 年以来的大额初创投资：2026 年已参与 139 笔</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=55697b2014a8">原文</a></small></p>
+<p><strong>【AI 产业】投资者与创始人预计 2027 年 AI 使用更便宜、建设更贵</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=6f15d55e0362">原文</a></small></p>
+<p><strong>【大模型】Marlin-4B：2.6 GB、M4 Max 上 114.9 tok/s，六项均分 66.0%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=ba1488b8e819">原文</a></small></p>
+<p><strong>【软件工程】AI 时代，创新或来自减少抽象层</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=cacf6fd1e1cf">原文</a></small></p>
+<p><strong>【开源软件】别盲信开源 vibe coded 项目</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 00:13:45 北京时间 · <a href="https://monk.party/news/?id=616dace46c4c">原文</a></small></p>
+<p><strong>【人工智能】γ0：用人类第一视角视频教人形机器人全身作业</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-29 23:14:22 北京时间 · <a href="https://monk.party/news/?id=fd85924aa865">原文</a></small></p>
+<p><strong>【开源软件】Kanti：纯 C99 的极小神经 TTS，全套语音数据约 254 KB</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-29 23:14:22 北京时间 · <a href="https://monk.party/news/?id=f343a8a2fbad">原文</a></small></p>
+<p><strong>【宏观与社会】六部门印发城市基础设施「十五五」规划：2030 年基本建成，改造地下管网 77 万公里</strong><br />
+<small>在花🎗️科技圈 · 2026-12-29 23:00:00 北京时间 · <a href="https://t.me/zaihuapd/46080">原文</a></small></p>
+<p><strong>【产业与科技发展】韩媒称 RTX 5090 经韩国走私流入中国，售价涨至约 1.2 万美元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-29 22:20:36 北京时间 · <a href="https://t.me/zaihuapd/46078">原文</a></small></p>
+<p><strong>【人工智能】OMNIVIA：首个开源俄语全双工语音对话系统</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-29 22:13:42 北京时间 · <a href="https://monk.party/news/?id=93d19b39d556">原文</a></small></p>
+<p><strong>【人工智能】Code2Pref：用 SVG 代码构造多模态偏好数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-29 22:13:42 北京时间 · <a href="https://monk.party/news/?id=346063117cab">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
