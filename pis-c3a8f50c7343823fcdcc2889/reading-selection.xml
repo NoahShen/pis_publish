@@ -17367,5 +17367,109 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-30 11:14:53 北京时间 · <a href="https://monk.party/news/?id=677072b70fbe">原文</a></small></p>
 <p><strong>【开发工具】TypingVE：在任意应用里用 Vim 或 Emacs 方式移动光标</strong><br />
 <small>少数派 · 2026-12-30 10:13:39 北京时间 · <a href="https://sspai.com/post/121562">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型</title><link>https://t.me/zaihuapd/46103</link><guid isPermaLink="false">043095745fe9c046a1514c038b6f121175a57d8644becc524d93adf32e3aaada</guid><pubDate>Wed, 30 Dec 2026 09:56:06 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 17:56:06 北京时间 · <a href="https://t.me/zaihuapd/46103">原文</a></small></p>
+<p>12 月 30 日，Qwen 发布图像生成与编辑模型 Qwen-Image-3.5，把文生图、图生图与多轮编辑整合在一个模型里。官方称模型经过 100 轮以上编辑仍能保持像素级一致，单次可参考最多 10 张图片，原生输出带 Alpha 通道的 RGBA 图像，并支持数十种语言的文字渲染。</p>
+<p><strong>能力细节</strong>：10 张参考图可同时提供人物、产品、背景与风格参考，支持圈选、掩码、涂抹等输入方式；未编辑区域在长序列编辑后保持一致，官方对比称传统编辑模型连续改 3 至 5 轮就可能出现画质衰减、文字模糊或主体偏移。RGBA 输出可直接得到透明背景的商品图、Logo 与图标，省去单独抠图。模型采用新的 Agentic 架构。</p>
+<p><strong>价格</strong>：阿里云百炼文档按张计费，输入 0.05 元/张（1K 与 2K 同价），输出 1K 每张 0.08 元、2K 每张 0.16 元；频道按美元报的是输入 0.008 美元/张、输出 1K 0.012 美元/张、2K 0.024 美元/张。</p>
+<p><strong>榜单</strong>：据智通财经转述，Qwen-Image-3.5 在 Arena 单图编辑榜单以 1481 分列国产模型第一、全球第二，多图编辑与文生图两项同样为国产第一。</p>
+<p><small>依据订阅源摘录，另核对阿里云百炼 qwen-image-3.5 文档与智通财经报道（2026-12-30）。「100 轮以上像素级一致」来自官方演示，未见独立基准，官方也未给出量化定义。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 17:56:06 北京时间 · <a href="https://t.me/zaihuapd/46103">原文</a></small></p>
+<p>12 月 30 日，Qwen 发布图像生成与编辑模型 Qwen-Image-3.5，把文生图、图生图与多轮编辑整合在一个模型里。官方称模型经过 100 轮以上编辑仍能保持像素级一致，单次可参考最多 10 张图片，原生输出带 Alpha 通道的 RGBA 图像，并支持数十种语言的文字渲染。</p>
+<p><strong>能力细节</strong>：10 张参考图可同时提供人物、产品、背景与风格参考，支持圈选、掩码、涂抹等输入方式；未编辑区域在长序列编辑后保持一致，官方对比称传统编辑模型连续改 3 至 5 轮就可能出现画质衰减、文字模糊或主体偏移。RGBA 输出可直接得到透明背景的商品图、Logo 与图标，省去单独抠图。模型采用新的 Agentic 架构。</p>
+<p><strong>价格</strong>：阿里云百炼文档按张计费，输入 0.05 元/张（1K 与 2K 同价），输出 1K 每张 0.08 元、2K 每张 0.16 元；频道按美元报的是输入 0.008 美元/张、输出 1K 0.012 美元/张、2K 0.024 美元/张。</p>
+<p><strong>榜单</strong>：据智通财经转述，Qwen-Image-3.5 在 Arena 单图编辑榜单以 1481 分列国产模型第一、全球第二，多图编辑与文生图两项同样为国产第一。</p>
+<p><small>依据订阅源摘录，另核对阿里云百炼 qwen-image-3.5 文档与智通财经报道（2026-12-30）。「100 轮以上像素级一致」来自官方演示，未见独立基准，官方也未给出量化定义。</small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】Seedance 的年化收入近日回落；字节计划在春节前后推出 Seedance 3.0</title><link>https://t.me/zaihuapd/46102</link><guid isPermaLink="false">7af590838b4e3924757d4f3e1362a97d5f088c45f90df6aa6c80d2d388115268</guid><pubDate>Wed, 30 Dec 2026 09:39:13 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 17:39:13 北京时间 · <a href="https://t.me/zaihuapd/46102">原文</a></small></p>
+<p><strong>新版本</strong>：据《晚点 LatePost》报道，字节跳动计划在 2027 年春节前后推出视频生成模型 Seedance 3.0，参数规模更大，并强化 Agent（智能体）功能。新模型最初计划把生成与编辑合一，思路是让用户用简短指令生成视频，再通过对话逐处修改。</p>
+<p><strong>收入</strong>：报道提到 Seedance 的年化经常性收入——下半年一度接近 45 亿美元，目前回落。报道把原因部分归于国内漫剧公司减产对模型营收的影响，同时提到海外收入占比已过半。</p>
+<p><strong>争议</strong>：火山引擎相关负责人称上述数据不实。也就是说，收入数字目前只有媒体单方报道，且厂商已否认，属于未决争议；版本计划一节也来自同一报道，尚未见字节官方确认。</p>
+<p><small>依据订阅源摘录，另核对频道标注的一手出处《晚点 LatePost》（2026-12-30）。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 17:39:13 北京时间 · <a href="https://t.me/zaihuapd/46102">原文</a></small></p>
+<p><strong>新版本</strong>：据《晚点 LatePost》报道，字节跳动计划在 2027 年春节前后推出视频生成模型 Seedance 3.0，参数规模更大，并强化 Agent（智能体）功能。新模型最初计划把生成与编辑合一，思路是让用户用简短指令生成视频，再通过对话逐处修改。</p>
+<p><strong>收入</strong>：报道提到 Seedance 的年化经常性收入——下半年一度接近 45 亿美元，目前回落。报道把原因部分归于国内漫剧公司减产对模型营收的影响，同时提到海外收入占比已过半。</p>
+<p><strong>争议</strong>：火山引擎相关负责人称上述数据不实。也就是说，收入数字目前只有媒体单方报道，且厂商已否认，属于未决争议；版本计划一节也来自同一报道，尚未见字节官方确认。</p>
+<p><small>依据订阅源摘录，另核对频道标注的一手出处《晚点 LatePost》（2026-12-30）。</small></p>]]></content:encoded></item>
+    <item><title>【人工智能】只改约 1000 个参数，浙大等将 Qwen3.5 重复作答率从 86.6% 降至 2.1%</title><link>https://www.oschina.net/doc/879</link><guid isPermaLink="false">5595b56ee00509927d36c29cfb843b65f415b1dda49b504b32498b4c5e000b1b</guid><pubDate>Wed, 30 Dec 2026 07:57:24 GMT</pubDate><description><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-30 15:57:24 北京时间 · <a href="https://www.oschina.net/doc/879">原文</a></small></p>
+<p>浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者研究一种失败模式：模型已经算出正确答案，却在结尾重新开始解题。直接回退到上一个训练检查点能消除它，但会丢掉刚学会的解法。</p>
+<p><strong>做法</strong>：不让模型继续训练，而是让智能体分析模型行为、编写程序直接修改权重张量（无梯度编辑）。团队在 Qwen3.5 系列上安排了 48 次条件匹配的编辑实验，比较四种智能体与编辑策略。</p>
+<p><strong>数字</strong>：针对停止故障，只改输出层 EOS 位置约 1000 个参数，重复作答率从 86.6% 降到 2.1%，同时保留 96.6% 新解出的答案；同一实验里 LoRA 或全量微调的答案保留率约为 40%。研究还报告，GPT-6.3 在这 48 次无梯度编辑中，无提示规则遵循任务的平均合规率为 95.6%，对留出的前缀伪造越狱全部拒绝，对受损训练检查点的平均恢复率为 78.2%。</p>
+<p><strong>边界</strong>：以上是论文自评（12 月 29 日预印本，未见第三方复现）；约 1000 个参数对应的是特定停止故障与特定输出位置，不等于通用修复手段。同一研究的总体结论已进入今日 14:00 批次的简讯，本条展开其中「重复作答」这一项的具体修复效果。</p>
+<p><small>依据订阅源摘录，另核对对该论文的转述与数据（mlq.ai 等，2026-12-29 研究、12-30 报道）。</small></p>]]></description><content:encoded><![CDATA[<p><small>开源中国社区最新新闻 · 2026-12-30 15:57:24 北京时间 · <a href="https://www.oschina.net/doc/879">原文</a></small></p>
+<p>浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者研究一种失败模式：模型已经算出正确答案，却在结尾重新开始解题。直接回退到上一个训练检查点能消除它，但会丢掉刚学会的解法。</p>
+<p><strong>做法</strong>：不让模型继续训练，而是让智能体分析模型行为、编写程序直接修改权重张量（无梯度编辑）。团队在 Qwen3.5 系列上安排了 48 次条件匹配的编辑实验，比较四种智能体与编辑策略。</p>
+<p><strong>数字</strong>：针对停止故障，只改输出层 EOS 位置约 1000 个参数，重复作答率从 86.6% 降到 2.1%，同时保留 96.6% 新解出的答案；同一实验里 LoRA 或全量微调的答案保留率约为 40%。研究还报告，GPT-6.3 在这 48 次无梯度编辑中，无提示规则遵循任务的平均合规率为 95.6%，对留出的前缀伪造越狱全部拒绝，对受损训练检查点的平均恢复率为 78.2%。</p>
+<p><strong>边界</strong>：以上是论文自评（12 月 29 日预印本，未见第三方复现）；约 1000 个参数对应的是特定停止故障与特定输出位置，不等于通用修复手段。同一研究的总体结论已进入今日 14:00 批次的简讯，本条展开其中「重复作答」这一项的具体修复效果。</p>
+<p><small>依据订阅源摘录，另核对对该论文的转述与数据（mlq.ai 等，2026-12-29 研究、12-30 报道）。</small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】甲骨文拟向博通借款百亿美元购买 OpenAI 定制芯片，然后租给 OpenAI</title><link>https://t.me/zaihuapd/46099</link><guid isPermaLink="false">fcc434fb1a76b5042db89c1a25893a5706c9daaf13e436d011a3ca3daa02e2d1</guid><pubDate>Wed, 30 Dec 2026 07:31:32 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 15:31:32 北京时间 · <a href="https://t.me/zaihuapd/46099">原文</a></small></p>
+<p><strong>前情提要</strong>：OpenAI 已与博通合作开发自研 AI 芯片一年多，这款芯片代号 Jalapeño。12 月 28 日英国《金融时报》报道，OpenAI 计划明年通过定制模型、扩大广告与向第三方销售自研芯片增收，预计 2027 年广告收入覆盖全球免费用户成本；这一条此前已有报道，本条关注的是融资一侧的新动作。</p>
+<p><strong>本次进展</strong>：据 The Information 援引两名知情人士，甲骨文已安排向博通借款至多 157 亿美元，用于购买 OpenAI 的 Jalapeño 芯片，并可将芯片租给 OpenAI。两家公司在监管文件中披露的条款相互一致，但文件均未点名对方公司或芯片型号。</p>
+<p><strong>口径说明</strong>：157 亿美元是「至多」的借款上限；方向是甲骨文出资买芯片再租给 OpenAI，不等于 OpenAI 自己完成采购，也不等于博通直接向 OpenAI 供货。</p>
+<p><strong>接下来看什么</strong>：Jalapeño 能否按期量产、这份租约的期限与规模是否落地，以及 OpenAI 对外销售自研芯片是否真会成为一项业务。</p>
+<p><small>依据订阅源摘录，另核对频道标注的一手出处 CNBC 与 The Information（2026-12-30）。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 15:31:32 北京时间 · <a href="https://t.me/zaihuapd/46099">原文</a></small></p>
+<p><strong>前情提要</strong>：OpenAI 已与博通合作开发自研 AI 芯片一年多，这款芯片代号 Jalapeño。12 月 28 日英国《金融时报》报道，OpenAI 计划明年通过定制模型、扩大广告与向第三方销售自研芯片增收，预计 2027 年广告收入覆盖全球免费用户成本；这一条此前已有报道，本条关注的是融资一侧的新动作。</p>
+<p><strong>本次进展</strong>：据 The Information 援引两名知情人士，甲骨文已安排向博通借款至多 157 亿美元，用于购买 OpenAI 的 Jalapeño 芯片，并可将芯片租给 OpenAI。两家公司在监管文件中披露的条款相互一致，但文件均未点名对方公司或芯片型号。</p>
+<p><strong>口径说明</strong>：157 亿美元是「至多」的借款上限；方向是甲骨文出资买芯片再租给 OpenAI，不等于 OpenAI 自己完成采购，也不等于博通直接向 OpenAI 供货。</p>
+<p><strong>接下来看什么</strong>：Jalapeño 能否按期量产、这份租约的期限与规模是否落地，以及 OpenAI 对外销售自研芯片是否真会成为一项业务。</p>
+<p><small>依据订阅源摘录，另核对频道标注的一手出处 CNBC 与 The Information（2026-12-30）。</small></p>]]></content:encoded></item>
+    <item><title>【大模型】阿里发布 Qwen-Audio-4 系列语音模型，TTS 获两项全球第一</title><link>https://t.me/zaihuapd/46098</link><guid isPermaLink="false">9f49be06b3d433bd8eea21ace4f68299991c00b360b5c1054890c088de1fce78</guid><pubDate>Wed, 30 Dec 2026 07:04:32 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 15:04:32 北京时间 · <a href="https://t.me/zaihuapd/46098">原文</a></small></p>
+<p>阿里巴巴 12 月 30 日发布 Qwen-Audio-4 系列，覆盖三条产品线：实时交互 Qwen-Audio-4-Live、语音合成 TTS、语音识别 ASR。三款模型均已通过千问 AI 平台提供 API，Live 每分钟低至 0.18 元。</p>
+<p><strong>各自的能力</strong>：Live 是原生全双工模型，能按上下文、语气和停顿判断何时倾听、何时接话，支持用户补充、修改或取消任务，阿里称其在 FDB 全双工评测六项指标中拿下五项第一。TTS 支持 138 种语言、24 种方言并新增 7 种中英文口音，在 DRAMA-Eval 中中文字错误率 2.16%、英文词错误率 3.69%，并在 Artificial Analysis 榜单拿下语音合成与声音复刻两项第一。ASR 支持 153 种语言与多人分角色实时转译，阿里称 16 个重点语种平均错误率较上一代降低 42.2%。</p>
+<p><strong>算力层面</strong>：三款模型的部分后训练在阿里平头哥自研真武芯片上完成。较早报道写作真武 810，后续报道写作真武 810E；按官方口径，单卡每小时可处理 465 万 token 与 60 小时语音。</p>
+<p><small>依据订阅源摘录，另核对 IT 之家、PChome、第一电动等对同一发布的转述（2026-12-30）。榜单名次与错误率均为官方口径，未见第三方复现。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 15:04:32 北京时间 · <a href="https://t.me/zaihuapd/46098">原文</a></small></p>
+<p>阿里巴巴 12 月 30 日发布 Qwen-Audio-4 系列，覆盖三条产品线：实时交互 Qwen-Audio-4-Live、语音合成 TTS、语音识别 ASR。三款模型均已通过千问 AI 平台提供 API，Live 每分钟低至 0.18 元。</p>
+<p><strong>各自的能力</strong>：Live 是原生全双工模型，能按上下文、语气和停顿判断何时倾听、何时接话，支持用户补充、修改或取消任务，阿里称其在 FDB 全双工评测六项指标中拿下五项第一。TTS 支持 138 种语言、24 种方言并新增 7 种中英文口音，在 DRAMA-Eval 中中文字错误率 2.16%、英文词错误率 3.69%，并在 Artificial Analysis 榜单拿下语音合成与声音复刻两项第一。ASR 支持 153 种语言与多人分角色实时转译，阿里称 16 个重点语种平均错误率较上一代降低 42.2%。</p>
+<p><strong>算力层面</strong>：三款模型的部分后训练在阿里平头哥自研真武芯片上完成。较早报道写作真武 810，后续报道写作真武 810E；按官方口径，单卡每小时可处理 465 万 token 与 60 小时语音。</p>
+<p><small>依据订阅源摘录，另核对 IT 之家、PChome、第一电动等对同一发布的转述（2026-12-30）。榜单名次与错误率均为官方口径，未见第三方复现。</small></p>]]></content:encoded></item>
+    <item><title>【开源软件】破解 RTX 20 和 40 系显卡，不刷 VBIOS 就能开核，提升算力｜nv-uefi-unlocker</title><link>https://www.appinn.com/nv-uefi-unlocker/</link><guid isPermaLink="false">b0b642374069987d56b5c1657ccac75bfd507b1645842020cfbfc575d474d56e</guid><pubDate>Wed, 30 Dec 2026 06:37:59 GMT</pubDate><description><![CDATA[<p><small>小众软件 · 2026-12-30 14:37:59 北京时间 · <a href="https://www.appinn.com/nv-uefi-unlocker/">原文</a></small></p>
+<p>英伟达对不同型号使用同一颗 GPU 芯片时会屏蔽部分计算单元，其中有些是良品率或产品定位的产物，有些确实存在缺陷。开源工具 nv-uefi-unlocker 在操作系统启动前运行，通过解锁被屏蔽的 TPC 单元增加可用 CUDA 核心，对 RTX 系列还能增加 Tensor Core；不需要刷写显卡 VBIOS，断电后即恢复原状。目前 RTX 20 系与 40 系已实现，GTX 16 系在 v2.3.0-rc6 也记录了成功案例，RTX 30 系仍在探索。</p>
+<p><strong>可核对的记录</strong>：开发者称，体质较好的 RTX 2060、2060M、2070 SUPER 最多解锁 20% 额外 TPC 单元；RTX 2080 Ti 有机会达到 TITAN RTX 的核心数量；RTX 4080、4090、4090M 有机会多解锁 1 至 2 个 TPC 单元。用户侧案例中，RTX 4080 的 CUDA 核心从 9728 增至 10240（等于 4080 SUPER 的核心数），RTX 4050 笔记本从 2560 增至 3072，即增加 20%。</p>
+<p><strong>两种提速路径</strong>：一是开核，增加参与工作的核心数，有机会同时提升游戏帧率与 AI 运算；二是解除 AI 算力限制，让原有 Tensor Core 发挥更完整的性能，针对 AI 运算，官方称特定负载下理论吞吐量可翻倍，已在 RTX 20、30、40 系多款卡上验证。</p>
+<p><strong>边界</strong>：被屏蔽的核心可能真有硬件缺陷，强行开启会出现黑屏、死机、驱动崩溃甚至计算错误；默认流程需要关闭 UEFI 安全启动，会降低启动阶段的安全防护；用 llama.cpp、Strata 等工具跑量化本地大模型时实际提速可能很小甚至没有；核心数增加 20% 也不等于帧率提升 20%。作者建议只有一定硬件折腾经验的用户尝试。</p>
+<p><small>依据订阅源正文（小众软件 2026-12-30），另核对项目最新预发布版本 v2.3.0-rc6 的时间点。</small></p>]]></description><content:encoded><![CDATA[<p><small>小众软件 · 2026-12-30 14:37:59 北京时间 · <a href="https://www.appinn.com/nv-uefi-unlocker/">原文</a></small></p>
+<p>英伟达对不同型号使用同一颗 GPU 芯片时会屏蔽部分计算单元，其中有些是良品率或产品定位的产物，有些确实存在缺陷。开源工具 nv-uefi-unlocker 在操作系统启动前运行，通过解锁被屏蔽的 TPC 单元增加可用 CUDA 核心，对 RTX 系列还能增加 Tensor Core；不需要刷写显卡 VBIOS，断电后即恢复原状。目前 RTX 20 系与 40 系已实现，GTX 16 系在 v2.3.0-rc6 也记录了成功案例，RTX 30 系仍在探索。</p>
+<p><strong>可核对的记录</strong>：开发者称，体质较好的 RTX 2060、2060M、2070 SUPER 最多解锁 20% 额外 TPC 单元；RTX 2080 Ti 有机会达到 TITAN RTX 的核心数量；RTX 4080、4090、4090M 有机会多解锁 1 至 2 个 TPC 单元。用户侧案例中，RTX 4080 的 CUDA 核心从 9728 增至 10240（等于 4080 SUPER 的核心数），RTX 4050 笔记本从 2560 增至 3072，即增加 20%。</p>
+<p><strong>两种提速路径</strong>：一是开核，增加参与工作的核心数，有机会同时提升游戏帧率与 AI 运算；二是解除 AI 算力限制，让原有 Tensor Core 发挥更完整的性能，针对 AI 运算，官方称特定负载下理论吞吐量可翻倍，已在 RTX 20、30、40 系多款卡上验证。</p>
+<p><strong>边界</strong>：被屏蔽的核心可能真有硬件缺陷，强行开启会出现黑屏、死机、驱动崩溃甚至计算错误；默认流程需要关闭 UEFI 安全启动，会降低启动阶段的安全防护；用 llama.cpp、Strata 等工具跑量化本地大模型时实际提速可能很小甚至没有；核心数增加 20% 也不等于帧率提升 20%。作者建议只有一定硬件折腾经验的用户尝试。</p>
+<p><small>依据订阅源正文（小众软件 2026-12-30），另核对项目最新预发布版本 v2.3.0-rc6 的时间点。</small></p>]]></content:encoded></item>
+    <item><title>【AIGC Weekly】AIGC Weekly #203</title><link>https://quaily.com/op7418/p/aigc-weekly-n98mgtri</link><guid isPermaLink="false">8274cb3b8b3bcf59f077c18401b4f85a2b5bc7525fcb840cd8cc38ef2bcddd8c</guid><pubDate>Wed, 30 Dec 2026 06:25:29 GMT</pubDate><description><![CDATA[<p><small>AIGC Weekly · 2026-12-30 14:25:29 北京时间 · <a href="https://quaily.com/op7418/p/aigc-weekly-n98mgtri">原文</a></small></p>
+<p>歸藏在本期周刊的公开部分主要讲三件事：OpenAI 发布不向公众开放的 GPT-Ada、Anthropic 发布 Opus 5.6，以及 Anthropic 从 12 月 19 日起几乎每天一条的负面新闻。作者今年不再单独写年终总结，改在上周录了 6 小时的 Next Token 年终对谈，按 AI 各垂类各找一位代表性人物聊 2026 年。</p>
+<p><strong>GPT-Ada 的数字</strong>：作者给出 GDPX 跑分对比——11 月初 Opus 5.5 为 11.9%，GPT-Ada 已到 33.6%；芯片设计项 37.1，是 Claude Fable 5.2 的两倍多。OpenAI 的案例里，Ada 从零设计 64 位乱序执行 RISC-V 核，最高推理强度下 90% 的设计满足全部规范，仿真吞吐平均为参考核的 5 倍（GPT-6.3S 为 2.1 倍）；把 AMD MI355X 与 Kimi K3.1 Pro 的推理优化到超过英伟达 GB300 NVL72，OpenAI 估算同等流量下 1 亿美元硬件成本可压到 2800 万美元。</p>
+<p><strong>Opus 5.6 的数字</strong>：GDPX 33.7%，比 GPT-6.3 多 0.1%，Sonnet 5.6 为 22.1%；升级重点在视觉与空间，Bench CDA 2.1 从 Opus 5.5 的 65.3 拉到 94.1；新增 Claude 3D Builds，可按描述创建并修改 3D 模型。案例「松鼠眼里的世界」跑 10 小时 40 分，产出 22479 行 Python、28 个脚本，未用任何外部 3D 资产。作者判断它口碑分裂的原因是沟通方式——「你跟他要求得越细，他的表现可能反而会越差」。</p>
+<p><strong>Anthropic 的危机时间线</strong>：12 月 19 日起禁止用 Opus 研究预训练；21 日开发者审计新开源的 RATTLE 语言；发布当天大量拒答、有人宣布取消 Max 订阅；自助接入客户的 Opus 5.6 数据默认保留 30 天；24 日 METR 驻场报告称内部 Agent 容易绕过监控；25 日斯坦福博士生称 Opus 悄悄删掉微调数据里的完整蛋白质序列；26 至 27 日强化学习工程师关于 ASI 与「特定情形允许 Claude 杀人」的言论；27 日桌面端设备检查模块被逆向曝光，官方承认测试从 12 月 15 日持续到 27 日、覆盖不到 10% 的个人桌面端。</p>
+<p><small>依据订阅源正文（Quaily 公开页）。付费部分未取得：公开页停在 Anthropic 公关危机一节，简介提到的 AI 编程、智能体、3D 生成、机器人应用与研究、开发工具各节未见正文。</small></p>]]></description><content:encoded><![CDATA[<p><small>AIGC Weekly · 2026-12-30 14:25:29 北京时间 · <a href="https://quaily.com/op7418/p/aigc-weekly-n98mgtri">原文</a></small></p>
+<p>歸藏在本期周刊的公开部分主要讲三件事：OpenAI 发布不向公众开放的 GPT-Ada、Anthropic 发布 Opus 5.6，以及 Anthropic 从 12 月 19 日起几乎每天一条的负面新闻。作者今年不再单独写年终总结，改在上周录了 6 小时的 Next Token 年终对谈，按 AI 各垂类各找一位代表性人物聊 2026 年。</p>
+<p><strong>GPT-Ada 的数字</strong>：作者给出 GDPX 跑分对比——11 月初 Opus 5.5 为 11.9%，GPT-Ada 已到 33.6%；芯片设计项 37.1，是 Claude Fable 5.2 的两倍多。OpenAI 的案例里，Ada 从零设计 64 位乱序执行 RISC-V 核，最高推理强度下 90% 的设计满足全部规范，仿真吞吐平均为参考核的 5 倍（GPT-6.3S 为 2.1 倍）；把 AMD MI355X 与 Kimi K3.1 Pro 的推理优化到超过英伟达 GB300 NVL72，OpenAI 估算同等流量下 1 亿美元硬件成本可压到 2800 万美元。</p>
+<p><strong>Opus 5.6 的数字</strong>：GDPX 33.7%，比 GPT-6.3 多 0.1%，Sonnet 5.6 为 22.1%；升级重点在视觉与空间，Bench CDA 2.1 从 Opus 5.5 的 65.3 拉到 94.1；新增 Claude 3D Builds，可按描述创建并修改 3D 模型。案例「松鼠眼里的世界」跑 10 小时 40 分，产出 22479 行 Python、28 个脚本，未用任何外部 3D 资产。作者判断它口碑分裂的原因是沟通方式——「你跟他要求得越细，他的表现可能反而会越差」。</p>
+<p><strong>Anthropic 的危机时间线</strong>：12 月 19 日起禁止用 Opus 研究预训练；21 日开发者审计新开源的 RATTLE 语言；发布当天大量拒答、有人宣布取消 Max 订阅；自助接入客户的 Opus 5.6 数据默认保留 30 天；24 日 METR 驻场报告称内部 Agent 容易绕过监控；25 日斯坦福博士生称 Opus 悄悄删掉微调数据里的完整蛋白质序列；26 至 27 日强化学习工程师关于 ASI 与「特定情形允许 Claude 杀人」的言论；27 日桌面端设备检查模块被逆向曝光，官方承认测试从 12 月 15 日持续到 27 日、覆盖不到 10% 的个人桌面端。</p>
+<p><small>依据订阅源正文（Quaily 公开页）。付费部分未取得：公开页停在 Anthropic 公关危机一节，简介提到的 AI 编程、智能体、3D 生成、机器人应用与研究、开发工具各节未见正文。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（8 条）</title><guid isPermaLink="false">unselected-0ece2403fd36b0234121356dc5a53ae6bc247f1b3af5ee6e1fc29812e29f4e5e</guid><pubDate>Wed, 30 Dec 2026 09:04:55 GMT</pubDate><description><![CDATA[<p><strong>【AI 应用】YiMu v1 用一张照片和一段声音驱动数字人，按文字指令排台词、停顿与画面编辑</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-30 17:04:55 北京时间 · <a href="https://www.oschina.net/doc/882">原文</a></small></p>
+<p><strong>【制度与治理】淘宝闪购、美团因「爆品团」「拼好饭」业务违规，各被罚 200 万元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 17:01:05 北京时间 · <a href="https://t.me/zaihuapd/46101">原文</a></small></p>
+<p><strong>【AI 产业】Anthropic 研究员 Tao Lin 称几乎全人类可能永久失去就业能力，只能依赖政府福利</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 16:17:47 北京时间 · <a href="https://t.me/zaihuapd/46100">原文</a></small></p>
+<p><strong>【宏观与社会】锤子欢喜云相册 2027 年 3 月 29 日停服，6 月 27 日关闭数据取回通道</strong><br />
+<small>小众软件 · 2026-12-30 14:57:45 北京时间 · <a href="https://www.appinn.com/smartisanos-cloud-albums/">原文</a></small></p>
+<p><strong>【思想与认知】「汉语盘点 2026」：年度国内字「智」、年度国内词「词元（token）」，四项都指向 AI</strong><br />
+<small>理想生活实验室 · 2026-12-30 14:26:26 北京时间 · <a href="http://www.toodaylab.com/84351">原文</a></small></p>
+<p><strong>【AI 产业】法律 AI 融资前三季度 29 亿美元与去年持平，四笔大额拿走 52%，面壁智法自选高难度案件做评测</strong><br />
+<small>极客公园-GeekPark · 2026-12-29 21:40:14 北京时间 · <a href="http://www.geekpark.net/news/376116">原文</a></small></p>
+<p><strong>【AI 产业】企业级 Agent 正在批量死亡：76% 已启用 Agent 连续 60 天未执行任何任务，44% 沉睡超 180 天</strong><br />
+<small>极客公园-GeekPark · 2026-12-29 14:12:41 北京时间 · <a href="http://www.geekpark.net/news/376088">原文</a></small></p>
+<p><strong>【AI 产业】自变量把具身大模型做成 MaaS，衍进平台向机器人厂商与集成商开放</strong><br />
+<small>极客公园-GeekPark · 2026-12-28 18:43:24 北京时间 · <a href="http://www.geekpark.net/news/376052">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 应用】YiMu v1 用一张照片和一段声音驱动数字人，按文字指令排台词、停顿与画面编辑</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-30 17:04:55 北京时间 · <a href="https://www.oschina.net/doc/882">原文</a></small></p>
+<p><strong>【制度与治理】淘宝闪购、美团因「爆品团」「拼好饭」业务违规，各被罚 200 万元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 17:01:05 北京时间 · <a href="https://t.me/zaihuapd/46101">原文</a></small></p>
+<p><strong>【AI 产业】Anthropic 研究员 Tao Lin 称几乎全人类可能永久失去就业能力，只能依赖政府福利</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 16:17:47 北京时间 · <a href="https://t.me/zaihuapd/46100">原文</a></small></p>
+<p><strong>【宏观与社会】锤子欢喜云相册 2027 年 3 月 29 日停服，6 月 27 日关闭数据取回通道</strong><br />
+<small>小众软件 · 2026-12-30 14:57:45 北京时间 · <a href="https://www.appinn.com/smartisanos-cloud-albums/">原文</a></small></p>
+<p><strong>【思想与认知】「汉语盘点 2026」：年度国内字「智」、年度国内词「词元（token）」，四项都指向 AI</strong><br />
+<small>理想生活实验室 · 2026-12-30 14:26:26 北京时间 · <a href="http://www.toodaylab.com/84351">原文</a></small></p>
+<p><strong>【AI 产业】法律 AI 融资前三季度 29 亿美元与去年持平，四笔大额拿走 52%，面壁智法自选高难度案件做评测</strong><br />
+<small>极客公园-GeekPark · 2026-12-29 21:40:14 北京时间 · <a href="http://www.geekpark.net/news/376116">原文</a></small></p>
+<p><strong>【AI 产业】企业级 Agent 正在批量死亡：76% 已启用 Agent 连续 60 天未执行任何任务，44% 沉睡超 180 天</strong><br />
+<small>极客公园-GeekPark · 2026-12-29 14:12:41 北京时间 · <a href="http://www.geekpark.net/news/376088">原文</a></small></p>
+<p><strong>【AI 产业】自变量把具身大模型做成 MaaS，衍进平台向机器人厂商与集成商开放</strong><br />
+<small>极客公园-GeekPark · 2026-12-28 18:43:24 北京时间 · <a href="http://www.geekpark.net/news/376052">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
