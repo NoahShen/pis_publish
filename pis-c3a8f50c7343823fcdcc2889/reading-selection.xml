@@ -17289,5 +17289,83 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=c19e9894d10f">原文</a></small></p>
 <p><strong>【软件工程】NTP Pool 统计：55 个国家的 NTP 服务器容量低于本国查询占比</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=927465b7ecc7">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】MemGist：模型自带记忆，KV 缓存压缩近 100 倍</title><link>https://huggingface.co/papers/2612.45943</link><guid isPermaLink="false">3cdb8d350687f7ef686d8c203bf689ebfe91d8d4bc9ccc4d396e1f664f8b5426</guid><pubDate>Wed, 30 Dec 2026 05:13:52 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://huggingface.co/papers/2612.45943">原文</a></small></p>
+<p>论文 12 月 29 日发布，提出 MemGist：不接外部检索器，只用两个特殊 token，让模型自己决定记什么、什么时候取用隐空间记忆、什么时候回查原文。</p>
+<p><strong>做法</strong>：把历史信息编码进少量「记忆 token」的隐藏状态，这些 token 既当紧凑的工作表示，也当原生索引，用来取回配对的逐字文本；再用三阶段监督微调分别学会编码隐记忆、自主决定存取、按需回查。基座是 Qwen3.5-4B，训练含 SFT 与 GRPO。</p>
+<p><strong>数字</strong>：论文称在五个基准上与全上下文质量相当（44.44% 对 44.49%），历史 KV 缓存缩小约 100 倍；128K 历史上解码速度提升 3.66 倍（94.1 对 25.7 tok/s）。在原生记忆类方法中排第一，高于 35B 的 MemT-Nano（32.67%）与 MemOnce（41.38%），并在 LoCoMo 与 LoCoMo-Plus 上超过全上下文。</p>
+<p><strong>边界</strong>：以上为论文自评，未见第三方复现；代码与权重标注「即将开源」，目前无法复算。100 倍压缩对应的是历史 KV 缓存，不是整模型显存。</p>
+<p><small>依据订阅源摘录，另核对 Hugging Face 论文页摘要与作者提交说明（2026-12-30）。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://huggingface.co/papers/2612.45943">原文</a></small></p>
+<p>论文 12 月 29 日发布，提出 MemGist：不接外部检索器，只用两个特殊 token，让模型自己决定记什么、什么时候取用隐空间记忆、什么时候回查原文。</p>
+<p><strong>做法</strong>：把历史信息编码进少量「记忆 token」的隐藏状态，这些 token 既当紧凑的工作表示，也当原生索引，用来取回配对的逐字文本；再用三阶段监督微调分别学会编码隐记忆、自主决定存取、按需回查。基座是 Qwen3.5-4B，训练含 SFT 与 GRPO。</p>
+<p><strong>数字</strong>：论文称在五个基准上与全上下文质量相当（44.44% 对 44.49%），历史 KV 缓存缩小约 100 倍；128K 历史上解码速度提升 3.66 倍（94.1 对 25.7 tok/s）。在原生记忆类方法中排第一，高于 35B 的 MemT-Nano（32.67%）与 MemOnce（41.38%），并在 LoCoMo 与 LoCoMo-Plus 上超过全上下文。</p>
+<p><strong>边界</strong>：以上为论文自评，未见第三方复现；代码与权重标注「即将开源」，目前无法复算。100 倍压缩对应的是历史 KV 缓存，不是整模型显存。</p>
+<p><small>依据订阅源摘录，另核对 Hugging Face 论文页摘要与作者提交说明（2026-12-30）。</small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】英伟达客户开始考虑替代芯片，谷歌预计明年产量追平英伟达</title><link>https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/</link><guid isPermaLink="false">cfff2cf0a1a442bb806d2645ab244c10f288a241f04b3f34bce2fce1e1fcb3d8</guid><pubDate>Wed, 30 Dec 2026 02:09:07 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 10:09:07 北京时间 · <a href="https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/">原文</a></small></p>
+<p><strong>前情提要</strong>：黄仁勋 11 月 12 日因与两名员工的私人关系报道辞职，董事会在 11 天后以股价大跌和特朗普政府的保证为由让他复职；12 月 3 日他在参议院银行委员会作证，多名议员当场表示不信任。此前一年，英伟达客户普遍不敢公开讨论替代方案，担心影响芯片配额。</p>
+<p><strong>本次进展</strong>：路透社 12 月 29 日援引对十余位行业高管与政治策略人士的采访报道：英伟达客户越来越愿意讨论改用谷歌和 AMD 的芯片；谷歌预计 2027 年在台积电等代工厂的芯片产量大致追平英伟达；Meta 已与 Crux AI（谷歌与黑石合资）达成协议，租用其 2027 年 TPU 产能的大部分。报道还提到，部分经销商近几个月遇到更多订单取消，原因包括领导层动荡、美国议员对芯片流向中国的审查以及融资条件收紧；微软商业业务 CEO Judson Althoff 11 月 17 日受访称「不想受制于任何一家供应商」，将继续自研芯片。</p>
+<p><strong>口径说明</strong>：「产量追平」指代工厂出货数量，不等于营收、算力或市场份额；Crux AI 的租约覆盖其 2027 年产能的大部分，不是谷歌全部 TPU 产量。路透社称英伟达短期财务影响可能有限：公司称需求超过供给，预计下一财年营收增长 75%，可能超过 7000 亿美元。</p>
+<p><strong>接下来看什么</strong>：黄仁勋将出席 1 月的 CES；国会调查可能持续一年以上，另有联邦执法部门就芯片流向中国展开的调查，以及加州、纽约地方对董事会知情情况的调查。</p>
+<p><small>依据订阅源摘录，另核对路透社报道全文（2026-12-29）。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-30 10:09:07 北京时间 · <a href="https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/">原文</a></small></p>
+<p><strong>前情提要</strong>：黄仁勋 11 月 12 日因与两名员工的私人关系报道辞职，董事会在 11 天后以股价大跌和特朗普政府的保证为由让他复职；12 月 3 日他在参议院银行委员会作证，多名议员当场表示不信任。此前一年，英伟达客户普遍不敢公开讨论替代方案，担心影响芯片配额。</p>
+<p><strong>本次进展</strong>：路透社 12 月 29 日援引对十余位行业高管与政治策略人士的采访报道：英伟达客户越来越愿意讨论改用谷歌和 AMD 的芯片；谷歌预计 2027 年在台积电等代工厂的芯片产量大致追平英伟达；Meta 已与 Crux AI（谷歌与黑石合资）达成协议，租用其 2027 年 TPU 产能的大部分。报道还提到，部分经销商近几个月遇到更多订单取消，原因包括领导层动荡、美国议员对芯片流向中国的审查以及融资条件收紧；微软商业业务 CEO Judson Althoff 11 月 17 日受访称「不想受制于任何一家供应商」，将继续自研芯片。</p>
+<p><strong>口径说明</strong>：「产量追平」指代工厂出货数量，不等于营收、算力或市场份额；Crux AI 的租约覆盖其 2027 年产能的大部分，不是谷歌全部 TPU 产量。路透社称英伟达短期财务影响可能有限：公司称需求超过供给，预计下一财年营收增长 75%，可能超过 7000 亿美元。</p>
+<p><strong>接下来看什么</strong>：黄仁勋将出席 1 月的 CES；国会调查可能持续一年以上，另有联邦执法部门就芯片流向中国展开的调查，以及加州、纽约地方对董事会知情情况的调查。</p>
+<p><small>依据订阅源摘录，另核对路透社报道全文（2026-12-29）。</small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Agili 的 Hacker Podcast 2026-12-29</title><link>https://hacker-podcast.agi.li/episode/2026-12-29</link><guid isPermaLink="false">22230b563e881b47fe42eabf4141af95293b5b375269270689bf44b8d47a6862</guid><pubDate>Tue, 29 Dec 2026 23:48:43 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-30 07:48:43 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-29">原文</a></small></p>
+<p>这期节目整理 8 条消息，多数已在前几批覆盖：Claude 桌面端 Umber Finch 检测模块、谷歌测试环境被窃、PlayStation 隐私政策、Morris 蠕虫源码、无审查模型路由、DeepSeek 工程师年终长文。两条此前没有的内容值得打开：</p>
+<p><strong>和 Claude 说话时开始觉得需要律师在场</strong>：PostHog 的 Dennis Ivy 请 Claude 下载他自己的一条 YouTube 视频做转录研究，Claude 先讲版权法，再说明「无法验证所有权」；即使他说会自己拿转录稿贴进项目，Claude 仍拒绝在 artifact 里处理。他事后分析，只要新开对话、贴进转录稿、不提来源，整件事根本不会发生，现在他琢磨的是该省略什么上下文。评论区把它和 DRM 对比：LLM 让「用途检查」第一次变得可行，而这种检查没有理由停在模型自己的运行框架里。</p>
+<p><strong>Humane 四号员工回顾 2019–2026</strong>：Yanir Nulman 从实习生做到早期员工，讲激光投影键盘、触控板在手表体积里的散热与形变，发布前几个月发现触摸功能无法出货而退回单手交互，2023 年 11 月 9 日以 Ai Pin 发布。他的总结是：仅有对未来的愿景不够，得在客户今天的位置上接住他们；一旦开始造硬件，就锁定了一批到下一版才能改的假设；卖成果，别卖 AI。</p>
+<p><small>依据订阅源正文（播客逐条摘要）；其余条目见 12-28 至 12-30 各批。</small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-30 07:48:43 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-29">原文</a></small></p>
+<p>这期节目整理 8 条消息，多数已在前几批覆盖：Claude 桌面端 Umber Finch 检测模块、谷歌测试环境被窃、PlayStation 隐私政策、Morris 蠕虫源码、无审查模型路由、DeepSeek 工程师年终长文。两条此前没有的内容值得打开：</p>
+<p><strong>和 Claude 说话时开始觉得需要律师在场</strong>：PostHog 的 Dennis Ivy 请 Claude 下载他自己的一条 YouTube 视频做转录研究，Claude 先讲版权法，再说明「无法验证所有权」；即使他说会自己拿转录稿贴进项目，Claude 仍拒绝在 artifact 里处理。他事后分析，只要新开对话、贴进转录稿、不提来源，整件事根本不会发生，现在他琢磨的是该省略什么上下文。评论区把它和 DRM 对比：LLM 让「用途检查」第一次变得可行，而这种检查没有理由停在模型自己的运行框架里。</p>
+<p><strong>Humane 四号员工回顾 2019–2026</strong>：Yanir Nulman 从实习生做到早期员工，讲激光投影键盘、触控板在手表体积里的散热与形变，发布前几个月发现触摸功能无法出货而退回单手交互，2023 年 11 月 9 日以 Ai Pin 发布。他的总结是：仅有对未来的愿景不够，得在客户今天的位置上接住他们；一旦开始造硬件，就锁定了一批到下一版才能改的假设；卖成果，别卖 AI。</p>
+<p><small>依据订阅源正文（播客逐条摘要）；其余条目见 12-28 至 12-30 各批。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（12 条）</title><guid isPermaLink="false">unselected-49fab3b05b5b3dfbb047ddefa286560ceb0ebaa6040c81552a15babbcb0378b8</guid><pubDate>Wed, 30 Dec 2026 05:13:52 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】Neuron.ttf：把 42.6 MB 扩散模型装进字体文件，浏览器里打字生成 192×128 图片</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=779132fdb994">原文</a></small></p>
+<p><strong>【人工智能】LossSlice：只更新受监督 token，748B DeepSeek 后训练最高提速 1.61 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=78ce597c98bb">原文</a></small></p>
+<p><strong>【人工智能】SWE-Xplorer：迭代树搜索把 SWE-bench Verified 从 54.6% 提到 61.4%，API 成本低 64.9%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=397d1fea4d5f">原文</a></small></p>
+<p><strong>【人工智能】AI 代理直接改写模型权重：修格式有效，灌输新推理能力有限</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=b8db6d47e4c3">原文</a></small></p>
+<p><strong>【工程实践】开发者宣布 2027 年起把个人项目迁出 GitHub，工作项目仍留</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=cf17c55451e1">原文</a></small></p>
+<p><strong>【宏观与社会】韩国明年试点「青年 AI 首份工作经历」：企业雇一名青年每月最高补 235 万韩元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 12:21:50 北京时间 · <a href="https://t.me/zaihuapd/46094">原文</a></small></p>
+<p><strong>【制度与治理】苹果在加州要求新账户确认年满 18 岁才能下载 18+ 应用，年龄区间会共享给开发者</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 11:39:50 北京时间 · <a href="https://t.me/zaihuapd/46093">原文</a></small></p>
+<p><strong>【人工智能】TFM-Rank：表格基础模型做上下文排序，160 条查询比逐条检索快 7.3 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 11:14:53 北京时间 · <a href="https://monk.party/news/?id=48d9c8fbeb8b">原文</a></small></p>
+<p><strong>【人工智能】PodeRUA：2B 视觉语言模型每轮写一段 Python 驱动机械臂</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 11:14:53 北京时间 · <a href="https://monk.party/news/?id=cb410fed6973">原文</a></small></p>
+<p><strong>【工程实践】1Password CLI 一次授权覆盖整个账户：同终端其他进程可读全部 vault</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 11:14:53 北京时间 · <a href="https://monk.party/news/?id=05b86c5fa659">原文</a></small></p>
+<p><strong>【AI 产业】Spotify 头部 AI 艺人半年流失 68% 月听众：1730 万降至 550 万</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 11:14:53 北京时间 · <a href="https://monk.party/news/?id=677072b70fbe">原文</a></small></p>
+<p><strong>【开发工具】TypingVE：在任意应用里用 Vim 或 Emacs 方式移动光标</strong><br />
+<small>少数派 · 2026-12-30 10:13:39 北京时间 · <a href="https://sspai.com/post/121562">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】Neuron.ttf：把 42.6 MB 扩散模型装进字体文件，浏览器里打字生成 192×128 图片</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=779132fdb994">原文</a></small></p>
+<p><strong>【人工智能】LossSlice：只更新受监督 token，748B DeepSeek 后训练最高提速 1.61 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=78ce597c98bb">原文</a></small></p>
+<p><strong>【人工智能】SWE-Xplorer：迭代树搜索把 SWE-bench Verified 从 54.6% 提到 61.4%，API 成本低 64.9%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=397d1fea4d5f">原文</a></small></p>
+<p><strong>【人工智能】AI 代理直接改写模型权重：修格式有效，灌输新推理能力有限</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=b8db6d47e4c3">原文</a></small></p>
+<p><strong>【工程实践】开发者宣布 2027 年起把个人项目迁出 GitHub，工作项目仍留</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 13:13:52 北京时间 · <a href="https://monk.party/news/?id=cf17c55451e1">原文</a></small></p>
+<p><strong>【宏观与社会】韩国明年试点「青年 AI 首份工作经历」：企业雇一名青年每月最高补 235 万韩元</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 12:21:50 北京时间 · <a href="https://t.me/zaihuapd/46094">原文</a></small></p>
+<p><strong>【制度与治理】苹果在加州要求新账户确认年满 18 岁才能下载 18+ 应用，年龄区间会共享给开发者</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 11:39:50 北京时间 · <a href="https://t.me/zaihuapd/46093">原文</a></small></p>
+<p><strong>【人工智能】TFM-Rank：表格基础模型做上下文排序，160 条查询比逐条检索快 7.3 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 11:14:53 北京时间 · <a href="https://monk.party/news/?id=48d9c8fbeb8b">原文</a></small></p>
+<p><strong>【人工智能】PodeRUA：2B 视觉语言模型每轮写一段 Python 驱动机械臂</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 11:14:53 北京时间 · <a href="https://monk.party/news/?id=cb410fed6973">原文</a></small></p>
+<p><strong>【工程实践】1Password CLI 一次授权覆盖整个账户：同终端其他进程可读全部 vault</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 11:14:53 北京时间 · <a href="https://monk.party/news/?id=05b86c5fa659">原文</a></small></p>
+<p><strong>【AI 产业】Spotify 头部 AI 艺人半年流失 68% 月听众：1730 万降至 550 万</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 11:14:53 北京时间 · <a href="https://monk.party/news/?id=677072b70fbe">原文</a></small></p>
+<p><strong>【开发工具】TypingVE：在任意应用里用 Vim 或 Emacs 方式移动光标</strong><br />
+<small>少数派 · 2026-12-30 10:13:39 北京时间 · <a href="https://sspai.com/post/121562">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
