@@ -17195,5 +17195,99 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-29 22:13:42 北京时间 · <a href="https://monk.party/news/?id=93d19b39d556">原文</a></small></p>
 <p><strong>【人工智能】Code2Pref：用 SVG 代码构造多模态偏好数据</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-29 22:13:42 北京时间 · <a href="https://monk.party/news/?id=346063117cab">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Jarvis</title><link>https://simonwillison.net/2026/Dec/30/jarvis/</link><guid isPermaLink="false">62254e0d3590c8002d7ada387d4b6b4909dea9fc733e02c9865cc23517954211</guid><pubDate>Wed, 30 Dec 2026 01:28:11 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-30 09:28:11 北京时间 · <a href="https://simonwillison.net/2026/Dec/30/jarvis/">原文</a></small></p>
+<p>Simon Willison 12 月 30 日发了一条短记：他用 OpenAI 的 Skydive 在 Mac 上语音控制 Bambu Studio，口述一个简单的 3D 物体，软件照着建模并送到打印机。他称这是「我体验过最像钢铁侠 Jarvis 的一次」。</p>
+<p>帖子只有一句自述，没有操作步骤、识别准确率或失败情况。Skydive 的 Windows 版上线此前已单列；这条补充的是一个具体使用场景：用语音下达 3D 建模意图，由桌面软件完成建模与切片打印。</p>
+<p><small>依据订阅源摘要（原文仅一句自述）。</small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-30 09:28:11 北京时间 · <a href="https://simonwillison.net/2026/Dec/30/jarvis/">原文</a></small></p>
+<p>Simon Willison 12 月 30 日发了一条短记：他用 OpenAI 的 Skydive 在 Mac 上语音控制 Bambu Studio，口述一个简单的 3D 物体，软件照着建模并送到打印机。他称这是「我体验过最像钢铁侠 Jarvis 的一次」。</p>
+<p>帖子只有一句自述，没有操作步骤、识别准确率或失败情况。Skydive 的 Windows 版上线此前已单列；这条补充的是一个具体使用场景：用语音下达 3D 建模意图，由桌面软件完成建模与切片打印。</p>
+<p><small>依据订阅源摘要（原文仅一句自述）。</small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】引用 Amos Wenger</title><link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link><guid isPermaLink="false">cc462d9e9c7644d95f7906fab0afc86f14415f5dfd9e094390daee615454e3f6</guid><pubDate>Wed, 30 Dec 2026 01:19:23 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2026-12-30 09:19:23 北京时间 · <a href="https://simonwillison.net/2026/Dec/30/amos-wenger/">原文</a></small></p>
+<p>Simon Willison 12 月 30 日收集并转载了 Amos Wenger 的一段话。引语说：二十多岁时确实喜欢手写代码，也乐意争论零基索引与一基索引哪个更好；「你的体验可能不同——无论你多大年纪，都有权坚持自己深信的东西」。对他而言，这像是「升到了新一级的能动性（agency）」；他从来不想当软件工程师或手工艺式的程序员，「小时候我想成为发明家」。</p>
+<p>Simon 没有加评论，只标了 ai-assisted-programming、llms、ai、generative-ai 四个标签。这条的价值在于：一位开发者自己把「用 AI 写代码」与「手写代码的快感」分开讲，并把它描述成能动性的变化，而不是被技术替代。</p>
+<p><small>依据订阅源摘要（引语全文与标签；原文无更多正文）。</small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2026-12-30 09:19:23 北京时间 · <a href="https://simonwillison.net/2026/Dec/30/amos-wenger/">原文</a></small></p>
+<p>Simon Willison 12 月 30 日收集并转载了 Amos Wenger 的一段话。引语说：二十多岁时确实喜欢手写代码，也乐意争论零基索引与一基索引哪个更好；「你的体验可能不同——无论你多大年纪，都有权坚持自己深信的东西」。对他而言，这像是「升到了新一级的能动性（agency）」；他从来不想当软件工程师或手工艺式的程序员，「小时候我想成为发明家」。</p>
+<p>Simon 没有加评论，只标了 ai-assisted-programming、llms、ai、generative-ai 四个标签。这条的价值在于：一位开发者自己把「用 AI 写代码」与「手写代码的快感」分开讲，并把它描述成能动性的变化，而不是被技术替代。</p>
+<p><small>依据订阅源摘要（引语全文与标签；原文无更多正文）。</small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】AI Timeline · 2026-12-30 — OpenAI 为 ChatGPT 与 Codex 上线 3D 场景音频生成；Antigravity 推送四项更新</title><link>https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better</link><guid isPermaLink="false">b3f61cd09f26b3185a777efad78d56ec1cd21cf3915e0dd9eafcfc334b294187</guid><pubDate>Wed, 30 Dec 2026 00:07:00 GMT</pubDate><description><![CDATA[<p><small>AI Timeline · 2026-12-30 08:07:00 北京时间 · <a href="https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better">原文</a></small></p>
+<p><strong>本次进展</strong>：OpenAI 开发者博客 12 月 29 日发布《How to make your 3D worlds sound better》：在 ChatGPT 与 Codex 里，现在可以为 3D 世界生成并分层编排音效、环境声、对白与配乐。向 GPT-6.3 Astra 描述场景后，Astra 为每种声音写一条提示词，交给一个新的音频模型生成高保真立体声片段；Astra 还能用音频理解能力听回片段、据此修改提示词再跑一版。</p>
+<p><strong>官方演示的三个场景</strong>：Weightless 复刻国际空间站，Astra 读了技术图纸、宇航员导览视频与舱内录音，自建一个跑在 AudioWorklet 里的 WebAssembly 双耳渲染器，用实测头相关传递函数（HRTF）随距离与方向实时调整声场，连穹顶舱的七个窗户都各有反射；Afterlight 是 Thomas Ricouard 用 Web Audio API 写的空间音频引擎，用卷积混响还原每个房间，并把 96 秒管弦配乐与重力模拟的变化对齐；Razorline 是 Justin Ankrom 的翼装飞行，Astra 把雨声、雷声与飞行员呼吸拆成独立片段，并按作者反馈把落地时的一次长叹换成两次短呼吸。</p>
+<p><strong>边界</strong>：官方把能力定位为「生成并分层编排」，博客没有说明所用音频模型的名称、开放范围（哪些套餐可用）、单段时长与并发限制。要判断能否用于正式产品，这几项得等官方文档。</p>
+<p><strong>同日另一条：Antigravity 四项更新</strong>：12 月 29 日晚，Google Antigravity 在网页端与桌面应用同步上线四项功能——桌面端引入此前仅网页端支持的 Enhanced File Viewer，可在侧栏预览远程代理产出的 HTML、图表、表格、Markdown、notebook 与 SVG；网页端支持远程会话分叉，把运行中的任务复制到新沙箱并行尝试不同方案；远程网页对话接入交互式 MCP Apps；桌面端与网页端市场插件双向同步。官方说明面向个人 Google 账号开放，Enhanced File Viewer 同时对 Workspace 与 Enterprise 订阅用户启用。此前 v2.39.0（12-14 已入简讯）支持的是对话 Fork 与自带 API Key，本次是远程会话层面的分叉。</p>
+<p><strong>同一日报的其他新事实</strong>：MOSS-TTS-2.0-Pro-Preview 在 Artificial Analysis 受控音色榜拿到普通话第一、英语第二，每百万字符 2.99 美元；Kimi K3.2 Flash 在 Agent Arena Index 录得 1224 分、单任务中位成本 0.31 美元（其 API 上线已在前批单列）；摩尔线程发布 96 GB 显存的 MTT S180（本批另入简讯）；蚂蚁灵波科技完成 60 亿元 A 轮融资、投后估值据报超 200 亿元；上海「模塑申城」方案提出 2028 年推广 2 万台具身智能机器人；意大利退出欧盟 AI 超级工厂竞标；美国众议院能源与商务委员会宣布 2027 年 2 月 9 日召集五家 AI 公司 CEO 听证；OpenAI 与苹果商业秘密案中，法官限被告 2027 年 1 月 4 日前按 15 个双方认可的词条交割文件。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 开发者博客原文（2026-12-29）。日报原文：https://aitimeline.news/daily/2026-12-30</small></p>]]></description><content:encoded><![CDATA[<p><small>AI Timeline · 2026-12-30 08:07:00 北京时间 · <a href="https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better">原文</a></small></p>
+<p><strong>本次进展</strong>：OpenAI 开发者博客 12 月 29 日发布《How to make your 3D worlds sound better》：在 ChatGPT 与 Codex 里，现在可以为 3D 世界生成并分层编排音效、环境声、对白与配乐。向 GPT-6.3 Astra 描述场景后，Astra 为每种声音写一条提示词，交给一个新的音频模型生成高保真立体声片段；Astra 还能用音频理解能力听回片段、据此修改提示词再跑一版。</p>
+<p><strong>官方演示的三个场景</strong>：Weightless 复刻国际空间站，Astra 读了技术图纸、宇航员导览视频与舱内录音，自建一个跑在 AudioWorklet 里的 WebAssembly 双耳渲染器，用实测头相关传递函数（HRTF）随距离与方向实时调整声场，连穹顶舱的七个窗户都各有反射；Afterlight 是 Thomas Ricouard 用 Web Audio API 写的空间音频引擎，用卷积混响还原每个房间，并把 96 秒管弦配乐与重力模拟的变化对齐；Razorline 是 Justin Ankrom 的翼装飞行，Astra 把雨声、雷声与飞行员呼吸拆成独立片段，并按作者反馈把落地时的一次长叹换成两次短呼吸。</p>
+<p><strong>边界</strong>：官方把能力定位为「生成并分层编排」，博客没有说明所用音频模型的名称、开放范围（哪些套餐可用）、单段时长与并发限制。要判断能否用于正式产品，这几项得等官方文档。</p>
+<p><strong>同日另一条：Antigravity 四项更新</strong>：12 月 29 日晚，Google Antigravity 在网页端与桌面应用同步上线四项功能——桌面端引入此前仅网页端支持的 Enhanced File Viewer，可在侧栏预览远程代理产出的 HTML、图表、表格、Markdown、notebook 与 SVG；网页端支持远程会话分叉，把运行中的任务复制到新沙箱并行尝试不同方案；远程网页对话接入交互式 MCP Apps；桌面端与网页端市场插件双向同步。官方说明面向个人 Google 账号开放，Enhanced File Viewer 同时对 Workspace 与 Enterprise 订阅用户启用。此前 v2.39.0（12-14 已入简讯）支持的是对话 Fork 与自带 API Key，本次是远程会话层面的分叉。</p>
+<p><strong>同一日报的其他新事实</strong>：MOSS-TTS-2.0-Pro-Preview 在 Artificial Analysis 受控音色榜拿到普通话第一、英语第二，每百万字符 2.99 美元；Kimi K3.2 Flash 在 Agent Arena Index 录得 1224 分、单任务中位成本 0.31 美元（其 API 上线已在前批单列）；摩尔线程发布 96 GB 显存的 MTT S180（本批另入简讯）；蚂蚁灵波科技完成 60 亿元 A 轮融资、投后估值据报超 200 亿元；上海「模塑申城」方案提出 2028 年推广 2 万台具身智能机器人；意大利退出欧盟 AI 超级工厂竞标；美国众议院能源与商务委员会宣布 2027 年 2 月 9 日召集五家 AI 公司 CEO 听证；OpenAI 与苹果商业秘密案中，法官限被告 2027 年 1 月 4 日前按 15 个双方认可的词条交割文件。</p>
+<p><small>依据订阅源摘录，另核对 OpenAI 开发者博客原文（2026-12-29）。日报原文：https://aitimeline.news/daily/2026-12-30</small></p>]]></content:encoded></item>
+    <item><title>【大模型】AIHOT 日报 · 2026-12-30 — 字节 Seed 发布 SeedWorld 1.0 Preview 世界模型</title><link>https://seed.bytedance.com/en/blog/world-model-seedworld-launch</link><guid isPermaLink="false">7720423bf1e0b0832629ad9d873724934a963f0cc08b0c66170640831c009995</guid><pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-30 08:00:00 北京时间 · <a href="https://seed.bytedance.com/en/blog/world-model-seedworld-launch">原文</a></small></p>
+<p><strong>本次进展</strong>：字节跳动 Seed 团队 12 月 29 日发布世界模型 SeedWorld，提出「可编程世界模型」范式：不只模拟画面，还要表达支配世界的规则。官方称它具备高真实感世界模拟、原生生成的音效与清晰的几何结构，并允许人精确控制数字世界的空间布局、物体运动、相机视角与事件逻辑，这套控制还能作为接口开放给下一代世界模型。SeedWorld 1.0 Preview 目前面向受邀企业合作伙伴开放，并开放候补名单申请。</p>
+<p><strong>能做什么</strong>：从文本、图像、视频、草图与 3D 几何体构建世界；给定 3D 布局与运动轨迹，可把多个静态场景串成随时间演变的 4D 世界；支持新视角生成与时间定格（子弹时间）；在一段连续交互里同时响应键鼠操作与自然语言指令，并可拖拽画出物体运动路径；并行生成环境音、角色对话与音乐；长交互中仍记住暂时离开视野的物体。</p>
+<p><strong>具身智能</strong>：官方称把 SeedWorld 改造为机器人仿真器后，在其中用强化学习优化 VLA 策略，真机任务成功率随训练规模从 1× 提升到 64× 而上升。</p>
+<p><strong>评测口径</strong>：官方称在五个公开基准（物理预测、视听物理、相机控制、交互导航、长时程模拟）上超过此前最好公开结果，数据截至 2026 年 12 月 15 日，分数按各基准原始单位报告。这是厂商自评，尚无第三方复现。</p>
+<p><strong>同一日报的其他条目</strong>：谷歌测试环境遭入侵、Gemini 4 Hydrogen 与 Carbon 代码副本被窃已在前一批单列；Anthropic 移除 Claude 桌面端静默扫描模块（Umber Finch）已于 12-29 单列；其余为投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元估值、日媒称中国 AI 企业向华为昇腾集结与中芯国际代工开工率达 97%、Manus 讲如何跨任务评估模型、数字生命卡兹克分享 AI 辅助短视频工作流。</p>
+<p><small>依据订阅源摘录，另核对字节 Seed 官方发布博客（2026-12-29）。日报原文：https://aihot.news/daily/2026-12-30</small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-30 08:00:00 北京时间 · <a href="https://seed.bytedance.com/en/blog/world-model-seedworld-launch">原文</a></small></p>
+<p><strong>本次进展</strong>：字节跳动 Seed 团队 12 月 29 日发布世界模型 SeedWorld，提出「可编程世界模型」范式：不只模拟画面，还要表达支配世界的规则。官方称它具备高真实感世界模拟、原生生成的音效与清晰的几何结构，并允许人精确控制数字世界的空间布局、物体运动、相机视角与事件逻辑，这套控制还能作为接口开放给下一代世界模型。SeedWorld 1.0 Preview 目前面向受邀企业合作伙伴开放，并开放候补名单申请。</p>
+<p><strong>能做什么</strong>：从文本、图像、视频、草图与 3D 几何体构建世界；给定 3D 布局与运动轨迹，可把多个静态场景串成随时间演变的 4D 世界；支持新视角生成与时间定格（子弹时间）；在一段连续交互里同时响应键鼠操作与自然语言指令，并可拖拽画出物体运动路径；并行生成环境音、角色对话与音乐；长交互中仍记住暂时离开视野的物体。</p>
+<p><strong>具身智能</strong>：官方称把 SeedWorld 改造为机器人仿真器后，在其中用强化学习优化 VLA 策略，真机任务成功率随训练规模从 1× 提升到 64× 而上升。</p>
+<p><strong>评测口径</strong>：官方称在五个公开基准（物理预测、视听物理、相机控制、交互导航、长时程模拟）上超过此前最好公开结果，数据截至 2026 年 12 月 15 日，分数按各基准原始单位报告。这是厂商自评，尚无第三方复现。</p>
+<p><strong>同一日报的其他条目</strong>：谷歌测试环境遭入侵、Gemini 4 Hydrogen 与 Carbon 代码副本被窃已在前一批单列；Anthropic 移除 Claude 桌面端静默扫描模块（Umber Finch）已于 12-29 单列；其余为投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元估值、日媒称中国 AI 企业向华为昇腾集结与中芯国际代工开工率达 97%、Manus 讲如何跨任务评估模型、数字生命卡兹克分享 AI 辅助短视频工作流。</p>
+<p><small>依据订阅源摘录，另核对字节 Seed 官方发布博客（2026-12-29）。日报原文：https://aihot.news/daily/2026-12-30</small></p>]]></content:encoded></item>
+    <item><title>【人工智能】Meta 首席 AI 官私下称人类「愚蠢」，录音被《纽约时报》取得</title><link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link><guid isPermaLink="false">b4d72e86d4d6e780854512c941abab637a4611b233a52f074dcded9e7c91757a</guid><pubDate>Tue, 29 Dec 2026 22:44:41 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-30 06:44:41 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording">原文</a></small></p>
+<p><strong>本次进展</strong>：The Verge 报道，《纽约时报》取得一段录音：Meta 29 岁的首席 AI 官 Alexandr Wang 在今年的一个私人活动上对一群创业者说，Meta 等公司开发的 AI「显然」会在某个时点超过他们的能力，并称人类很笨、AI 一定比人类更会经营企业（原话以脏话开头，此处不复述）。</p>
+<p><strong>他的回应</strong>：Wang 发声明称，这些在辩论中探讨挑衅性场景的发言「显然被断章取义」，并称自己认真对待 AI 风险、相信风险可以被缓解。他随后在 X 上补充：「I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me.」</p>
+<p><strong>活动背景</strong>：风险投资人 Neil Mehta 称，录音来自其公司 Greenoaks 举办的非公开活动，他当时要求 Wang「探索关于 AI 未来的不舒服场景」，这些话是刻意设计的挑衅性推演。报道还引录音称，Wang 把 Meta 此前的 AI 工作称为「一摊烂事」（原话为粗口），并称去年的 Llama 4 是「bad model」。</p>
+<p><strong>与公开表述的落差</strong>：报道指出这些话与 Meta 和扎克伯格公开描绘的 AI 目标基调不同——扎克伯格在最近的宣言里写「每个人都将拥有创造新企业的强大工具，经济会变得更创业」。Wang 去年随 Scale AI 被 Meta 收购而加入，交易金额 140 亿美元。</p>
+<p><small>依据订阅源正文，另核对 The Verge 报道全文（2026-12-29 22:44 UTC）。</small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-30 06:44:41 北京时间 · <a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording">原文</a></small></p>
+<p><strong>本次进展</strong>：The Verge 报道，《纽约时报》取得一段录音：Meta 29 岁的首席 AI 官 Alexandr Wang 在今年的一个私人活动上对一群创业者说，Meta 等公司开发的 AI「显然」会在某个时点超过他们的能力，并称人类很笨、AI 一定比人类更会经营企业（原话以脏话开头，此处不复述）。</p>
+<p><strong>他的回应</strong>：Wang 发声明称，这些在辩论中探讨挑衅性场景的发言「显然被断章取义」，并称自己认真对待 AI 风险、相信风险可以被缓解。他随后在 X 上补充：「I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me.」</p>
+<p><strong>活动背景</strong>：风险投资人 Neil Mehta 称，录音来自其公司 Greenoaks 举办的非公开活动，他当时要求 Wang「探索关于 AI 未来的不舒服场景」，这些话是刻意设计的挑衅性推演。报道还引录音称，Wang 把 Meta 此前的 AI 工作称为「一摊烂事」（原话为粗口），并称去年的 Llama 4 是「bad model」。</p>
+<p><strong>与公开表述的落差</strong>：报道指出这些话与 Meta 和扎克伯格公开描绘的 AI 目标基调不同——扎克伯格在最近的宣言里写「每个人都将拥有创造新企业的强大工具，经济会变得更创业」。Wang 去年随 Scale AI 被 Meta 收购而加入，交易金额 140 亿美元。</p>
+<p><small>依据订阅源正文，另核对 The Verge 报道全文（2026-12-29 22:44 UTC）。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（11 条）</title><guid isPermaLink="false">unselected-e3fb1e8aaa7773877701804ee4daa1e99164319342c8451fd053ef1b10ba28d1</guid><pubDate>Wed, 30 Dec 2026 00:13:59 GMT</pubDate><description><![CDATA[<p><strong>【产业与科技发展】TechCrunch 回顾 2026 年调查报道：漏洞交易、AI 芯片融资与电动车投资网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 08:13:59 北京时间 · <a href="https://monk.party/news/?id=9344b62c8f33">原文</a></small></p>
+<p><strong>【制度与治理】NHTSA 将特斯拉门把手调查扩至约 370 万辆，29 起投诉称乘员被困</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 08:05:00 北京时间 · <a href="https://t.me/zaihuapd/46088">原文</a></small></p>
+<p><strong>【产业与科技发展】摩尔线程发布 MTT S180 桌面显卡：96 GB 显存、920 GB/s 带宽，未公布售价与上市时间</strong><br />
+<small>少数派 · 2026-12-30 07:54:14 北京时间 · <a href="https://sspai.com/post/121914">原文</a></small></p>
+<p><strong>【宏观与社会】特朗普政府空袭古巴军事设施，LNG 出口航线安全受关注</strong><br />
+<small>The Verge · 2026-12-30 07:24:45 北京时间 · <a href="https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs">原文</a></small></p>
+<p><strong>【软件工程】少用字符串拼接处理数据：SQL、Shell 与路径应改用结构化类型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 07:14:14 北京时间 · <a href="https://monk.party/news/?id=5f3bfd0ce70c">原文</a></small></p>
+<p><strong>【软件工程】Snowflake 工程博客复盘 PostgreSQL 的开发与协作流程</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 07:14:14 北京时间 · <a href="https://monk.party/news/?id=f1fc6a75a13a">原文</a></small></p>
+<p><strong>【开源软件】Trapman：用无尽蜜罐迷宫消耗 AI 攻击代理的时间与 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 07:14:14 北京时间 · <a href="https://monk.party/news/?id=29fab4f810db">原文</a></small></p>
+<p><strong>【软件工程】儿童手机 Troomi 曝 BOLA 漏洞：后端接口缺对象权限校验，可访问任意儿童设备数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=bf0067a8e875">原文</a></small></p>
+<p><strong>【思想与认知】Zeilberger 主张数学转向实验科学，放弃对严格证明的执念</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=ae69e20d767a">原文</a></small></p>
+<p><strong>【AI 应用】语音 Agent 首答延迟应以 1.5 秒为界：Kwindla 用会议助手场景做基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=c19e9894d10f">原文</a></small></p>
+<p><strong>【软件工程】NTP Pool 统计：55 个国家的 NTP 服务器容量低于本国查询占比</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=927465b7ecc7">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【产业与科技发展】TechCrunch 回顾 2026 年调查报道：漏洞交易、AI 芯片融资与电动车投资网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 08:13:59 北京时间 · <a href="https://monk.party/news/?id=9344b62c8f33">原文</a></small></p>
+<p><strong>【制度与治理】NHTSA 将特斯拉门把手调查扩至约 370 万辆，29 起投诉称乘员被困</strong><br />
+<small>在花🎗️科技圈 · 2026-12-30 08:05:00 北京时间 · <a href="https://t.me/zaihuapd/46088">原文</a></small></p>
+<p><strong>【产业与科技发展】摩尔线程发布 MTT S180 桌面显卡：96 GB 显存、920 GB/s 带宽，未公布售价与上市时间</strong><br />
+<small>少数派 · 2026-12-30 07:54:14 北京时间 · <a href="https://sspai.com/post/121914">原文</a></small></p>
+<p><strong>【宏观与社会】特朗普政府空袭古巴军事设施，LNG 出口航线安全受关注</strong><br />
+<small>The Verge · 2026-12-30 07:24:45 北京时间 · <a href="https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs">原文</a></small></p>
+<p><strong>【软件工程】少用字符串拼接处理数据：SQL、Shell 与路径应改用结构化类型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 07:14:14 北京时间 · <a href="https://monk.party/news/?id=5f3bfd0ce70c">原文</a></small></p>
+<p><strong>【软件工程】Snowflake 工程博客复盘 PostgreSQL 的开发与协作流程</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 07:14:14 北京时间 · <a href="https://monk.party/news/?id=f1fc6a75a13a">原文</a></small></p>
+<p><strong>【开源软件】Trapman：用无尽蜜罐迷宫消耗 AI 攻击代理的时间与 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 07:14:14 北京时间 · <a href="https://monk.party/news/?id=29fab4f810db">原文</a></small></p>
+<p><strong>【软件工程】儿童手机 Troomi 曝 BOLA 漏洞：后端接口缺对象权限校验，可访问任意儿童设备数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=bf0067a8e875">原文</a></small></p>
+<p><strong>【思想与认知】Zeilberger 主张数学转向实验科学，放弃对严格证明的执念</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=ae69e20d767a">原文</a></small></p>
+<p><strong>【AI 应用】语音 Agent 首答延迟应以 1.5 秒为界：Kwindla 用会议助手场景做基准</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=c19e9894d10f">原文</a></small></p>
+<p><strong>【软件工程】NTP Pool 统计：55 个国家的 NTP 服务器容量低于本国查询占比</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-30 06:13:50 北京时间 · <a href="https://monk.party/news/?id=927465b7ecc7">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
