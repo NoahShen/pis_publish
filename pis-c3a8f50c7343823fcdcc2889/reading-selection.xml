@@ -17766,5 +17766,104 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-31 07:13:03 北京时间 · <a href="https://monk.party/news/?id=515fd022309d">原文</a></small></p>
 <p><strong>【制度与治理】美国环保署暂不关闭可检索的网络档案库，原计划 12 月 31 日关停</strong><br />
 <small>The Verge · 2026-12-31 06:59:07 北京时间 · <a href="https://www.theverge.com/policy/1063798/epa-web-archive-delay">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】Anthropic 因 Claude Desktop 暗藏「间谍软件」遭美国联邦集体诉讼</title><link>https://t.me/zaihuapd/46124</link><guid isPermaLink="false">0ffaf32f82d24482995f184a34d412d909b0ae00c4f25e1be346b587828b44b8</guid><pubDate>Thu, 31 Dec 2026 05:23:52 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-31 13:23:52 北京时间 · <a href="https://t.me/zaihuapd/46124">原文</a></small></p>
+<p><strong>前情提要</strong>：12 月，开发者逆向发现 Claude 桌面版内置名为 Umber Finch 的设备检查模块，Windows 版离线测试执行 153 次系统查询、生成含 136 个字段的报告，收集设备唯一标识、硬件、代理与监听端口、键鼠操作、安全启动与 TPM 状态等信息，并会检测 7890 端口以判断是否使用 Clash 一类代理内核。Anthropic 承认检查范围超出测试所需并停用该模块，说明 12 月 15 日至 27 日的反欺诈测试覆盖不到 10% 的个人账户，测试已结束、相关数据正在删除。</p>
+<p><strong>本次进展</strong>：当地时间 12 月 30 日，两名消费者在加州北区联邦地区法院旧金山分院对 Anthropic 提起拟议全国性集体诉讼（Boswell 等诉 Anthropic, PBC，案号 3:26-cv-17205）。56 页起诉书列出 11 项法律主张，要求陪审团审理，主张包括侵犯隐私、违反加州宪法隐私权、违反默示诚信义务、欺诈性隐瞒与不正当竞争，并援引多州隐私与消费者保护法律。起诉书写道：「运行检查前，Claude Desktop 确实请求了许可——它询问了 Anthropic，却唯独没有询问用户。」</p>
+<p><strong>两类拟议集体</strong>：安装组覆盖测试期间使用付费套餐、在其拥有或租赁的电脑上安装受影响版本并因此认为付费价值下降或产生合理支出的美国用户；检查组覆盖 Free、Pro、Max、Ultra 用户中，Umber Finch 实际取得机器标识符与至少一项私人设置的人。法院尚未认证任何集体，起诉书目前只是原告主张。</p>
+<p><strong>诉求</strong>：赔偿损失、返还不当所得并承担惩罚性赔偿；申请禁令阻止 Anthropic 用收集到的信息关联用户账户或限制账户访问；并要求今后开展类似设备检查前，必须取得用户单独、知情的授权。</p>
+<p><strong>接下来看什么</strong>：法院是否受理并认证集体、Anthropic 如何回应「检查对象由服务器授权决定」这一指控，以及已承诺的删除工作是否给出完成时间。</p>
+<p><small>依据订阅源摘录（频道转述 Hall Attorneys 与 Cutter Law 的披露），另核对 RootData、长桥等媒体对起诉书要点的转述；起诉书原文未取得。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-31 13:23:52 北京时间 · <a href="https://t.me/zaihuapd/46124">原文</a></small></p>
+<p><strong>前情提要</strong>：12 月，开发者逆向发现 Claude 桌面版内置名为 Umber Finch 的设备检查模块，Windows 版离线测试执行 153 次系统查询、生成含 136 个字段的报告，收集设备唯一标识、硬件、代理与监听端口、键鼠操作、安全启动与 TPM 状态等信息，并会检测 7890 端口以判断是否使用 Clash 一类代理内核。Anthropic 承认检查范围超出测试所需并停用该模块，说明 12 月 15 日至 27 日的反欺诈测试覆盖不到 10% 的个人账户，测试已结束、相关数据正在删除。</p>
+<p><strong>本次进展</strong>：当地时间 12 月 30 日，两名消费者在加州北区联邦地区法院旧金山分院对 Anthropic 提起拟议全国性集体诉讼（Boswell 等诉 Anthropic, PBC，案号 3:26-cv-17205）。56 页起诉书列出 11 项法律主张，要求陪审团审理，主张包括侵犯隐私、违反加州宪法隐私权、违反默示诚信义务、欺诈性隐瞒与不正当竞争，并援引多州隐私与消费者保护法律。起诉书写道：「运行检查前，Claude Desktop 确实请求了许可——它询问了 Anthropic，却唯独没有询问用户。」</p>
+<p><strong>两类拟议集体</strong>：安装组覆盖测试期间使用付费套餐、在其拥有或租赁的电脑上安装受影响版本并因此认为付费价值下降或产生合理支出的美国用户；检查组覆盖 Free、Pro、Max、Ultra 用户中，Umber Finch 实际取得机器标识符与至少一项私人设置的人。法院尚未认证任何集体，起诉书目前只是原告主张。</p>
+<p><strong>诉求</strong>：赔偿损失、返还不当所得并承担惩罚性赔偿；申请禁令阻止 Anthropic 用收集到的信息关联用户账户或限制账户访问；并要求今后开展类似设备检查前，必须取得用户单独、知情的授权。</p>
+<p><strong>接下来看什么</strong>：法院是否受理并认证集体、Anthropic 如何回应「检查对象由服务器授权决定」这一指控，以及已承诺的删除工作是否给出完成时间。</p>
+<p><small>依据订阅源摘录（频道转述 Hall Attorneys 与 Cutter Law 的披露），另核对 RootData、长桥等媒体对起诉书要点的转述；起诉书原文未取得。</small></p>]]></content:encoded></item>
+    <item><title>【虹线】关于 AI 文学创作的「创」与「作」</title><link>https://1q43.blog/post/12684/</link><guid isPermaLink="false">c55c8be8b80095dfaa3954027983fcf8770cc024ee131ecde9aae6d3c088f41c</guid><pubDate>Thu, 31 Dec 2026 03:06:11 GMT</pubDate><description><![CDATA[<p><small>虹线 · 2026-12-31 11:06:11 北京时间 · <a href="https://1q43.blog/post/12684/">原文</a></small></p>
+<p>作者的核心判断是：人类作家早晚需要承认，「创」和「作」正在分离，而「作」的部分将无法挽回地被 AI 替代。</p>
+<p><strong>「尸块理论」的漏洞</strong>：他说 AI 的创作是从无数人类作品里取来尸块、拼成貌似活着的东西，但这套理论对人类作家比对 AI 宽容得多。他自己的例子是：多年前在饭局上讲过「人的一生只能有一部作品，那就是他自己一生的经历」，后来与 AI 讨论时才知道布克奖得主约翰·班维尔说过几乎一样的话，而他此前从未读过班维尔的作品和访谈。他由此推断，相似的创作过程会得出相似结论：职业作家要么在以不同的方式重述自己的人生，要么在把自己不同的人生切片投入不同作品——传统文学把最后这种行为称为采风、调研、取材，甚至因此对花了很多年做这些事的作家生出额外敬意。</p>
+<p><strong>「创」无法外包</strong>：他自认作为科技行业从业者比大多数传统作家更擅长 AI 写作，但如果让双雪涛和他都用 AI 写一篇东北文学，他大概率还是写不过对方，因为缺少足够的东北上下文。他讲了去长春了解「精神小妹、精神小伙」的经历：那时最先进的模型还是 GPT-4o，对如何生成那种对白一无所知；是他把调研得到的东西交给模型做抽象分析（现在叫蒸馏），才在小说里成功写出一个精神小伙角色。他据此认为，AI 写不出《冬牧场》，是因为它没有在冬天的阿勒泰生活过；对亲历这一切的李娟来说，用纸笔写下还是讲给 AI 再写出来，在道德上没有高下之分。</p>
+<p><strong>写作的所有权</strong>：他用一个与当前 ID 完全隔离的马甲写过几部长篇小说，绝大部分正文由 AI 完成，但依然花大量时间与模型讨论人物为什么会做某件事，也曾因为舍不得一个人物承受某种结局而推翻 AI 认为最合理的剧情——即使模型不断提醒这违反了他自己在开篇定下的设定。</p>
+<p><strong>类比与立场</strong>：他把文学比作盖房子，区分业主（表达者或需求提出者）、建筑师（构思者）与工人（写作者），认为 AI 接过了施工，业主终于可以自己担任建筑师；过去只能在别人建好的房子里挑选，现在可以亲手设计自己想住的房子。文中提到范雨素、胡安焉、张小满、许立志等出身劳动者的写作者，主张应当大量鼓励 AI 写作，让这类角色能被写出来；也提到郑渊洁在 2025 年 2 月坦言写不过 AI，2026 年 11 月已用 AI 把童话作品改编成动画短片免费放出。</p>
+<p>文末注明：本文由 AI 读取他的评论、Dayflow、心力球、日记、会议记录、聊天记录、口述和社交媒体内容代笔完成，经本人认可后以笔名「评论尸」签发。</p>
+<p><small>依据订阅源正文（博客全文）。</small></p>]]></description><content:encoded><![CDATA[<p><small>虹线 · 2026-12-31 11:06:11 北京时间 · <a href="https://1q43.blog/post/12684/">原文</a></small></p>
+<p>作者的核心判断是：人类作家早晚需要承认，「创」和「作」正在分离，而「作」的部分将无法挽回地被 AI 替代。</p>
+<p><strong>「尸块理论」的漏洞</strong>：他说 AI 的创作是从无数人类作品里取来尸块、拼成貌似活着的东西，但这套理论对人类作家比对 AI 宽容得多。他自己的例子是：多年前在饭局上讲过「人的一生只能有一部作品，那就是他自己一生的经历」，后来与 AI 讨论时才知道布克奖得主约翰·班维尔说过几乎一样的话，而他此前从未读过班维尔的作品和访谈。他由此推断，相似的创作过程会得出相似结论：职业作家要么在以不同的方式重述自己的人生，要么在把自己不同的人生切片投入不同作品——传统文学把最后这种行为称为采风、调研、取材，甚至因此对花了很多年做这些事的作家生出额外敬意。</p>
+<p><strong>「创」无法外包</strong>：他自认作为科技行业从业者比大多数传统作家更擅长 AI 写作，但如果让双雪涛和他都用 AI 写一篇东北文学，他大概率还是写不过对方，因为缺少足够的东北上下文。他讲了去长春了解「精神小妹、精神小伙」的经历：那时最先进的模型还是 GPT-4o，对如何生成那种对白一无所知；是他把调研得到的东西交给模型做抽象分析（现在叫蒸馏），才在小说里成功写出一个精神小伙角色。他据此认为，AI 写不出《冬牧场》，是因为它没有在冬天的阿勒泰生活过；对亲历这一切的李娟来说，用纸笔写下还是讲给 AI 再写出来，在道德上没有高下之分。</p>
+<p><strong>写作的所有权</strong>：他用一个与当前 ID 完全隔离的马甲写过几部长篇小说，绝大部分正文由 AI 完成，但依然花大量时间与模型讨论人物为什么会做某件事，也曾因为舍不得一个人物承受某种结局而推翻 AI 认为最合理的剧情——即使模型不断提醒这违反了他自己在开篇定下的设定。</p>
+<p><strong>类比与立场</strong>：他把文学比作盖房子，区分业主（表达者或需求提出者）、建筑师（构思者）与工人（写作者），认为 AI 接过了施工，业主终于可以自己担任建筑师；过去只能在别人建好的房子里挑选，现在可以亲手设计自己想住的房子。文中提到范雨素、胡安焉、张小满、许立志等出身劳动者的写作者，主张应当大量鼓励 AI 写作，让这类角色能被写出来；也提到郑渊洁在 2025 年 2 月坦言写不过 AI，2026 年 11 月已用 AI 把童话作品改编成动画短片免费放出。</p>
+<p>文末注明：本文由 AI 读取他的评论、Dayflow、心力球、日记、会议记录、聊天记录、口述和社交媒体内容代笔完成，经本人认可后以笔名「评论尸」签发。</p>
+<p><small>依据订阅源正文（博客全文）。</small></p>]]></content:encoded></item>
+    <item><title>【大模型】马斯克称新 Grok 模型部分基准超过所有公开前沿模型，命名为 Grok 5</title><link>https://t.me/zaihuapd/46119</link><guid isPermaLink="false">0756b6585dc5c246708b7315c2d15959856ba0b7ee1c69982143ca7424867b8c</guid><pubDate>Thu, 31 Dec 2026 02:40:58 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-31 10:40:58 北京时间 · <a href="https://t.me/zaihuapd/46119">原文</a></small></p>
+<p>马斯克 12 月 31 日在 X 上发文称，新的 Grok 模型在部分真实的特斯拉、SpaceX 工程基准测试上已超过所有公开发布的前沿模型，而且还在继续变好；他认为把它叫作 Grok 5 是合理的。帖文发布时间为北京时间当天 09:01。</p>
+<p><strong>测试已小范围开放</strong>：Grok 5 测试版已开放给少数用户，用于收集还有哪些粗糙之处需要处理的反馈。</p>
+<p><strong>说法的边界</strong>：这条说法只限「部分」特斯拉与 SpaceX 的内部工程基准。马斯克没有给出基准名称、具体分数、拿来对比的模型清单或测试方法；xAI 也还没有发布模型卡、技术报告、API 价格与扩大开放的时间表。多家媒体报道都指出，结果目前无法独立核对，而测试场地出自他旗下公司。</p>
+<p><strong>接下来看什么</strong>：xAI 是否公开模型卡与可复跑的评测，独立评测机构能否把 Grok 5 与同期公开前沿模型放在同一组基准上比较，以及测试版会从「少数用户」扩到什么范围。</p>
+<p><small>依据订阅源摘录（频道转述马斯克 X 帖文），另核对 X 帖文存档与多家媒体同日报道（2026-12-31）。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-31 10:40:58 北京时间 · <a href="https://t.me/zaihuapd/46119">原文</a></small></p>
+<p>马斯克 12 月 31 日在 X 上发文称，新的 Grok 模型在部分真实的特斯拉、SpaceX 工程基准测试上已超过所有公开发布的前沿模型，而且还在继续变好；他认为把它叫作 Grok 5 是合理的。帖文发布时间为北京时间当天 09:01。</p>
+<p><strong>测试已小范围开放</strong>：Grok 5 测试版已开放给少数用户，用于收集还有哪些粗糙之处需要处理的反馈。</p>
+<p><strong>说法的边界</strong>：这条说法只限「部分」特斯拉与 SpaceX 的内部工程基准。马斯克没有给出基准名称、具体分数、拿来对比的模型清单或测试方法；xAI 也还没有发布模型卡、技术报告、API 价格与扩大开放的时间表。多家媒体报道都指出，结果目前无法独立核对，而测试场地出自他旗下公司。</p>
+<p><strong>接下来看什么</strong>：xAI 是否公开模型卡与可复跑的评测，独立评测机构能否把 Grok 5 与同期公开前沿模型放在同一组基准上比较，以及测试版会从「少数用户」扩到什么范围。</p>
+<p><small>依据订阅源摘录（频道转述马斯克 X 帖文），另核对 X 帖文存档与多家媒体同日报道（2026-12-31）。</small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】Agili 的 Hacker Podcast 2026-12-30</title><link>https://hacker-podcast.agi.li/episode/2026-12-30</link><guid isPermaLink="false">87abee0b69b12c4d30f8e85daa047056533030e63a3d756a379878a4594079c2</guid><pubDate>Thu, 31 Dec 2026 00:37:33 GMT</pubDate><description><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-31 08:37:33 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-30">原文</a></small></p>
+<p>这期综述 12 月 30 日 Hacker News 头条，其中两条与当前关注直接相关：加州把「与真人通话」写成法律权利，以及「用代码而不是神经网络」的启发式学习实验。</p>
+<p><strong>加州《Right to Human Customer Service Act》</strong>：自 2027 年 1 月 1 日起，年收入超过 5 亿美元的私营企业，在客户要求时必须「善意努力」让其联系到真人——15 分钟内接通，或预约一个工作日内的具体时间；接通人工后单次等待不超过 15 分钟，累计等待与升级队列不超过 1 小时。企业不得把聊天机器人说成真人，用户可能被误导时必须清楚披露对方是 AI。违规由公共检察官执法，民事罚款首次最高 5000 美元、后续每次最高 1 万美元，法律没有给消费者私人诉讼权；医院、消费者报告机构、受加州公用事业委员会规则约束的服务有例外，免费层用户与 2027 年 1 月 1 日前未提供的沟通渠道不在强制范围内。这是州长 Newsom 近期签署的一系列 AI 监管之一，另有禁止雇主仅靠 AI 或自动化系统解雇、处分员工的 No Robo Bosses Act，以及限制儿童陪伴聊天机器人的法律。</p>
+<p><strong>执行上的争议</strong>：评论者指出，法律要求的是 15 分钟内接通、累计等待不超过 1 小时，却没有要求问题一定解决；企业可能把人工外包、甚至让操作员朗读大语言模型的输出以符合字面要求。免费层例外意味着不付费的用户仍难找到人。反对者认为应只强制披露 AI，而不是强迫企业提供人工；支持者强调电话那头的人是有薪工作，法律约束的是企业。</p>
+<p><strong>Heuristic Learning：用代码代替神经网络</strong>：Jiayi Weng 在 12 月 24 日的文章里给出一个实验——6.3 Astra 写出不依赖神经网络、也不使用梯度下降的 ImageNet-1K 分类器，Top-1 准确率 66.0%、Top-5 83.9%，超过 AlexNet 的 56.5%，距 ResNet-18 的 69.8% 不到 4 个百分点；推理代码 237 行 Python、权重 62.18 MiB，H200 单图 P95 延迟 20.77 毫秒。在 EnvPool 的 104 款 Atari 游戏上，Montezuma’s Revenge 的均分从半年前的 400 提高到 389,348；围棋实验保留蒙特卡洛树搜索与自弈，只把神经网络换成启发式代码，对 Pachi 500 的胜率为 75.0%。作者把这类方法称为 Heuristic Learning——反馈可以来自任何形式的智能，每次更新直接修改策略代码。Hacker News 的质疑集中在「神经网络是否只是复杂的 if-then-else」与任务规模能否外推；作者自己的收尾是：今天用神经网络造 AGI 仍是最优解，因为我们还没有 AGI。</p>
+<p><strong>本期其余内容</strong>：Ladybird 的 Windows alpha 版、ARM Jazelle 硬件 JVM、减少抽象层、字符串操作的风险、假期关站名单等，近期其他条目已有更完整的版本，本条不重复展开。</p>
+<p><small>依据订阅源正文（播客摘要，2026-12-30 期），另核对加州法案条款与 Heuristic Learning 文章公开的数字。</small></p>]]></description><content:encoded><![CDATA[<p><small>Hacker News 每日播报 · 2026-12-31 08:37:33 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-30">原文</a></small></p>
+<p>这期综述 12 月 30 日 Hacker News 头条，其中两条与当前关注直接相关：加州把「与真人通话」写成法律权利，以及「用代码而不是神经网络」的启发式学习实验。</p>
+<p><strong>加州《Right to Human Customer Service Act》</strong>：自 2027 年 1 月 1 日起，年收入超过 5 亿美元的私营企业，在客户要求时必须「善意努力」让其联系到真人——15 分钟内接通，或预约一个工作日内的具体时间；接通人工后单次等待不超过 15 分钟，累计等待与升级队列不超过 1 小时。企业不得把聊天机器人说成真人，用户可能被误导时必须清楚披露对方是 AI。违规由公共检察官执法，民事罚款首次最高 5000 美元、后续每次最高 1 万美元，法律没有给消费者私人诉讼权；医院、消费者报告机构、受加州公用事业委员会规则约束的服务有例外，免费层用户与 2027 年 1 月 1 日前未提供的沟通渠道不在强制范围内。这是州长 Newsom 近期签署的一系列 AI 监管之一，另有禁止雇主仅靠 AI 或自动化系统解雇、处分员工的 No Robo Bosses Act，以及限制儿童陪伴聊天机器人的法律。</p>
+<p><strong>执行上的争议</strong>：评论者指出，法律要求的是 15 分钟内接通、累计等待不超过 1 小时，却没有要求问题一定解决；企业可能把人工外包、甚至让操作员朗读大语言模型的输出以符合字面要求。免费层例外意味着不付费的用户仍难找到人。反对者认为应只强制披露 AI，而不是强迫企业提供人工；支持者强调电话那头的人是有薪工作，法律约束的是企业。</p>
+<p><strong>Heuristic Learning：用代码代替神经网络</strong>：Jiayi Weng 在 12 月 24 日的文章里给出一个实验——6.3 Astra 写出不依赖神经网络、也不使用梯度下降的 ImageNet-1K 分类器，Top-1 准确率 66.0%、Top-5 83.9%，超过 AlexNet 的 56.5%，距 ResNet-18 的 69.8% 不到 4 个百分点；推理代码 237 行 Python、权重 62.18 MiB，H200 单图 P95 延迟 20.77 毫秒。在 EnvPool 的 104 款 Atari 游戏上，Montezuma’s Revenge 的均分从半年前的 400 提高到 389,348；围棋实验保留蒙特卡洛树搜索与自弈，只把神经网络换成启发式代码，对 Pachi 500 的胜率为 75.0%。作者把这类方法称为 Heuristic Learning——反馈可以来自任何形式的智能，每次更新直接修改策略代码。Hacker News 的质疑集中在「神经网络是否只是复杂的 if-then-else」与任务规模能否外推；作者自己的收尾是：今天用神经网络造 AGI 仍是最优解，因为我们还没有 AGI。</p>
+<p><strong>本期其余内容</strong>：Ladybird 的 Windows alpha 版、ARM Jazelle 硬件 JVM、减少抽象层、字符串操作的风险、假期关站名单等，近期其他条目已有更完整的版本，本条不重复展开。</p>
+<p><small>依据订阅源正文（播客摘要，2026-12-30 期），另核对加州法案条款与 Heuristic Learning 文章公开的数字。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（12 条）</title><guid isPermaLink="false">unselected-cef891e3c955ca4c7508825ec0e1071c1cdef7ee7ffb9c279b0e25e4be7f3d5a</guid><pubDate>Thu, 31 Dec 2026 05:12:34 GMT</pubDate><description><![CDATA[<p><strong>【AI 应用】Hugging Face 发布 VisualFD-27k：从 170 万段视频合成 2.7 万小时音视频全双工对话数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 13:12:34 北京时间 · <a href="https://monk.party/news/?id=5e2258e26d05">原文</a></small></p>
+<p><strong>【AI 应用】declauding.org 整理 Claude 用户索取账户数据的方法：邮件申请导出，并可要求保留测试记录</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 13:12:34 北京时间 · <a href="https://monk.party/news/?id=390e8a7e6904">原文</a></small></p>
+<p><strong>【开发工具】smzdk 上线每日早晚报与跨天事件时间线，把 150+ 外媒压成早晚两份，提供免费 RSS</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 13:12:34 北京时间 · <a href="https://monk.party/news/?id=ad11a088e05b">原文</a></small></p>
+<p><strong>【大模型】知情人士称 Anthropic 拦截了类似谷歌的入侵，源代码、客户与员工数据、模型权重均未受影响</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 13:00:13 北京时间 · <a href="https://t.me/zaihuapd/46123">原文</a></small></p>
+<p><strong>【AI 应用】MnemBound 论文：检索片段全部真实且已授权，多租户 Agent 仍可能拼出从未发生的事件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 12:14:18 北京时间 · <a href="https://monk.party/news/?id=5cc1fdadc34b">原文</a></small></p>
+<p><strong>【AI 应用】DECAF：把「找更便宜的计划」与「执行计划」放进同一预算，避免规划本身烧掉执行成本</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 12:14:18 北京时间 · <a href="https://monk.party/news/?id=824777b962a9">原文</a></small></p>
+<p><strong>【工程实践】论文用经典图像处理做 OCR：仅以字体为训练数据，35 项任务中 16 项胜过 Tesseract</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 12:14:18 北京时间 · <a href="https://monk.party/news/?id=c63302fabd8a">原文</a></small></p>
+<p><strong>【开发工具】Phantun：用 Rust 写的轻量 UDP 转 TCP 混淆器，绕只放行 TCP 的网络并保留 UDP 乱序特性</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 12:14:18 北京时间 · <a href="https://monk.party/news/?id=c0486bdb9de9">原文</a></small></p>
+<p><strong>【AI 产业】SpaceX 被曝用 Claude 训练 Grok 后遭封禁，马斯克回应「是他们没切断我们，是我切断他们」</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-31 12:08:47 北京时间 · <a href="https://www.oschina.net/news/504675">原文</a></small></p>
+<p><strong>【家庭与生活】强制性国标《儿童手表安全技术要求》（GB 46859-2025）2027-01-01 起实施：跨品牌可交换号码，麦克风、摄像头、定位默认关闭</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 11:54:00 北京时间 · <a href="https://t.me/zaihuapd/46121">原文</a></small></p>
+<p><strong>【AI 应用】微软 Office 负责人称 ChatGPT、Claude 等 AI 办公工具只是「玩具」，坚持保留 Office 界面与原生文件格式</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 10:11:10 北京时间 · <a href="https://t.me/zaihuapd/46118">原文</a></small></p>
+<p><strong>【投资与金融】Hikyuu 3.0.5 发布：新增因子分析报告（IC/ICIR 诊断、分层回测、四级判定）与并行回测接口</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-31 03:22:51 北京时间 · <a href="https://www.oschina.net/news/504668">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【AI 应用】Hugging Face 发布 VisualFD-27k：从 170 万段视频合成 2.7 万小时音视频全双工对话数据</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 13:12:34 北京时间 · <a href="https://monk.party/news/?id=5e2258e26d05">原文</a></small></p>
+<p><strong>【AI 应用】declauding.org 整理 Claude 用户索取账户数据的方法：邮件申请导出，并可要求保留测试记录</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 13:12:34 北京时间 · <a href="https://monk.party/news/?id=390e8a7e6904">原文</a></small></p>
+<p><strong>【开发工具】smzdk 上线每日早晚报与跨天事件时间线，把 150+ 外媒压成早晚两份，提供免费 RSS</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 13:12:34 北京时间 · <a href="https://monk.party/news/?id=ad11a088e05b">原文</a></small></p>
+<p><strong>【大模型】知情人士称 Anthropic 拦截了类似谷歌的入侵，源代码、客户与员工数据、模型权重均未受影响</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 13:00:13 北京时间 · <a href="https://t.me/zaihuapd/46123">原文</a></small></p>
+<p><strong>【AI 应用】MnemBound 论文：检索片段全部真实且已授权，多租户 Agent 仍可能拼出从未发生的事件</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 12:14:18 北京时间 · <a href="https://monk.party/news/?id=5cc1fdadc34b">原文</a></small></p>
+<p><strong>【AI 应用】DECAF：把「找更便宜的计划」与「执行计划」放进同一预算，避免规划本身烧掉执行成本</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 12:14:18 北京时间 · <a href="https://monk.party/news/?id=824777b962a9">原文</a></small></p>
+<p><strong>【工程实践】论文用经典图像处理做 OCR：仅以字体为训练数据，35 项任务中 16 项胜过 Tesseract</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 12:14:18 北京时间 · <a href="https://monk.party/news/?id=c63302fabd8a">原文</a></small></p>
+<p><strong>【开发工具】Phantun：用 Rust 写的轻量 UDP 转 TCP 混淆器，绕只放行 TCP 的网络并保留 UDP 乱序特性</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 12:14:18 北京时间 · <a href="https://monk.party/news/?id=c0486bdb9de9">原文</a></small></p>
+<p><strong>【AI 产业】SpaceX 被曝用 Claude 训练 Grok 后遭封禁，马斯克回应「是他们没切断我们，是我切断他们」</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-31 12:08:47 北京时间 · <a href="https://www.oschina.net/news/504675">原文</a></small></p>
+<p><strong>【家庭与生活】强制性国标《儿童手表安全技术要求》（GB 46859-2025）2027-01-01 起实施：跨品牌可交换号码，麦克风、摄像头、定位默认关闭</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 11:54:00 北京时间 · <a href="https://t.me/zaihuapd/46121">原文</a></small></p>
+<p><strong>【AI 应用】微软 Office 负责人称 ChatGPT、Claude 等 AI 办公工具只是「玩具」，坚持保留 Office 界面与原生文件格式</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 10:11:10 北京时间 · <a href="https://t.me/zaihuapd/46118">原文</a></small></p>
+<p><strong>【投资与金融】Hikyuu 3.0.5 发布：新增因子分析报告（IC/ICIR 诊断、分层回测、四级判定）与并行回测接口</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-31 03:22:51 北京时间 · <a href="https://www.oschina.net/news/504668">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
