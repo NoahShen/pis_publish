@@ -18070,5 +18070,68 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-31 14:13:31 北京时间 · <a href="https://monk.party/news/?id=43e63f7ac115">原文</a></small></p>
 <p><strong>【人工智能】FlowBalance：交互式智能体的结果导向自我改进</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-31 14:13:31 北京时间 · <a href="https://monk.party/news/?id=ed6442f42eda">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】Gemini Flash API 价格元旦起翻倍</title><link>https://ai.google.dev/gemini-api/docs/pricing</link><guid isPermaLink="false">397fa0a4dab41def0dd490a17d05436bd2d1801e27b82644ca63df6a6ec67fa9</guid><pubDate>Thu, 31 Dec 2026 13:12:51 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-31 21:12:51 北京时间 · <a href="https://ai.google.dev/gemini-api/docs/pricing">原文</a></small></p>
+<p>Google 在 Gemini Developer API 官方定价页上，把 Gemini 3.8 Flash 与 3.6 Flash 的付费价格拆成「2026 年 12 月 31 日之前」和「2027 年 1 月 1 日起」两栏，后一栏基本是前一栏的两倍，明天起生效。</p>
+<p><strong>具体价格（每百万 token，美元）</strong>：标准档 3.8 Flash 与 3.6 Flash 输入 $0.75 → $1.50、输出 $3.75 → $7.50；缓存写入 $0.075 → $0.15，缓存存储 $0.50 → $1.00（每百万 token 每小时）；Batch 档输入 $0.375 → $0.75、输出 $1.875 → $3.75；3.8 Flash 的 Priority 档输入 $1.35 → $2.70、输出 $6.75 → $13.50。</p>
+<p><strong>同日页面上的另一项调整</strong>：自 2027 年 1 月 12 日起，所有 Gemini 4 模型的缓存写入按所在服务档基础输入价的 1.25 倍计费；作为交换，提示缓存改为默认最少 5 分钟 TTL 换取 95% 的读取折扣（0.05 倍），可以提前选择不写缓存。</p>
+<p><strong>对用得起模型的人意味着什么</strong>：同一模型、同一份代码，元旦之后账单翻倍。把单位成本当成会波动的变量来设计定价与用量上限，比假设 API 会一直降价更稳；多模型路由按任务分级，把贵档留给真正难的请求。</p>
+<p><small>依据订阅源摘录，另核对 Google 官方 Gemini API 定价页（ai.google.dev/gemini-api/docs/pricing）；聚合源原帖为 https://monk.party/news/?id=734c8aa3dd4a 。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2026-12-31 21:12:51 北京时间 · <a href="https://ai.google.dev/gemini-api/docs/pricing">原文</a></small></p>
+<p>Google 在 Gemini Developer API 官方定价页上，把 Gemini 3.8 Flash 与 3.6 Flash 的付费价格拆成「2026 年 12 月 31 日之前」和「2027 年 1 月 1 日起」两栏，后一栏基本是前一栏的两倍，明天起生效。</p>
+<p><strong>具体价格（每百万 token，美元）</strong>：标准档 3.8 Flash 与 3.6 Flash 输入 $0.75 → $1.50、输出 $3.75 → $7.50；缓存写入 $0.075 → $0.15，缓存存储 $0.50 → $1.00（每百万 token 每小时）；Batch 档输入 $0.375 → $0.75、输出 $1.875 → $3.75；3.8 Flash 的 Priority 档输入 $1.35 → $2.70、输出 $6.75 → $13.50。</p>
+<p><strong>同日页面上的另一项调整</strong>：自 2027 年 1 月 12 日起，所有 Gemini 4 模型的缓存写入按所在服务档基础输入价的 1.25 倍计费；作为交换，提示缓存改为默认最少 5 分钟 TTL 换取 95% 的读取折扣（0.05 倍），可以提前选择不写缓存。</p>
+<p><strong>对用得起模型的人意味着什么</strong>：同一模型、同一份代码，元旦之后账单翻倍。把单位成本当成会波动的变量来设计定价与用量上限，比假设 API 会一直降价更稳；多模型路由按任务分级，把贵档留给真正难的请求。</p>
+<p><small>依据订阅源摘录，另核对 Google 官方 Gemini API 定价页（ai.google.dev/gemini-api/docs/pricing）；聚合源原帖为 https://monk.party/news/?id=734c8aa3dd4a 。</small></p>]]></content:encoded></item>
+    <item><title>【海龍說】新年快乐，各位</title><link>https://t.me/haotalk/1014</link><guid isPermaLink="false">87985d0189d74d66aa73b15d69a5ed9a0842a2bdbf42ff207d661dae1695ad39</guid><pubDate>Thu, 31 Dec 2026 13:07:32 GMT</pubDate><description><![CDATA[<p><small>海龍說 · 2026-12-31 21:07:32 北京时间 · <a href="https://t.me/haotalk/1014">原文</a></small></p>
+<p>频道发布元旦问候「新年快乐，各位」。订阅源只返回这一句文字，没有正文、图片说明或链接可回查；按作者跟读每篇收入，只转述这一句。</p>
+<p><small>依据订阅源摘录（单句问候，无原文链接）。</small></p>]]></description><content:encoded><![CDATA[<p><small>海龍說 · 2026-12-31 21:07:32 北京时间 · <a href="https://t.me/haotalk/1014">原文</a></small></p>
+<p>频道发布元旦问候「新年快乐，各位」。订阅源只返回这一句文字，没有正文、图片说明或链接可回查；按作者跟读每篇收入，只转述这一句。</p>
+<p><small>依据订阅源摘录（单句问候，无原文链接）。</small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】2026 年最大的一场电力角力</title><link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link><guid isPermaLink="false">cab0152ced1a5c904320fdb7dd8514184817a73813a7396f49b1cc3c61f79bef</guid><pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2026-12-31 20:00:00 北京时间 · <a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">原文</a></small></p>
+<p>The Verge 的年终报告《2026&rsquo;s biggest power play》梳理这一年科技公司如何从电力买家变成电力系统的塑造者：数据中心的需求正在改写电厂投资、并网排队与地方用电结构。</p>
+<p><strong>前情提要</strong>：年初，Meta 在路易斯安那州农村的新 AI 数据中心预计年用电量是新奥尔良市的三倍；当地电力商 Entergy 打算为这个 270 亿美元的项目新建 3 座燃气电厂，这个规模足以引发对电价上涨和生活方式改变的担忧——2 月就有附近居民对 The Verge 说「我们很紧张，无法想象要来的变化」。本条接续此前已单列的 Meta 巨型数据中心与国会新许可法、以及往复式发动机的甲烷排放问题。</p>
+<p><strong>本次进展</strong>：项目随后进一步扩大——Entergy 现在计划建 10 座新燃气电厂，数据中心提案的规模增至 500 亿美元，峰值用电需求达到新奥尔良市的四倍。</p>
+<p><strong>更大的图景</strong>：倡议组织 Environmental Integrity Project 11 月的报告统计，全美有 130 个专门为数据中心建设的「表后」（behind the meter，不经过电网、直接接线）燃气电厂提案，比 4 月多 76%，这些电厂的总容量据该机构估算足以供应全美所有家庭一年的用电。排队是原因之一：美国把新的发电项目接入电网最长可能要 7 年，弗吉尼亚的数据中心最好也要 4 年多才能接上电网。数据中心联盟要求成员「自建、引入或购买」自己的电力，成员包括 AWS、Google、Microsoft、Meta、Anthropic、OpenAI、CoreWeave。</p>
+<p><strong>公司各自在做什么</strong>：Google 收购能源基础设施开发商 Intersect，从合作方变成自己拥有并运营能源资产；Google 2025 年宣布重启 2020 年因风暴关闭的核电站，今年又与 Constellation 合作改造伊利诺伊、宾夕法尼亚、新泽西 6 个站点的 11 座反应堆，公司称五年内合计新增 890 兆瓦（约相当于一座大型新核反应堆或三座小型模块堆）。SpaceX 自称用 122 天建成孟菲斯的 Colossus 超算（原本被告知要 24 个月），自行安装数十台燃气轮机；4 月 NAACP 就第二座 Colossus 提起诉讼，MIT 研究者 12 月发表的研究首次在卫星上观测到数据中心燃气轮机产生的氮氧化物羽流。</p>
+<p><strong>接下来看什么</strong>：表后自建把排放许可、噪声和地方电网规划的问题推到别处，并网排队与电价会继续决定推理成本。报告引用 Wood Mackenzie 全球综合能源研究主管 David Brown 的话：科技公司「不再只是电力买家」，「它们已经是在做能源公司的生意」。</p>
+<p><small>依据订阅源正文（The Verge 年终报告全文）。</small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2026-12-31 20:00:00 北京时间 · <a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">原文</a></small></p>
+<p>The Verge 的年终报告《2026&rsquo;s biggest power play》梳理这一年科技公司如何从电力买家变成电力系统的塑造者：数据中心的需求正在改写电厂投资、并网排队与地方用电结构。</p>
+<p><strong>前情提要</strong>：年初，Meta 在路易斯安那州农村的新 AI 数据中心预计年用电量是新奥尔良市的三倍；当地电力商 Entergy 打算为这个 270 亿美元的项目新建 3 座燃气电厂，这个规模足以引发对电价上涨和生活方式改变的担忧——2 月就有附近居民对 The Verge 说「我们很紧张，无法想象要来的变化」。本条接续此前已单列的 Meta 巨型数据中心与国会新许可法、以及往复式发动机的甲烷排放问题。</p>
+<p><strong>本次进展</strong>：项目随后进一步扩大——Entergy 现在计划建 10 座新燃气电厂，数据中心提案的规模增至 500 亿美元，峰值用电需求达到新奥尔良市的四倍。</p>
+<p><strong>更大的图景</strong>：倡议组织 Environmental Integrity Project 11 月的报告统计，全美有 130 个专门为数据中心建设的「表后」（behind the meter，不经过电网、直接接线）燃气电厂提案，比 4 月多 76%，这些电厂的总容量据该机构估算足以供应全美所有家庭一年的用电。排队是原因之一：美国把新的发电项目接入电网最长可能要 7 年，弗吉尼亚的数据中心最好也要 4 年多才能接上电网。数据中心联盟要求成员「自建、引入或购买」自己的电力，成员包括 AWS、Google、Microsoft、Meta、Anthropic、OpenAI、CoreWeave。</p>
+<p><strong>公司各自在做什么</strong>：Google 收购能源基础设施开发商 Intersect，从合作方变成自己拥有并运营能源资产；Google 2025 年宣布重启 2020 年因风暴关闭的核电站，今年又与 Constellation 合作改造伊利诺伊、宾夕法尼亚、新泽西 6 个站点的 11 座反应堆，公司称五年内合计新增 890 兆瓦（约相当于一座大型新核反应堆或三座小型模块堆）。SpaceX 自称用 122 天建成孟菲斯的 Colossus 超算（原本被告知要 24 个月），自行安装数十台燃气轮机；4 月 NAACP 就第二座 Colossus 提起诉讼，MIT 研究者 12 月发表的研究首次在卫星上观测到数据中心燃气轮机产生的氮氧化物羽流。</p>
+<p><strong>接下来看什么</strong>：表后自建把排放许可、噪声和地方电网规划的问题推到别处，并网排队与电价会继续决定推理成本。报告引用 Wood Mackenzie 全球综合能源研究主管 David Brown 的话：科技公司「不再只是电力买家」，「它们已经是在做能源公司的生意」。</p>
+<p><small>依据订阅源正文（The Verge 年终报告全文）。</small></p>]]></content:encoded></item>
+    <item><title>【个人工作记录】2026年报</title><link>https://retire50blog.wang/invest/2026%e5%b9%b4%e6%8a%a5.html</link><guid isPermaLink="false">2c57e1d3c5c2654ab2f59c2b38c4a161378ac3a34c18a4e14098766ce528398a</guid><pubDate>Thu, 31 Dec 2026 10:48:08 GMT</pubDate><description><![CDATA[<p><small>个人工作记录 · 2026-12-31 18:48:08 北京时间 · <a href="https://retire50blog.wang/invest/2026%e5%b9%b4%e6%8a%a5.html">原文</a></small></p>
+<p>作者发布 2026 年度投资总结。年末结余 4654.8 万元：年初资金 4035.4 万元 + 投资盈利 644.1 万元 − 消费支出 24.7 万元。按市值计算，今年盈利 644.1 万元，收益率 16%。</p>
+<p><strong>长期坐标</strong>：今年是投资第 20 年，去年 -1.6%、今年 +16%；644 万元的年度盈利略超 2024 年的 633 万元，刷新个人历史最高年度盈利，累计利润突破 4000 万元、达到 4218 万元。评论区一位读者按历史业绩算了另一组数：20 年里有 6 年收益为负、年化收益率 15.1%。</p>
+<p><strong>钱从哪里来</strong>：收益主要在下半年——科技股下跌之后，长江电力这类「没有想象力的公司」起来了，四季度茅台也回升。利润来源以持股收息为主，但打新和增减持的超额明显高于往年（往年打新收益约十万元，增减持相对持股不动能做出 20 万元超额已不容易）；作者把今年的好结果归因于科技股大起大落：港股打新表现很好，A 股打新遇到长鑫科技，一只新股就赚了 70 万元。</p>
+<p><strong>持仓变化</strong>：长江电力相比去年年底减少 8 万股，约减少 10%；茅台和腾讯的持股与去年年底一样。</p>
+<p><strong>对明年的判断（作者自述偏谨慎）</strong>：长电今年下半年来水不好、全年业绩下滑，目前各水库水位较低会影响明年上半年业绩，若厄尔尼诺使汛期放水更积极还会继续影响发电效率；茅台推进渠道改革、全面向 C 端，i 茅台上确实更容易买到，但担心想买的人在环境不好时今年都买到了，会透支后续购买意愿；腾讯则是「AI 投入太高、暂时看不到回报」，作者形容「继续投下去要死，不投也要死」，判断明年也不会好转。文末提到十年期国债收益率只有 1.5%，对收益要求不宜太高。</p>
+<p><small>依据订阅源正文（博客全文，含文末作者对评论的回复）。</small></p>]]></description><content:encoded><![CDATA[<p><small>个人工作记录 · 2026-12-31 18:48:08 北京时间 · <a href="https://retire50blog.wang/invest/2026%e5%b9%b4%e6%8a%a5.html">原文</a></small></p>
+<p>作者发布 2026 年度投资总结。年末结余 4654.8 万元：年初资金 4035.4 万元 + 投资盈利 644.1 万元 − 消费支出 24.7 万元。按市值计算，今年盈利 644.1 万元，收益率 16%。</p>
+<p><strong>长期坐标</strong>：今年是投资第 20 年，去年 -1.6%、今年 +16%；644 万元的年度盈利略超 2024 年的 633 万元，刷新个人历史最高年度盈利，累计利润突破 4000 万元、达到 4218 万元。评论区一位读者按历史业绩算了另一组数：20 年里有 6 年收益为负、年化收益率 15.1%。</p>
+<p><strong>钱从哪里来</strong>：收益主要在下半年——科技股下跌之后，长江电力这类「没有想象力的公司」起来了，四季度茅台也回升。利润来源以持股收息为主，但打新和增减持的超额明显高于往年（往年打新收益约十万元，增减持相对持股不动能做出 20 万元超额已不容易）；作者把今年的好结果归因于科技股大起大落：港股打新表现很好，A 股打新遇到长鑫科技，一只新股就赚了 70 万元。</p>
+<p><strong>持仓变化</strong>：长江电力相比去年年底减少 8 万股，约减少 10%；茅台和腾讯的持股与去年年底一样。</p>
+<p><strong>对明年的判断（作者自述偏谨慎）</strong>：长电今年下半年来水不好、全年业绩下滑，目前各水库水位较低会影响明年上半年业绩，若厄尔尼诺使汛期放水更积极还会继续影响发电效率；茅台推进渠道改革、全面向 C 端，i 茅台上确实更容易买到，但担心想买的人在环境不好时今年都买到了，会透支后续购买意愿；腾讯则是「AI 投入太高、暂时看不到回报」，作者形容「继续投下去要死，不投也要死」，判断明年也不会好转。文末提到十年期国债收益率只有 1.5%，对收益要求不宜太高。</p>
+<p><small>依据订阅源正文（博客全文，含文末作者对评论的回复）。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（5 条）</title><guid isPermaLink="false">unselected-3368d0387288747352811076361f56ccb08fd061181c990d8445d905a4e29288</guid><pubDate>Thu, 31 Dec 2026 13:12:51 GMT</pubDate><description><![CDATA[<p><strong>【大模型】NEO-Omni：不用独立编码器的全模态模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 21:12:51 北京时间 · <a href="https://monk.party/news/?id=8663cad2882e">原文</a></small></p>
+<p><strong>【思想与认知】permacomputing 101：帆船上的极简计算</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 20:13:56 北京时间 · <a href="https://monk.party/news/?id=f2adfbbc3930">原文</a></small></p>
+<p><strong>【人工智能】WeaveWAM：只用公开数据训练 31B 世界动作模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 19:14:00 北京时间 · <a href="https://monk.party/news/?id=1f17a53894f1">原文</a></small></p>
+<p><strong>【开发工具】Picgrep：图片版 ripgrep 命令行工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 18:13:00 北京时间 · <a href="https://monk.party/news/?id=badcad045c5b">原文</a></small></p>
+<p><strong>【工程实践】有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-31 18:06:55 北京时间 · <a href="https://www.oschina.net/news/504693/vlc-santa-hat">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【大模型】NEO-Omni：不用独立编码器的全模态模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 21:12:51 北京时间 · <a href="https://monk.party/news/?id=8663cad2882e">原文</a></small></p>
+<p><strong>【思想与认知】permacomputing 101：帆船上的极简计算</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 20:13:56 北京时间 · <a href="https://monk.party/news/?id=f2adfbbc3930">原文</a></small></p>
+<p><strong>【人工智能】WeaveWAM：只用公开数据训练 31B 世界动作模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 19:14:00 北京时间 · <a href="https://monk.party/news/?id=1f17a53894f1">原文</a></small></p>
+<p><strong>【开发工具】Picgrep：图片版 ripgrep 命令行工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 18:13:00 北京时间 · <a href="https://monk.party/news/?id=badcad045c5b">原文</a></small></p>
+<p><strong>【工程实践】有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-31 18:06:55 北京时间 · <a href="https://www.oschina.net/news/504693/vlc-santa-hat">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
