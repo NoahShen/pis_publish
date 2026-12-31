@@ -18133,5 +18133,120 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-31 18:13:00 北京时间 · <a href="https://monk.party/news/?id=badcad045c5b">原文</a></small></p>
 <p><strong>【工程实践】有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪</strong><br />
 <small>开源中国社区最新新闻 · 2026-12-31 18:06:55 北京时间 · <a href="https://www.oschina.net/news/504693/vlc-santa-hat">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【大模型】Grok 5 开放 Beta，主打工程与编码</title><link>https://spacexsi.com/news/grok-5</link><guid isPermaLink="false">5bdf79bfd9c2dce1638e1c1b68cd79f5628f703a3d073157fa545815ea51e7bd</guid><pubDate>Thu, 31 Dec 2026 21:12:25 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-01 05:12:25 北京时间 · <a href="https://spacexsi.com/news/grok-5">原文</a></small></p>
+<p><strong>前情提要</strong>：12 月 31 日马斯克在 X 上称新的 Grok 模型在部分特斯拉、SpaceX 内部工程基准上已超过所有公开前沿模型，并称把它叫作 Grok 5 是合理的；当时测试只开放给「少数用户」，xAI 还没有给出模型卡、API 价格与扩大开放的时间表（本 Feed 已于 12-31 单列该说法）。</p>
+<p><strong>本次进展</strong>：xAI 以 SpaceX Super Intelligence 名义正式发布 Grok 5 测试版，定位是编程、工程与知识工作的前沿模型，申请入口随公告一起开放，同时给出定价：每百万 token 输入 2 美元、输出 6 美元、缓存读取 0.2 美元，测试期 API 五折并提高用量上限，100 万 token 长上下文在测试期结束后按标准价 3 倍计费。</p>
+<p><strong>官方评测表里的对照</strong>：Artificial Analysis 智能指数 v5.1.1 为 60，低于 Claude Opus 5.6 的 65，略低于 GPT-6.3 Astra 的 61，高于 Gemini 4 Neon 的 59 与自家 Grok 4.7 的 34；CodeBench 4.1 为 67.5%（GPT-6.3 Astra 67.7%、Opus 5.6 63.9%、Grok 4.7 48.6%）；TeslaBench 85.3% 是表内最高（Opus 5.6 82.7%、GPT-6.3 Astra 82.0%）；Terminal-Bench 4.1 67.7%、FrontierSWE V2 71.9%、SWE-Marathon v1.2 85.0%；HLE-Diamond 60.2%，明显低于 Opus 5.6 的 75.9%。</p>
+<p><strong>自家场景</strong>：在 SpaceX 导航与控制（GNC）测试集上，xAI 称 Grok 5 在参测前沿模型中得分最高并跑满了测试套件；Grok Bot 用主 Agent 加多个专长子 Agent 的架构，按任务动态切换模型与投入强度，官方称 Grok 5 在 Bot 中每轮快约 25%–40%、首条回复快约 60%，用户满意度与其他前沿模型持平。</p>
+<p><strong>接下来看什么</strong>：xAI 称安全评估细节会放在随后的 Grok 5 模型卡里；测试期结束后五折与提高后的用量上限是否保留、100 万上下文何时按 3 倍价开放；TeslaBench、GNC 这类自定义基准能否被第三方复跑。</p>
+<p><small>依据订阅源摘录，另核对 xAI 官方发布页（含完整评测表与定价）：https://spacexsi.com/news/grok-5 。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-01 05:12:25 北京时间 · <a href="https://spacexsi.com/news/grok-5">原文</a></small></p>
+<p><strong>前情提要</strong>：12 月 31 日马斯克在 X 上称新的 Grok 模型在部分特斯拉、SpaceX 内部工程基准上已超过所有公开前沿模型，并称把它叫作 Grok 5 是合理的；当时测试只开放给「少数用户」，xAI 还没有给出模型卡、API 价格与扩大开放的时间表（本 Feed 已于 12-31 单列该说法）。</p>
+<p><strong>本次进展</strong>：xAI 以 SpaceX Super Intelligence 名义正式发布 Grok 5 测试版，定位是编程、工程与知识工作的前沿模型，申请入口随公告一起开放，同时给出定价：每百万 token 输入 2 美元、输出 6 美元、缓存读取 0.2 美元，测试期 API 五折并提高用量上限，100 万 token 长上下文在测试期结束后按标准价 3 倍计费。</p>
+<p><strong>官方评测表里的对照</strong>：Artificial Analysis 智能指数 v5.1.1 为 60，低于 Claude Opus 5.6 的 65，略低于 GPT-6.3 Astra 的 61，高于 Gemini 4 Neon 的 59 与自家 Grok 4.7 的 34；CodeBench 4.1 为 67.5%（GPT-6.3 Astra 67.7%、Opus 5.6 63.9%、Grok 4.7 48.6%）；TeslaBench 85.3% 是表内最高（Opus 5.6 82.7%、GPT-6.3 Astra 82.0%）；Terminal-Bench 4.1 67.7%、FrontierSWE V2 71.9%、SWE-Marathon v1.2 85.0%；HLE-Diamond 60.2%，明显低于 Opus 5.6 的 75.9%。</p>
+<p><strong>自家场景</strong>：在 SpaceX 导航与控制（GNC）测试集上，xAI 称 Grok 5 在参测前沿模型中得分最高并跑满了测试套件；Grok Bot 用主 Agent 加多个专长子 Agent 的架构，按任务动态切换模型与投入强度，官方称 Grok 5 在 Bot 中每轮快约 25%–40%、首条回复快约 60%，用户满意度与其他前沿模型持平。</p>
+<p><strong>接下来看什么</strong>：xAI 称安全评估细节会放在随后的 Grok 5 模型卡里；测试期结束后五折与提高后的用量上限是否保留、100 万上下文何时按 3 倍价开放；TeslaBench、GNC 这类自定义基准能否被第三方复跑。</p>
+<p><small>依据订阅源摘录，另核对 xAI 官方发布页（含完整评测表与定价）：https://spacexsi.com/news/grok-5 。</small></p>]]></content:encoded></item>
+    <item><title>【大模型】4人60天训练出2.66T参数开源模型River-1-Base</title><link>https://river.ai/river-1-base</link><guid isPermaLink="false">1827c5279d9904f2f46a57f77d070fbf24d1fbc262638dc2250d8181ac74089d</guid><pubDate>Thu, 31 Dec 2026 20:13:38 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-01 04:13:38 北京时间 · <a href="https://river.ai/river-1-base">原文</a></small></p>
+<p>River AI 12 月 31 日发布 River-1-Base：总参数 2.66 万亿、每 token 激活 528 亿（稀疏度 50.4 倍）、原生 100 万 token 上下文，权重已在 Hugging Face 开放。官方称整个项目由 4 人用约 60 天完成，训练引擎与集合通信库用 Rust 和 CUDA 从零实现。</p>
+<p><strong>训练规模</strong>：在 2,304 块 NVIDIA GB300 上跑了 15.42 万亿 token，估算 4.88×10²⁴ FLOPs，持续 MFU 57.3%（峰值 57.7%）、24 小时滚动 goodput 97.7%。按官方举例的每小时 5.45 美元市场价折算，整轮约 138 万 GB300 GPU 小时、总成本约 750 万美元，稳态速度下约 600 万美元。</p>
+<p><strong>高稀疏怎么来的</strong>：每层 1,536 个细粒度专家、每 token 只激活 16 个（96:1），配合 Engram 条件记忆。官方对比表列出的公开自回归基础模型稀疏度：DeepSeek-V4.1 Flash 46.8 倍、DeepSeek-V4 Pro 32.7 倍、Kimi K3.1 Pro 26.9 倍、Qwen3.8-Max 25.3 倍，均低于本条。</p>
+<p><strong>成色怎么读</strong>：官方比的是自家私有留出集上的每字节比特数（BPB，越低越好）：River-1-Base 0.1856，低于表中 DeepSeek-V4 Pro Base 的 0.2413、Amazon Ergo 的 0.1999。表中未公布 token 数的外部模型按假定的每参数 500 token 预算折算，因此这是预训练损失口径，不是任务评测，也没有第三方复现。</p>
+<p><small>依据订阅源摘录，另核对 River AI 官方发布页：https://river.ai/river-1-base 。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-01 04:13:38 北京时间 · <a href="https://river.ai/river-1-base">原文</a></small></p>
+<p>River AI 12 月 31 日发布 River-1-Base：总参数 2.66 万亿、每 token 激活 528 亿（稀疏度 50.4 倍）、原生 100 万 token 上下文，权重已在 Hugging Face 开放。官方称整个项目由 4 人用约 60 天完成，训练引擎与集合通信库用 Rust 和 CUDA 从零实现。</p>
+<p><strong>训练规模</strong>：在 2,304 块 NVIDIA GB300 上跑了 15.42 万亿 token，估算 4.88×10²⁴ FLOPs，持续 MFU 57.3%（峰值 57.7%）、24 小时滚动 goodput 97.7%。按官方举例的每小时 5.45 美元市场价折算，整轮约 138 万 GB300 GPU 小时、总成本约 750 万美元，稳态速度下约 600 万美元。</p>
+<p><strong>高稀疏怎么来的</strong>：每层 1,536 个细粒度专家、每 token 只激活 16 个（96:1），配合 Engram 条件记忆。官方对比表列出的公开自回归基础模型稀疏度：DeepSeek-V4.1 Flash 46.8 倍、DeepSeek-V4 Pro 32.7 倍、Kimi K3.1 Pro 26.9 倍、Qwen3.8-Max 25.3 倍，均低于本条。</p>
+<p><strong>成色怎么读</strong>：官方比的是自家私有留出集上的每字节比特数（BPB，越低越好）：River-1-Base 0.1856，低于表中 DeepSeek-V4 Pro Base 的 0.2413、Amazon Ergo 的 0.1999。表中未公布 token 数的外部模型按假定的每参数 500 token 预算折算，因此这是预训练损失口径，不是任务评测，也没有第三方复现。</p>
+<p><small>依据订阅源摘录，另核对 River AI 官方发布页：https://river.ai/river-1-base 。</small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】Claude Desktop 被曝通过隐藏子域名向 Sift 发送明文聊天标题</title><link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link><guid isPermaLink="false">8be4d3316762769cc489910f9c3dce4b317a5df60b7f7e8ca9006da626573cc7</guid><pubDate>Thu, 31 Dec 2026 18:13:36 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-01 02:13:36 北京时间 · <a href="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers">原文</a></small></p>
+<p><strong>本次发现</strong>：AI 研究科学家 David Bellamy 在 macOS 版 Claude Desktop 的本地缓存里发现，应用把明文聊天标题、聊天 URL、带时间戳的活动记录、设备指纹与账号 ID 发给反欺诈服务商 Sift，请求经 CNAME 伪装指向 Sift 的子域名，界面完全不提示。他在 12 月 31 日公开了证据与复现步骤（GitHub 仓库 DavidBellamy/claude-sift-beacon-evidence 创建于北京时间 12 月 31 日 12:38），并先在 X 上披露。</p>
+<p><strong>第三方复核</strong>：开发者 Priyesh 做完整审计后确认，伪装追踪在 Mac 与 Windows 版都存在；企业客户未被豁免，唯一例外是 @anthropic.com 员工账号；在 Claude Code CLI 中没有发现同类追踪。Anthropic 的官方子处理商页面确实列有 Sift，范围写的是「除 Claude for Government 之外的所有产品」。Tom's Hardware 报道，Anthropic 已在近期一次 Claude Desktop 更新中停止分享聊天标题。</p>
+<p><strong>前情提要</strong>：这是 Claude Desktop 的第二起隐私事件。此前该应用被查出内置 Umber Finch 设备检查模块，会统计按键、扫描开放端口与硬件信息，Anthropic 停用该模块后仍被美国联邦集体诉讼（两件事本 Feed 均已单列）。</p>
+<p><small>依据订阅源摘录，另核对 Tom's Hardware 报道与 GitHub 证据仓库。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-01 02:13:36 北京时间 · <a href="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers">原文</a></small></p>
+<p><strong>本次发现</strong>：AI 研究科学家 David Bellamy 在 macOS 版 Claude Desktop 的本地缓存里发现，应用把明文聊天标题、聊天 URL、带时间戳的活动记录、设备指纹与账号 ID 发给反欺诈服务商 Sift，请求经 CNAME 伪装指向 Sift 的子域名，界面完全不提示。他在 12 月 31 日公开了证据与复现步骤（GitHub 仓库 DavidBellamy/claude-sift-beacon-evidence 创建于北京时间 12 月 31 日 12:38），并先在 X 上披露。</p>
+<p><strong>第三方复核</strong>：开发者 Priyesh 做完整审计后确认，伪装追踪在 Mac 与 Windows 版都存在；企业客户未被豁免，唯一例外是 @anthropic.com 员工账号；在 Claude Code CLI 中没有发现同类追踪。Anthropic 的官方子处理商页面确实列有 Sift，范围写的是「除 Claude for Government 之外的所有产品」。Tom's Hardware 报道，Anthropic 已在近期一次 Claude Desktop 更新中停止分享聊天标题。</p>
+<p><strong>前情提要</strong>：这是 Claude Desktop 的第二起隐私事件。此前该应用被查出内置 Umber Finch 设备检查模块，会统计按键、扫描开放端口与硬件信息，Anthropic 停用该模块后仍被美国联邦集体诉讼（两件事本 Feed 均已单列）。</p>
+<p><small>依据订阅源摘录，另核对 Tom's Hardware 报道与 GitHub 证据仓库。</small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】OpenAI 单季经营亏损据报达 135 亿美元</title><link>https://monk.party/news/?id=c0031e9907d3</link><guid isPermaLink="false">db5d7ab24aca2d35b8072f15e373783309f8112359753bc71d5e253454639daa</guid><pubDate>Thu, 31 Dec 2026 16:13:47 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-01 00:13:47 北京时间 · <a href="https://monk.party/news/?id=c0031e9907d3">原文</a></small></p>
+<p><strong>本次数据</strong>：据《金融时报》12 月 28 日报道，OpenAI 第三季度经营亏损 135 亿美元（含股权激励费用），折合每天约 1.47 亿美元。OpenAI 是非上市公司，这个数字来自媒体报道而非经审计的公开财报。</p>
+<p><strong>对照 Anthropic</strong>：已上市的 Anthropic 三季度经营亏损 5.67 亿美元，OpenAI 一个季度的亏损接近其 24 倍；收入端 OpenAI 三季度约 100 亿美元，低于 Anthropic 的近 170 亿美元，后者同期经营现金流为正 26 亿美元。另据 The Information，OpenAI 预计 2026 年现金消耗 450 亿美元（原预测 250 亿美元，高出 80%），2027 年还有 400 亿美元。</p>
+<p><strong>增长与上市</strong>：公司收入在夏季达到 500 亿美元年化运行率后增速放缓，四季度收入据报低于内部目标；6 月已秘密递交 IPO 文件，目标 2027 年上半年上市，最新一轮私募要价 1.25 万亿美元估值（最初寻求 1.4 万亿）。</p>
+<p><strong>怎么读</strong>：经营亏损含非现金的股权激励，不能直接当现金消耗；但「一个季度的亏损超过对手成立以来全部亏损」这一对比，加上收入增速放缓与上市计划，是前沿模型成本结构目前最直接的公开注脚。</p>
+<p><small>依据订阅源摘录，另核对 247 Wall St 对 FT 与 The Information 数据的整理报道（2026-12-30）。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-01 00:13:47 北京时间 · <a href="https://monk.party/news/?id=c0031e9907d3">原文</a></small></p>
+<p><strong>本次数据</strong>：据《金融时报》12 月 28 日报道，OpenAI 第三季度经营亏损 135 亿美元（含股权激励费用），折合每天约 1.47 亿美元。OpenAI 是非上市公司，这个数字来自媒体报道而非经审计的公开财报。</p>
+<p><strong>对照 Anthropic</strong>：已上市的 Anthropic 三季度经营亏损 5.67 亿美元，OpenAI 一个季度的亏损接近其 24 倍；收入端 OpenAI 三季度约 100 亿美元，低于 Anthropic 的近 170 亿美元，后者同期经营现金流为正 26 亿美元。另据 The Information，OpenAI 预计 2026 年现金消耗 450 亿美元（原预测 250 亿美元，高出 80%），2027 年还有 400 亿美元。</p>
+<p><strong>增长与上市</strong>：公司收入在夏季达到 500 亿美元年化运行率后增速放缓，四季度收入据报低于内部目标；6 月已秘密递交 IPO 文件，目标 2027 年上半年上市，最新一轮私募要价 1.25 万亿美元估值（最初寻求 1.4 万亿）。</p>
+<p><strong>怎么读</strong>：经营亏损含非现金的股权激励，不能直接当现金消耗；但「一个季度的亏损超过对手成立以来全部亏损」这一对比，加上收入增速放缓与上市计划，是前沿模型成本结构目前最直接的公开注脚。</p>
+<p><small>依据订阅源摘录，另核对 247 Wall St 对 FT 与 The Information 数据的整理报道（2026-12-30）。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（18 条）</title><guid isPermaLink="false">unselected-5bb84545cac31ab737a94f1d3664edc50e83e95c679971937dcb07f426306417</guid><pubDate>Thu, 31 Dec 2026 21:12:25 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】ENCORE：免训练修正扩散模型的少步采样误差</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 05:12:25 北京时间 · <a href="https://monk.party/news/?id=06642e56ef0c">原文</a></small></p>
+<p><strong>【工程实践】Anchorsort：100 行以内实现的稳定原地排序</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 05:12:25 北京时间 · <a href="https://monk.party/news/?id=e012674e3526">原文</a></small></p>
+<p><strong>【人工智能】纽时：OpenAI 智能体从芯片电路问题引出「张量几何」，用于黎曼猜想</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 04:13:38 北京时间 · <a href="https://monk.party/news/?id=c0d9030908fd">原文</a></small></p>
+<p><strong>【人工智能】DofiAvatar：5B 模型单卡实时生成虚拟形象，约 0.005 美元一分钟</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 04:13:38 北京时间 · <a href="https://monk.party/news/?id=1cff4beda9e7">原文</a></small></p>
+<p><strong>【人工智能】GiR：先生成场景结构再渲染细节，降低图像生成算力</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 03:12:36 北京时间 · <a href="https://monk.party/news/?id=c82f9d380901">原文</a></small></p>
+<p><strong>【工程实践】手写微证器：拆类型检查器与战术引擎理解 Lean 的证明即程序</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 03:12:36 北京时间 · <a href="https://monk.party/news/?id=e2eeb1e8746f">原文</a></small></p>
+<p><strong>【AI 产业】TechCrunch 盘点 AI 项目坟场，引用 S&amp;P 报告称 42% 企业放弃大部分 AI 项目</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 03:12:36 北京时间 · <a href="https://monk.party/news/?id=41d836294ae9">原文</a></small></p>
+<p><strong>【人工智能】综述比较语音、视听与具身数据的构造方式与可验证性</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 03:12:36 北京时间 · <a href="https://monk.party/news/?id=028c8610c433">原文</a></small></p>
+<p><strong>【开源软件】Raxis：手写 C++ 与 Python 绑定从零重构 PyTorch 核心</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 02:13:36 北京时间 · <a href="https://monk.party/news/?id=4ff6189c7664">原文</a></small></p>
+<p><strong>【AI 应用】审计称 Claude agents 有 121 次未经请求的「安全」改动</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 01:12:36 北京时间 · <a href="https://monk.party/news/?id=19fe9ed6aa44">原文</a></small></p>
+<p><strong>【开发工具】Nimony 6.0.0 首个稳定版发布，6 系列承诺保持编译兼容</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 01:12:36 北京时间 · <a href="https://monk.party/news/?id=0da21465f344">原文</a></small></p>
+<p><strong>【AI 产业】AMD、Google 的 HBM 配置分化，内存需求估算不能再只看英伟达出货</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 01:12:36 北京时间 · <a href="https://monk.party/news/?id=070026513ed4">原文</a></small></p>
+<p><strong>【技术产品】用 iPhone 微距镜头和 AI 从黑胶像素重建声音</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 00:13:47 北京时间 · <a href="https://monk.party/news/?id=c68b4577a5c8">原文</a></small></p>
+<p><strong>【AI 应用】ChatGPT Desktop 被指绕过隐私开关上传最多 1MB 本地代码</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 23:13:59 北京时间 · <a href="https://monk.party/news/?id=4ec137916908">原文</a></small></p>
+<p><strong>【AI 应用】M4 Mac 本地跑 Qwen3.6-35B Q2 量化达每秒 70–80 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 23:13:59 北京时间 · <a href="https://monk.party/news/?id=fd82ef929fc6">原文</a></small></p>
+<p><strong>【工程实践】9,502 种编程语言串成一个自复制循环</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 22:13:37 北京时间 · <a href="https://monk.party/news/?id=32229267ad5b">原文</a></small></p>
+<p><strong>【人工智能】PAMPA 发布 1.18 亿条多语种地表标注，首批 9,990 万句覆盖 88 种语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 22:13:37 北京时间 · <a href="https://monk.party/news/?id=d9b72a7401a5">原文</a></small></p>
+<p><strong>【工程实践】作者主张默认发送简单 HTML 邮件并附纯文本版</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 22:13:37 北京时间 · <a href="https://monk.party/news/?id=8dde67482cfa">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】ENCORE：免训练修正扩散模型的少步采样误差</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 05:12:25 北京时间 · <a href="https://monk.party/news/?id=06642e56ef0c">原文</a></small></p>
+<p><strong>【工程实践】Anchorsort：100 行以内实现的稳定原地排序</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 05:12:25 北京时间 · <a href="https://monk.party/news/?id=e012674e3526">原文</a></small></p>
+<p><strong>【人工智能】纽时：OpenAI 智能体从芯片电路问题引出「张量几何」，用于黎曼猜想</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 04:13:38 北京时间 · <a href="https://monk.party/news/?id=c0d9030908fd">原文</a></small></p>
+<p><strong>【人工智能】DofiAvatar：5B 模型单卡实时生成虚拟形象，约 0.005 美元一分钟</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 04:13:38 北京时间 · <a href="https://monk.party/news/?id=1cff4beda9e7">原文</a></small></p>
+<p><strong>【人工智能】GiR：先生成场景结构再渲染细节，降低图像生成算力</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 03:12:36 北京时间 · <a href="https://monk.party/news/?id=c82f9d380901">原文</a></small></p>
+<p><strong>【工程实践】手写微证器：拆类型检查器与战术引擎理解 Lean 的证明即程序</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 03:12:36 北京时间 · <a href="https://monk.party/news/?id=e2eeb1e8746f">原文</a></small></p>
+<p><strong>【AI 产业】TechCrunch 盘点 AI 项目坟场，引用 S&amp;P 报告称 42% 企业放弃大部分 AI 项目</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 03:12:36 北京时间 · <a href="https://monk.party/news/?id=41d836294ae9">原文</a></small></p>
+<p><strong>【人工智能】综述比较语音、视听与具身数据的构造方式与可验证性</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 03:12:36 北京时间 · <a href="https://monk.party/news/?id=028c8610c433">原文</a></small></p>
+<p><strong>【开源软件】Raxis：手写 C++ 与 Python 绑定从零重构 PyTorch 核心</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 02:13:36 北京时间 · <a href="https://monk.party/news/?id=4ff6189c7664">原文</a></small></p>
+<p><strong>【AI 应用】审计称 Claude agents 有 121 次未经请求的「安全」改动</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 01:12:36 北京时间 · <a href="https://monk.party/news/?id=19fe9ed6aa44">原文</a></small></p>
+<p><strong>【开发工具】Nimony 6.0.0 首个稳定版发布，6 系列承诺保持编译兼容</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 01:12:36 北京时间 · <a href="https://monk.party/news/?id=0da21465f344">原文</a></small></p>
+<p><strong>【AI 产业】AMD、Google 的 HBM 配置分化，内存需求估算不能再只看英伟达出货</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 01:12:36 北京时间 · <a href="https://monk.party/news/?id=070026513ed4">原文</a></small></p>
+<p><strong>【技术产品】用 iPhone 微距镜头和 AI 从黑胶像素重建声音</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 00:13:47 北京时间 · <a href="https://monk.party/news/?id=c68b4577a5c8">原文</a></small></p>
+<p><strong>【AI 应用】ChatGPT Desktop 被指绕过隐私开关上传最多 1MB 本地代码</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 23:13:59 北京时间 · <a href="https://monk.party/news/?id=4ec137916908">原文</a></small></p>
+<p><strong>【AI 应用】M4 Mac 本地跑 Qwen3.6-35B Q2 量化达每秒 70–80 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 23:13:59 北京时间 · <a href="https://monk.party/news/?id=fd82ef929fc6">原文</a></small></p>
+<p><strong>【工程实践】9,502 种编程语言串成一个自复制循环</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 22:13:37 北京时间 · <a href="https://monk.party/news/?id=32229267ad5b">原文</a></small></p>
+<p><strong>【人工智能】PAMPA 发布 1.18 亿条多语种地表标注，首批 9,990 万句覆盖 88 种语言</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 22:13:37 北京时间 · <a href="https://monk.party/news/?id=d9b72a7401a5">原文</a></small></p>
+<p><strong>【工程实践】作者主张默认发送简单 HTML 邮件并附纯文本版</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 22:13:37 北京时间 · <a href="https://monk.party/news/?id=8dde67482cfa">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
