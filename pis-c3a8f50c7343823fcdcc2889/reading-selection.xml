@@ -17690,5 +17690,81 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-30 22:12:59 北京时间 · <a href="https://monk.party/news/?id=484ac36f9545">原文</a></small></p>
 <p><strong>【投资与金融】独立开发变现周刊第 172 期：关键词工具 WowKeywords 营收接近 3 万美元</strong><br />
 <small>让小产品的独立变现更简单 - ezindie.com · 2026-12-30 08:00:00 北京时间 · <a href="https://www.ezindie.com/weekly/issue-172">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【制度与治理】美国五机构联合声明加速后量子密码迁移，NIST 把 P-256、Ed25519 禁用提前到 2027 年底</title><link>https://t.me/zaihuapd/46117</link><guid isPermaLink="false">f7a215f505212748c5e97151188bccf8ca84e0b09ebd36b399425d79da9406d1</guid><pubDate>Thu, 31 Dec 2026 01:54:29 GMT</pubDate><description><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-31 09:54:29 北京时间 · <a href="https://t.me/zaihuapd/46117">原文</a></small></p>
+<p>12 月 30 日，美国国家情报总监办公室（ODNI）、国家安全委员会网络数字安全办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）与国家标准与技术研究院（NIST）发布后量子密码迁移的后续联合声明，点名优先迁移的算法类别；同一天，NIST 更新算法过渡时间表，把禁用日期整体提前。</p>
+<p><strong>新时间表</strong>：现在起，小于 384 位的椭圆曲线（含 P-256、Ed25519）进入弃用（deprecated）；2027 年 12 月 31 日之后禁用，只保留「验证既有签名、重算已受保护信息密钥」的遗留用途。2028 年 12 月 31 日之后，RSA 与 P-384 及更大曲线进入弃用；2032 年 12 月 31 日之后，易受量子计算攻击的公钥算法计划全面禁用。新时间表取代 SP 800-131A 与 NIST IR 8547 的过渡指南——后者两个月前才定稿，原定 2030 年后弃用、2035 年后禁用。</p>
+<p><strong>为什么提前</strong>：NIST 写明两条理由：一是向「可做密码分析的量子计算机」持续推进；二是美国前沿 SI 实验室近期披露了影响传统公钥算法的密码分析进展。NIST 同时表示，评估近期研究后仍对自家后量子标准（ML-KEM、ML-DSA、SLH-DSA）的安全性有信心。</p>
+<p><strong>声明点名的对象</strong>：DSA、已弃用的 Diffie-Hellman 组（22、23、24）与基于配对的密码，要求立即缓解；P-256、Ed25519 等素域曲线要求尽快迁移。另有亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 八家公司发布联合声明，支持上述指导意见。此前 Feed 已跟踪 OpenSSH 的后量子算法与 macOS、Windows 上 SSH 的 PQC 配置；本轮的新增事实是官方把禁用日期写进了时间表。</p>
+<p><small>依据订阅源摘录（频道转述联合声明与 NIST 更新），另核对 NIST CSRC 12 月 30 日公告原文。</small></p>]]></description><content:encoded><![CDATA[<p><small>在花🎗️科技圈 · 2026-12-31 09:54:29 北京时间 · <a href="https://t.me/zaihuapd/46117">原文</a></small></p>
+<p>12 月 30 日，美国国家情报总监办公室（ODNI）、国家安全委员会网络数字安全办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）与国家标准与技术研究院（NIST）发布后量子密码迁移的后续联合声明，点名优先迁移的算法类别；同一天，NIST 更新算法过渡时间表，把禁用日期整体提前。</p>
+<p><strong>新时间表</strong>：现在起，小于 384 位的椭圆曲线（含 P-256、Ed25519）进入弃用（deprecated）；2027 年 12 月 31 日之后禁用，只保留「验证既有签名、重算已受保护信息密钥」的遗留用途。2028 年 12 月 31 日之后，RSA 与 P-384 及更大曲线进入弃用；2032 年 12 月 31 日之后，易受量子计算攻击的公钥算法计划全面禁用。新时间表取代 SP 800-131A 与 NIST IR 8547 的过渡指南——后者两个月前才定稿，原定 2030 年后弃用、2035 年后禁用。</p>
+<p><strong>为什么提前</strong>：NIST 写明两条理由：一是向「可做密码分析的量子计算机」持续推进；二是美国前沿 SI 实验室近期披露了影响传统公钥算法的密码分析进展。NIST 同时表示，评估近期研究后仍对自家后量子标准（ML-KEM、ML-DSA、SLH-DSA）的安全性有信心。</p>
+<p><strong>声明点名的对象</strong>：DSA、已弃用的 Diffie-Hellman 组（22、23、24）与基于配对的密码，要求立即缓解；P-256、Ed25519 等素域曲线要求尽快迁移。另有亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 八家公司发布联合声明，支持上述指导意见。此前 Feed 已跟踪 OpenSSH 的后量子算法与 macOS、Windows 上 SSH 的 PQC 配置；本轮的新增事实是官方把禁用日期写进了时间表。</p>
+<p><small>依据订阅源摘录（频道转述联合声明与 NIST 更新），另核对 NIST CSRC 12 月 30 日公告原文。</small></p>]]></content:encoded></item>
+    <item><title>【大模型】AIHOT 日报 · 2026-12-31：MiniCPM-o 5.5 开源、蚂蚁发布 125B 视觉语言模型、Kimi K3.2 Flash 登顶 Harvey 合同基准</title><link>https://aihot.news/daily/2026-12-31</link><guid isPermaLink="false">c39ff6a5df108bfdced58ed8c60aeb583452f7d281bd80076815acf309978fe3</guid><pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-31 08:00:00 北京时间 · <a href="https://aihot.news/daily/2026-12-31">原文</a></small></p>
+<p>本轮日报头条仍是阿里 Qwen-Image-3.5（12 月 30 日已单列，本条不重复），另有三项可核对的模型发布。</p>
+<p><strong>MiniCPM-o 5.5 开源</strong>：面壁智能 12 月 29 日开源 35B-A3B 的 MoE 原生全双工全模态智能体模型（12 月 23 日先发布 API），总参数 350 亿、推理时激活约 30 亿，用时分复用把实时视频、音频、语音、推理与工具调用排在同一条时间线上；代码与权重采用 Apache-2.0 协议，官方称已适配 vLLM、vLLM-Omni、SGLang-Omni、llama.cpp 等推理框架。官方评测：Omni-StreamingEval 75.1 分（豆包 Seed-Realtime-1.0 61.5、Gemini 4 Live 48.5），τ-Voice 87.7 分（GPT-Live-1 81.7）。</p>
+<p><strong>LLaDA3.0-Air-Preview</strong>：蚂蚁 inclusionAI 12 月 30 日在 Hugging Face 以 MIT 协议发布，底座是 124B-A5.5B 的 MoE 模型 Ling-3.2-Air（混合注意力 KDA + Gated MLA），总参数 125B、每个 token 激活 5.5B。它用 Self-Spec 自投机解码：块扩散并行起草 token，再用一次自回归前向整段验证，不需要单独的草稿模型；官方称端到端加速 3.27 倍（智能体 2.44 倍、视觉语言 2.58 倍）。</p>
+<p><strong>Kimi K3.2 Flash 上线 Fireworks</strong>：月之暗面首个 Flash 模型在 Fireworks 上线。Fireworks 用 Harvey 的 LAB: Contracts 评测框架跑了 50 个任务、每个 3 次尝试、两位评审取平均，称其在 29 个模型中排第一：单项检查通过率 89.6%，全通过率 14.7%（Gemini 4 Carbon 14.0%），单次尝试成本 1.02 美元对 4.68 美元；结果截至 12 月 29 日，属评测方自测，全通过率仍不到 15%。</p>
+<p><small>依据订阅源摘录（AIHOT 日报），另核对面壁智能 GitHub 发布说明、Hugging Face 模型卡与 Fireworks 评测博文。</small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2026-12-31 08:00:00 北京时间 · <a href="https://aihot.news/daily/2026-12-31">原文</a></small></p>
+<p>本轮日报头条仍是阿里 Qwen-Image-3.5（12 月 30 日已单列，本条不重复），另有三项可核对的模型发布。</p>
+<p><strong>MiniCPM-o 5.5 开源</strong>：面壁智能 12 月 29 日开源 35B-A3B 的 MoE 原生全双工全模态智能体模型（12 月 23 日先发布 API），总参数 350 亿、推理时激活约 30 亿，用时分复用把实时视频、音频、语音、推理与工具调用排在同一条时间线上；代码与权重采用 Apache-2.0 协议，官方称已适配 vLLM、vLLM-Omni、SGLang-Omni、llama.cpp 等推理框架。官方评测：Omni-StreamingEval 75.1 分（豆包 Seed-Realtime-1.0 61.5、Gemini 4 Live 48.5），τ-Voice 87.7 分（GPT-Live-1 81.7）。</p>
+<p><strong>LLaDA3.0-Air-Preview</strong>：蚂蚁 inclusionAI 12 月 30 日在 Hugging Face 以 MIT 协议发布，底座是 124B-A5.5B 的 MoE 模型 Ling-3.2-Air（混合注意力 KDA + Gated MLA），总参数 125B、每个 token 激活 5.5B。它用 Self-Spec 自投机解码：块扩散并行起草 token，再用一次自回归前向整段验证，不需要单独的草稿模型；官方称端到端加速 3.27 倍（智能体 2.44 倍、视觉语言 2.58 倍）。</p>
+<p><strong>Kimi K3.2 Flash 上线 Fireworks</strong>：月之暗面首个 Flash 模型在 Fireworks 上线。Fireworks 用 Harvey 的 LAB: Contracts 评测框架跑了 50 个任务、每个 3 次尝试、两位评审取平均，称其在 29 个模型中排第一：单项检查通过率 89.6%，全通过率 14.7%（Gemini 4 Carbon 14.0%），单次尝试成本 1.02 美元对 4.68 美元；结果截至 12 月 29 日，属评测方自测，全通过率仍不到 15%。</p>
+<p><small>依据订阅源摘录（AIHOT 日报），另核对面壁智能 GitHub 发布说明、Hugging Face 模型卡与 Fireworks 评测博文。</small></p>]]></content:encoded></item>
+    <item><title>【龙爪槐守望者】体验碎周报第302期(2026.12.28)</title><link>https://www.ftium4.com/ux-weekly-302.html</link><guid isPermaLink="false">2e9de9e83374405faaeee726cfbdc19c77a40baf9b77a802224fa42984f2a527</guid><pubDate>Mon, 28 Dec 2026 02:01:24 GMT</pubDate><description><![CDATA[<p><small>龙爪槐守望者 · 2026-12-28 10:01:24 北京时间 · <a href="https://www.ftium4.com/ux-weekly-302.html">原文</a></small></p>
+<p>本期约 3247 字，作者按「大产品小细节、推荐阅读、工具资源、产品发现、相关资讯」分组，记录本周看到的体验设计与 AI 产品变化。</p>
+<p><strong>产品细节</strong>：ChatGPT 在输入框里预填追问草稿，按 Tab 采纳、直接敲字覆盖，把修改与发送的决定权留给用户；Midjourney V9 边敲提示词边出画面草稿；ChatGPT、Claude、豆包都把输入框常驻到几乎所有页面底部，作者认为这符合单手操作，也把「用户在哪一页」本身当成提示词的一部分；他还用 ChatGPT 按一年的聊天记录生成年度报告，理由是 AI 记录的不只是做过什么，还有为什么纠结、如何决定。</p>
+<p><strong>工具与资源</strong>：Crystal 是开源的 Mac 设计工具（AGPL v3、功能免费、文件只存本机），Claude Code、Codex 这类编程智能体可以直接在画布上画真实图层；Komi Store 把 GitHub、Codeberg、Forgejo 上发版的开源软件做成应用商店，按安装包格式分发并校验签名；Slop Sans 是一套给英文 AI 套话自动划线的字体；xhs-check 则在发布前用 OCR 检查小红书图文的风险帧。</p>
+<p><strong>观察</strong>：作者推荐一篇字体排版演示，用可拖动的间距与字偶距滑块解释「版面灰度」；也提到开发者因 Anthropic 宣布下一代 Claude 将拦截用于大模型预训练研究的提问而反感，有人写出「MIT+NO CLAUDE」协议，34 小时拿到近 1.2 万星。</p>
+<p><small>依据博客全文（体验碎周报第 302 期，2026-12-28 发布、12-31 更新）。</small></p>]]></description><content:encoded><![CDATA[<p><small>龙爪槐守望者 · 2026-12-28 10:01:24 北京时间 · <a href="https://www.ftium4.com/ux-weekly-302.html">原文</a></small></p>
+<p>本期约 3247 字，作者按「大产品小细节、推荐阅读、工具资源、产品发现、相关资讯」分组，记录本周看到的体验设计与 AI 产品变化。</p>
+<p><strong>产品细节</strong>：ChatGPT 在输入框里预填追问草稿，按 Tab 采纳、直接敲字覆盖，把修改与发送的决定权留给用户；Midjourney V9 边敲提示词边出画面草稿；ChatGPT、Claude、豆包都把输入框常驻到几乎所有页面底部，作者认为这符合单手操作，也把「用户在哪一页」本身当成提示词的一部分；他还用 ChatGPT 按一年的聊天记录生成年度报告，理由是 AI 记录的不只是做过什么，还有为什么纠结、如何决定。</p>
+<p><strong>工具与资源</strong>：Crystal 是开源的 Mac 设计工具（AGPL v3、功能免费、文件只存本机），Claude Code、Codex 这类编程智能体可以直接在画布上画真实图层；Komi Store 把 GitHub、Codeberg、Forgejo 上发版的开源软件做成应用商店，按安装包格式分发并校验签名；Slop Sans 是一套给英文 AI 套话自动划线的字体；xhs-check 则在发布前用 OCR 检查小红书图文的风险帧。</p>
+<p><strong>观察</strong>：作者推荐一篇字体排版演示，用可拖动的间距与字偶距滑块解释「版面灰度」；也提到开发者因 Anthropic 宣布下一代 Claude 将拦截用于大模型预训练研究的提问而反感，有人写出「MIT+NO CLAUDE」协议，34 小时拿到近 1.2 万星。</p>
+<p><small>依据博客全文（体验碎周报第 302 期，2026-12-28 发布、12-31 更新）。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（11 条）</title><guid isPermaLink="false">unselected-0957beb27ca8c7d0963961e970cb4a5c2340ba01ee3ac5466052033d14401176</guid><pubDate>Thu, 31 Dec 2026 01:14:30 GMT</pubDate><description><![CDATA[<p><strong>【技术产品】Vector Privacy 发布 Concord：基于 Nostr 的端到端加密社区，私信不需手机号或邮箱</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 09:14:30 北京时间 · <a href="https://monk.party/news/?id=08623cd07357">原文</a></small></p>
+<p><strong>【技术产品】微信被曝灰度测试聊天记录云备份，腾讯客服 12-30 称目前暂无该功能</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 09:11:22 北京时间 · <a href="https://t.me/zaihuapd/46116">原文</a></small></p>
+<p><strong>【人工智能】MiniMax 推企业网络安全方案，称内部攻防中自动化攻击多次突破内网；英伟达规划约 2 万亿参数 MoE 旗舰、2027 年晚些推出；豆包工作上线「创作」入口</strong><br />
+<small>极客公园-GeekPark · 2026-12-31 08:49:46 北京时间 · <a href="http://www.geekpark.net/news/376183">原文</a></small></p>
+<p><strong>【产业与科技发展】据报三星向苹果提出移动 DRAM 涨价约 30%，2027 年一季度移动 DRAM 合约价最高涨 21%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 08:47:50 北京时间 · <a href="https://t.me/zaihuapd/46115">原文</a></small></p>
+<p><strong>【工程实践】重读 2011 年旧文：用 ASCII 波形图验证硬件设计，文本可 diff、可进版本库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 08:13:26 北京时间 · <a href="https://monk.party/news/?id=b76f4a1e6678">原文</a></small></p>
+<p><strong>【开源软件】CatchAdmin V5.4.2 修复插件安装器未登录命令执行漏洞，生产环境禁用插件管理</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-31 07:44:15 北京时间 · <a href="https://www.oschina.net/news/504669">原文</a></small></p>
+<p><strong>【AI 应用】Commure 称 AI 智能体已撰写并发送 70% 的保险申诉，医疗账单走向「代理对代理」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 07:13:03 北京时间 · <a href="https://monk.party/news/?id=24f592463e8d">原文</a></small></p>
+<p><strong>【工程实践】用 SDF、变换栈与相机在 fragment shader 里复刻矢量绘图的分组与坐标模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 07:13:03 北京时间 · <a href="https://monk.party/news/?id=010b8128aa4f">原文</a></small></p>
+<p><strong>【人工智能】SlopBench：模型评审偏爱反复改写的文章，盲评人类却认为改后更差</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 07:13:03 北京时间 · <a href="https://monk.party/news/?id=23389019f2c5">原文</a></small></p>
+<p><strong>【工程实践】第三方库开放 ESP32-C3 未公开的 WiFi 时间戳能力，可做自定义测距协议</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 07:13:03 北京时间 · <a href="https://monk.party/news/?id=515fd022309d">原文</a></small></p>
+<p><strong>【制度与治理】美国环保署暂不关闭可检索的网络档案库，原计划 12 月 31 日关停</strong><br />
+<small>The Verge · 2026-12-31 06:59:07 北京时间 · <a href="https://www.theverge.com/policy/1063798/epa-web-archive-delay">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【技术产品】Vector Privacy 发布 Concord：基于 Nostr 的端到端加密社区，私信不需手机号或邮箱</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 09:14:30 北京时间 · <a href="https://monk.party/news/?id=08623cd07357">原文</a></small></p>
+<p><strong>【技术产品】微信被曝灰度测试聊天记录云备份，腾讯客服 12-30 称目前暂无该功能</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 09:11:22 北京时间 · <a href="https://t.me/zaihuapd/46116">原文</a></small></p>
+<p><strong>【人工智能】MiniMax 推企业网络安全方案，称内部攻防中自动化攻击多次突破内网；英伟达规划约 2 万亿参数 MoE 旗舰、2027 年晚些推出；豆包工作上线「创作」入口</strong><br />
+<small>极客公园-GeekPark · 2026-12-31 08:49:46 北京时间 · <a href="http://www.geekpark.net/news/376183">原文</a></small></p>
+<p><strong>【产业与科技发展】据报三星向苹果提出移动 DRAM 涨价约 30%，2027 年一季度移动 DRAM 合约价最高涨 21%</strong><br />
+<small>在花🎗️科技圈 · 2026-12-31 08:47:50 北京时间 · <a href="https://t.me/zaihuapd/46115">原文</a></small></p>
+<p><strong>【工程实践】重读 2011 年旧文：用 ASCII 波形图验证硬件设计，文本可 diff、可进版本库</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 08:13:26 北京时间 · <a href="https://monk.party/news/?id=b76f4a1e6678">原文</a></small></p>
+<p><strong>【开源软件】CatchAdmin V5.4.2 修复插件安装器未登录命令执行漏洞，生产环境禁用插件管理</strong><br />
+<small>开源中国社区最新新闻 · 2026-12-31 07:44:15 北京时间 · <a href="https://www.oschina.net/news/504669">原文</a></small></p>
+<p><strong>【AI 应用】Commure 称 AI 智能体已撰写并发送 70% 的保险申诉，医疗账单走向「代理对代理」</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 07:13:03 北京时间 · <a href="https://monk.party/news/?id=24f592463e8d">原文</a></small></p>
+<p><strong>【工程实践】用 SDF、变换栈与相机在 fragment shader 里复刻矢量绘图的分组与坐标模型</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 07:13:03 北京时间 · <a href="https://monk.party/news/?id=010b8128aa4f">原文</a></small></p>
+<p><strong>【人工智能】SlopBench：模型评审偏爱反复改写的文章，盲评人类却认为改后更差</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 07:13:03 北京时间 · <a href="https://monk.party/news/?id=23389019f2c5">原文</a></small></p>
+<p><strong>【工程实践】第三方库开放 ESP32-C3 未公开的 WiFi 时间戳能力，可做自定义测距协议</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2026-12-31 07:13:03 北京时间 · <a href="https://monk.party/news/?id=515fd022309d">原文</a></small></p>
+<p><strong>【制度与治理】美国环保署暂不关闭可检索的网络档案库，原计划 12 月 31 日关停</strong><br />
+<small>The Verge · 2026-12-31 06:59:07 北京时间 · <a href="https://www.theverge.com/policy/1063798/epa-web-archive-delay">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
