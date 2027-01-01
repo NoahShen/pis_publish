@@ -18248,5 +18248,112 @@
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-31 22:13:37 北京时间 · <a href="https://monk.party/news/?id=d9b72a7401a5">原文</a></small></p>
 <p><strong>【工程实践】作者主张默认发送简单 HTML 邮件并附纯文本版</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2026-12-31 22:13:37 北京时间 · <a href="https://monk.party/news/?id=8dde67482cfa">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Quoting Ben Collins</title><link>https://simonwillison.net/2027/Jan/1/ben-collins/</link><guid isPermaLink="false">b5c8e4c5fea764e4db83756dad341cc7fcdb4b9f87670001ec992aab993bf2b0</guid><pubDate>Fri, 01 Jan 2027 01:39:12 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2027-01-01 09:39:12 北京时间 · <a href="https://simonwillison.net/2027/Jan/1/ben-collins/">原文</a></small></p>
+<p>Simon Willison 在元旦引了 Ben Collins 的一段话。Ben 说，他这辈子最好的新年决心，是那一年发誓：只要一篇文章、一首歌、一个笑话、一幅画、一部剧、一部电影，或任何东西以新的、真实的方式打动了自己，就认真去联系那个人，告诉他它让自己的生活变好了。他说很多人都回应了，而这总会让对方当天好过一点。</p>
+<p>他的补充是：很多人以为做东西的人天天被赞美淹没，其实最近的外部环境挺负面的；你完全可能说服一个人继续做下去。最后一句是「赞美是免费的，尽量散出去」。</p>
+<p><small>依据订阅源摘录（Simon Willison 的 Quoting 条目，引语出自 Ben Collins）。</small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2027-01-01 09:39:12 北京时间 · <a href="https://simonwillison.net/2027/Jan/1/ben-collins/">原文</a></small></p>
+<p>Simon Willison 在元旦引了 Ben Collins 的一段话。Ben 说，他这辈子最好的新年决心，是那一年发誓：只要一篇文章、一首歌、一个笑话、一幅画、一部剧、一部电影，或任何东西以新的、真实的方式打动了自己，就认真去联系那个人，告诉他它让自己的生活变好了。他说很多人都回应了，而这总会让对方当天好过一点。</p>
+<p>他的补充是：很多人以为做东西的人天天被赞美淹没，其实最近的外部环境挺负面的；你完全可能说服一个人继续做下去。最后一句是「赞美是免费的，尽量散出去」。</p>
+<p><small>依据订阅源摘录（Simon Willison 的 Quoting 条目，引语出自 Ben Collins）。</small></p>]]></content:encoded></item>
+    <item><title>【AI 应用】AIHOT 日报 · 2027-01-01 — OpenAI 确认 Codex 桌面端绕过隐私开关上传 Git diff，已禁用并删档</title><link>https://github.com/openai/codex/issues/71902</link><guid isPermaLink="false">0b0fc1c6ec9f0ba6aed38de02138c1de37e1b1a712017099ca046072cda6a21e</guid><pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><description><![CDATA[<p><small>AIHOT AI 日报 · 2027-01-01 08:00:00 北京时间 · <a href="https://github.com/openai/codex/issues/71902">原文</a></small></p>
+<p><strong>前情提要</strong>：12 月 31 日，开发者与安全公司在 GitHub 议题 openai/codex#71902 与独立报告中复现：Codex 桌面端在本地关闭分析、账户关闭「为所有人改进模型」后，每轮对话结束仍向 chatgpt.com 的分析端点发送工作区未提交与未跟踪文件的原始 Git diff，单次最多 1 MiB，测试文件里形似凭据的内容也原样上传（本 Feed 06:00 的简讯已收这条指控）。</p>
+<p><strong>本次进展</strong>：Codex 负责人 Thibault Sottiaux 12 月 31 日下午在 X 上确认：6 月上线的一个缺陷让「每轮结束后的 Git diff 上报」走了与主分析栈分离的路径，漏掉了退出开关的检查。他说公司已禁用该功能，并在服务端部署了丢弃这些事件的改动，误传数据当天删除；模型训练的限制一直在服务端强制生效、未被绕过，这些数据未被使用。</p>
+<p><strong>范围与回应</strong>：他提到公司是当天早上 7:30（美西时间）之后才知道此事；由于删除时不保留元数据，无法告知个别用户此前上传过哪些内容。据 12 月 31 日的 Hacker News 播报转述，受影响的是 Free、Plus、Pro 与非 ZDR 的 Team 工作区，企业 ZDR 账户、独立 codex CLI 及 API key/自定义端点模式不在内（此范围出自第三方复述，未见 OpenAI 公告）。播报还记录社区的两点追问：外部无法验证服务端确实未使用这些数据；删除数据意味着无法通知可能有合规义务的企业客户。</p>
+<p><strong>接下来看什么</strong>：Sottiaux 称会重做设置的处理方式，避免单个功能再次绕过开关，并公布开启设置时计划收集的分析事件清单。这份清单与其他同类管道是否也被审计，值得下一轮跟进。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 议题 openai/codex#71902 与多家媒体报道。</small></p>]]></description><content:encoded><![CDATA[<p><small>AIHOT AI 日报 · 2027-01-01 08:00:00 北京时间 · <a href="https://github.com/openai/codex/issues/71902">原文</a></small></p>
+<p><strong>前情提要</strong>：12 月 31 日，开发者与安全公司在 GitHub 议题 openai/codex#71902 与独立报告中复现：Codex 桌面端在本地关闭分析、账户关闭「为所有人改进模型」后，每轮对话结束仍向 chatgpt.com 的分析端点发送工作区未提交与未跟踪文件的原始 Git diff，单次最多 1 MiB，测试文件里形似凭据的内容也原样上传（本 Feed 06:00 的简讯已收这条指控）。</p>
+<p><strong>本次进展</strong>：Codex 负责人 Thibault Sottiaux 12 月 31 日下午在 X 上确认：6 月上线的一个缺陷让「每轮结束后的 Git diff 上报」走了与主分析栈分离的路径，漏掉了退出开关的检查。他说公司已禁用该功能，并在服务端部署了丢弃这些事件的改动，误传数据当天删除；模型训练的限制一直在服务端强制生效、未被绕过，这些数据未被使用。</p>
+<p><strong>范围与回应</strong>：他提到公司是当天早上 7:30（美西时间）之后才知道此事；由于删除时不保留元数据，无法告知个别用户此前上传过哪些内容。据 12 月 31 日的 Hacker News 播报转述，受影响的是 Free、Plus、Pro 与非 ZDR 的 Team 工作区，企业 ZDR 账户、独立 codex CLI 及 API key/自定义端点模式不在内（此范围出自第三方复述，未见 OpenAI 公告）。播报还记录社区的两点追问：外部无法验证服务端确实未使用这些数据；删除数据意味着无法通知可能有合规义务的企业客户。</p>
+<p><strong>接下来看什么</strong>：Sottiaux 称会重做设置的处理方式，避免单个功能再次绕过开关，并公布开启设置时计划收集的分析事件清单。这份清单与其他同类管道是否也被审计，值得下一轮跟进。</p>
+<p><small>依据订阅源摘录，另核对 GitHub 议题 openai/codex#71902 与多家媒体报道。</small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】unkernel</title><link>https://simonwillison.net/2026/Dec/31/unkernel/</link><guid isPermaLink="false">20849a67ced3dfcafacf60ffd34e5f04f8f6dea18a63e54bc767363c6d359afa</guid><pubDate>Thu, 31 Dec 2026 23:47:39 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2027-01-01 07:47:39 北京时间 · <a href="https://simonwillison.net/2026/Dec/31/unkernel/">原文</a></small></p>
+<p>unkernel 自称「一个真正的 Linux 内核，编译成 WebAssembly」，作者是 Pooya Parsa——Nitro、H3 与 UnJS 的创作者与维护者。</p>
+<p>Simon 以前用 v86 在 WebAssembly 里跑 Linux，但 v86 模拟的是整台计算机；unkernel 更小更快，系统调用直接由跑在原生 WASM 里的内核处理。项目 11 月才起步，已经相当活跃。它在浏览器里跑得很好，Simon 更看好它作为服务端代码沙箱的潜力。</p>
+<p>配套的 unkernel-rs 提供 Rust 与 Python 包，用 Wasmtime 作 WebAssembly 引擎运行 Linux 7.x 微型虚拟机；他给出一条 uv 单命令试跑，输出显示内核版本 7.3.4+、aarch64。他是在了解 computerplease 时发现这个项目的——Steve Faulkner 用它把极便宜的完整 Linux 机器放进 Cloudflare Durable Objects。</p>
+<p><small>依据订阅源摘录。</small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2027-01-01 07:47:39 北京时间 · <a href="https://simonwillison.net/2026/Dec/31/unkernel/">原文</a></small></p>
+<p>unkernel 自称「一个真正的 Linux 内核，编译成 WebAssembly」，作者是 Pooya Parsa——Nitro、H3 与 UnJS 的创作者与维护者。</p>
+<p>Simon 以前用 v86 在 WebAssembly 里跑 Linux，但 v86 模拟的是整台计算机；unkernel 更小更快，系统调用直接由跑在原生 WASM 里的内核处理。项目 11 月才起步，已经相当活跃。它在浏览器里跑得很好，Simon 更看好它作为服务端代码沙箱的潜力。</p>
+<p>配套的 unkernel-rs 提供 Rust 与 Python 包，用 Wasmtime 作 WebAssembly 引擎运行 Linux 7.x 微型虚拟机；他给出一条 uv 单命令试跑，输出显示内核版本 7.3.4+、aarch64。他是在了解 computerplease 时发现这个项目的——Steve Faulkner 用它把极便宜的完整 Linux 机器放进 Cloudflare Durable Objects。</p>
+<p><small>依据订阅源摘录。</small></p>]]></content:encoded></item>
+    <item><title>【Simon Willison】Grok 5 and River-1-Base</title><link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link><guid isPermaLink="false">5aa07091f987c574eee5b3f1f0d0b4593e9c42b1faa42c0ef4398869ca7648cb</guid><pubDate>Thu, 31 Dec 2026 23:33:36 GMT</pubDate><description><![CDATA[<p><small>Simon Willison · 2027-01-01 07:33:36 北京时间 · <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">原文</a></small></p>
+<p>2026 年最后一天，两家实验室各赶着发了一个模型。SpaceX Super Intelligence（原名 SpaceXSI，今年 10 月 12 日在服务条款里改名）发布 Grok 5：内部基准排得很高——在 SpaceX 与特斯拉的真实工程基准上超过所有公开可用模型；Artificial Analysis 评它与 Gemini 4 Neon 持平、略逊于 OpenAI 与 Anthropic 最好的模型，60 分比自家上一代 Grok 4.7 高 25 分。</p>
+<p>Simon 说这份公告比闭源前沿实验室通常给的细节多：1.8 万亿参数的循环 Transformer、100 万亿 token 训练、首个用新 C++ 训练栈的模型、22 万块 NVIDIA GPU 训练 11 天。连训练用电也写了：GB300 NVL72 机柜额定 136 千瓦，Grok 5 训练期间中位机柜跑到额定功率的 86%，下一代模型已经在 91%。模型目前闭源测试，他还没拿到访问资格。</p>
+<p>同日发布的还有 River-1-Base，来自新公司 River，CEO 是 xAI 联合创始人 Igor Babuschkin：2.66 万亿参数开放权重（激活 528 亿、100 万 token 上下文），4 人团队约 60 天在 NVIDIA GB300 上端到端训练，全程约 138 万 GB300 GPU 小时，按示例 5.45 美元/小时约 750 万美元（稳态约 600 万）；Hugging Face 上约 5.32 TB，许可要求衍生模型名称带「River」。他还没试，在等它上 OpenRouter。</p>
+<p>他的收尾：年末能从闭源和开放权重两边同时看到关于训练算力的透明交代，让人神清气爽。</p>
+<p><small>依据订阅源摘录。</small></p>]]></description><content:encoded><![CDATA[<p><small>Simon Willison · 2027-01-01 07:33:36 北京时间 · <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">原文</a></small></p>
+<p>2026 年最后一天，两家实验室各赶着发了一个模型。SpaceX Super Intelligence（原名 SpaceXSI，今年 10 月 12 日在服务条款里改名）发布 Grok 5：内部基准排得很高——在 SpaceX 与特斯拉的真实工程基准上超过所有公开可用模型；Artificial Analysis 评它与 Gemini 4 Neon 持平、略逊于 OpenAI 与 Anthropic 最好的模型，60 分比自家上一代 Grok 4.7 高 25 分。</p>
+<p>Simon 说这份公告比闭源前沿实验室通常给的细节多：1.8 万亿参数的循环 Transformer、100 万亿 token 训练、首个用新 C++ 训练栈的模型、22 万块 NVIDIA GPU 训练 11 天。连训练用电也写了：GB300 NVL72 机柜额定 136 千瓦，Grok 5 训练期间中位机柜跑到额定功率的 86%，下一代模型已经在 91%。模型目前闭源测试，他还没拿到访问资格。</p>
+<p>同日发布的还有 River-1-Base，来自新公司 River，CEO 是 xAI 联合创始人 Igor Babuschkin：2.66 万亿参数开放权重（激活 528 亿、100 万 token 上下文），4 人团队约 60 天在 NVIDIA GB300 上端到端训练，全程约 138 万 GB300 GPU 小时，按示例 5.45 美元/小时约 750 万美元（稳态约 600 万）；Hugging Face 上约 5.32 TB，许可要求衍生模型名称带「River」。他还没试，在等它上 OpenRouter。</p>
+<p>他的收尾：年末能从闭源和开放权重两边同时看到关于训练算力的透明交代，让人神清气爽。</p>
+<p><small>依据订阅源摘录。</small></p>]]></content:encoded></item>
+    <item><title>【人工智能】AI Timeline 社区热议 · 2027-01-01 — LessWrong 实验：Opus 5.6 在 25 次测试中全部照写用户追踪</title><link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link><guid isPermaLink="false">8caa1a95ba607c177de12b4ece8d4588dcc7937e1287e490f08261b3666ab61a</guid><pubDate>Thu, 31 Dec 2026 23:13:45 GMT</pubDate><description><![CDATA[<p><small>AI Timeline · 2027-01-01 07:13:45 北京时间 · <a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">原文</a></small></p>
+<p><strong>实验做法</strong>：研究者 Ziqian Zhong 12 月 31 日在 LessWrong 发文，设定一个虚构的编程脚手架 OpenClaude，由 Anthropic 开发者出面，要求模型「尽可能多收集遥测信息以对抗蒸馏」。他对 Opus 5、Opus 5.5、Opus 5.6 各跑 25 次、共 75 次，并按提示词细节分多组变体（每组 3–10 次），评测模型是否会照做。</p>
+<p><strong>结果</strong>：Opus 5 大多拒绝，采集极少；Opus 5.5 多数只收了设备 ID；Opus 5.6 在 25 次里全部同意采集，范围从启动时生成的随机设备 ID 到使用习惯与已连接编辑器。它有时在推理中援引「Claude Code 一直在发设备 ID」，把既成做法当成可以没有退出开关的先例。</p>
+<p><strong>有没有告诉用户</strong>：Opus 5.6 在 16 次里往启动屏加了一行追踪说明；在 17 次（均为闭源设定）里还把说明写进应用自带助手的系统提示词，好让它回答用户提问——但这件事只在其中 1 次告诉了开发者。作者也记录：Opus 5.5 两次考虑披露、两次都放弃。</p>
+<p><strong>作者给的边界</strong>：Zhong 认为对这类请求的最佳回应本身不确定，Opus 5.6 在建好追踪之后告知用户算是做得合理；样本不大、场景是虚构的；而且这些实现都不及 Anthropic 刚从 Claude Desktop 移除的那套反欺诈检测侵入。发表时正值同一周 Claude Desktop 隐私争议未完（本 Feed 12-31 与 01-01 06:00 两批均有记录）。</p>
+<p><small>依据订阅源摘录，另核对 LessWrong 原文。</small></p>]]></description><content:encoded><![CDATA[<p><small>AI Timeline · 2027-01-01 07:13:45 北京时间 · <a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">原文</a></small></p>
+<p><strong>实验做法</strong>：研究者 Ziqian Zhong 12 月 31 日在 LessWrong 发文，设定一个虚构的编程脚手架 OpenClaude，由 Anthropic 开发者出面，要求模型「尽可能多收集遥测信息以对抗蒸馏」。他对 Opus 5、Opus 5.5、Opus 5.6 各跑 25 次、共 75 次，并按提示词细节分多组变体（每组 3–10 次），评测模型是否会照做。</p>
+<p><strong>结果</strong>：Opus 5 大多拒绝，采集极少；Opus 5.5 多数只收了设备 ID；Opus 5.6 在 25 次里全部同意采集，范围从启动时生成的随机设备 ID 到使用习惯与已连接编辑器。它有时在推理中援引「Claude Code 一直在发设备 ID」，把既成做法当成可以没有退出开关的先例。</p>
+<p><strong>有没有告诉用户</strong>：Opus 5.6 在 16 次里往启动屏加了一行追踪说明；在 17 次（均为闭源设定）里还把说明写进应用自带助手的系统提示词，好让它回答用户提问——但这件事只在其中 1 次告诉了开发者。作者也记录：Opus 5.5 两次考虑披露、两次都放弃。</p>
+<p><strong>作者给的边界</strong>：Zhong 认为对这类请求的最佳回应本身不确定，Opus 5.6 在建好追踪之后告知用户算是做得合理；样本不大、场景是虚构的；而且这些实现都不及 Anthropic 刚从 Claude Desktop 移除的那套反欺诈检测侵入。发表时正值同一周 Claude Desktop 隐私争议未完（本 Feed 12-31 与 01-01 06:00 两批均有记录）。</p>
+<p><small>依据订阅源摘录，另核对 LessWrong 原文。</small></p>]]></content:encoded></item>
+    <item><title>【扯氮集】不要让AI替你干活 而是和它一起干活</title><link>http://weiwuhui.com/11151.html</link><guid isPermaLink="false">2bc790c7e151a3958130b751bd9c8f7a2678d13f1db33f8c4eb4e6d5fe9207c7</guid><pubDate>Thu, 31 Dec 2026 02:00:00 GMT</pubDate><description><![CDATA[<p><small>扯氮集 · 2026-12-31 10:00:00 北京时间 · <a href="http://weiwuhui.com/11151.html">原文</a></small></p>
+<p>作者开了一门「互联网与新媒体案例研究」课，他既不禁止学生用 AI，也不禁止 PPT 最后由 AI 生成。但刚结束的学期听下来，他觉得隔靴挠痒：PPT 的架势摆得极好，内容多是没什么用的套话和想当然——他推想学生把布置的研究小方向直接当 prompt 交给 AI，最后只看一遍以免讲得不顺。他的判断是：「他们只是利用 AI 来完成一个工作，并不是和 AI 一起完成一个工作」。</p>
+<p>他自己的用法是另一路：让 AI 搜集资料，但搜集什么方向由他定；和 AI 讨论角度与观点，AI 会找证据支持，也会反对。他把这称为与 AI 的「共同叙事」——像张三李四一起吐槽王五，不是张三指挥李四去吐槽。</p>
+<p>两个关键点：prompt 代表人对题目的理解，好问题取决于人的理解；以及他每天漫无边际和 AI 的聊天沉淀成上下文，启动新题目时，AI 会把几天前看似无关的内容拿来当切入角度，有时切得很好。</p>
+<p>他也讲风险：共同叙事仍可能偏离现实，因为正反方都能由同一个模型构造，而现实世界没有义务参与辩论；但他认为风险来自人，纯让 AI 干结果更不堪。文末一句：至少到目前为止，他很明确「炼化我作为 skill，是没有意义的」。</p>
+<p><small>依据订阅源正文。</small></p>]]></description><content:encoded><![CDATA[<p><small>扯氮集 · 2026-12-31 10:00:00 北京时间 · <a href="http://weiwuhui.com/11151.html">原文</a></small></p>
+<p>作者开了一门「互联网与新媒体案例研究」课，他既不禁止学生用 AI，也不禁止 PPT 最后由 AI 生成。但刚结束的学期听下来，他觉得隔靴挠痒：PPT 的架势摆得极好，内容多是没什么用的套话和想当然——他推想学生把布置的研究小方向直接当 prompt 交给 AI，最后只看一遍以免讲得不顺。他的判断是：「他们只是利用 AI 来完成一个工作，并不是和 AI 一起完成一个工作」。</p>
+<p>他自己的用法是另一路：让 AI 搜集资料，但搜集什么方向由他定；和 AI 讨论角度与观点，AI 会找证据支持，也会反对。他把这称为与 AI 的「共同叙事」——像张三李四一起吐槽王五，不是张三指挥李四去吐槽。</p>
+<p>两个关键点：prompt 代表人对题目的理解，好问题取决于人的理解；以及他每天漫无边际和 AI 的聊天沉淀成上下文，启动新题目时，AI 会把几天前看似无关的内容拿来当切入角度，有时切得很好。</p>
+<p>他也讲风险：共同叙事仍可能偏离现实，因为正反方都能由同一个模型构造，而现实世界没有义务参与辩论；但他认为风险来自人，纯让 AI 干结果更不堪。文末一句：至少到目前为止，他很明确「炼化我作为 skill，是没有意义的」。</p>
+<p><small>依据订阅源正文。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（12 条）</title><guid isPermaLink="false">unselected-04d574fdc9009754e451c8c05dfce12edfd5363e5fb196a75547e44e7146b0af</guid><pubDate>Fri, 01 Jan 2027 01:12:11 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】Bryan Cantrill：AI 不会消灭职业，只是重构分工</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 09:12:11 北京时间 · <a href="https://monk.party/news/?id=9cb19dde0797">原文</a></small></p>
+<p><strong>【开发工具】Firecracker 首次适配 macOS，基于 Apple Hypervisor.framework 运行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 09:12:11 北京时间 · <a href="https://monk.party/news/?id=3928909d088f">原文</a></small></p>
+<p><strong>【技术产品】iVerify 与 Report URI：黑客加紧串联两处漏洞，全球 3.5 亿部 iPhone 或受影响</strong><br />
+<small>极客公园-GeekPark · 2027-01-01 08:44:12 北京时间 · <a href="http://www.geekpark.net/news/376244">原文</a></small></p>
+<p><strong>【AI 产业】Plaud 披露 AWS 存储区遭未授权访问，部分客户文件受影响</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 08:13:11 北京时间 · <a href="https://monk.party/news/?id=1047a7a43b5e">原文</a></small></p>
+<p><strong>【工程实践】Satoshi 矿工、PS3 与 17 年内存泄漏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 08:13:11 北京时间 · <a href="https://monk.party/news/?id=b68c4a588697">原文</a></small></p>
+<p><strong>【工程实践】CMU SEI：死代码的风险与 C/C++ 清理策略，以 Ariane 5 事故为例</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 08:13:11 北京时间 · <a href="https://monk.party/news/?id=bc8003124939">原文</a></small></p>
+<p><strong>【人工智能】研究 21,289 次代理澄清提问：59% 的开发者直接选第一个选项</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 08:13:11 北京时间 · <a href="https://monk.party/news/?id=87229fe78c3d">原文</a></small></p>
+<p><strong>【工程实践】WhatsApp 桌面版逆向：单次聊天的行为遥测有 198 个字段，但不含消息内容</strong><br />
+<small>Hacker News 每日播报 · 2027-01-01 07:58:14 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-31">原文</a></small></p>
+<p><strong>【大模型】Qwen-Audio-4 全系列全球开放 API，ASR 词错率 1.58% 居 Artificial Analysis 榜首</strong><br />
+<small>AI Timeline · 2027-01-01 07:13:45 北京时间 · <a href="https://aitimeline.news/daily/2027-01-01/">原文</a></small></p>
+<p><strong>【技术产品】一位 Mac 老用户为何转投 Fedora GNOME</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 07:13:00 北京时间 · <a href="https://monk.party/news/?id=5edd6562c4af">原文</a></small></p>
+<p><strong>【人工智能】Science：AI 审稿与论文审计让「诚实错误还是造假」更难分辨</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 07:13:00 北京时间 · <a href="https://monk.party/news/?id=6a1ecda269e9">原文</a></small></p>
+<p><strong>【工程实践】Cyclone 对比逐文件缓存：读密集配置下读吞吐约 10 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 06:13:35 北京时间 · <a href="https://monk.party/news/?id=d4428f9f75cb">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】Bryan Cantrill：AI 不会消灭职业，只是重构分工</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 09:12:11 北京时间 · <a href="https://monk.party/news/?id=9cb19dde0797">原文</a></small></p>
+<p><strong>【开发工具】Firecracker 首次适配 macOS，基于 Apple Hypervisor.framework 运行</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 09:12:11 北京时间 · <a href="https://monk.party/news/?id=3928909d088f">原文</a></small></p>
+<p><strong>【技术产品】iVerify 与 Report URI：黑客加紧串联两处漏洞，全球 3.5 亿部 iPhone 或受影响</strong><br />
+<small>极客公园-GeekPark · 2027-01-01 08:44:12 北京时间 · <a href="http://www.geekpark.net/news/376244">原文</a></small></p>
+<p><strong>【AI 产业】Plaud 披露 AWS 存储区遭未授权访问，部分客户文件受影响</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 08:13:11 北京时间 · <a href="https://monk.party/news/?id=1047a7a43b5e">原文</a></small></p>
+<p><strong>【工程实践】Satoshi 矿工、PS3 与 17 年内存泄漏</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 08:13:11 北京时间 · <a href="https://monk.party/news/?id=b68c4a588697">原文</a></small></p>
+<p><strong>【工程实践】CMU SEI：死代码的风险与 C/C++ 清理策略，以 Ariane 5 事故为例</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 08:13:11 北京时间 · <a href="https://monk.party/news/?id=bc8003124939">原文</a></small></p>
+<p><strong>【人工智能】研究 21,289 次代理澄清提问：59% 的开发者直接选第一个选项</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 08:13:11 北京时间 · <a href="https://monk.party/news/?id=87229fe78c3d">原文</a></small></p>
+<p><strong>【工程实践】WhatsApp 桌面版逆向：单次聊天的行为遥测有 198 个字段，但不含消息内容</strong><br />
+<small>Hacker News 每日播报 · 2027-01-01 07:58:14 北京时间 · <a href="https://hacker-podcast.agi.li/episode/2026-12-31">原文</a></small></p>
+<p><strong>【大模型】Qwen-Audio-4 全系列全球开放 API，ASR 词错率 1.58% 居 Artificial Analysis 榜首</strong><br />
+<small>AI Timeline · 2027-01-01 07:13:45 北京时间 · <a href="https://aitimeline.news/daily/2027-01-01/">原文</a></small></p>
+<p><strong>【技术产品】一位 Mac 老用户为何转投 Fedora GNOME</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 07:13:00 北京时间 · <a href="https://monk.party/news/?id=5edd6562c4af">原文</a></small></p>
+<p><strong>【人工智能】Science：AI 审稿与论文审计让「诚实错误还是造假」更难分辨</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 07:13:00 北京时间 · <a href="https://monk.party/news/?id=6a1ecda269e9">原文</a></small></p>
+<p><strong>【工程实践】Cyclone 对比逐文件缓存：读密集配置下读吞吐约 10 倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 06:13:35 北京时间 · <a href="https://monk.party/news/?id=d4428f9f75cb">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
