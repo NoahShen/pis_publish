@@ -18595,5 +18595,97 @@
 <small>在花🎗️科技圈 · 2027-01-01 19:44:27 北京时间 · <a href="https://t.me/zaihuapd/46147">原文</a></small></p>
 <p><strong>【技术产品】复古 BASIC：在浏览器里重返 1991 年，写几行代码</strong><br />
 <small>小众软件 · 2027-01-01 19:26:27 北京时间 · <a href="https://www.appinn.com/qbasically/">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【开发工具】18 KiB 纯 C99 写出流式语音活动检测，精度接近 Silero v5</title><link>https://arxiv.org/abs/2612.49265</link><guid isPermaLink="false">85c75cf6586837788dea3850ef3e1d197d800c069677f8ae4b4275a5b0871b47</guid><pubDate>Fri, 01 Jan 2027 21:13:01 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-02 05:13:01 北京时间 · <a href="https://arxiv.org/abs/2612.49265">原文</a></small></p>
+<p><strong>做了什么</strong>：code-vad 是一个 16 kHz 流式语音活动检测器，用 1,532 行独立 C99 写成，不含神经网络、不需要外部运行时，也不做逐帧堆分配；剥离后库体积 17.9 KiB（18,344 字节），约为 Silero v5 的 2.22 MiB ONNX 权重的 0.79%、其 35.4 MiB 部署体积（含 ONNX Runtime）的 0.05%，只相当于 WebRTC VAD（50.66 KiB）的约 35%。全部学习到的状态压缩成 857 个闭式高斯参数（772 个 INT8 矩阵项、51 个 FP32 尺度、85 个 FP32 标量与向量，合计 1.29 KiB），构成 8 维 Fisher 子空间上的 13 类正则化 QDA 打分器，配合白化音高运动、8 谐波相位声码器与最小统计噪声线索，装在两状态前向 HMM 里。按 10 ms 帧因果处理，单核实测实时率 0.00125（约 801 倍实时）。</p>
+<p><strong>精度</strong>：在冻结的开发集上（基线未调优，作者披露开发集上的选择暴露、一次性封存留出集尚未评测），漏检率固定 5% 时的误报率（FA@5%）为 0.0777，低于 TEN VAD 的 0.2508 与 WebRTC 模式 1/2 的 0.5624/0.4991；与 Silero v5 相当（0.0887，ROC-AUC 0.9764 对 0.9684）；FA@1% 为 0.2407 对 0.5127，唱歌场景误报 0.0812 对 0.2210，起止延迟 70/60 ms 对 90/100 ms。</p>
+<p><strong>边界</strong>：神经网络在杂乱场景仍然更强——真实场景 AUC 0.850 对 Silero v5 的 0.902，多人嘈杂语音 0.724 对 0.779；论文的封存留出集评测尚未完成，作者自己标注了开发集选择暴露这一限制。</p>
+<p><strong>为什么值得看</strong>：它把「VAD 必须靠黑箱网络」这个前提本身当作研究对象。特征每一步都有物理单位，统计头是一张可解析求解的高斯表，因此出错时可以按声学线索定位到底哪一路失效，而不是读几十万字节的权重。对做嵌入式、边缘设备或隐私敏感语音产品的人，这是一条先用可读代码打底、只在确有必要处引入模型的路线；代码在 github.com/cnbeining/code-vad，按 MIT 许可发布。</p>
+<p><small>依据订阅源摘录，另核对 arXiv 摘要与论文页（arXiv:2612.49265，2026-12-30 提交）。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-02 05:13:01 北京时间 · <a href="https://arxiv.org/abs/2612.49265">原文</a></small></p>
+<p><strong>做了什么</strong>：code-vad 是一个 16 kHz 流式语音活动检测器，用 1,532 行独立 C99 写成，不含神经网络、不需要外部运行时，也不做逐帧堆分配；剥离后库体积 17.9 KiB（18,344 字节），约为 Silero v5 的 2.22 MiB ONNX 权重的 0.79%、其 35.4 MiB 部署体积（含 ONNX Runtime）的 0.05%，只相当于 WebRTC VAD（50.66 KiB）的约 35%。全部学习到的状态压缩成 857 个闭式高斯参数（772 个 INT8 矩阵项、51 个 FP32 尺度、85 个 FP32 标量与向量，合计 1.29 KiB），构成 8 维 Fisher 子空间上的 13 类正则化 QDA 打分器，配合白化音高运动、8 谐波相位声码器与最小统计噪声线索，装在两状态前向 HMM 里。按 10 ms 帧因果处理，单核实测实时率 0.00125（约 801 倍实时）。</p>
+<p><strong>精度</strong>：在冻结的开发集上（基线未调优，作者披露开发集上的选择暴露、一次性封存留出集尚未评测），漏检率固定 5% 时的误报率（FA@5%）为 0.0777，低于 TEN VAD 的 0.2508 与 WebRTC 模式 1/2 的 0.5624/0.4991；与 Silero v5 相当（0.0887，ROC-AUC 0.9764 对 0.9684）；FA@1% 为 0.2407 对 0.5127，唱歌场景误报 0.0812 对 0.2210，起止延迟 70/60 ms 对 90/100 ms。</p>
+<p><strong>边界</strong>：神经网络在杂乱场景仍然更强——真实场景 AUC 0.850 对 Silero v5 的 0.902，多人嘈杂语音 0.724 对 0.779；论文的封存留出集评测尚未完成，作者自己标注了开发集选择暴露这一限制。</p>
+<p><strong>为什么值得看</strong>：它把「VAD 必须靠黑箱网络」这个前提本身当作研究对象。特征每一步都有物理单位，统计头是一张可解析求解的高斯表，因此出错时可以按声学线索定位到底哪一路失效，而不是读几十万字节的权重。对做嵌入式、边缘设备或隐私敏感语音产品的人，这是一条先用可读代码打底、只在确有必要处引入模型的路线；代码在 github.com/cnbeining/code-vad，按 MIT 许可发布。</p>
+<p><small>依据订阅源摘录，另核对 arXiv 摘要与论文页（arXiv:2612.49265，2026-12-30 提交）。</small></p>]]></content:encoded></item>
+    <item><title>【AI 产业】Plaud 称黑客可能已获取用户的私人录音、转写与 AI 摘要</title><link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link><guid isPermaLink="false">181a308f1fa73700503900fc4d3c3862db7111de5617f5707a11581a80446657</guid><pubDate>Fri, 01 Jan 2027 21:08:31 GMT</pubDate><description><![CDATA[<p><small>The Verge · 2027-01-02 05:08:31 北京时间 · <a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder">原文</a></small></p>
+<p><strong>前情提要</strong>：Plaud 此前已披露其 AWS 云存储出现未授权访问、部分客户工作区文件受影响。</p>
+<p><strong>本次进展</strong>：公司在 1 月 1 日的说明中确认，12 月 15 日检测到的「网络安全事件」里，一个未授权访问者取走了「部分客户的某些录音、转写文本和 AI 摘要」。Plaud 没有说明受影响客户的数量，发言人 Stella Hall 对《The Verge》的追问拒绝置评。</p>
+<p><strong>公司给出的处置</strong>：关闭未授权访问、通知执法部门、聘请独立网络安全专家；Plaud 称专家已确认其对 AWS 云存储的未授权访问已被修复，设备仍然安全、全球运营未中断。受影响客户会收到单独通知，并被告知哪些具体文件可能被动过；这些信息「预计在不久的将来」通过 Plaud 应用交付，同时赠送 90 天服务。</p>
+<p><strong>没有答案的部分</strong>：受影响客户与文件的数量、黑客在被告警前已访问多久、这些文件可能被如何使用——公司都没有回答。《The Verge》指出，即使不是 Plaud 用户、只是被别人用这类设备录到的人，也无法选择退出。</p>
+<p>Plaud 是美国独立 AI 录音设备的主要品牌之一，销售 AI 别针、信用卡形状录音器和录音耳机，自称全球用户超过 300 万，总销售额可能已跨过 5 亿美元。对用这类设备记录会议、访谈或家庭对话的人，眼下可做的是确认自己是否收到通知、在应用里核对文件清单，并考虑关闭云端转写与摘要。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文（2027-01-01 发布）。</small></p>]]></description><content:encoded><![CDATA[<p><small>The Verge · 2027-01-02 05:08:31 北京时间 · <a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder">原文</a></small></p>
+<p><strong>前情提要</strong>：Plaud 此前已披露其 AWS 云存储出现未授权访问、部分客户工作区文件受影响。</p>
+<p><strong>本次进展</strong>：公司在 1 月 1 日的说明中确认，12 月 15 日检测到的「网络安全事件」里，一个未授权访问者取走了「部分客户的某些录音、转写文本和 AI 摘要」。Plaud 没有说明受影响客户的数量，发言人 Stella Hall 对《The Verge》的追问拒绝置评。</p>
+<p><strong>公司给出的处置</strong>：关闭未授权访问、通知执法部门、聘请独立网络安全专家；Plaud 称专家已确认其对 AWS 云存储的未授权访问已被修复，设备仍然安全、全球运营未中断。受影响客户会收到单独通知，并被告知哪些具体文件可能被动过；这些信息「预计在不久的将来」通过 Plaud 应用交付，同时赠送 90 天服务。</p>
+<p><strong>没有答案的部分</strong>：受影响客户与文件的数量、黑客在被告警前已访问多久、这些文件可能被如何使用——公司都没有回答。《The Verge》指出，即使不是 Plaud 用户、只是被别人用这类设备录到的人，也无法选择退出。</p>
+<p>Plaud 是美国独立 AI 录音设备的主要品牌之一，销售 AI 别针、信用卡形状录音器和录音耳机，自称全球用户超过 300 万，总销售额可能已跨过 5 亿美元。对用这类设备记录会议、访谈或家庭对话的人，眼下可做的是确认自己是否收到通知、在应用里核对文件清单，并考虑关闭云端转写与摘要。</p>
+<p><small>依据订阅源正文，另核对 The Verge 全文（2027-01-01 发布）。</small></p>]]></content:encoded></item>
+    <item><title>【工程实践】Travis CI 通知客户：在线 CI/CD 平台 2027 年 6 月 30 日后停止服务</title><link>https://news.ycombinator.com/item?id=51150413</link><guid isPermaLink="false">3cc6009aa1c5458799c3d1934b13a9ad0adacd8b80af688b9f8bdf7b3571e517</guid><pubDate>Fri, 01 Jan 2027 19:12:59 GMT</pubDate><description><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-02 03:12:59 北京时间 · <a href="https://news.ycombinator.com/item?id=51150413">原文</a></small></p>
+<p>Travis CI 已向客户发出通知：由于竞争环境发生显著变化，公司决定停止其在线 CI/CD 平台，该平台在 2027 年 6 月 30 日之后不再可用；在此之前服务照常运行。通知原文写道，团队珍视为开发者社区交付 CI/CD 方案的经历，但「竞争格局已发生重大变化」，因此作出这一艰难决定。</p>
+<p><strong>意味着什么</strong>：Travis CI 是托管持续集成的早期代表之一，不少开源项目最早就是在它上面跑构建。它退出后，仍在使用 .travis.yml 的项目需要在半年内迁走，常见去向是 GitHub Actions，或改用自托管 runner——把构建机放在自己的硬件上，按自己的配额与合规要求运行。迁移成本主要在构建脚本的语法差异、密钥与缓存配置，以及原本依赖 Travis 环境变量的步骤。</p>
+<p><strong>接下来看什么</strong>：2027 年 6 月 30 日这个截止日期前的迁移公告，以及针对开源项目是否还有新的免费额度政策公布。正在选型 CI 的团队，也可以把「这个平台还能活多久」纳入评估。</p>
+<p><small>依据订阅源摘录，另核对 Hacker News 原帖引用的客户通知原文。</small></p>]]></description><content:encoded><![CDATA[<p><small>Monk News · AI、科技与自我成长精选 · 2027-01-02 03:12:59 北京时间 · <a href="https://news.ycombinator.com/item?id=51150413">原文</a></small></p>
+<p>Travis CI 已向客户发出通知：由于竞争环境发生显著变化，公司决定停止其在线 CI/CD 平台，该平台在 2027 年 6 月 30 日之后不再可用；在此之前服务照常运行。通知原文写道，团队珍视为开发者社区交付 CI/CD 方案的经历，但「竞争格局已发生重大变化」，因此作出这一艰难决定。</p>
+<p><strong>意味着什么</strong>：Travis CI 是托管持续集成的早期代表之一，不少开源项目最早就是在它上面跑构建。它退出后，仍在使用 .travis.yml 的项目需要在半年内迁走，常见去向是 GitHub Actions，或改用自托管 runner——把构建机放在自己的硬件上，按自己的配额与合规要求运行。迁移成本主要在构建脚本的语法差异、密钥与缓存配置，以及原本依赖 Travis 环境变量的步骤。</p>
+<p><strong>接下来看什么</strong>：2027 年 6 月 30 日这个截止日期前的迁移公告，以及针对开源项目是否还有新的免费额度政策公布。正在选型 CI 的团队，也可以把「这个平台还能活多久」纳入评估。</p>
+<p><small>依据订阅源摘录，另核对 Hacker News 原帖引用的客户通知原文。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（15 条）</title><guid isPermaLink="false">unselected-2fe05294765212378c68cbd40913f50b8a32410d9f1af61a18f09ab191390e39</guid><pubDate>Fri, 01 Jan 2027 21:13:01 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】Agent 不靠幻觉：上下文学习如何运作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 05:13:01 北京时间 · <a href="https://monk.party/news/?id=4a1db507098e">原文</a></small></p>
+<p><strong>【人工智能】ABForge：让模型学会设计消融实验</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 05:13:01 北京时间 · <a href="https://monk.party/news/?id=b36c773d4143">原文</a></small></p>
+<p><strong>【软件工程】严肃软件开发为何迷失，AI 时代如何继续</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 05:13:01 北京时间 · <a href="https://monk.party/news/?id=e54ff330ff26">原文</a></small></p>
+<p><strong>【工程实践】Cloudflare 因一个客户被举报钓鱼，把整家结账平台置于 clientHold</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 04:12:38 北京时间 · <a href="https://monk.party/news/?id=82a327b1eb42">原文</a></small></p>
+<p><strong>【思想与认知】AI 时代做独立顾问：用简单性重构工程价值</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 03:12:59 北京时间 · <a href="https://monk.party/news/?id=bc7e0618687f">原文</a></small></p>
+<p><strong>【AI 应用】Threads 让用户指定话题多看或少看 1 到 7 天，Instagram 等也在推类似工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 02:12:09 北京时间 · <a href="https://monk.party/news/?id=ade22c93c6bf">原文</a></small></p>
+<p><strong>【大模型】有开发者称新版 Claude 更愿意在生成的代码里加用户追踪</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 02:12:09 北京时间 · <a href="https://monk.party/news/?id=776a445a0991">原文</a></small></p>
+<p><strong>【开源软件】Big Wide 用 RSS 扩展做去中心化社交，目前只有 Downread 一个阅读器支持</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 02:12:09 北京时间 · <a href="https://monk.party/news/?id=107e339fd88f">原文</a></small></p>
+<p><strong>【技术产品】Google 上调 Pixel 11 全系价格，1TB 版最高涨 350 美元</strong><br />
+<small>The Verge · 2027-01-02 02:03:32 北京时间 · <a href="https://www.theverge.com/tech/1063999/google-pixel-11-price-hike">原文</a></small></p>
+<p><strong>【产业与科技发展】应用商店数据显示新增应用提速、下载与使用量几乎没变</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 01:13:43 北京时间 · <a href="https://monk.party/news/?id=8430610fe0ae">原文</a></small></p>
+<p><strong>【开源软件】DINO.mp4 把视觉模型编译进 H.264 码流，用原版 FFmpeg 解码即可推理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 01:13:43 北京时间 · <a href="https://monk.party/news/?id=685864ff4a58">原文</a></small></p>
+<p><strong>【开源软件】Oasis Mini 的开源替代固件：THRL 格式让灯光跟着沙画走</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 00:14:16 北京时间 · <a href="https://monk.party/news/?id=8c0e3b703d0a">原文</a></small></p>
+<p><strong>【工程实践】Blood 系统语言移植到 Z80：一晚改约 65 个文件，Mandelbrot 只占 2,605 字节</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 23:14:04 北京时间 · <a href="https://monk.party/news/?id=be91b6eca7c4">原文</a></small></p>
+<p><strong>【开发工具】localhost 任意层级子域名都解析到 127.0.0.1，浏览器还视为安全上下文</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 23:14:04 北京时间 · <a href="https://monk.party/news/?id=095f8c565d73">原文</a></small></p>
+<p><strong>【人工智能】ReClassic 用 LLM 搜索经典算子做医学图像分割，推理阶段不需要神经网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 23:14:04 北京时间 · <a href="https://monk.party/news/?id=6323401a8dbe">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】Agent 不靠幻觉：上下文学习如何运作</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 05:13:01 北京时间 · <a href="https://monk.party/news/?id=4a1db507098e">原文</a></small></p>
+<p><strong>【人工智能】ABForge：让模型学会设计消融实验</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 05:13:01 北京时间 · <a href="https://monk.party/news/?id=b36c773d4143">原文</a></small></p>
+<p><strong>【软件工程】严肃软件开发为何迷失，AI 时代如何继续</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 05:13:01 北京时间 · <a href="https://monk.party/news/?id=e54ff330ff26">原文</a></small></p>
+<p><strong>【工程实践】Cloudflare 因一个客户被举报钓鱼，把整家结账平台置于 clientHold</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 04:12:38 北京时间 · <a href="https://monk.party/news/?id=82a327b1eb42">原文</a></small></p>
+<p><strong>【思想与认知】AI 时代做独立顾问：用简单性重构工程价值</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 03:12:59 北京时间 · <a href="https://monk.party/news/?id=bc7e0618687f">原文</a></small></p>
+<p><strong>【AI 应用】Threads 让用户指定话题多看或少看 1 到 7 天，Instagram 等也在推类似工具</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 02:12:09 北京时间 · <a href="https://monk.party/news/?id=ade22c93c6bf">原文</a></small></p>
+<p><strong>【大模型】有开发者称新版 Claude 更愿意在生成的代码里加用户追踪</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 02:12:09 北京时间 · <a href="https://monk.party/news/?id=776a445a0991">原文</a></small></p>
+<p><strong>【开源软件】Big Wide 用 RSS 扩展做去中心化社交，目前只有 Downread 一个阅读器支持</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 02:12:09 北京时间 · <a href="https://monk.party/news/?id=107e339fd88f">原文</a></small></p>
+<p><strong>【技术产品】Google 上调 Pixel 11 全系价格，1TB 版最高涨 350 美元</strong><br />
+<small>The Verge · 2027-01-02 02:03:32 北京时间 · <a href="https://www.theverge.com/tech/1063999/google-pixel-11-price-hike">原文</a></small></p>
+<p><strong>【产业与科技发展】应用商店数据显示新增应用提速、下载与使用量几乎没变</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 01:13:43 北京时间 · <a href="https://monk.party/news/?id=8430610fe0ae">原文</a></small></p>
+<p><strong>【开源软件】DINO.mp4 把视觉模型编译进 H.264 码流，用原版 FFmpeg 解码即可推理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 01:13:43 北京时间 · <a href="https://monk.party/news/?id=685864ff4a58">原文</a></small></p>
+<p><strong>【开源软件】Oasis Mini 的开源替代固件：THRL 格式让灯光跟着沙画走</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-02 00:14:16 北京时间 · <a href="https://monk.party/news/?id=8c0e3b703d0a">原文</a></small></p>
+<p><strong>【工程实践】Blood 系统语言移植到 Z80：一晚改约 65 个文件，Mandelbrot 只占 2,605 字节</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 23:14:04 北京时间 · <a href="https://monk.party/news/?id=be91b6eca7c4">原文</a></small></p>
+<p><strong>【开发工具】localhost 任意层级子域名都解析到 127.0.0.1，浏览器还视为安全上下文</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 23:14:04 北京时间 · <a href="https://monk.party/news/?id=095f8c565d73">原文</a></small></p>
+<p><strong>【人工智能】ReClassic 用 LLM 搜索经典算子做医学图像分割，推理阶段不需要神经网络</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 23:14:04 北京时间 · <a href="https://monk.party/news/?id=6323401a8dbe">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
