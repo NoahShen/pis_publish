@@ -18424,5 +18424,100 @@
 <small>Monk News · AI、科技与自我成长精选 · 2027-01-01 11:13:43 北京时间 · <a href="https://monk.party/news/?id=7096ae37dff8">原文</a></small></p>
 <p><strong>【工程实践】vLLM-Router 改为按整段多轮程序调度：95% 前缀缓存命中下平均排队从 19.6 秒降到约 14.1 秒</strong><br />
 <small>Monk News · AI、科技与自我成长精选 · 2027-01-01 10:13:57 北京时间 · <a href="https://monk.party/news/?id=148a50ec16e5">原文</a></small></p>]]></content:encoded></item>
+    <item><title>【Louiscard' blog】2026 CW#53 ｜ 周三放假、Agent 的默契、Slack 里教同事、订阅账单、DeskQA</title><link>https://www.louiscard.com/2071.html</link><guid isPermaLink="false">8dc1e1bfe3ca3128553abcfd9b52a219485dbfe011ef82ba98a5962c9e48da3d</guid><pubDate>Fri, 01 Jan 2027 09:18:26 GMT</pubDate><description><![CDATA[<p><small>Louiscard' blog · 2027-01-01 17:18:26 北京时间 · <a href="https://www.louiscard.com/2071.html">原文</a></small></p>
+<p><strong>观点：省下来的时间归谁</strong>。谜底科技的产品经理直接在工程里做 Demo、设计师自己调效果、增长负责人自己造工具，用户反馈处理得更快，但老板问「工作量减少了吗」，答案是「没有」；11 月起团队改为每周三放假、一周工作四天。作者给的判断是：做 AI 提效，立项时最该问的是「省下来的时间，你准备怎么分」。</p>
+<p><strong>Agent 的默契</strong>。马克斯·普朗克心理语言学研究所的猜图实验里，人类搭档猜对前平均追问的次数从 4 次降到 1 次，而两个 AI Agent 搭档始终平均追问 1 次、每次描述长度约为人类的 8 倍，越到后面越容易猜错——Agent 之间收敛得更快，但共识未必更可靠。</p>
+<p><strong>案例：让 Codex 去 Slack 教同事的 Agent</strong>。Grant Harvey 先和 Codex 一起写完周报视频配文、用 KateBench 校对、再去 Typefully 排期，然后把 Slack 讨论串整段交给公司的 Every Agent，让它定时检查对方回复，直到对方确认学会；作者认为这种交接的巧处在于「刚陪你改完稿子的 Agent 手里就有一份现成的教材」。</p>
+<p><strong>订阅账单</strong>。电脑玩物的 Esor 让 ChatGPT 查 Gmail 与 Evernote，把云服务月费年费整理成表，并额外要了一张「查核记录」以便回查 AI 看过哪些邮件；作者提醒同一笔钱可能因续费提醒和扣款通知被算两次，建议加一列「为什么计入」。</p>
+<p><strong>产品：DeskQA</strong> 让编程 Agent 自己点一遍 Mac App——演示中 Agent 打开 VS Code 搜索「coffee」，再逐个打开源代码管理、扩展与通知面板，检查每个面板是否真的打开，操作步骤可保存后反复重跑。作者的建议是先挑一条每次发版都要手点的路径。</p>
+<p><small>依据订阅源正文。</small></p>]]></description><content:encoded><![CDATA[<p><small>Louiscard' blog · 2027-01-01 17:18:26 北京时间 · <a href="https://www.louiscard.com/2071.html">原文</a></small></p>
+<p><strong>观点：省下来的时间归谁</strong>。谜底科技的产品经理直接在工程里做 Demo、设计师自己调效果、增长负责人自己造工具，用户反馈处理得更快，但老板问「工作量减少了吗」，答案是「没有」；11 月起团队改为每周三放假、一周工作四天。作者给的判断是：做 AI 提效，立项时最该问的是「省下来的时间，你准备怎么分」。</p>
+<p><strong>Agent 的默契</strong>。马克斯·普朗克心理语言学研究所的猜图实验里，人类搭档猜对前平均追问的次数从 4 次降到 1 次，而两个 AI Agent 搭档始终平均追问 1 次、每次描述长度约为人类的 8 倍，越到后面越容易猜错——Agent 之间收敛得更快，但共识未必更可靠。</p>
+<p><strong>案例：让 Codex 去 Slack 教同事的 Agent</strong>。Grant Harvey 先和 Codex 一起写完周报视频配文、用 KateBench 校对、再去 Typefully 排期，然后把 Slack 讨论串整段交给公司的 Every Agent，让它定时检查对方回复，直到对方确认学会；作者认为这种交接的巧处在于「刚陪你改完稿子的 Agent 手里就有一份现成的教材」。</p>
+<p><strong>订阅账单</strong>。电脑玩物的 Esor 让 ChatGPT 查 Gmail 与 Evernote，把云服务月费年费整理成表，并额外要了一张「查核记录」以便回查 AI 看过哪些邮件；作者提醒同一笔钱可能因续费提醒和扣款通知被算两次，建议加一列「为什么计入」。</p>
+<p><strong>产品：DeskQA</strong> 让编程 Agent 自己点一遍 Mac App——演示中 Agent 打开 VS Code 搜索「coffee」，再逐个打开源代码管理、扩展与通知面板，检查每个面板是否真的打开，操作步骤可保存后反复重跑。作者的建议是先挑一条每次发版都要手点的路径。</p>
+<p><small>依据订阅源正文。</small></p>]]></content:encoded></item>
+    <item><title>【極客死亡計劃】写在 2027 年的开头：You did well enough</title><link>https://www.geedea.pro/article/2026-wrapped/</link><guid isPermaLink="false">346d1551f1d72ebc084dac8e9ce629b4a6e555c5673dbb034d8f19eee46bbddf</guid><pubDate>Fri, 01 Jan 2027 07:07:28 GMT</pubDate><description><![CDATA[<p><small>極客死亡計劃 · 2027-01-01 15:07:28 北京时间 · <a href="https://www.geedea.pro/article/2026-wrapped/">原文</a></small></p>
+<p>这篇年终总结以「我大概赶不上前两年的自己了」开头：前年的总结写了七千九百字、去年一万一千九百字，今年改用编辑器插件 Wakapi 记录写代码的语言与时长（运行在德国的个人服务），并几乎停用了 GitHub。文中说他实际写代码近十年，去年年中以后才开始学 Go，并已靠 Go 找到两份工作；个人兴趣从 Web 扩展到游戏开发，今年开始接触 Lisp。</p>
+<p><strong>迁移与自建</strong>：邮件放在瑞士的 Migadu，Git 仓库本地与硬盘各一份、远程自建，严肃项目放到 Codeberg（已缴纳会费成为 Codeberg e.V. 成员），并新开 sr.ht 账号准备明年活跃；年初在自建的 Akkoma 上做独立联邦，年底在一台 OpenBSD 服务器上用 snac2 搭了新实例，账号 develtrac 用来发纯技术内容。</p>
+<p><strong>学习与社区</strong>：今年学会 Lisp，试过 Common Lisp、Scheme、Fennel 与 Janet，目前用得最多的是 Clojure；正式加入 IndieWeb，用 Clojure 写了自己的 Webmention 实现，还加入 Clojure 社区的 Clojurians Slack 和 Game of Trees 邮件列表，并建立了 iiwd 这个安静的 indie web 社群。</p>
+<p><strong>对行业的态度</strong>：他越来越相信好的软件很少来自科技公司与商业世界，好软件往往出自小团队和个人；对大厂动态（Microsoft、GitHub 宕机）已经「毫无影响」。但他明确说自己仍会愤怒：11 月 Codeberg 域名被 NameSilo 暂停解析，12 月又有人用 LLM 扫描漏洞并在圣诞前后攻击 Codeberg 服务。他给自己的目标是「百分之八十的时间保持冷静，闭上嘴巴去思考」。</p>
+<p><strong>夏天与自我</strong>：他承认想不起 2026 年的夏天在干什么，回忆 2025 年夏天对一位抑郁症患者的单方面迷恋、2024 年夏天一段每天聊到凌晨的相近之人，今年则是晚春意识到存在危机严重、看工作机会却没有投出一份简历。</p>
+<p><small>依据订阅源摘录。</small></p>]]></description><content:encoded><![CDATA[<p><small>極客死亡計劃 · 2027-01-01 15:07:28 北京时间 · <a href="https://www.geedea.pro/article/2026-wrapped/">原文</a></small></p>
+<p>这篇年终总结以「我大概赶不上前两年的自己了」开头：前年的总结写了七千九百字、去年一万一千九百字，今年改用编辑器插件 Wakapi 记录写代码的语言与时长（运行在德国的个人服务），并几乎停用了 GitHub。文中说他实际写代码近十年，去年年中以后才开始学 Go，并已靠 Go 找到两份工作；个人兴趣从 Web 扩展到游戏开发，今年开始接触 Lisp。</p>
+<p><strong>迁移与自建</strong>：邮件放在瑞士的 Migadu，Git 仓库本地与硬盘各一份、远程自建，严肃项目放到 Codeberg（已缴纳会费成为 Codeberg e.V. 成员），并新开 sr.ht 账号准备明年活跃；年初在自建的 Akkoma 上做独立联邦，年底在一台 OpenBSD 服务器上用 snac2 搭了新实例，账号 develtrac 用来发纯技术内容。</p>
+<p><strong>学习与社区</strong>：今年学会 Lisp，试过 Common Lisp、Scheme、Fennel 与 Janet，目前用得最多的是 Clojure；正式加入 IndieWeb，用 Clojure 写了自己的 Webmention 实现，还加入 Clojure 社区的 Clojurians Slack 和 Game of Trees 邮件列表，并建立了 iiwd 这个安静的 indie web 社群。</p>
+<p><strong>对行业的态度</strong>：他越来越相信好的软件很少来自科技公司与商业世界，好软件往往出自小团队和个人；对大厂动态（Microsoft、GitHub 宕机）已经「毫无影响」。但他明确说自己仍会愤怒：11 月 Codeberg 域名被 NameSilo 暂停解析，12 月又有人用 LLM 扫描漏洞并在圣诞前后攻击 Codeberg 服务。他给自己的目标是「百分之八十的时间保持冷静，闭上嘴巴去思考」。</p>
+<p><strong>夏天与自我</strong>：他承认想不起 2026 年的夏天在干什么，回忆 2025 年夏天对一位抑郁症患者的单方面迷恋、2024 年夏天一段每天聊到凌晨的相近之人，今年则是晚春意识到存在危机严重、看工作机会却没有投出一份简历。</p>
+<p><small>依据订阅源摘录。</small></p>]]></content:encoded></item>
+    <item><title>【西秦公子部落格】Claude Tag 产品分析</title><link>https://www.ixiqin.com/2026/09/10/claude-tag-product-analysis/</link><guid isPermaLink="false">b52d1354df14606b465c1473572c34f604e5b1b6ee655d4e1d69a68fccb60cc1</guid><pubDate>Thu, 10 Sep 2026 14:04:08 GMT</pubDate><description><![CDATA[<p><small>西秦公子部落格 · 2026-09-10 22:04:08 北京时间 · <a href="https://www.ixiqin.com/2026/09/10/claude-tag-product-analysis/">原文</a></small></p>
+<p>作者以做过 to B 产品经理的视角拆解 Claude Tag，认为市面仿品「仿其型而未有仿其神」，核心差别在三条：<strong>访问按地方配、不按人配</strong>——配置单位是 scope（组织、Workspace、Channel），Access Bundle 挂在 scope 上向下继承，一个 Channel 拿到的是自身、Workspace 与组织三层 Bundle 的并集；<strong>记忆跟地方走、不跟人走</strong>——Memory 只有两层，Public Channel 产生的记忆在整个 Workspace 共享，Private Channel 只读共享层、写自己那一份；<strong>用组合配置 Agent</strong>，通过叠加 Access Bundle 在不同位置给出不同能力。</p>
+<p><strong>产品原语</strong>：Space（Organization/Workspace/Channel，Session 由人触发、Routines 由时间触发）、Capability（Repositories、Domains、Plugin、Credentials，外加打包成 Access Bundle）、Control（Custom Instruction、Memory、Auto mode allow rules、频道名黑白名单等）。作者注意到 Channel 级单独配置与 Access Bundle 并存，猜测是先有前者、共享多了才抽出 Bundle。</p>
+<p><strong>Memory 的实现</strong>：在沙箱里可看到 <code>/tmp/claude/memory</code> 下分 <code>team/channel</code> 与 <code>silo</code> 两组目录，<code>MEMORY.md</code> 作索引进 System Prompt，系统按 Description 的相关性判断是否加载细节、取前 4K 放进 context；多个 Session（每个 thread）各自加载，因此一个 thread 写入的记忆要等下一次调用才会被另一个读到。</p>
+<p><strong>成本与限制</strong>：作者开通花了 70 美元（50 美元买 Claude Teams 权限，20 美元日常消耗），并提醒 Claude Tag 按真实 token 消耗计费、对一般小公司可能偏贵，可考虑用较便宜的 Sonnet 作主模型；使用时必须在 Channel 中进行，私聊不行，但 Private Channel 可用。</p>
+<p><strong>企业级能力</strong>：审计分 Scheduled Work、Memory、Network Event 三类，后者能按时间范围查 Agent 的网络调用；支持 Self Hosted Environments 让 Cloud Session 跑在企业自己的 Runner 上，配合 Domains 与 Federated cloud access 管控内网访问；统计看板能看到哪个 Channel 最烧钱；Access Bundle 的 Credentials 可接入自定义 MCP 与 API Server。</p>
+<p><small>依据订阅源正文；原文发布于 2026-09-10，订阅源本次才露出该文。</small></p>]]></description><content:encoded><![CDATA[<p><small>西秦公子部落格 · 2026-09-10 22:04:08 北京时间 · <a href="https://www.ixiqin.com/2026/09/10/claude-tag-product-analysis/">原文</a></small></p>
+<p>作者以做过 to B 产品经理的视角拆解 Claude Tag，认为市面仿品「仿其型而未有仿其神」，核心差别在三条：<strong>访问按地方配、不按人配</strong>——配置单位是 scope（组织、Workspace、Channel），Access Bundle 挂在 scope 上向下继承，一个 Channel 拿到的是自身、Workspace 与组织三层 Bundle 的并集；<strong>记忆跟地方走、不跟人走</strong>——Memory 只有两层，Public Channel 产生的记忆在整个 Workspace 共享，Private Channel 只读共享层、写自己那一份；<strong>用组合配置 Agent</strong>，通过叠加 Access Bundle 在不同位置给出不同能力。</p>
+<p><strong>产品原语</strong>：Space（Organization/Workspace/Channel，Session 由人触发、Routines 由时间触发）、Capability（Repositories、Domains、Plugin、Credentials，外加打包成 Access Bundle）、Control（Custom Instruction、Memory、Auto mode allow rules、频道名黑白名单等）。作者注意到 Channel 级单独配置与 Access Bundle 并存，猜测是先有前者、共享多了才抽出 Bundle。</p>
+<p><strong>Memory 的实现</strong>：在沙箱里可看到 <code>/tmp/claude/memory</code> 下分 <code>team/channel</code> 与 <code>silo</code> 两组目录，<code>MEMORY.md</code> 作索引进 System Prompt，系统按 Description 的相关性判断是否加载细节、取前 4K 放进 context；多个 Session（每个 thread）各自加载，因此一个 thread 写入的记忆要等下一次调用才会被另一个读到。</p>
+<p><strong>成本与限制</strong>：作者开通花了 70 美元（50 美元买 Claude Teams 权限，20 美元日常消耗），并提醒 Claude Tag 按真实 token 消耗计费、对一般小公司可能偏贵，可考虑用较便宜的 Sonnet 作主模型；使用时必须在 Channel 中进行，私聊不行，但 Private Channel 可用。</p>
+<p><strong>企业级能力</strong>：审计分 Scheduled Work、Memory、Network Event 三类，后者能按时间范围查 Agent 的网络调用；支持 Self Hosted Environments 让 Cloud Session 跑在企业自己的 Runner 上，配合 Domains 与 Federated cloud access 管控内网访问；统计看板能看到哪个 Channel 最烧钱；Access Bundle 的 Credentials 可接入自定义 MCP 与 API Server。</p>
+<p><small>依据订阅源正文；原文发布于 2026-09-10，订阅源本次才露出该文。</small></p>]]></content:encoded></item>
+    <item><title>【西秦公子部落格】如何选择 DeepSeekHarnes / Claude Code/Codex/ Pi</title><link>https://www.ixiqin.com/2026/08/26/how-to-choose-depseekharnes-claude-code-codex-pi/</link><guid isPermaLink="false">f6e4efb622d9a46a04ff6d2147f7b9ef7c9f56aa45ccc0f225f97004524fc78f</guid><pubDate>Wed, 26 Aug 2026 07:40:26 GMT</pubDate><description><![CDATA[<p><small>西秦公子部落格 · 2026-08-26 15:40:26 北京时间 · <a href="https://www.ixiqin.com/2026/08/26/how-to-choose-depseekharnes-claude-code-codex-pi/">原文</a></small></p>
+<p>文章先把 Agent 工具分成三类，建议先按目的选类别再比工具：<strong>Coding Agent 产品</strong>（开箱即用，作者列举 Codex、Claude Code、Pi、OpenCode、Grok）、<strong>Agent SDK</strong>（保留现有 Coding Agent 的能力，接自定义交互界面）、<strong>Agent Framework</strong>（自行定义 memory、工具与 Agent loop）。</p>
+<p>选 Coding Agent 时看四件事：预算、模型偏好、自定义需求，以及是否想尝试递归自进化。作者对 DeepSeek Harness 的判断是「要解决的问题很宏大，这意味着不会很快」，且它目前仍按软件工程产品的思路开发，短期不会当主力 Coding Agent；但递归自我改进（RSI）方向有意思，会作为观测对象持续关注与尝试。</p>
+<p><small>依据订阅源正文；原文发布于 2026-08-26，订阅源本次才露出该文。</small></p>]]></description><content:encoded><![CDATA[<p><small>西秦公子部落格 · 2026-08-26 15:40:26 北京时间 · <a href="https://www.ixiqin.com/2026/08/26/how-to-choose-depseekharnes-claude-code-codex-pi/">原文</a></small></p>
+<p>文章先把 Agent 工具分成三类，建议先按目的选类别再比工具：<strong>Coding Agent 产品</strong>（开箱即用，作者列举 Codex、Claude Code、Pi、OpenCode、Grok）、<strong>Agent SDK</strong>（保留现有 Coding Agent 的能力，接自定义交互界面）、<strong>Agent Framework</strong>（自行定义 memory、工具与 Agent loop）。</p>
+<p>选 Coding Agent 时看四件事：预算、模型偏好、自定义需求，以及是否想尝试递归自进化。作者对 DeepSeek Harness 的判断是「要解决的问题很宏大，这意味着不会很快」，且它目前仍按软件工程产品的思路开发，短期不会当主力 Coding Agent；但递归自我改进（RSI）方向有意思，会作为观测对象持续关注与尝试。</p>
+<p><small>依据订阅源正文；原文发布于 2026-08-26，订阅源本次才露出该文。</small></p>]]></content:encoded></item>
+    <item><title>【西秦公子部落格】什么时候卖出？</title><link>https://www.ixiqin.com/2026/08/25/when-will-it-be-sold/</link><guid isPermaLink="false">3e01d2d8466fa99189c974d45a1a2ff98d3354b33b17c9aaaa30ea47bec5fefb</guid><pubDate>Tue, 25 Aug 2026 01:49:17 GMT</pubDate><description><![CDATA[<p><small>西秦公子部落格 · 2026-08-25 09:49:17 北京时间 · <a href="https://www.ixiqin.com/2026/08/25/when-will-it-be-sold/">原文</a></small></p>
+<p>作者回顾了自己从买基金、到买股票、再回到基金，目前持仓以大额头基金为主的几个循环，核心问题是「买入不难，卖出怎么判断」。他把投资的本质定义为<strong>参与社会整体产出的分配</strong>：只持有现金无法参与分配，因此卖出的判据是「不再需要参与分配」或「花掉这笔钱对自己更重要」，一句话是「用不到，就不卖」。</p>
+<p>他把卖出分成两种：<strong>换仓</strong>，标准是换到比原标的更能参与社会产出分配的资产；<strong>变现</strong>，标准回到实际资金需求。文中提到曾问过 C 哥卖期权的事，对方建议「不要卖，等用到的时候再卖」，作者说近期才想明白背后的逻辑。</p>
+<p><small>依据订阅源正文；原文发布于 2026-08-25，订阅源本次才露出该文。</small></p>]]></description><content:encoded><![CDATA[<p><small>西秦公子部落格 · 2026-08-25 09:49:17 北京时间 · <a href="https://www.ixiqin.com/2026/08/25/when-will-it-be-sold/">原文</a></small></p>
+<p>作者回顾了自己从买基金、到买股票、再回到基金，目前持仓以大额头基金为主的几个循环，核心问题是「买入不难，卖出怎么判断」。他把投资的本质定义为<strong>参与社会整体产出的分配</strong>：只持有现金无法参与分配，因此卖出的判据是「不再需要参与分配」或「花掉这笔钱对自己更重要」，一句话是「用不到，就不卖」。</p>
+<p>他把卖出分成两种：<strong>换仓</strong>，标准是换到比原标的更能参与社会产出分配的资产；<strong>变现</strong>，标准回到实际资金需求。文中提到曾问过 C 哥卖期权的事，对方建议「不要卖，等用到的时候再卖」，作者说近期才想明白背后的逻辑。</p>
+<p><small>依据订阅源正文；原文发布于 2026-08-25，订阅源本次才露出该文。</small></p>]]></content:encoded></item>
+    <item><title>【西秦公子部落格】观《牛来》后记</title><link>https://www.ixiqin.com/2026/08/18/afterword-to-niu-lai/</link><guid isPermaLink="false">748a487d65df40ff3a54653ebf76a7f122d0ad3f3eb34fb669a0499cc4c4f6e3</guid><pubDate>Tue, 18 Aug 2026 03:12:10 GMT</pubDate><description><![CDATA[<p><small>西秦公子部落格 · 2026-08-18 11:12:10 北京时间 · <a href="https://www.ixiqin.com/2026/08/18/afterword-to-niu-lai/">原文</a></small></p>
+<p>作者是冲着「乐子」去的三公里外一家影院晚上九点五十的场次，到场时发现小厅已满座。他的评价先说结论：制作极差——画质拙劣、镜头语言奇怪、非主角时建模简单得像「大学生毕业习作」、音效廉价；但故事底色不差（小牛成长、亲情友情与南柯一梦式回溯，牛群与豹拉的误解、牛妈妈的牺牲），若用更新的技术重做会是不错的小电影。</p>
+<p><strong>现场体验反而是重点</strong>：观众本就抱着「看看有多拙」的负面预期进场，结果从开场笑到结尾；作者引朋友 bobo 的说法，认为这类放映像世界杯的线下观看，提供了一个可以开怀大笑、不用端着的共同观看场域，是当下压抑情绪的一个出口。最后建议：票价 30 元左右且人多的场次值得去，在家看则不必折磨自己。</p>
+<p><small>依据订阅源正文；原文发布于 2026-08-18，订阅源本次才露出该文。</small></p>]]></description><content:encoded><![CDATA[<p><small>西秦公子部落格 · 2026-08-18 11:12:10 北京时间 · <a href="https://www.ixiqin.com/2026/08/18/afterword-to-niu-lai/">原文</a></small></p>
+<p>作者是冲着「乐子」去的三公里外一家影院晚上九点五十的场次，到场时发现小厅已满座。他的评价先说结论：制作极差——画质拙劣、镜头语言奇怪、非主角时建模简单得像「大学生毕业习作」、音效廉价；但故事底色不差（小牛成长、亲情友情与南柯一梦式回溯，牛群与豹拉的误解、牛妈妈的牺牲），若用更新的技术重做会是不错的小电影。</p>
+<p><strong>现场体验反而是重点</strong>：观众本就抱着「看看有多拙」的负面预期进场，结果从开场笑到结尾；作者引朋友 bobo 的说法，认为这类放映像世界杯的线下观看，提供了一个可以开怀大笑、不用端着的共同观看场域，是当下压抑情绪的一个出口。最后建议：票价 30 元左右且人多的场次值得去，在家看则不必折磨自己。</p>
+<p><small>依据订阅源正文；原文发布于 2026-08-18，订阅源本次才露出该文。</small></p>]]></content:encoded></item>
+    <item><title>本轮简讯（9 条）</title><guid isPermaLink="false">unselected-1b27e4a393a75e2fd1bd42eba780d6e0eef1f2eaccb8206edf0d2c4d84cfe3d0</guid><pubDate>Fri, 01 Jan 2027 09:13:55 GMT</pubDate><description><![CDATA[<p><strong>【人工智能】VTRACE：给视觉语言模型的回答标出依赖的图像与文本 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 17:13:55 北京时间 · <a href="https://monk.party/news/?id=df16623ce282">原文</a></small></p>
+<p><strong>【AI 应用】Audial：把音频 stem 转成 MIDI，官网称鼓点识别准确率 94%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 17:13:55 北京时间 · <a href="https://monk.party/news/?id=55221f4da9a5">原文</a></small></p>
+<p><strong>【开发工具】Graphify：把代码库结构生成地图给 AI 编程代理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 16:13:42 北京时间 · <a href="https://monk.party/news/?id=8dd48977b8ac">原文</a></small></p>
+<p><strong>【开发工具】钛盘把同步盘拆成独立产品 t.File，同步核心用 Rust 重写</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 16:13:42 北京时间 · <a href="https://monk.party/news/?id=95d876b9341f">原文</a></small></p>
+<p><strong>【宏观与社会】2026 年全国电影票房 341.1 亿元，平均票价 39.25 元为 2021 年以来最低</strong><br />
+<small>在花🎗️科技圈 · 2027-01-01 15:09:29 北京时间 · <a href="https://t.me/zaihuapd/46146">原文</a></small></p>
+<p><strong>【技术产品】12306 候补购票新增「接受夜间兑现和通知」选项，默认关闭</strong><br />
+<small>在花🎗️科技圈 · 2027-01-01 14:24:29 北京时间 · <a href="https://t.me/zaihuapd/46145">原文</a></small></p>
+<p><strong>【人工智能】DreamOne：让世界-动作模型先「想象成功」再自我改进</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 14:14:01 北京时间 · <a href="https://monk.party/news/?id=943c3227d96c">原文</a></small></p>
+<p><strong>【工程实践】TinyGo 让 Go 程序从 800K 软盘在 Macintosh Plus 上启动，直接调用 ROM 绘图与窗口菜单</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 14:14:01 北京时间 · <a href="https://monk.party/news/?id=60a43c688f59">原文</a></small></p>
+<p><strong>【家庭与生活】《Ageless》作者谈死亡风险随年龄增长、约每 8 年翻倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 14:14:01 北京时间 · <a href="https://monk.party/news/?id=421d496f5bb6">原文</a></small></p>]]></description><content:encoded><![CDATA[<p><strong>【人工智能】VTRACE：给视觉语言模型的回答标出依赖的图像与文本 token</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 17:13:55 北京时间 · <a href="https://monk.party/news/?id=df16623ce282">原文</a></small></p>
+<p><strong>【AI 应用】Audial：把音频 stem 转成 MIDI，官网称鼓点识别准确率 94%</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 17:13:55 北京时间 · <a href="https://monk.party/news/?id=55221f4da9a5">原文</a></small></p>
+<p><strong>【开发工具】Graphify：把代码库结构生成地图给 AI 编程代理</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 16:13:42 北京时间 · <a href="https://monk.party/news/?id=8dd48977b8ac">原文</a></small></p>
+<p><strong>【开发工具】钛盘把同步盘拆成独立产品 t.File，同步核心用 Rust 重写</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 16:13:42 北京时间 · <a href="https://monk.party/news/?id=95d876b9341f">原文</a></small></p>
+<p><strong>【宏观与社会】2026 年全国电影票房 341.1 亿元，平均票价 39.25 元为 2021 年以来最低</strong><br />
+<small>在花🎗️科技圈 · 2027-01-01 15:09:29 北京时间 · <a href="https://t.me/zaihuapd/46146">原文</a></small></p>
+<p><strong>【技术产品】12306 候补购票新增「接受夜间兑现和通知」选项，默认关闭</strong><br />
+<small>在花🎗️科技圈 · 2027-01-01 14:24:29 北京时间 · <a href="https://t.me/zaihuapd/46145">原文</a></small></p>
+<p><strong>【人工智能】DreamOne：让世界-动作模型先「想象成功」再自我改进</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 14:14:01 北京时间 · <a href="https://monk.party/news/?id=943c3227d96c">原文</a></small></p>
+<p><strong>【工程实践】TinyGo 让 Go 程序从 800K 软盘在 Macintosh Plus 上启动，直接调用 ROM 绘图与窗口菜单</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 14:14:01 北京时间 · <a href="https://monk.party/news/?id=60a43c688f59">原文</a></small></p>
+<p><strong>【家庭与生活】《Ageless》作者谈死亡风险随年龄增长、约每 8 年翻倍</strong><br />
+<small>Monk News · AI、科技与自我成长精选 · 2027-01-01 14:14:01 北京时间 · <a href="https://monk.party/news/?id=421d496f5bb6">原文</a></small></p>]]></content:encoded></item>
 </channel>
 </rss>
